@@ -6,7 +6,7 @@ import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { getTourContactHref } from "@/components/tours/stickyCta";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, peakSeasonLine } from "@/data/tourPrices";
 
 type SpringPlan = {
   slug: string;
@@ -186,7 +186,7 @@ const EsSemanaSantaTokio2027 = () => {
                   4 planes privados en español para la semana de los cerezos
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Todos son tours privados solo para tu grupo, con precio por grupo. Puedes reservar uno o combinar varios en días distintos.
+                  Todos son tours privados solo para tu grupo, con precio por grupo. Toda la Semana Santa cae dentro de la temporada de cerezos, cuando se aplica el recargo de temporada indicado debajo de cada precio. Puedes reservar uno o combinar varios en días distintos.
                 </p>
 
                 <div className="space-y-6 mb-8">
@@ -194,9 +194,12 @@ const EsSemanaSantaTokio2027 = () => {
                     <div key={plan.slug} className="rounded-2xl border border-border bg-card p-6">
                       <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent mb-2">{plan.label}</p>
                       <h3>{plan.title}</h3>
-                      <p className="text-sm text-muted-foreground mb-3">
+                      <p className="text-sm text-muted-foreground mb-1">
                         {plan.duration} · {plan.price}
                       </p>
+                      {peakSeasonLine(plan.slug, "es") && (
+                        <p className="text-xs text-muted-foreground mb-3">{peakSeasonLine(plan.slug, "es")}</p>
+                      )}
                       <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
                         {plan.points.map((point) => (
                           <li key={point}>{point}</li>
