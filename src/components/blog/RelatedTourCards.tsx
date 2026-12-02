@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Clock, ArrowRight } from "lucide-react";
 import { trackBookNowClick } from "@/lib/ga4";
+import { getTourContactHref } from "@/components/tours/stickyCta";
 
 interface TourInfo {
   id: string;
@@ -223,7 +224,6 @@ export const RelatedTourCards = ({
   lang = "en",
 }: RelatedTourCardsProps) => {
   const catalog = lang === "es" ? esTourCatalog : tourCatalog;
-  const contactPath = lang === "es" ? "/es/contact" : "/contact";
   const toursPath = lang === "es" ? "/es/tours" : "/tours";
 
   const tours = tourIds
@@ -284,7 +284,7 @@ export const RelatedTourCards = ({
                   </div>
                 </div>
                 <Link
-                  to={contactPath}
+                  to={getTourContactHref(lang, tour.id)}
                   data-cta="book-now-blog-related"
                   className="btn-accent-sm max-sm:min-h-[44px] col-span-2 sm:col-span-1 sm:whitespace-nowrap"
                   onClick={() => trackBookNowClick(labels.bookNow, "blog-related")}
