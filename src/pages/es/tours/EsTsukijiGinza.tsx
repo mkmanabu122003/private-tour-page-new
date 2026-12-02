@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -44,8 +44,8 @@ const EsTsukijiGinza = () => {
   return (
     <Layout>
       <SEO
-        title="Tour Privado Tsukiji y Ginza 2026: Mercado y Gastronomía (¥45,000)"
-        description="Tour privado por el Mercado Exterior de Tsukiji y Ginza con guía nativo en español. Comida callejera, degustación, lujo de Ginza. 3 horas, grupos 1-6 desde ¥45,000."
+        title={`Tour Privado Tsukiji y Ginza 2026: Mercado y Gastronomía (${siteDisplayPrice("tsukiji-ginza", "es")})`}
+        description={`Tour privado por el Mercado Exterior de Tsukiji y Ginza con guía nativo en español. Comida callejera, degustación, lujo de Ginza. 3 horas, grupos 1-6 desde ${siteDisplayPrice("tsukiji-ginza", "es")}.`}
         canonicalPath="/es/tours/tsukiji-ginza"
         hreflang={[
           { lang: "en", path: "/tours/tsukiji-ginza" },
@@ -179,6 +179,7 @@ const EsTsukijiGinza = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("tsukiji-ginza", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("tsukiji-ginza", "es")}</p>
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
@@ -242,7 +243,7 @@ const EsTsukijiGinza = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={45000} tourName="Tour Privado por Tsukiji y Ginza" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("tsukiji-ginza", "es")} tourName="Tour Privado por Tsukiji y Ginza" />
 
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container-section text-center">
@@ -259,9 +260,9 @@ const EsTsukijiGinza = () => {
       <TourJsonLd
         lang="es"
         name="Tour Privado por Tsukiji y Ginza"
-        description="Tour privado por el mercado exterior de Tsukiji y Ginza con guía nativo en español. 3 horas, grupos 1-6 desde ¥45,000."
+        description={`Tour privado por el mercado exterior de Tsukiji y Ginza con guía nativo en español. 3 horas, grupos 1-6 desde ${siteDisplayPrice("tsukiji-ginza", "es")}.`}
         path="/es/tours/tsukiji-ginza"
-        fromPriceYen="45000"
+        fromPriceYen={String(fixedTourAmount("tsukiji-ginza", "es"))}
         area="Tsukiji y Ginza"
       />
       <StickyBookingBar lang="es" tourSlug="tsukiji-ginza" tourName="Tour Privado por Tsukiji y Ginza" price={siteDisplayPrice("tsukiji-ginza", "es")} />

@@ -438,7 +438,7 @@ const blogPosts: BlogPost[] = [
     slug: "kamakura-day-trip-guide-vs-solo",
     title: "Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)",
     description:
-      "Kamakura from Tokyo: around ¥4,000 solo vs ¥70,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
+      "Kamakura from Tokyo: around ¥4,000 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
     date: "April 20, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Day Trips from Tokyo",

@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -39,8 +39,8 @@ const EsAsakusa = () => {
   return (
     <Layout>
       <SEO
-        title="Tour Privado por Asakusa 2026: Senso-ji y Tokio Antiguo (¥45,000~)"
-        description="Tour privado por Asakusa con guía nativo en español. Templo Senso-ji, calle Nakamise, callejones ocultos, gastronomía local. 3 horas, grupos 1-6 desde ¥45,000."
+        title={`Tour Privado por Asakusa 2026: Senso-ji y Tokio Antiguo (${siteDisplayPrice("asakusa", "es")}~)`}
+        description={`Tour privado por Asakusa con guía nativo en español. Templo Senso-ji, calle Nakamise, callejones ocultos, gastronomía local. 3 horas, grupos 1-6 desde ${siteDisplayPrice("asakusa", "es")}.`}
         canonicalPath="/es/tours/asakusa"
         hreflang={[
           { lang: "en", path: "/tours/asakusa" },
@@ -187,6 +187,7 @@ const EsAsakusa = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("asakusa", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("asakusa", "es")}</p>
                 </div>
 
                 <div className="space-y-4">
@@ -253,7 +254,7 @@ const EsAsakusa = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={45000} tourName="Tour Privado por Asakusa" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("asakusa", "es")} tourName="Tour Privado por Asakusa" />
 
       {/* CTA */}
       <section className="py-20 bg-primary text-primary-foreground">
@@ -275,9 +276,9 @@ const EsAsakusa = () => {
       <TourJsonLd
         lang="es"
         name="Tour Privado por Asakusa"
-        description="Tour privado por Asakusa con guía nativo en español. Templo Senso-ji, calle Nakamise, callejones ocultos, gastronomía local. 3 horas, grupos 1-6 desde ¥45,000."
+        description={`Tour privado por Asakusa con guía nativo en español. Templo Senso-ji, calle Nakamise, callejones ocultos, gastronomía local. 3 horas, grupos 1-6 desde ${siteDisplayPrice("asakusa", "es")}.`}
         path="/es/tours/asakusa"
-        fromPriceYen="45000"
+        fromPriceYen={String(fixedTourAmount("asakusa", "es"))}
         area="Asakusa"
       />
       <StickyBookingBar lang="es" tourSlug="asakusa" tourName="Tour Privado por Asakusa" price={siteDisplayPrice("asakusa", "es")} />

@@ -13,7 +13,7 @@ const EsKamakuraConGuiaVsSolo = () => {
     <Layout>
       <SEO
         title="Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real"
-        description="Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥70,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía."
+        description="Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía."
         canonicalPath="/es/blog/kamakura-con-guia-vs-solo"
         hreflang={[
           { lang: "en", path: "/blog/kamakura-day-trip-guide-vs-solo" },
@@ -59,7 +59,7 @@ const EsKamakuraConGuiaVsSolo = () => {
             <article>
 
             <QuickAnswerEs
-              answer="Por tu cuenta gana en puro coste — unos ¥4,000 por persona para la ruta clásica (Gran Buda, Hasedera, Tsurugaoka Hachimangu) desde Tokio. Con guía son ¥70,000 por tour (hasta 4 personas) y compensa de verdad en tres situaciones: la temporada de hortensias de junio en Hasedera (cuando las entradas con hora son casi imposibles de conseguir sin japonés), combinar Kamakura con Enoshima en un solo día, o cuando quieres los templos escondidos que casi ningún viajero solo visita."
+              answer="Por tu cuenta gana en puro coste — unos ¥4,000 por persona para la ruta clásica (Gran Buda, Hasedera, Tsurugaoka Hachimangu) desde Tokio. Con guía son ¥90,000 por tour (hasta 4 personas) y compensa de verdad en tres situaciones: la temporada de hortensias de junio en Hasedera (cuando las entradas con hora son casi imposibles de conseguir sin japonés), combinar Kamakura con Enoshima en un solo día, o cuando quieres los templos escondidos que casi ningún viajero solo visita."
               hook="Abajo el desglose real de coste — más las 3 partes de Kamakura que casi todos los viajeros se pierden por no saber que existen, y la pieza de reserva moderna que ha vuelto junio el mes más difícil para ir solo."
             />
 
@@ -106,12 +106,12 @@ const EsKamakuraConGuiaVsSolo = () => {
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Coste por persona (3 sitios)</td>
                     <td className="py-3 pr-4">~¥3,800</td>
-                    <td className="py-3">¥70,000 por tour (hasta 4 pax)</td>
+                    <td className="py-3">¥90,000 por tour (hasta 4 pax)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Punto de equilibrio</td>
                     <td className="py-3 pr-4">Siempre más barato</td>
-                    <td className="py-3">Con guía salen ~¥17,500/pax con 4 personas — el caso por coste no cierra. El de valor, sí.</td>
+                    <td className="py-3">Con guía salen ~¥22,500/pax con 4 personas — el caso por coste no cierra. El de valor, sí.</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Duración total del día</td>
@@ -272,7 +272,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               La ruta con guía (qué pagas realmente)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Una <Link to="/es/tours/kamakura-day-trip" className="text-accent hover:underline">excursión privada a Kamakura</Link> son ¥70,000 hasta 4 personas, incluyendo el guía y la mayoría de la logística. Entradas y comidas van aparte. Un día típico cubre:
+              Una <Link to="/es/tours/kamakura-day-trip" className="text-accent hover:underline">excursión privada a Kamakura</Link> son ¥90,000 hasta 4 personas, incluyendo el guía y la mayoría de la logística. Entradas y comidas van aparte. Un día típico cubre:
             </p>
             <ul className="space-y-3 mb-6">
               <li className="text-muted-foreground leading-relaxed">
@@ -304,10 +304,10 @@ const EsKamakuraConGuiaVsSolo = () => {
               Por persona según tamaño del grupo:
             </p>
             <ul className="space-y-2 mb-8">
-              <li className="text-muted-foreground leading-relaxed">1 persona: ¥70,000 — rara vez tiene sentido frente a ir solo</li>
-              <li className="text-muted-foreground leading-relaxed">2 personas: ¥35,000 cada una</li>
-              <li className="text-muted-foreground leading-relaxed">3 personas: ~¥23,300 cada una</li>
-              <li className="text-muted-foreground leading-relaxed">4 personas: ¥17,500 cada una — aún 4× el coste solo</li>
+              <li className="text-muted-foreground leading-relaxed">1 persona: ¥90,000 — rara vez tiene sentido frente a ir solo</li>
+              <li className="text-muted-foreground leading-relaxed">2 personas: ¥45,000 cada una</li>
+              <li className="text-muted-foreground leading-relaxed">3 personas: ¥30,000 cada una</li>
+              <li className="text-muted-foreground leading-relaxed">4 personas: ¥22,500 cada una — más de 5× el coste solo</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
               A diferencia de Nikko (donde el transporte puerta a puerta y las condiciones de carretera en invierno compensan el coste casi al 100% con 4 personas), la opción solo en Kamakura es genuinamente barata y se maneja bien en inglés. Así que el caso con guía no es "sale más barato con 4 personas", sino "vale pagar 4× el coste solo por lo que vas a ver y por cómo va a sentirse el día". Es un argumento distinto, y conviene ser honesto con uno mismo sobre si encaja con lo que buscas.
@@ -471,7 +471,7 @@ const EsKamakuraConGuiaVsSolo = () => {
             "@type": "BlogPosting",
             headline: "Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
             description:
-              "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥70,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
+              "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
             inLanguage: "es",
             author: {
               "@type": "Person",
@@ -480,7 +480,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-04-20",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

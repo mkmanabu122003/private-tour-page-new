@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import yanakaGinzaStairs from "@/assets/yanaka-ginza-stairs.webp";
@@ -23,8 +23,8 @@ const EsYanaka = () => {
   return (
     <Layout>
       <SEO
-        title="Tour Privado por Yanaka y Ueno 2026: Tokio Antiguo (¥50,000~)"
-        description="Tour privado de 3 horas por Yanaka y Ueno con guía nativo en español. El Tokio más nostálgico: templos, tiendas vintage, vida local. Grupos 1-6 desde ¥50,000."
+        title={`Tour Privado por Yanaka y Ueno 2026: Tokio Antiguo (${siteDisplayPrice("yanaka", "es")}~)`}
+        description={`Tour privado de 3 horas por Yanaka y Ueno con guía nativo en español. El Tokio más nostálgico: templos, tiendas vintage, vida local. Grupos 1-6 desde ${siteDisplayPrice("yanaka", "es")}.`}
         canonicalPath="/es/tours/yanaka"
         hreflang={[
           { lang: "en", path: "/tours/yanaka" },
@@ -168,6 +168,7 @@ const EsYanaka = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("yanaka", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("yanaka", "es")}</p>
                 </div>
 
                 <div className="space-y-4">
@@ -234,7 +235,7 @@ const EsYanaka = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={50000} tourName="Descubrimiento de Ueno y Yanaka" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("yanaka", "es")} tourName="Descubrimiento de Ueno y Yanaka" />
 
       {/* CTA */}
       <section className="py-20 bg-primary text-primary-foreground">
@@ -256,9 +257,9 @@ const EsYanaka = () => {
       <TourJsonLd
         lang="es"
         name="Descubrimiento de Ueno y Yanaka"
-        description="Tour privado por Yanaka y Ueno con guía nativo en español. El Tokio nostálgico: templos, tiendas vintage y vida local. Grupos 1-4 desde ¥50,000."
+        description={`Tour privado por Yanaka y Ueno con guía nativo en español. El Tokio nostálgico: templos, tiendas vintage y vida local. Grupos 1-4 desde ${siteDisplayPrice("yanaka", "es")}.`}
         path="/es/tours/yanaka"
-        fromPriceYen="50000"
+        fromPriceYen={String(fixedTourAmount("yanaka", "es"))}
         area="Yanaka"
       />
       <StickyBookingBar lang="es" tourSlug="yanaka" tourName="Descubrimiento de Ueno y Yanaka" price={siteDisplayPrice("yanaka", "es")} />

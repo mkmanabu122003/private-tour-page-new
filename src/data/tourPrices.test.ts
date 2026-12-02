@@ -2,7 +2,14 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { VALID_TOUR_VALUES } from "@/lib/inquiryForm";
-import { TOUR_PRICES, formatAutoReplyPrice, siteDisplayPrice } from "./tourPrices";
+import {
+  TOUR_PRICES,
+  formatAutoReplyPrice,
+  formatYen,
+  peakAmount,
+  peakSeasonLine,
+  siteDisplayPrice,
+} from "./tourPrices";
 
 function runCatalog(expr: string): string {
   return execFileSync(
@@ -82,7 +89,7 @@ describe("auto-reply prices vs site catalog", () => {
 
   it("quoted tours do not append for-your-group; priced tours do", () => {
     expect(formatAutoReplyPrice("hakone-day-trip", "en")).toBe("¥80,000 for your group");
-    expect(formatAutoReplyPrice("hakone-day-trip", "es")).toBe("¥80,000 para tu grupo");
+    expect(formatAutoReplyPrice("hakone-day-trip", "es")).toBe("¥90,000 para tu grupo");
     expect(runCatalog(`c.formatAutoReplyPrice("hakone-day-trip", "en")`)).toBe(
       formatAutoReplyPrice("hakone-day-trip", "en"),
     );
@@ -144,6 +151,46 @@ describe("site pages use the shared catalog", () => {
       const src = readFileSync(`src/pages/es/tours/${file}`, "utf8");
       expect(src).toContain(`siteDisplayPrice("${id}", "es")`);
       expect(src).not.toMatch(/<StickyBookingBar[^>]*price="¥/);
+    }
+  });
+});
+
+describe("price amounts and peak season", () => {
+  it("display strings match the yen amounts for every fixed-price tour", () => {
+    for (const [id, row] of Object.entries(TOUR_PRICES)) {
+      if (row.amount == null) {
+        expect(row.amountEs, id).toBeNull();
+        continue;
+      }
+      expect(row.displayEn, id).toBe(formatYen(row.amount));
+      expect(row.displayEs, id).toBe(formatYen(row.amountEs as number));
+      expect(row.amountEs as number, id).toBeGreaterThan(row.amount);
+    }
+  });
+
+  it("peak price is +15% rounded up to the next ¥1,000", () => {
+    expect(peakAmount(40000)).toBe(46000);
+    expect(peakAmount(45000)).toBe(52000);
+    expect(peakAmount(50000)).toBe(58000);
+    expect(peakAmount(80000)).toBe(92000);
+    expect(peakAmount(90000)).toBe(104000);
+  });
+
+  it("peak line is shown for priced tours only", () => {
+    expect(peakSeasonLine("hakone-day-trip", "en")).toContain("+15% (¥92,000)");
+    expect(peakSeasonLine("hakone-day-trip", "es")).toContain("+15% (¥104,000)");
+    expect(peakSeasonLine("custom", "en")).toBeNull();
+    expect(peakSeasonLine("not-a-tour", "en")).toBeNull();
+    expect(peakSeasonLine(undefined, "en")).toBeNull();
+  });
+
+  it("Netlify auto-reply peak note matches the site", () => {
+    for (const id of Object.keys(TOUR_PRICES)) {
+      for (const lang of ["en", "es"] as const) {
+        const site = peakSeasonLine(id, lang);
+        const mail = runCatalog(`c.formatAutoReplyPeakNote(${JSON.stringify(id)}, "${lang}")`);
+        expect(mail).toBe(site ?? "undefined");
+      }
     }
   });
 });

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { siteDisplayPrice } from "@/data/tourPrices";
 
 interface ArticleFooterCTAEsProps {
   heading?: string;
@@ -17,7 +18,7 @@ export const ArticleFooterCTAEs = ({
     <div className="flex flex-wrap justify-center gap-4 text-sm text-muted-foreground mb-6">
       <span>✓ Totalmente personalizado</span>
       <span>✓ Guía local licenciado</span>
-      <span>✓ Desde ¥40,000</span>
+      <span>✓ Desde {siteDisplayPrice("imperial-palace", "es")}</span>
     </div>
     <Link to="/es/contact" className="btn-accent">
       Reserva tu tour privado

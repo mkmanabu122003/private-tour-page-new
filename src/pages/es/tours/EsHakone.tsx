@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -45,7 +45,7 @@ const EsHakone = () => {
     <Layout>
       <SEO
         title="Excursión Privada a Hakone desde Tokio 2026: Monte Fuji y Onsen"
-        description="Excursión privada a Hakone desde Tokio con guía nativo en español. Monte Fuji, lago Ashi y aguas termales en un día completo. Grupos 1-6 desde ¥80,000/grupo."
+        description={`Excursión privada a Hakone desde Tokio con guía nativo en español. Monte Fuji, lago Ashi y aguas termales en un día completo. Grupos 1-6 desde ${siteDisplayPrice("hakone-day-trip", "es")}/grupo.`}
         canonicalPath="/es/tours/hakone-day-trip"
         hreflang={[
           { lang: "en", path: "/tours/hakone-day-trip" },
@@ -226,6 +226,7 @@ const EsHakone = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("hakone-day-trip", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("hakone-day-trip", "es")}</p>
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
@@ -290,7 +291,7 @@ const EsHakone = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={80000} tourName="Excursión Privada a Hakone" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("hakone-day-trip", "es")} tourName="Excursión Privada a Hakone" />
 
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container-section text-center">
@@ -307,9 +308,9 @@ const EsHakone = () => {
       <TourJsonLd
         lang="es"
         name="Excursión Privada a Hakone"
-        description="Excursión privada a Hakone desde Tokio con guía nativo en español. Monte Fuji, lago Ashi y aguas termales. Grupos 1-6 desde ¥80,000."
+        description={`Excursión privada a Hakone desde Tokio con guía nativo en español. Monte Fuji, lago Ashi y aguas termales. Grupos 1-6 desde ${siteDisplayPrice("hakone-day-trip", "es")}.`}
         path="/es/tours/hakone-day-trip"
-        fromPriceYen="80000"
+        fromPriceYen={String(fixedTourAmount("hakone-day-trip", "es"))}
         area="Hakone"
       />
       <StickyBookingBar lang="es" tourSlug="hakone-day-trip" tourName="Excursión Privada a Hakone" price={siteDisplayPrice("hakone-day-trip", "es")} />
