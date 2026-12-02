@@ -53,3 +53,9 @@ describe("Tsukiji guide opening hours", () => {
     expect(pages.es).toMatch(/prioridad a los (compradores )?profesionales/);
   });
 });
+
+describe("Tsukiji guide year-end wording", () => {
+  it("does not claim the market asks tourists to avoid late December", () => {
+    expect(pages.en).not.toMatch(/asks tourists to consider visiting outside/);
+  });
+});
