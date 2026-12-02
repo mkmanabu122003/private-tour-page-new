@@ -348,7 +348,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
             <ul className="space-y-3 mb-6">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Tours a pie por Tokio:</strong> ¥40,000-¥50,000 por grupo (2.5-4 horas). Esto incluye zonas como{" "}
+                <strong className="text-foreground">Tours a pie por Tokio:</strong> ¥45,000-¥55,000 por grupo (2.5-4 horas). Esto incluye zonas como{" "}
                 <Link to="/es/tours/asakusa" className="text-accent hover:underline">
                   Asakusa
                 </Link>
@@ -363,7 +363,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 .
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Excursiones de un día:</strong> ¥70,000-¥80,000 por grupo (7-10 horas) a{" "}
+                <strong className="text-foreground">Excursiones de un día:</strong> ¥90,000 por grupo (7-10 horas) a{" "}
                 <Link to="/es/tours/kamakura-day-trip" className="text-accent hover:underline">
                   Kamakura
                 </Link>
@@ -383,6 +383,9 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                   ¥10,000~ por hora
                 </Link>
                 . Tú diseñas el día, yo me encargo de la ejecución.
+              </li>
+              <li className="text-muted-foreground leading-relaxed">
+                <strong className="text-foreground">Temporada alta:</strong> en fechas de cerezos (20 mar – 10 abr) y hojas de otoño (15 nov – 5 dic) los precios suben un 15%.
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
@@ -466,7 +469,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                     ¿Los guías privados en Tokio ofrecen paquetes cerrados?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Algunos sí, pero la mayoría de guías independientes con licencia como yo ofrecemos tours privados flexibles en lugar de paquetes fijos. Tú me dices tus intereses, duración y presupuesto, y yo diseño un itinerario a medida. Los "paquetes turísticos de Tokio" que ves anunciados online suelen ser combinaciones de varias paradas como Asakusa + Tsukiji (¥45,000), una excursión de un día a Kamakura (¥70,000), o un tour de día completo por los puntos clave de Tokio (¥60,000-80,000). Con un guía independiente puedes combinarlos libremente.
+                    Algunos sí, pero la mayoría de guías independientes con licencia como yo ofrecemos tours privados flexibles en lugar de paquetes fijos. Tú me dices tus intereses, duración y presupuesto, y yo diseño un itinerario a medida. Los "paquetes turísticos de Tokio" que ves anunciados online suelen ser combinaciones de varias paradas como Asakusa + Tsukiji (¥50,000), una excursión de un día a Kamakura (¥90,000), o un tour de día completo por los puntos clave de Tokio (¥60,000-80,000). Con un guía independiente puedes combinarlos libremente.
                   </p>
                 </div>
                 <div>
@@ -531,7 +534,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-05-17",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -591,7 +594,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 name: "¿Los guías privados en Tokio ofrecen paquetes cerrados?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "La mayoría de guías independientes con licencia ofrecemos tours privados flexibles en lugar de paquetes fijos. Los multi-paradas típicos incluyen Asakusa + Tsukiji (¥45,000), excursión a Kamakura (¥70,000) y tour de día completo por Tokio (¥60,000-80,000).",
+                  text: "La mayoría de guías independientes con licencia ofrecemos tours privados flexibles en lugar de paquetes fijos. Los multi-paradas típicos incluyen Asakusa + Tsukiji (¥50,000), excursión a Kamakura (¥90,000) y tour de día completo por Tokio (¥60,000-80,000).",
                 },
               },
               {

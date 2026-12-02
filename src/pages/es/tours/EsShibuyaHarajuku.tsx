@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -39,8 +39,8 @@ const EsShibuyaHarajuku = () => {
   return (
     <Layout>
       <SEO
-        title="Tour Privado Shibuya y Harajuku 2026: Cultura Pop y Meiji (¥50,000)"
-        description="Tour privado por Shibuya y Harajuku con guía nativo en español. Cruce de Shibuya, Takeshita-dori, Santuario Meiji. Cultura pop explicada. 3.5h, grupos 1-6 desde ¥50,000."
+        title={`Tour Privado Shibuya y Harajuku 2026: Cultura Pop y Meiji (${siteDisplayPrice("shibuya-harajuku", "es")})`}
+        description={`Tour privado por Shibuya y Harajuku con guía nativo en español. Cruce de Shibuya, Takeshita-dori, Santuario Meiji. Cultura pop explicada. 3.5h, grupos 1-6 desde ${siteDisplayPrice("shibuya-harajuku", "es")}.`}
         canonicalPath="/es/tours/shibuya-harajuku"
         hreflang={[
           { lang: "en", path: "/tours/shibuya-harajuku" },
@@ -174,6 +174,7 @@ const EsShibuyaHarajuku = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("shibuya-harajuku", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("shibuya-harajuku", "es")}</p>
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
@@ -237,7 +238,7 @@ const EsShibuyaHarajuku = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={50000} tourName="Tour Privado por Shibuya y Harajuku" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("shibuya-harajuku", "es")} tourName="Tour Privado por Shibuya y Harajuku" />
 
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container-section text-center">
@@ -254,9 +255,9 @@ const EsShibuyaHarajuku = () => {
       <TourJsonLd
         lang="es"
         name="Tour Privado por Shibuya y Harajuku"
-        description="Tour privado por Shibuya y Harajuku con guía nativo en español. Cruce de Shibuya, Takeshita y santuario Meiji. 3.5 horas, grupos 1-6 desde ¥50,000."
+        description={`Tour privado por Shibuya y Harajuku con guía nativo en español. Cruce de Shibuya, Takeshita y santuario Meiji. 3.5 horas, grupos 1-6 desde ${siteDisplayPrice("shibuya-harajuku", "es")}.`}
         path="/es/tours/shibuya-harajuku"
-        fromPriceYen="50000"
+        fromPriceYen={String(fixedTourAmount("shibuya-harajuku", "es"))}
         area="Shibuya y Harajuku"
       />
       <StickyBookingBar lang="es" tourSlug="shibuya-harajuku" tourName="Tour Privado por Shibuya y Harajuku" price={siteDisplayPrice("shibuya-harajuku", "es")} />

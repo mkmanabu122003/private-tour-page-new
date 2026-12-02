@@ -13,7 +13,7 @@ const EsNikkoConGuiaVsSolo = () => {
     <Layout>
       <SEO
         title="Nikko desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real"
-        description="Nikko en un día: unos ¥12,000 por tu cuenta en transporte público vs ¥80,000 con guía privado. Un guía con licencia compara coste, idioma y qué se ve en cada opción."
+        description="Nikko en un día: unos ¥12,000 por tu cuenta en transporte público vs ¥90,000 con guía privado. Un guía con licencia compara coste, idioma y qué se ve en cada opción."
         canonicalPath="/es/blog/nikko-con-guia-vs-solo"
         hreflang={[
           { lang: "en", path: "/blog/nikko-day-trip-guide-vs-solo" },
@@ -60,7 +60,7 @@ const EsNikkoConGuiaVsSolo = () => {
 
             <QuickAnswerEs
               answer="Por tu cuenta funciona si tienes 8 horas o más, soltura navegando en transporte público y solo quieres los santuarios (Toshogu, Futarasan, Rinno-ji). Con guía compensa si quieres combinar los santuarios con el Lago Chuzenji y la Cascada Kegon en un solo día, o si viajas entre noviembre y abril, cuando la carretera Irohazaka se complica por el clima."
-              hook="En coste: por tu cuenta en transporte público salen unos ¥12,000 por persona; con guía privado son ¥80,000 por tour (hasta 4 personas). Abajo tienes el desglose real — más los 3 errores que suelen cometer los que van solos y que les hacen perder las 2 mejores horas del día."
+              hook="En coste: por tu cuenta en transporte público salen unos ¥12,000 por persona; con guía privado son ¥90,000 por tour (hasta 4 personas). Abajo tienes el desglose real — más los 3 errores que suelen cometer los que van solos y que les hacen perder las 2 mejores horas del día."
             />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -106,12 +106,12 @@ const EsNikkoConGuiaVsSolo = () => {
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Coste por persona</td>
                     <td className="py-3 pr-4">~¥12,000 (tren + bus + entradas)</td>
-                    <td className="py-3">¥80,000 por tour (hasta 4 pax)</td>
+                    <td className="py-3">¥90,000 por tour (hasta 4 pax)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Punto de equilibrio</td>
                     <td className="py-3 pr-4">Más barato para 1–2 personas</td>
-                    <td className="py-3">~¥20,000/pax con 4 personas</td>
+                    <td className="py-3">~¥22,500/pax con 4 personas</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Duración total del día</td>
@@ -238,7 +238,7 @@ const EsNikkoConGuiaVsSolo = () => {
               La ruta con guía (qué pagas realmente)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Una <Link to="/es/tours/nikko-day-trip" className="text-accent hover:underline">excursión privada a Nikko</Link> son ¥80,000 hasta 4 personas, incluyendo el guía, el vehículo y la conducción. Entradas y comidas van aparte. Un día completo normalmente significa:
+              Una <Link to="/es/tours/nikko-day-trip" className="text-accent hover:underline">excursión privada a Nikko</Link> son ¥90,000 hasta 4 personas, incluyendo el guía, el vehículo y la conducción. Entradas y comidas van aparte. Un día completo normalmente significa:
             </p>
             <ul className="space-y-3 mb-6">
               <li className="text-muted-foreground leading-relaxed">
@@ -264,10 +264,10 @@ const EsNikkoConGuiaVsSolo = () => {
               Lo que sale "por persona" según el tamaño del grupo:
             </p>
             <ul className="space-y-2 mb-8">
-              <li className="text-muted-foreground leading-relaxed">1 persona: ¥80,000 — rara vez compensa frente a ir solo</li>
-              <li className="text-muted-foreground leading-relaxed">2 personas: ¥40,000 cada uno — aún hay una brecha clara frente a los ~¥12,000 de ir solos</li>
-              <li className="text-muted-foreground leading-relaxed">3 personas: ~¥26,700 cada uno — la brecha se reduce; tiempo, idioma y transporte empiezan a compensar</li>
-              <li className="text-muted-foreground leading-relaxed">4 personas: ¥20,000 cada uno — el punto de equilibrio donde con guía suele ser la mejor opción</li>
+              <li className="text-muted-foreground leading-relaxed">1 persona: ¥90,000 — rara vez compensa frente a ir solo</li>
+              <li className="text-muted-foreground leading-relaxed">2 personas: ¥45,000 cada uno — aún hay una brecha clara frente a los ~¥12,000 de ir solos</li>
+              <li className="text-muted-foreground leading-relaxed">3 personas: ¥30,000 cada uno — la brecha se reduce; tiempo, idioma y transporte empiezan a compensar</li>
+              <li className="text-muted-foreground leading-relaxed">4 personas: ¥22,500 cada uno — el punto de equilibrio donde con guía suele ser la mejor opción</li>
             </ul>
 
             {/* Marco de decisión */}
@@ -421,7 +421,7 @@ const EsNikkoConGuiaVsSolo = () => {
             "@type": "BlogPosting",
             headline: "Nikko desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
             description:
-              "Nikko en un día: unos ¥12,000 por tu cuenta en transporte público vs ¥80,000 con guía privado. Un guía con licencia compara coste, idioma y qué se ve en cada opción.",
+              "Nikko en un día: unos ¥12,000 por tu cuenta en transporte público vs ¥90,000 con guía privado. Un guía con licencia compara coste, idioma y qué se ve en cada opción.",
             inLanguage: "es",
             author: {
               "@type": "Person",
@@ -430,7 +430,7 @@ const EsNikkoConGuiaVsSolo = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-04-20",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

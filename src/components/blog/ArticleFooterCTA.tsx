@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { siteDisplayPrice } from "@/data/tourPrices";
 
 interface ArticleFooterCTAProps {
   heading?: string;
@@ -17,7 +18,7 @@ export const ArticleFooterCTA = ({
     <div className="flex flex-wrap justify-center gap-4 text-sm text-muted-foreground mb-6">
       <span>✓ Fully customized</span>
       <span>✓ Licensed local guide</span>
-      <span>✓ From ¥40,000</span>
+      <span>✓ From {siteDisplayPrice("imperial-palace", "en")}</span>
     </div>
     <Link to="/contact" className="btn-accent">
       Book Your Private Tour

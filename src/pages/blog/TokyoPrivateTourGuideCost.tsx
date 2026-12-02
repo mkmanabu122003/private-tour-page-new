@@ -373,7 +373,7 @@ const TokyoPrivateTourGuideCost = () => {
                 , and more.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Day trips:</strong> ¥70,000-¥80,000 per group (7-10 hours) to{" "}
+                <strong className="text-foreground">Day trips:</strong> ¥80,000 per group (7-10 hours) to{" "}
                 <Link to="/tours/kamakura-day-trip" className="text-accent hover:underline">
                   Kamakura
                 </Link>
@@ -393,6 +393,9 @@ const TokyoPrivateTourGuideCost = () => {
                   ¥10,000~ per hour
                 </Link>
                 . You design the day, I handle the execution.
+              </li>
+              <li className="text-muted-foreground leading-relaxed">
+                <strong className="text-foreground">Peak dates:</strong> cherry blossom (Mar 20 – Apr 10) and autumn leaves (Nov 15 – Dec 5) are 15% higher. Tours with a Spanish-speaking guide also cost a little more.
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
@@ -471,7 +474,7 @@ const TokyoPrivateTourGuideCost = () => {
                     Do private tour guides in Tokyo offer set packages?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Some do, but most independent licensed guides like myself offer flexible private tours rather than fixed packages. You tell me your interests, duration, and budget, and I design a custom itinerary. The "Tokyo tour packages" you see advertised online are usually multi-stop combinations like Asakusa + Tsukiji (¥45,000), a Kamakura day trip (¥70,000), or a full-day Tokyo highlights tour (¥60,000-80,000). With an independent guide, you can mix and match these freely.
+                    Some do, but most independent licensed guides like myself offer flexible private tours rather than fixed packages. You tell me your interests, duration, and budget, and I design a custom itinerary. The "Tokyo tour packages" you see advertised online are usually multi-stop combinations like Asakusa + Tsukiji (¥45,000), a Kamakura day trip (¥80,000), or a full-day Tokyo highlights tour (¥60,000-80,000). With an independent guide, you can mix and match these freely.
                   </p>
                 </div>
                 <div>
@@ -536,7 +539,7 @@ const TokyoPrivateTourGuideCost = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-05-17",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -596,7 +599,7 @@ const TokyoPrivateTourGuideCost = () => {
                 name: "Do private tour guides in Tokyo offer set packages?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Most independent licensed guides offer flexible private tours rather than fixed packages. Typical multi-stop tours include Asakusa + Tsukiji (¥45,000), Kamakura day trips (¥70,000), and full-day Tokyo highlights tours (¥60,000-80,000).",
+                  text: "Most independent licensed guides offer flexible private tours rather than fixed packages. Typical multi-stop tours include Asakusa + Tsukiji (¥45,000), Kamakura day trips (¥80,000), and full-day Tokyo highlights tours (¥60,000-80,000).",
                 },
               },
               {

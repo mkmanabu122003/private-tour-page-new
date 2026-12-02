@@ -314,11 +314,11 @@ const EsTokioConNinosTourFamiliar = () => {
               <Link to="/es/tours" className="text-accent hover:underline">
                 tour a pie por Asakusa
               </Link>
-              {" "}cuesta ¥45,000 para toda la familia. Eso son ¥11,250 por persona para una familia de cuatro (menos de lo que muchos tours grupales cobran por persona). Una{" "}
+              {" "}cuesta ¥50,000 para toda la familia. Eso son ¥12,500 por persona para una familia de cuatro (menos de lo que muchos tours grupales cobran por persona). Una{" "}
               <Link to="/es/blog/kamakura-desde-tokio" className="text-accent hover:underline">
                 excursión de día completo a Kamakura
               </Link>
-              {" "}cuesta ¥70,000 por grupo.
+              {" "}cuesta ¥90,000 por grupo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Compáralo con el coste de un día perdido: coger los trenes equivocados, acabar en un restaurante que no puede atender a tu familia, perderte lo mejor de un barrio porque no sabías que estaba ahí. El tiempo es lo más caro que tienes en vacaciones, y con niños, el tiempo perdido tiene un efecto multiplicador en el humor de todos.
@@ -442,7 +442,7 @@ const EsTokioConNinosTourFamiliar = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-04-06",
+            dateModified: "2026-12-02",
             inLanguage: "es",
             publisher: {
               "@type": "Organization",
@@ -529,7 +529,7 @@ const EsTokioConNinosTourFamiliar = () => {
       - Odaiba: Gundam/centros comerciales/playa activos. Immersive Fort cerrado feb 2026. TeamLab Planets Toyosu añadido.
       - Saizeriya: CONFIRMED ~206 locales en Tokio
       - Coco Ichibanya: CONFIRMED 2,000+ a nivel nacional
-      - Precios tours: Asakusa ¥45,000, Kamakura ¥70,000 — coinciden con páginas de tours
+      - Precios tours: Asakusa ¥50,000, Kamakura ¥90,000 — coinciden con páginas de tours
       */}
     </div>
 

@@ -284,7 +284,7 @@ const TokyoWithKidsFamilyTour = () => {
               <Link to="/tours/kamakura-day-trip" className="text-accent hover:underline">
                 Kamakura day trip
               </Link>
-              {" "}is ¥70,000 for the group.
+              {" "}is ¥80,000 for the group.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Compare that to the cost of a wasted day: navigating the wrong trains, ending up at a restaurant that can't accommodate your family, missing the best parts of a neighborhood because you didn't know they were there. Time is the most expensive thing you have on vacation, and with kids, wasted time has a multiplier effect on everyone's mood.
@@ -340,7 +340,7 @@ const TokyoWithKidsFamilyTour = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-03-14",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -369,7 +369,7 @@ const TokyoWithKidsFamilyTour = () => {
       - Rush hour times (7:30-9:30 AM, 5:30-8:00 PM): standard, confirmed
 
       Category A verified:
-      - Tour prices match tour pages (Asakusa ¥45,000, Kamakura ¥70,000)
+      - Tour prices match tour pages (Asakusa ¥45,000, Kamakura ¥80,000)
       - Per-group pricing, kids no extra cost — consistent with site
 
       Items for Manabu to verify before publishing:

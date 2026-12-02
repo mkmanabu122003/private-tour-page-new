@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -45,7 +45,7 @@ const EsKamakura = () => {
     <Layout>
       <SEO
         title="Excursión Privada a Kamakura desde Tokio 2026: Gran Buda y Templos"
-        description="Excursión privada a Kamakura desde Tokio con guía nativo en español. Gran Buda, templos ancestrales, vistas de Enoshima. Día completo, grupos 1-6 desde ¥70,000."
+        description={`Excursión privada a Kamakura desde Tokio con guía nativo en español. Gran Buda, templos ancestrales, vistas de Enoshima. Día completo, grupos 1-6 desde ${siteDisplayPrice("kamakura-day-trip", "es")}.`}
         canonicalPath="/es/tours/kamakura-day-trip"
         hreflang={[
           { lang: "en", path: "/tours/kamakura-day-trip" },
@@ -236,6 +236,7 @@ const EsKamakura = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("kamakura-day-trip", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("kamakura-day-trip", "es")}</p>
                 </div>
 
                 <div className="space-y-4">
@@ -302,7 +303,7 @@ const EsKamakura = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={70000} tourName="Excursión Privada a Kamakura" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("kamakura-day-trip", "es")} tourName="Excursión Privada a Kamakura" />
 
       {/* CTA */}
       <section className="py-20 bg-primary text-primary-foreground">
@@ -324,9 +325,9 @@ const EsKamakura = () => {
       <TourJsonLd
         lang="es"
         name="Excursión Privada a Kamakura"
-        description="Excursión privada a Kamakura desde Tokio con guía nativo en español. Gran Buda, templos y vistas a Enoshima. Día completo, grupos 1-6 desde ¥70,000."
+        description={`Excursión privada a Kamakura desde Tokio con guía nativo en español. Gran Buda, templos y vistas a Enoshima. Día completo, grupos 1-6 desde ${siteDisplayPrice("kamakura-day-trip", "es")}.`}
         path="/es/tours/kamakura-day-trip"
-        fromPriceYen="70000"
+        fromPriceYen={String(fixedTourAmount("kamakura-day-trip", "es"))}
         area="Kamakura"
       />
       <StickyBookingBar lang="es" tourSlug="kamakura-day-trip" tourName="Excursión Privada a Kamakura" price={siteDisplayPrice("kamakura-day-trip", "es")} />

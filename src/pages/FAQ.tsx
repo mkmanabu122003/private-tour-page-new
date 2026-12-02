@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { Link } from "react-router-dom";
+import { siteDisplayPrice } from "@/data/tourPrices";
 
 interface FAQItem {
   question: string;
@@ -21,7 +22,7 @@ const faqCategories: FAQCategory[] = [
     items: [
       {
         question: "How much does a private tour cost?",
-        answer: "Our Tokyo walking tours range from ¥40,000 to ¥50,000 per group depending on the tour and duration. Day trips to Kamakura (¥70,000), Hakone (¥80,000), and Nikko (¥80,000) have different pricing. Check each tour page for specific rates, or contact us for a custom quote.",
+        answer: `Our Tokyo walking tours range from ${siteDisplayPrice("imperial-palace", "en")} to ${siteDisplayPrice("yanaka", "en")} per group depending on the tour and duration. Day trips to Kamakura (${siteDisplayPrice("kamakura-day-trip", "en")}), Hakone (${siteDisplayPrice("hakone-day-trip", "en")}), and Nikko (${siteDisplayPrice("nikko-day-trip", "en")}) are priced per group too. On cherry blossom (Mar 20 – Apr 10) and autumn leaves (Nov 15 – Dec 5) dates, prices are 15% higher. Check each tour page for specific rates, or contact us for a custom quote.`,
       },
       {
         question: "How do I book a tour?",

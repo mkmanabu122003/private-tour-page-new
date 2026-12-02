@@ -212,7 +212,7 @@ const blogPosts: BlogPost[] = [
     slug: "nikko-con-guia-vs-solo",
     title: "Nikko desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
     description:
-      "Nikko en un día: unos ¥12,000 por tu cuenta en transporte público vs ¥80,000 con guía privado. Un guía con licencia compara coste, idioma y qué se ve en cada opción.",
+      "Nikko en un día: unos ¥12,000 por tu cuenta en transporte público vs ¥90,000 con guía privado. Un guía con licencia compara coste, idioma y qué se ve en cada opción.",
     date: "20 de abril de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",
@@ -222,7 +222,7 @@ const blogPosts: BlogPost[] = [
     slug: "kamakura-con-guia-vs-solo",
     title: "Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
     description:
-      "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥70,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
+      "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
     date: "20 de abril de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",
@@ -232,7 +232,7 @@ const blogPosts: BlogPost[] = [
     slug: "excursion-hakone-desde-tokio",
     title: "Excursión a Hakone desde Tokio: ¿guía o solo? 2026",
     description:
-      "El circuito de Hakone se puede hacer solo, pero los tiempos son ajustados. Tour privado desde ¥80,000. Descubre cuándo vale la pena ir con guía.",
+      "El circuito de Hakone se puede hacer solo, pero los tiempos son ajustados. Tour privado desde ¥90,000. Descubre cuándo vale la pena ir con guía.",
     date: "14 de marzo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",

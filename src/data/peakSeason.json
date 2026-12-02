@@ -1,0 +1,10 @@
+{
+  "surchargePercent": 15,
+  "roundUpTo": 1000,
+  "windows": [
+    { "start": "03-20", "end": "04-10", "labelEn": "Cherry blossom season (Mar 20 – Apr 10)", "labelEs": "temporada de cerezos (20 mar – 10 abr)" },
+    { "start": "11-15", "end": "12-05", "labelEn": "Autumn leaves season (Nov 15 – Dec 5)", "labelEs": "temporada de hojas de otoño (15 nov – 5 dic)" }
+  ],
+  "summaryEn": "Cherry blossom (Mar 20 – Apr 10) and autumn leaves (Nov 15 – Dec 5) dates: +15%",
+  "summaryEs": "Fechas de cerezos (20 mar – 10 abr) y hojas de otoño (15 nov – 5 dic): +15%"
+}

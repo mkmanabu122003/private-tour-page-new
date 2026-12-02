@@ -9,7 +9,7 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import useEmblaCarousel from "embla-carousel-react";
 import tourYanaka from "@/assets/tour-yanaka.webp";
@@ -26,27 +26,27 @@ import yanakaCandyShop from "@/assets/yanaka-candy-shop.webp";
 const tourSEO: Record<string, { title: string; description: string; h1: string }> = {
   asakusa: {
     title: "Private Asakusa Walking Tour 2026: Senso-ji & Hidden Spots",
-    description: "Private Asakusa walk with a licensed guide. Senso-ji, Nakamise Street, hidden alleys & local food. Beyond the tourist trail. 3 hours, groups 1-6, ¥45,000.",
+    description: `Private Asakusa walk with a licensed guide. Senso-ji, Nakamise Street, hidden alleys & local food. Beyond the tourist trail. 3 hours, groups 1-6, ${siteDisplayPrice("asakusa", "en")}.`,
     h1: "Asakusa Private Walking Tour: Senso-ji & Hidden Old Tokyo",
   },
   yanaka: {
-    title: "Private Yanaka Walking Tour 2026: Hidden Old Tokyo (¥50,000~)",
-    description: "Private 3-hour Yanaka & Ueno walk with a licensed guide. Tokyo's most nostalgic neighborhood: temples, vintage shops, local life. Groups 1-6 from ¥50,000.",
+    title: `Private Yanaka Walking Tour 2026: Hidden Old Tokyo (${siteDisplayPrice("yanaka", "en")}~)`,
+    description: `Private 3-hour Yanaka & Ueno walk with a licensed guide. Tokyo's most nostalgic neighborhood: temples, vintage shops, local life. Groups 1-6 from ${siteDisplayPrice("yanaka", "en")}.`,
     h1: "Yanaka Private Walking Tour: Discover Tokyo's Hidden Old Town",
   },
   "shibuya-harajuku": {
     title: "Private Shibuya & Harajuku Tour 2026: Pop Culture Walk",
-    description: "Private Shibuya & Harajuku walk with a licensed guide. Shibuya Crossing, Takeshita Street, Meiji Shrine. Pop culture explained. 3h, groups 1-6, ¥50,000.",
+    description: `Private Shibuya & Harajuku walk with a licensed guide. Shibuya Crossing, Takeshita Street, Meiji Shrine. Pop culture explained. 3h, groups 1-6, ${siteDisplayPrice("shibuya-harajuku", "en")}.`,
     h1: "Shibuya & Harajuku Private Walking Tour: Pop Culture & Meiji Shrine",
   },
   "tsukiji-ginza": {
     title: "Private Tsukiji & Ginza Tour 2026: Outer Market & Ginza Food",
-    description: "Private Tsukiji Outer Market & Ginza food tour with a licensed guide. Street food stalls, sushi tasting, Ginza walk. 3 hours, groups 1-6, from ¥45,000.",
+    description: `Private Tsukiji Outer Market & Ginza food tour with a licensed guide. Street food stalls, sushi tasting, Ginza walk. 3 hours, groups 1-6, from ${siteDisplayPrice("tsukiji-ginza", "en")}.`,
     h1: "Tsukiji & Ginza Private Walking Tour: Outer Market Food & Tasting",
   },
   "imperial-palace": {
     title: "Private Imperial Palace Tour 2026: Tokyo History & Gardens",
-    description: "Private walk through Imperial Palace East Gardens & Marunouchi with a licensed guide. Tokyo's historical heart in 2.5 hours. Groups 1-6 from ¥40,000.",
+    description: `Private walk through Imperial Palace East Gardens & Marunouchi with a licensed guide. Tokyo's historical heart in 2.5 hours. Groups 1-6 from ${siteDisplayPrice("imperial-palace", "en")}.`,
     h1: "Imperial Palace Private Walking Tour: Tokyo's Historical Heart",
   },
   custom: {
@@ -56,31 +56,31 @@ const tourSEO: Record<string, { title: string; description: string; h1: string }
   },
   "kamakura-day-trip": {
     title: "Private Kamakura Day Trip from Tokyo 2026: Buddha & Temples",
-    description: "Private Kamakura day trip from Tokyo with a licensed guide. Great Buddha, ancient temples, Enoshima views. Full day, groups 1-6, from ¥70,000.",
+    description: `Private Kamakura day trip from Tokyo with a licensed guide. Great Buddha, ancient temples, Enoshima views. Full day, groups 1-6, from ${siteDisplayPrice("kamakura-day-trip", "en")}.`,
     h1: "Kamakura Day Trip from Tokyo: Private Tour with Great Buddha & Temples",
   },
   "hakone-day-trip": {
     title: "Private Hakone Day Trip from Tokyo 2026: Mt. Fuji & Onsen",
-    description: "Private full-day Hakone tour from Tokyo with a licensed guide. Mt. Fuji views, Lake Ashi cruise, onsen experience. Groups 1-6 from ¥80,000/group.",
+    description: `Private full-day Hakone tour from Tokyo with a licensed guide. Mt. Fuji views, Lake Ashi cruise, onsen experience. Groups 1-6 from ${siteDisplayPrice("hakone-day-trip", "en")}/group.`,
     h1: "Hakone Day Trip from Tokyo: Private Tour with Mt. Fuji Views & Onsen",
   },
   "nikko-day-trip": {
     title: "Private Nikko Day Trip from Tokyo 2026: UNESCO Shrines",
-    description: "Private Nikko day trip from Tokyo with a licensed guide. UNESCO Toshogu Shrine, Edo-era temples, mountain scenery. Full day, groups 1-6, from ¥80,000.",
+    description: `Private Nikko day trip from Tokyo with a licensed guide. UNESCO Toshogu Shrine, Edo-era temples, mountain scenery. Full day, groups 1-6, from ${siteDisplayPrice("nikko-day-trip", "en")}.`,
     h1: "Nikko Day Trip from Tokyo: Private Tour with UNESCO Toshogu Shrine",
   },
 };
 
 const tourSchemaData: Record<string, { name: string; area: string; price: string }> = {
-  asakusa: { name: "Asakusa Private Walking Tour", area: "Asakusa", price: "45000" },
-  yanaka: { name: "Yanaka Private Walking Tour", area: "Yanaka", price: "50000" },
-  "shibuya-harajuku": { name: "Shibuya & Harajuku Private Walking Tour", area: "Shibuya & Harajuku", price: "50000" },
-  "tsukiji-ginza": { name: "Tsukiji & Ginza Private Walking Tour", area: "Tsukiji & Ginza", price: "45000" },
-  "imperial-palace": { name: "Imperial Palace Private Walking Tour", area: "Imperial Palace & Marunouchi", price: "40000" },
+  asakusa: { name: "Asakusa Private Walking Tour", area: "Asakusa", price: String(fixedTourAmount("asakusa", "en")) },
+  yanaka: { name: "Yanaka Private Walking Tour", area: "Yanaka", price: String(fixedTourAmount("yanaka", "en")) },
+  "shibuya-harajuku": { name: "Shibuya & Harajuku Private Walking Tour", area: "Shibuya & Harajuku", price: String(fixedTourAmount("shibuya-harajuku", "en")) },
+  "tsukiji-ginza": { name: "Tsukiji & Ginza Private Walking Tour", area: "Tsukiji & Ginza", price: String(fixedTourAmount("tsukiji-ginza", "en")) },
+  "imperial-palace": { name: "Imperial Palace Private Walking Tour", area: "Imperial Palace & Marunouchi", price: String(fixedTourAmount("imperial-palace", "en")) },
   custom: { name: "Custom Private Tokyo Tour", area: "Tokyo", price: "45000" },
-  "kamakura-day-trip": { name: "Kamakura Day Trip from Tokyo", area: "Kamakura", price: "70000" },
-  "hakone-day-trip": { name: "Hakone Day Trip from Tokyo", area: "Hakone", price: "80000" },
-  "nikko-day-trip": { name: "Nikko Day Trip from Tokyo", area: "Nikko", price: "80000" },
+  "kamakura-day-trip": { name: "Kamakura Day Trip from Tokyo", area: "Kamakura", price: String(fixedTourAmount("kamakura-day-trip", "en")) },
+  "hakone-day-trip": { name: "Hakone Day Trip from Tokyo", area: "Hakone", price: String(fixedTourAmount("hakone-day-trip", "en")) },
+  "nikko-day-trip": { name: "Nikko Day Trip from Tokyo", area: "Nikko", price: String(fixedTourAmount("nikko-day-trip", "en")) },
 };
 
 const tourData = {
@@ -945,6 +945,9 @@ const TourDetail = () => {
                   <p className="text-sm text-muted-foreground">From</p>
                   <p className="text-3xl font-serif font-semibold text-foreground">{tour.price}</p>
                   <p className="text-sm text-muted-foreground">per group</p>
+                  {peakSeasonLine(id, "en") && (
+                    <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine(id, "en")}</p>
+                  )}
                 </div>
 
                 <div className="py-6 space-y-4">
@@ -1141,8 +1144,8 @@ const TourDetail = () => {
                       priceCurrency: "JPY",
                       name: `From ¥${Number(schema.price).toLocaleString("en-US")} per group`,
                       availability: "https://schema.org/InStock",
-                      validFrom: "2026-01-01",
-                      priceValidUntil: "2026-12-31",
+                      validFrom: "2026-12-02",
+                      priceValidUntil: "2027-12-31",
                       url: `https://tanuki-tabi-travel.com/tours/${id}`,
                     },
                   }

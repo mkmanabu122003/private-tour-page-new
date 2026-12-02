@@ -7,7 +7,7 @@ const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL;
 const FROM_EMAIL = "Manabu | Tanuki Tabi Travel <info@tanuki-tabi-travel.com>";
 const MANABU_EMAIL = "info@tanuki-tabi-travel.com";
 
-const { formatAutoReplyPrice } = require("./tourCatalog.cjs");
+const { formatAutoReplyPrice, formatAutoReplyPeakNote } = require("./tourCatalog.cjs");
 const { buildNotificationSubject } = require("./inquirySubject.cjs");
 const { assessSubmission } = require("./inquiryGate.cjs");
 
@@ -30,6 +30,7 @@ function buildCustomerEmail(data) {
   const tour = tourInfo[tourType];
   const firstName = (name || "").split(" ")[0] || "there";
   const priceLine = formatAutoReplyPrice(tourType, "en");
+  const peakNote = formatAutoReplyPeakNote(tourType, "en");
 
   const tourSection = tour
     ? `
@@ -40,6 +41,7 @@ function buildCustomerEmail(data) {
             ${date ? `<tr><td style="padding: 4px 0;">Date:</td><td style="padding: 4px 0;">${date}</td></tr>` : ""}
             ${groupSize ? `<tr><td style="padding: 4px 0;">Group size:</td><td style="padding: 4px 0;">${groupSize}</td></tr>` : ""}
             ${priceLine ? `<tr><td style="padding: 4px 0;">Price:</td><td style="padding: 4px 0; font-weight: 500; color: #2d2a26;">${priceLine}</td></tr>` : ""}
+            ${peakNote ? `<tr><td style="padding: 4px 0;"></td><td style="padding: 4px 0; font-size: 13px;">${peakNote}</td></tr>` : ""}
             <tr><td style="padding: 4px 0;">Duration:</td><td style="padding: 4px 0;">${tour.duration}</td></tr>
           </table>
         </div>`
@@ -102,6 +104,7 @@ function buildCustomerEmailEs(data) {
   const tour = tourInfo[tourType];
   const firstName = (name || "").split(" ")[0] || "Hola";
   const priceLine = formatAutoReplyPrice(tourType, "es");
+  const peakNote = formatAutoReplyPeakNote(tourType, "es");
 
   const tourSection = tour
     ? `
@@ -112,6 +115,7 @@ function buildCustomerEmailEs(data) {
             ${date ? `<tr><td style="padding: 4px 0;">Fecha:</td><td style="padding: 4px 0;">${date}</td></tr>` : ""}
             ${groupSize ? `<tr><td style="padding: 4px 0;">Grupo:</td><td style="padding: 4px 0;">${groupSize}</td></tr>` : ""}
             ${priceLine ? `<tr><td style="padding: 4px 0;">Precio:</td><td style="padding: 4px 0; font-weight: 500; color: #2d2a26;">${priceLine}</td></tr>` : ""}
+            ${peakNote ? `<tr><td style="padding: 4px 0;"></td><td style="padding: 4px 0; font-size: 13px;">${peakNote}</td></tr>` : ""}
             <tr><td style="padding: 4px 0;">Duraci&oacute;n:</td><td style="padding: 4px 0;">${tour.duration}</td></tr>
           </table>
         </div>`

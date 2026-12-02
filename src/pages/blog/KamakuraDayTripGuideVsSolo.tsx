@@ -12,7 +12,7 @@ const KamakuraDayTripGuideVsSolo = () => {
     <Layout>
       <SEO
         title="Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)"
-        description="Kamakura from Tokyo: around ¥4,000 solo vs ¥70,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off."
+        description="Kamakura from Tokyo: around ¥4,000 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off."
         canonicalPath="/blog/kamakura-day-trip-guide-vs-solo"
         hreflang={[
           { lang: "en", path: "/blog/kamakura-day-trip-guide-vs-solo" },
@@ -58,7 +58,7 @@ const KamakuraDayTripGuideVsSolo = () => {
             <article>
 
             <QuickAnswer
-              answer="Solo wins on pure cost — about ¥4,000 per person for the classic route (Great Buddha, Hasedera, Tsurugaoka Hachimangu) from Tokyo. Guided is ¥70,000 for up to 4 people and only really pays off in three situations: the June hydrangea season at Hasedera (when timed entry tickets are nearly impossible to secure in English), combining Kamakura with Enoshima in one day, or when you want the hidden temples that most day-trippers walk right past."
+              answer="Solo wins on pure cost — about ¥4,000 per person for the classic route (Great Buddha, Hasedera, Tsurugaoka Hachimangu) from Tokyo. Guided is ¥80,000 for up to 4 people and only really pays off in three situations: the June hydrangea season at Hasedera (when timed entry tickets are nearly impossible to secure in English), combining Kamakura with Enoshima in one day, or when you want the hidden temples that most day-trippers walk right past."
               hook="Here's the real cost breakdown — plus the 3 parts of Kamakura that most solo visitors miss completely, and the one piece of modern reservation logistics that's quietly made June the hardest month to do solo."
             />
 
@@ -105,12 +105,12 @@ const KamakuraDayTripGuideVsSolo = () => {
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Cost per person (3 sites)</td>
                     <td className="py-3 pr-4">~¥3,800</td>
-                    <td className="py-3">¥70,000 per tour (up to 4 pax)</td>
+                    <td className="py-3">¥80,000 per tour (up to 4 pax)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Break-even point</td>
                     <td className="py-3 pr-4">Always cheapest</td>
-                    <td className="py-3">Guided still ~¥17,500/pax even at 4 people — the cost case doesn't close. The value case has to.</td>
+                    <td className="py-3">Guided still ~¥20,000/pax even at 4 people — the cost case doesn't close. The value case has to.</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Total day length</td>
@@ -271,7 +271,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               The Guided Route (What You're Actually Paying For)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A private <Link to="/tours/kamakura-day-trip" className="text-accent hover:underline">Kamakura day trip</Link> is ¥70,000 for up to 4 people, including the guide and most of the logistics. Admissions and meals are separate. A typical full day covers:
+              A private <Link to="/tours/kamakura-day-trip" className="text-accent hover:underline">Kamakura day trip</Link> is ¥80,000 for up to 4 people, including the guide and most of the logistics. Admissions and meals are separate. A typical full day covers:
             </p>
             <ul className="space-y-3 mb-6">
               <li className="text-muted-foreground leading-relaxed">
@@ -303,10 +303,10 @@ const KamakuraDayTripGuideVsSolo = () => {
               Per-person math:
             </p>
             <ul className="space-y-2 mb-8">
-              <li className="text-muted-foreground leading-relaxed">1 person: ¥70,000 — rarely makes sense vs solo</li>
-              <li className="text-muted-foreground leading-relaxed">2 people: ¥35,000 each</li>
-              <li className="text-muted-foreground leading-relaxed">3 people: ~¥23,300 each</li>
-              <li className="text-muted-foreground leading-relaxed">4 people: ¥17,500 each — still 4× the solo cost</li>
+              <li className="text-muted-foreground leading-relaxed">1 person: ¥80,000 — rarely makes sense vs solo</li>
+              <li className="text-muted-foreground leading-relaxed">2 people: ¥40,000 each</li>
+              <li className="text-muted-foreground leading-relaxed">3 people: ~¥26,700 each</li>
+              <li className="text-muted-foreground leading-relaxed">4 people: ¥20,000 each — still 5× the solo cost</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Unlike Nikko (where a guide's door-to-door transport and winter road handling roughly offsets the cost at 4 people), Kamakura's solo option is genuinely cheap and well-supported in English. So the guided case isn't "it's actually cheaper at 4 people" — it's "it's worth paying 4× solo cost because of what you'll actually see and how the day will feel." That's a different sell, and you should be clear with yourself about whether it matches what you want.
@@ -473,7 +473,7 @@ const KamakuraDayTripGuideVsSolo = () => {
             "@type": "BlogPosting",
             headline: "Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)",
             description:
-              "Kamakura from Tokyo: around ¥4,000 solo vs ¥70,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
+              "Kamakura from Tokyo: around ¥4,000 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
             author: {
               "@type": "Person",
               name: "Manabu",
@@ -481,7 +481,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-04-20",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

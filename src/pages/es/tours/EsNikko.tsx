@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -46,7 +46,7 @@ const EsNikko = () => {
     <Layout>
       <SEO
         title="Excursión Privada a Nikko desde Tokio 2026: Santuario UNESCO"
-        description="Excursión privada a Nikko desde Tokio con guía nativo en español. Santuario Toshogu UNESCO, templos de la era Edo, paisajes de montaña. Día completo, grupos 1-6 desde ¥80,000."
+        description={`Excursión privada a Nikko desde Tokio con guía nativo en español. Santuario Toshogu UNESCO, templos de la era Edo, paisajes de montaña. Día completo, grupos 1-6 desde ${siteDisplayPrice("nikko-day-trip", "es")}.`}
         canonicalPath="/es/tours/nikko-day-trip"
         hreflang={[
           { lang: "en", path: "/tours/nikko-day-trip" },
@@ -220,6 +220,7 @@ const EsNikko = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("nikko-day-trip", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("nikko-day-trip", "es")}</p>
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
@@ -284,7 +285,7 @@ const EsNikko = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={80000} tourName="Excursión Privada a Nikko" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("nikko-day-trip", "es")} tourName="Excursión Privada a Nikko" />
 
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container-section text-center">
@@ -301,9 +302,9 @@ const EsNikko = () => {
       <TourJsonLd
         lang="es"
         name="Excursión Privada a Nikko"
-        description="Excursión privada a Nikko desde Tokio con guía nativo en español. Santuario Toshogu UNESCO y paisaje de montaña. Día completo, grupos 1-6 desde ¥80,000."
+        description={`Excursión privada a Nikko desde Tokio con guía nativo en español. Santuario Toshogu UNESCO y paisaje de montaña. Día completo, grupos 1-6 desde ${siteDisplayPrice("nikko-day-trip", "es")}.`}
         path="/es/tours/nikko-day-trip"
-        fromPriceYen="80000"
+        fromPriceYen={String(fixedTourAmount("nikko-day-trip", "es"))}
         area="Nikko"
       />
       <StickyBookingBar lang="es" tourSlug="nikko-day-trip" tourName="Excursión Privada a Nikko" price={siteDisplayPrice("nikko-day-trip", "es")} />

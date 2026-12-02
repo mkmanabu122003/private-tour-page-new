@@ -10,7 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import imperialPalace from "@/assets/imperial-palace.webp";
@@ -24,7 +24,7 @@ const EsImperialPalace = () => {
     <Layout>
       <SEO
         title="Tour Privado al Palacio Imperial de Tokio 2026: Historia y Jardines"
-        description="Recorrido privado por los Jardines del Este del Palacio Imperial y Marunouchi con guía nativo en español. El corazón histórico de Tokio en 2.5 horas. Grupos 1-6 desde ¥40,000."
+        description={`Recorrido privado por los Jardines del Este del Palacio Imperial y Marunouchi con guía nativo en español. El corazón histórico de Tokio en 2.5 horas. Grupos 1-6 desde ${siteDisplayPrice("imperial-palace", "es")}.`}
         canonicalPath="/es/tours/imperial-palace"
         hreflang={[
           { lang: "en", path: "/tours/imperial-palace" },
@@ -158,6 +158,7 @@ const EsImperialPalace = () => {
                 <div>
                   <span className="text-xs text-muted-foreground">Desde</span>
                   <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("imperial-palace", "es")}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("imperial-palace", "es")}</p>
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
@@ -222,7 +223,7 @@ const EsImperialPalace = () => {
       </section>
 
       {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={40000} tourName="Tour del Palacio Imperial y Marunouchi" />
+      <ValueComparisonEs tourPrice={fixedTourAmount("imperial-palace", "es")} tourName="Tour del Palacio Imperial y Marunouchi" />
 
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container-section text-center">
@@ -239,9 +240,9 @@ const EsImperialPalace = () => {
       <TourJsonLd
         lang="es"
         name="Tour del Palacio Imperial y Marunouchi"
-        description="Tour privado por los Jardines del Este del Palacio Imperial y Marunouchi con guía nativo en español. 2.5 horas, grupos 1-6 desde ¥40,000."
+        description={`Tour privado por los Jardines del Este del Palacio Imperial y Marunouchi con guía nativo en español. 2.5 horas, grupos 1-6 desde ${siteDisplayPrice("imperial-palace", "es")}.`}
         path="/es/tours/imperial-palace"
-        fromPriceYen="40000"
+        fromPriceYen={String(fixedTourAmount("imperial-palace", "es"))}
         area="Palacio Imperial y Marunouchi"
       />
       <StickyBookingBar lang="es" tourSlug="imperial-palace" tourName="Tour del Palacio Imperial y Marunouchi" price={siteDisplayPrice("imperial-palace", "es")} />

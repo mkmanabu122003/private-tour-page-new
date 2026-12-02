@@ -4,6 +4,7 @@ import { ChevronDown } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { Link } from "react-router-dom";
+import { siteDisplayPrice } from "@/data/tourPrices";
 
 interface FAQItem {
   question: string;
@@ -22,7 +23,7 @@ const faqCategories: FAQCategory[] = [
     items: [
       {
         question: "¿Cuánto cuesta un tour privado?",
-        answer: "Nuestros tours a pie por Tokio oscilan entre ¥40,000 y ¥50,000 por grupo, dependiendo del tour y la duración. Las excursiones de un día a Kamakura (¥70,000), Hakone (¥80,000) y Nikko (¥80,000) tienen precios diferentes. Consulta cada página de tour para tarifas específicas, o contáctanos para un presupuesto personalizado.",
+        answer: `Nuestros tours a pie por Tokio con guía en español oscilan entre ${siteDisplayPrice("imperial-palace", "es")} y ${siteDisplayPrice("yanaka", "es")} por grupo, dependiendo del tour y la duración. Las excursiones de un día a Kamakura (${siteDisplayPrice("kamakura-day-trip", "es")}), Hakone (${siteDisplayPrice("hakone-day-trip", "es")}) y Nikko (${siteDisplayPrice("nikko-day-trip", "es")}) también tienen precio por grupo. En fechas de cerezos (20 mar – 10 abr) y hojas de otoño (15 nov – 5 dic), los precios suben un 15%. Consulta cada página de tour para tarifas específicas, o contáctanos para un presupuesto personalizado.`,
       },
       {
         question: "¿Cómo reservo un tour?",

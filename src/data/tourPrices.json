@@ -1,57 +1,68 @@
 {
   "asakusa": {
     "displayEn": "¥45,000",
-    "displayEs": "¥45,000",
-    "amount": 45000
+    "displayEs": "¥50,000",
+    "amount": 45000,
+    "amountEs": 50000
   },
   "yanaka": {
     "displayEn": "¥50,000",
-    "displayEs": "¥50,000",
-    "amount": 50000
+    "displayEs": "¥55,000",
+    "amount": 50000,
+    "amountEs": 55000
   },
   "shibuya-harajuku": {
     "displayEn": "¥50,000",
-    "displayEs": "¥50,000",
-    "amount": 50000
+    "displayEs": "¥55,000",
+    "amount": 50000,
+    "amountEs": 55000
   },
   "tsukiji-ginza": {
     "displayEn": "¥45,000",
-    "displayEs": "¥45,000",
-    "amount": 45000
+    "displayEs": "¥50,000",
+    "amount": 45000,
+    "amountEs": 50000
   },
   "imperial-palace": {
     "displayEn": "¥40,000",
-    "displayEs": "¥40,000",
-    "amount": 40000
+    "displayEs": "¥45,000",
+    "amount": 40000,
+    "amountEs": 45000
   },
   "custom": {
     "displayEn": "Tailored to your trip",
     "displayEs": "A medida de tu viaje",
-    "amount": null
+    "amount": null,
+    "amountEs": null
   },
   "tokyo-food-tour": {
     "displayEn": "Contact for quote",
     "displayEs": "Contact for quote",
-    "amount": null
+    "amount": null,
+    "amountEs": null
   },
   "tokyo-night-tour": {
     "displayEn": "Contact for quote",
     "displayEs": "Contact for quote",
-    "amount": null
+    "amount": null,
+    "amountEs": null
   },
   "kamakura-day-trip": {
-    "displayEn": "¥70,000",
-    "displayEs": "¥70,000",
-    "amount": 70000
+    "displayEn": "¥80,000",
+    "displayEs": "¥90,000",
+    "amount": 80000,
+    "amountEs": 90000
   },
   "hakone-day-trip": {
     "displayEn": "¥80,000",
-    "displayEs": "¥80,000",
-    "amount": 80000
+    "displayEs": "¥90,000",
+    "amount": 80000,
+    "amountEs": 90000
   },
   "nikko-day-trip": {
     "displayEn": "¥80,000",
-    "displayEs": "¥80,000",
-    "amount": 80000
+    "displayEs": "¥90,000",
+    "amount": 80000,
+    "amountEs": 90000
   }
 }
