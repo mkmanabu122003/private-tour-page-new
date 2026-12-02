@@ -79,7 +79,7 @@ const TsukijiVsToyosu = () => {
               <span className="meta-dot-light"></span>
               <span className="flex items-center gap-2">
                 <Calendar className="w-4 h-4" />
-                Last updated March 2026
+                Last updated December 2026
               </span>
               <span className="meta-dot-light"></span>
               <span>8 min read</span>
@@ -493,7 +493,7 @@ const TsukijiVsToyosu = () => {
             </div>
 
             <p className="text-sm text-muted-foreground mt-12">
-              Last updated: March 2026
+              Last updated: December 2026
             </p>
             </article>
 

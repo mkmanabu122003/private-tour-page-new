@@ -279,7 +279,7 @@ const TsukijiOuterVsInnerMarket = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-12">
-                  Last updated: May 2026
+                  Last updated: December 2026
                 </p>
               </article>
 

@@ -286,7 +286,7 @@ const EsTsukijiExteriorVsInterior = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-12">
-                  Última actualización: mayo de 2026
+                  Última actualización: diciembre de 2026
                 </p>
               </article>
 
