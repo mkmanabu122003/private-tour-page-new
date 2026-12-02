@@ -14,7 +14,7 @@ const EsJapanRailPass = () => {
     <Layout>
       <SEO
         title="¿Vale la Pena el JR Pass en 2026? Comparativa Ruta por Ruta"
-        description="¿Vale la pena el JR Pass en 2026? Subida de octubre, precios web oficial vs agencias y cálculos ruta por ruta. Actualizado mayo 2026."
+        description="¿Vale la pena el JR Pass en 2026? Subida de octubre, precios web oficial vs agencias y cálculos ruta por ruta. Actualizado diciembre 2026."
         canonicalPath="/es/blog/japan-rail-pass-vale-la-pena"
         hreflang={[
           { lang: "es", path: "/es/blog/japan-rail-pass-vale-la-pena" },
@@ -29,7 +29,7 @@ const EsJapanRailPass = () => {
         imageAlt="Lago Ashi y Monte Fuji: excursión con Japan Rail Pass"
         eyebrow="Planifica tu Viaje"
         title="¿Vale la Pena el JR Pass en 2026? Comparativa Ruta por Ruta con Números Reales"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -53,7 +53,7 @@ const EsJapanRailPass = () => {
             <article>
 
             <QuickAnswerEs
-              answer="El precio del JR Pass no ha cambiado en 2026 — la última subida fue en octubre de 2023 (+70%, hasta ¥50,000 el pase Ordinario de 7 días). No hay ninguna subida prevista para 2026 a fecha de abril."
+              answer="Desde el 1 de octubre de 2026, el precio depende de dónde lo compres: en la web oficial el pase Ordinario de 7 días sigue costando ¥50.000 (por tiempo limitado), y en las agencias en el extranjero cuesta ¥53.000. La gran subida fue la de octubre de 2023 (+70%)."
               hook="Pero lo que importa más que el precio es esto: tras la subida de 2023, el Pass solo compensa en itinerarios concretos. He calculado los números de las 12 rutas más comunes — y en 7 de ellas acabas perdiendo dinero comparado con comprar billetes sueltos de Shinkansen."
             />
             {/* Introducción */}
@@ -107,7 +107,7 @@ const EsJapanRailPass = () => {
               Precios actualizados (7, 14 y 21 días)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Estos son los precios del Japan Rail Pass ordinario para adultos en 2026:
+              Estos son los precios del Japan Rail Pass para adultos en la web oficial a diciembre de 2026 (en las agencias en el extranjero es más caro desde octubre de 2026; lo explico en la sección 03):
             </p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full text-sm text-muted-foreground border-collapse">
@@ -152,7 +152,7 @@ const EsJapanRailPass = () => {
               Comparativa: precios antes y después de la subida de 2023
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Para entender por qué la ecuación del JR Pass cambió tan drásticamente, aquí tienes la comparativa completa de todos los tipos de pase antes y después del aumento de octubre de 2023. A fecha de marzo de 2026, estos precios siguen vigentes.
+              Para entender por qué la ecuación del JR Pass cambió tan drásticamente, aquí tienes la comparativa completa de todos los tipos de pase antes y después del aumento de octubre de 2023. A fecha de diciembre de 2026, siguen siendo los precios de la web oficial.
             </p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full text-sm text-muted-foreground border-collapse">
@@ -214,11 +214,11 @@ const EsJapanRailPass = () => {
               Aumento de Precio del JR Pass en Octubre de 2026: ¿Sigue Valiendo la Pena?
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              JR Group anunció el <strong className="text-foreground">9 de abril de 2026</strong> una nueva subida del Japan Rail Pass que entrará en vigor el <strong className="text-foreground">1 de octubre de 2026</strong>. El aumento es de aproximadamente un 5-6%, mucho más moderado que el 69% de 2023, pero llega con un detalle clave que muchos blogs aún no han actualizado: <strong className="text-foreground">la subida afecta sobre todo a las compras realizadas a través de agencias extranjeras</strong> (Klook, JRailPass.com, agencias de viaje, etc.). La web oficial japanrailpass.net <strong className="text-foreground">mantendrá los precios actuales por un periodo limitado tras la subida</strong> — JR ha anunciado que dará más detalles sobre la duración de esta promoción más adelante.
+              JR Group anunció el <strong className="text-foreground">9 de abril de 2026</strong> una nueva subida del Japan Rail Pass, en vigor desde el <strong className="text-foreground">1 de octubre de 2026</strong>. El aumento es de aproximadamente un 5-6%, mucho más moderado que el 69% de 2023, pero llega con un detalle clave que muchos blogs aún no han actualizado: <strong className="text-foreground">la subida afecta sobre todo a las compras realizadas a través de agencias extranjeras</strong> (Klook, JRailPass.com, agencias de viaje, etc.). La web oficial japanrailpass.net <strong className="text-foreground">mantiene los precios anteriores por un periodo limitado</strong> — JR anunciará más adelante cuándo termina.
             </p>
 
             <h3>
-              Comparativa: precio actual vs nuevo precio (desde oct. 2026)
+              Comparativa: precio anterior vs precio desde oct. 2026
             </h3>
             <div className="overflow-x-auto mb-6">
               <table className="w-full text-sm text-muted-foreground border-collapse">
@@ -278,7 +278,7 @@ const EsJapanRailPass = () => {
               La trampa de las agencias: cómo evitar pagar de más
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si compras el pase a partir de octubre de 2026, asegúrate de hacerlo a través de la web oficial <a href="https://japanrailpass.net/en" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">japanrailpass.net</a> <strong className="text-foreground">mientras dure la promoción de precios pre-octubre</strong> (la fecha exacta de fin la anunciará JR más adelante). El proceso es muy similar: compras online, recibes una orden de canje y la cambias por el pase físico al llegar a Japón en la oficina JR de Narita, Haneda, Estación de Tokio o Kioto. La diferencia mientras dure la promoción: pagas hasta 3.000 yenes menos por el pase de 7 días, y 5.000 yenes menos por el de 21 días, simplemente eligiendo bien el canal de compra.
+              Ahora que la subida está en vigor, si compras el pase asegúrate de hacerlo a través de la web oficial <a href="https://japanrailpass.net/en" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">japanrailpass.net</a> <strong className="text-foreground">mientras dure la promoción de precios pre-octubre</strong> (la fecha exacta de fin la anunciará JR más adelante). El proceso es muy similar: compras online, recibes una orden de canje y la cambias por el pase físico al llegar a Japón en la oficina JR de Narita, Haneda, Estación de Tokio o Kioto. La diferencia mientras dure la promoción: pagas hasta 3.000 yenes menos por el pase de 7 días, y 5.000 yenes menos por el de 21 días, simplemente eligiendo bien el canal de compra.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Aviso adicional: muchas guías y blogs publicados antes de mayo de 2026 todavía dicen que "no hay subidas previstas en 2026". Esa información quedó obsoleta tras el anuncio del 9 de abril. Verifica siempre la fuente y la fecha del artículo cuando consultes precios del JR Pass — el sector cambia rápido y no todos los sitios actualizan a tiempo.
@@ -533,7 +533,7 @@ const EsJapanRailPass = () => {
                   ¿Ha vuelto a subir el precio del JR Pass en 2026?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Sí, parcialmente. JR Group anunció el 9 de abril de 2026 una subida del 5-6% efectiva desde el <strong className="text-foreground">1 de octubre de 2026</strong>, dirigida principalmente a las <strong className="text-foreground">compras realizadas a través de agencias extranjeras</strong>. El pase de 7 días Ordinario pasa de ¥50.000 a ¥53.000 vía agencias; el de 14 días, de ¥80.000 a ¥84.000; el de 21 días, de ¥100.000 a ¥105.000. La <a href="https://japanrailpass.net/en/purchase/price/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">web oficial japanrailpass.net</a> mantiene el precio antiguo de ¥50.000 <strong className="text-foreground">de forma temporal tras octubre de 2026</strong> — JR anunciará más adelante hasta cuándo durará esta promoción. Si compras pronto a través de la web oficial, todavía puedes asegurar el precio anterior.
+                  Sí, parcialmente. JR Group anunció el 9 de abril de 2026 una subida del 5-6% efectiva desde el <strong className="text-foreground">1 de octubre de 2026</strong>, dirigida principalmente a las <strong className="text-foreground">compras realizadas a través de agencias extranjeras</strong>. Desde esa fecha, el pase de 7 días Ordinario cuesta ¥53.000 vía agencias (antes ¥50.000); el de 14 días, ¥84.000 (antes ¥80.000); el de 21 días, ¥105.000 (antes ¥100.000). La <a href="https://japanrailpass.net/en/purchase/price/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">web oficial japanrailpass.net</a> mantiene el precio anterior de ¥50.000 <strong className="text-foreground">de forma temporal</strong> — JR anunciará más adelante hasta cuándo. A diciembre de 2026, comprando en la web oficial todavía pagas el precio anterior.
                 </p>
               </div>
               <div>
@@ -619,7 +619,7 @@ const EsJapanRailPass = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
-            "dateModified": "2026-05-09",
+            "dateModified": "2026-12-02",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

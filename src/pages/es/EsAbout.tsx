@@ -376,7 +376,7 @@ const EsAbout = () => {
           </div>
 
           <p className="mt-8 text-center text-sm text-muted-foreground">
-            Más de 500 reseñas de cinco estrellas de viajeros de todo el mundo
+            Más de 500 tours guiados con viajeros de todo el mundo
           </p>
         </div>
       </section>
