@@ -15,7 +15,7 @@ const EsGuiaTsukiji = () => {
     <Layout>
       <SEO
         title="Guía del Mercado de Tsukiji 2026: Sí, Sigue Abierto (Horarios y Consejos)"
-        description="Horarios del Mercado de Tsukiji 2026: 5:00-14:00, cerrado domingos y Año Nuevo. Más de 460 puestos, qué comer y cómo visitarlo con un guía local."
+        description="Mercado de Tsukiji 2026: mejor de 9:00 a 14:00; muchas tiendas cierran domingos, festivos y algunos miércoles. Qué comer y cómo ir con un guía local."
         canonicalPath="/es/blog/guia-tsukiji"
         hreflang={[
           { lang: "en", path: "/blog/tsukiji-market-guide" },
@@ -58,8 +58,8 @@ const EsGuiaTsukiji = () => {
               <p className="text-foreground font-medium mb-2">Resumen rápido — Mercado Exterior de Tsukiji en 2026</p>
               <ul className="text-muted-foreground text-sm space-y-1 list-disc list-inside">
                 <li><strong className="text-foreground">Estado:</strong> Abierto — más de 460 puestos y restaurantes en funcionamiento</li>
-                <li><strong className="text-foreground">Horario:</strong> Aprox. 9:00–14:00 (la mayoría de puestos cierran entre 13:00 y 14:00)</li>
-                <li><strong className="text-foreground">Cerrado:</strong> Domingos y algunos miércoles (sigue el calendario del mercado mayorista)</li>
+                <li><strong className="text-foreground">Horario:</strong> Mejor de 9:00 a 14:00 (cada tienda fija su horario)</li>
+                <li><strong className="text-foreground">Cierres:</strong> Muchas tiendas cierran domingos, festivos y algunos miércoles (según el calendario del mercado mayorista)</li>
                 <li><strong className="text-foreground">Mejores días:</strong> Martes, jueves y viernes por la mañana</li>
                 <li><strong className="text-foreground">Acceso:</strong> Estación Tsukiji (Línea Hibiya, salida 1) — 2-3 minutos a pie. ¿Te alojas en Ginza? También puedes <Link to="/es/blog/de-ginza-a-tsukiji-a-pie" className="text-accent hover:underline">caminar de Ginza a Tsukiji en unos 15 minutos</Link> por Harumi-dori.</li>
               </ul>
@@ -219,7 +219,7 @@ const EsGuiaTsukiji = () => {
               Una aclaración antes de la tabla: el antiguo <strong className="text-foreground">mercado mayorista interior de Tsukiji</strong> cerró en 2018 y se trasladó a Toyosu. Por tanto, los "horarios del mercado de pescado de Tsukiji" que aún circulan en algunas guías para el piso de subastas están desactualizados. El <strong className="text-foreground">Mercado Exterior de Tsukiji</strong> (場外市場), con sus más de 460 tiendas y puestos, sigue abierto y es lo que los visitantes pueden recorrer. Todos los horarios siguientes se refieren al mercado exterior.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Según la <a href="https://www.tsukiji.or.jp/english/calendar/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">página oficial del mercado</a>, el día se divide en tres franjas: <strong className="text-foreground">6:00–9:00 para compradores profesionales</strong> (chefs, mayoristas), <strong className="text-foreground">9:00–14:00 para el público general</strong>, y horario flexible a partir de las 14:00. En la práctica, los puestos individuales abren desde las 4:00 y la mayoría empieza a cerrar hacia la 13:00.
+              Los <a href="https://www.tsukiji.or.jp/english/shopping/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">consejos de compra oficiales del mercado</a> recomiendan visitarlo <strong className="text-foreground">entre las 9:00 y las 14:00</strong>. No hay una hora de apertura única: cada tienda fija su horario y muchas abren de madrugada para chefs y otros compradores profesionales. En el edificio Tsukiji Uogashi, la nave de estilo mayorista del mercado, hasta las 9:00 se <strong className="text-foreground">da prioridad a los compradores profesionales</strong>, y se pide al público general que llegue después de las 9:00.
             </p>
 
             <div className="overflow-x-auto my-6">
@@ -234,38 +234,43 @@ const EsGuiaTsukiji = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Lunes</td>
-                    <td className="p-3 text-muted-foreground">5:00 – 14:00</td>
+                    <td className="p-3 text-muted-foreground">Abierto (mejor de 9:00 a 14:00)</td>
                     <td className="p-3 text-muted-foreground">Abierto</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Martes</td>
-                    <td className="p-3 text-muted-foreground">5:00 – 14:00</td>
+                    <td className="p-3 text-muted-foreground">Abierto (mejor de 9:00 a 14:00)</td>
                     <td className="p-3 text-muted-foreground">Abierto (mejor día)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Miércoles</td>
-                    <td className="p-3 text-muted-foreground">5:00 – 14:00</td>
-                    <td className="p-3 text-muted-foreground">Abierto la mayoría de semanas; cerrado en fechas concretas (ver calendario)</td>
+                    <td className="p-3 text-muted-foreground">Abierto (mejor de 9:00 a 14:00)</td>
+                    <td className="p-3 text-muted-foreground">Algunas tiendas cierran los miércoles señalados en que cierra el mercado mayorista central (ver calendario)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Jueves</td>
-                    <td className="p-3 text-muted-foreground">5:00 – 14:00</td>
+                    <td className="p-3 text-muted-foreground">Abierto (mejor de 9:00 a 14:00)</td>
                     <td className="p-3 text-muted-foreground">Abierto (mejor día)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Viernes</td>
-                    <td className="p-3 text-muted-foreground">5:00 – 14:00</td>
+                    <td className="p-3 text-muted-foreground">Abierto (mejor de 9:00 a 14:00)</td>
                     <td className="p-3 text-muted-foreground">Abierto (mejor día)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Sábado</td>
-                    <td className="p-3 text-muted-foreground">5:00 – 14:00</td>
+                    <td className="p-3 text-muted-foreground">Abierto (mejor de 9:00 a 14:00)</td>
                     <td className="p-3 text-muted-foreground">Abierto pero muy concurrido a partir de las 9:00</td>
                   </tr>
-                  <tr>
+                  <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground"><strong>Domingo</strong></td>
-                    <td className="p-3 text-muted-foreground"><strong>Cerrado</strong></td>
-                    <td className="p-3 text-muted-foreground">La mayoría de tiendas cerradas; algunas cafeterías abren</td>
+                    <td className="p-3 text-muted-foreground"><strong>Muchas tiendas cerradas</strong></td>
+                    <td className="p-3 text-muted-foreground">Abre alrededor de un tercio de las tiendas, sobre todo restaurantes</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3 text-foreground"><strong>Festivos</strong></td>
+                    <td className="p-3 text-muted-foreground"><strong>Muchas tiendas cerradas</strong></td>
+                    <td className="p-3 text-muted-foreground">Abre alrededor de un tercio de las tiendas, sobre todo restaurantes</td>
                   </tr>
                 </tbody>
               </table>
@@ -323,14 +328,14 @@ const EsGuiaTsukiji = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Cierre de fin de año:</strong> el Mercado de Tsukiji cierra durante las fiestas de Año Nuevo, normalmente <strong className="text-foreground">del 30 de diciembre al 4 de enero</strong>. La semana previa (28–30 de diciembre) es la más concurrida del año entero, ya que los locales compran ingredientes tradicionales (osechi, marisco fresco, tamagoyaki). Si viajas en esas fechas, planifica tu visita a partir del 5 de enero.
+              <strong className="text-foreground">Fin de año y otros cierres:</strong> por Año Nuevo, <strong className="text-foreground">la mayoría de las tiendas cierran hasta el 4 de enero</strong>, aunque unas pocas abren todo el año. Para 2026, el mercado indica que todas las tiendas abren del 25 al 30 de diciembre, y el 31 de diciembre es día de apertura libre en que algunas tiendas cierran o acortan su horario. Además, muchas tiendas descansan unos tres días a mediados de agosto. Finales de diciembre es la época más concurrida del año entero, ya que los locales compran ingredientes tradicionales (osechi, marisco fresco, tamagoyaki). Si viajas en esas fechas, planifica tu visita a partir del 5 de enero.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
               El horario importa enormemente en Tsukiji. El mercado exterior es un mercado en funcionamiento, no un parque temático, y sus ritmos reflejan la industria pesquera que lo creó. <strong className="text-foreground">El mejor momento para visitar es entre semana por la mañana, entre las 9:00 y las 11:00 AM.</strong> A esa hora, todos los puestos están abiertos y completamente abastecidos, las parrillas están calientes, el pescado está en su máxima frescura, y las multitudes aún no han alcanzado su pico del mediodía. Tendrás espacio para curiosear, hacer preguntas y comer sin sentirte apresurado.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Evita los fines de semana si es posible.</strong> Los sábados por la mañana traen tanto turistas como compradores locales, y los estrechos callejones se congestionan genuinamente. Sigue siendo una experiencia que vale la pena, pero pasarás más tiempo navegando entre multitudes que disfrutando de la comida. El domingo es un problema diferente: <strong className="text-foreground">la mayoría de los puestos están cerrados los domingos</strong>, así que una visita en domingo será decepcionante. <strong className="text-foreground">Algunos miércoles también son día de cierre</strong> (el mercado exterior sigue el calendario del mercado mayorista de Toyosu, no todos los miércoles). Consulta el <a href="https://www.tsukiji.or.jp/calendar/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">calendario oficial</a> antes de tu visita. Los mejores días son martes, jueves y viernes.
+              <strong className="text-foreground">Evita los fines de semana si es posible.</strong> Los sábados por la mañana traen tanto turistas como compradores locales, y los estrechos callejones se congestionan genuinamente. Sigue siendo una experiencia que vale la pena, pero pasarás más tiempo navegando entre multitudes que disfrutando de la comida. El domingo es un problema diferente: <strong className="text-foreground">muchas tiendas cierran los domingos y festivos</strong> (abre alrededor de un tercio, sobre todo restaurantes), así que encontrarás mucha menos oferta. <strong className="text-foreground">Algunos miércoles también son día de cierre</strong> (el mercado exterior sigue el calendario del mercado mayorista de Toyosu, no todos los miércoles). Consulta el <a href="https://www.tsukiji.or.jp/calendar/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">calendario oficial</a> antes de tu visita. Los mejores días son martes, jueves y viernes.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Muchos puestos comienzan a cerrar entre la 1:00 y las 2:00 PM, y a las 3:00 PM el mercado está prácticamente cerrado. Si llegas después del mediodía, encontrarás una selección reducida y algunos de los mejores productos ya agotados. Planifica tu visita como una actividad matutina, llega con hambre, y date al menos 90 minutos a dos horas para un recorrido completo.
@@ -392,7 +397,7 @@ const EsGuiaTsukiji = () => {
                 <div>
                   <h3>¿Cuáles son los horarios del Mercado de Tsukiji?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Según el sitio oficial, el Mercado Exterior de Tsukiji se divide en tres franjas: 6:00–9:00 para compradores profesionales (chefs, mayoristas), 9:00–14:00 para el público general, y horario flexible a partir de las 14:00. En la práctica, los puestos individuales abren desde las 4:00 y la mayoría empieza a cerrar hacia la 13:00. La mejor franja para visitar es entre las 9:00 y las 11:00.
+                    El sitio oficial recomienda visitarlo entre las 9:00 y las 14:00. Cada tienda fija su horario y muchas abren antes para compradores profesionales; en el edificio Tsukiji Uogashi, hasta las 9:00 se da prioridad a los profesionales y se pide al público general que llegue después. La mejor franja para visitar es entre las 9:00 y las 11:00.
                   </p>
                 </div>
                 <div>
@@ -404,13 +409,13 @@ const EsGuiaTsukiji = () => {
                 <div>
                   <h3>¿Está abierto el Mercado de Tsukiji los domingos?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    No. El Mercado Exterior de Tsukiji está cerrado todos los domingos: la mayoría de los puestos, restaurantes y tiendas no abren. Algunas cafeterías cercanas pueden estar abiertas, pero la visita pierde sentido. Planifica para martes, jueves o viernes por la mañana.
+                    En parte. Muchas tiendas cierran los domingos y festivos, pero alrededor de un tercio, sobre todo restaurantes, sigue abierto. Puedes comer, pero con mucha menos oferta. Para ver el mercado completo, planifica para martes, jueves o viernes.
                   </p>
                 </div>
                 <div>
                   <h3>¿Está abierto durante las fiestas de Año Nuevo?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    No. El Mercado de Tsukiji cierra durante el periodo de Año Nuevo, normalmente del 30 de diciembre al 4 de enero. La semana previa (28–30 de diciembre) es la más concurrida del año. Si viajas a Tokio a principios de enero, planifica tu visita a partir del 5 de enero y consulta el calendario oficial para confirmar la fecha exacta de reapertura.
+                    En su mayoría, no. La mayoría de las tiendas cierran hasta el 4 de enero, aunque unas pocas abren todo el año. Para 2026, el mercado indica que todas las tiendas abren del 25 al 30 de diciembre, y el 31 de diciembre algunas tiendas cierran o acortan su horario. Finales de diciembre es la época más concurrida del año. Si viajas a Tokio a principios de enero, planifica tu visita a partir del 5 de enero y consulta el calendario oficial para confirmar la fecha exacta de reapertura.
                   </p>
                 </div>
                 <div>
@@ -465,7 +470,7 @@ const EsGuiaTsukiji = () => {
             "@context": "https://schema.org",
             "@type": "BlogPosting",
             "headline": "Guía del Mercado de Tsukiji 2026: Sí, Sigue Abierto (Horarios y Consejos)",
-            "description": "Horarios del Mercado de Tsukiji 2026: 5:00-14:00, cerrado domingos y Año Nuevo. Más de 460 puestos, qué comer y cómo visitarlo con un guía local.",
+            "description": "Mercado de Tsukiji 2026: mejor de 9:00 a 14:00; muchas tiendas cierran domingos, festivos y algunos miércoles. Qué comer y cómo ir con un guía local.",
             "author": {
               "@type": "Person",
               "name": "Manabu",
@@ -487,10 +492,10 @@ const EsGuiaTsukiji = () => {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
-          { "@type": "Question", name: "¿Cuáles son los horarios del Mercado de Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "Según el sitio oficial, el Mercado Exterior de Tsukiji se divide en tres franjas: 6:00-9:00 para compradores profesionales, 9:00-14:00 para el público general, y horario flexible a partir de las 14:00. Los puestos individuales abren desde las 4:00 y la mayoría empieza a cerrar hacia la 13:00. La mejor franja para visitar es entre las 9:00 y las 11:00." }},
+          { "@type": "Question", name: "¿Cuáles son los horarios del Mercado de Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "El sitio oficial recomienda visitarlo entre las 9:00 y las 14:00. Cada tienda fija su horario y muchas abren antes para compradores profesionales; en el edificio Tsukiji Uogashi, hasta las 9:00 se da prioridad a los profesionales y se pide al público general que llegue después. La mejor franja para visitar es entre las 9:00 y las 11:00." }},
           { "@type": "Question", name: "¿A qué hora cierra el Mercado de Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "La mayoría de los puestos cierran entre la 13:00 y las 14:00, y a las 15:00 el mercado está prácticamente cerrado. El antiguo mercado mayorista se trasladó a Toyosu en 2018, así que los 'horarios del mercado de pescado de Tsukiji' hoy se refieren al mercado exterior." }},
-          { "@type": "Question", name: "¿Está abierto el Mercado de Tsukiji los domingos?", acceptedAnswer: { "@type": "Answer", text: "No. El Mercado Exterior de Tsukiji está cerrado todos los domingos. Planifica para martes, jueves o viernes por la mañana." }},
-          { "@type": "Question", name: "¿Está abierto el Mercado de Tsukiji durante Año Nuevo?", acceptedAnswer: { "@type": "Answer", text: "No. El Mercado cierra durante el periodo de Año Nuevo, normalmente del 30 de diciembre al 4 de enero. La semana previa (28-30 de diciembre) es la más concurrida del año." }},
+          { "@type": "Question", name: "¿Está abierto el Mercado de Tsukiji los domingos?", acceptedAnswer: { "@type": "Answer", text: "En parte. Muchas tiendas cierran los domingos y festivos, pero alrededor de un tercio, sobre todo restaurantes, sigue abierto. Para ver el mercado completo, planifica para martes, jueves o viernes." }},
+          { "@type": "Question", name: "¿Está abierto el Mercado de Tsukiji durante Año Nuevo?", acceptedAnswer: { "@type": "Answer", text: "En su mayoría, no. La mayoría de las tiendas cierran hasta el 4 de enero, aunque unas pocas abren todo el año. Para 2026, el mercado indica que todas las tiendas abren del 25 al 30 de diciembre, y el 31 de diciembre algunas tiendas cierran o acortan su horario. Finales de diciembre es la época más concurrida del año." }},
           { "@type": "Question", name: "¿Es 'Tsuki Market' lo mismo que el Mercado Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "Sí. 'Tsuki Market' y 'Tsuki Fish Market' son errores tipográficos frecuentes. El nombre correcto es Tsukiji (築地市場), con 'j' final." }},
           { "@type": "Question", name: "¿Cómo llego al Mercado de Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "Toma la línea Hibiya del metro de Tokio hasta la estación Tsukiji (salida 1). El mercado exterior está a 2-3 minutos a pie. Alternativamente, la línea Toei Oedo se detiene en Tsukiji-shijo (salida A1, ~1 minuto a pie). Desde el centro de Tokio el trayecto dura 15-25 minutos." }}
         ]

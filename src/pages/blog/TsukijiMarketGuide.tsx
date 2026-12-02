@@ -15,7 +15,7 @@ const TsukijiMarketGuide = () => {
     <Layout>
       <SEO
         title="Tsukiji Market Guide 2026: Hours, Best Stalls & Tips"
-        description="Tsukiji Outer Market hours: 5 AM–2 PM, closed Sundays & Wednesdays. 460+ shops — a local guide picks the 8 must-try stalls and when to go to skip crowds."
+        description="Tsukiji Outer Market hours: best 9 AM–2 PM; many shops close Sundays, holidays & some Wednesdays. A local guide picks 8 must-try stalls and when to go."
         canonicalPath="/blog/tsukiji-market-guide"
         hreflang={[
           { lang: "en", path: "/blog/tsukiji-market-guide" },
@@ -63,7 +63,7 @@ const TsukijiMarketGuide = () => {
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
               <p className="font-semibold text-foreground mb-2">Quick Answer</p>
               <p className="text-foreground leading-relaxed">
-                <strong>Yes, Tsukiji Outer Market is open in 2026</strong> with 460+ shops and food stalls. Only the inner wholesale auction moved to Toyosu in 2018. Hours: most shops open around 5:00 AM and close by 2:00 PM. Closed Sundays and select Wednesdays.
+                <strong>Yes, Tsukiji Outer Market is open in 2026</strong> with 460+ shops and food stalls. Only the inner wholesale auction moved to Toyosu in 2018. Best time to visit: 9:00 AM–2:00 PM (each shop sets its own hours). Many shops close on Sundays, national holidays and some Wednesdays.
               </p>
               <p className="text-muted-foreground mt-3 text-sm italic">
                 But here's what most guides don't tell you: half the best stalls close by 11 AM, and the vendors worth visiting aren't on the main street. A local guide's hour-by-hour strategy below.
@@ -169,7 +169,7 @@ const TsukijiMarketGuide = () => {
               Quick orientation before the table: the original <strong className="text-foreground">Tsukiji inner wholesale market</strong> closed in 2018 and relocated to Toyosu, so any "Tsukiji fish market opening hours" you read for the wholesale auction floor are out of date. The <strong className="text-foreground">Tsukiji Outer Market</strong> (場外市場) — with its 460+ retail shops, restaurants, and food stalls — is what's still open and what visitors actually walk through. Every set of hours below refers to the outer market.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The <a href="https://www.tsukiji.or.jp/english/calendar/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">official Tsukiji Outer Market site</a> divides the day into three windows: <strong className="text-foreground">6:00–9:00 AM for professional buyers</strong> (chefs, wholesalers), <strong className="text-foreground">9:00 AM–2:00 PM for the general public</strong>, and flexible hours after 2:00 PM. In practice, individual shops open as early as 4:00 AM and most start closing by 1:00 PM, so the table below shows the real visitor-facing rhythm rather than a single posted time.
+              <a href="https://www.tsukiji.or.jp/english/shopping/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Tsukiji Outer Market's official shopping hints</a> recommend visiting between <strong className="text-foreground">9:00 AM and 2:00 PM</strong>. There is no single opening time: each shop sets its own hours, and many open in the early morning for chefs and other professional buyers. At the Tsukiji Uogashi building, the market's wholesale-style hall, sales before 9:00 AM are <strong className="text-foreground">prioritised for professional buyers</strong>, and general visitors are asked to come after 9:00 AM. The table below shows when to expect shops open on each day.
             </p>
 
             <div className="overflow-x-auto my-6">
@@ -184,38 +184,43 @@ const TsukijiMarketGuide = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Monday</td>
-                    <td className="p-3 text-muted-foreground">5:00 AM – 2:00 PM</td>
+                    <td className="p-3 text-muted-foreground">Open (best 9 AM – 2 PM)</td>
                     <td className="p-3 text-muted-foreground">Open</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Tuesday</td>
-                    <td className="p-3 text-muted-foreground">5:00 AM – 2:00 PM</td>
+                    <td className="p-3 text-muted-foreground">Open (best 9 AM – 2 PM)</td>
                     <td className="p-3 text-muted-foreground">Open (best day)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Wednesday</td>
-                    <td className="p-3 text-muted-foreground">5:00 AM – 2:00 PM</td>
-                    <td className="p-3 text-muted-foreground">Open most weeks; closed on select dates (see calendar)</td>
+                    <td className="p-3 text-muted-foreground">Open (best 9 AM – 2 PM)</td>
+                    <td className="p-3 text-muted-foreground">Some shops close on designated Wednesdays when the central wholesale market is closed (see calendar)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Thursday</td>
-                    <td className="p-3 text-muted-foreground">5:00 AM – 2:00 PM</td>
+                    <td className="p-3 text-muted-foreground">Open (best 9 AM – 2 PM)</td>
                     <td className="p-3 text-muted-foreground">Open (best day)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Friday</td>
-                    <td className="p-3 text-muted-foreground">5:00 AM – 2:00 PM</td>
+                    <td className="p-3 text-muted-foreground">Open (best 9 AM – 2 PM)</td>
                     <td className="p-3 text-muted-foreground">Open (best day)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground">Saturday</td>
-                    <td className="p-3 text-muted-foreground">5:00 AM – 2:00 PM</td>
+                    <td className="p-3 text-muted-foreground">Open (best 9 AM – 2 PM)</td>
                     <td className="p-3 text-muted-foreground">Open but very crowded after 9 AM</td>
                   </tr>
-                  <tr>
+                  <tr className="border-b border-border/50">
                     <td className="p-3 text-foreground"><strong>Sunday</strong></td>
-                    <td className="p-3 text-muted-foreground"><strong>Closed</strong></td>
-                    <td className="p-3 text-muted-foreground">Most shops closed; a few cafes open</td>
+                    <td className="p-3 text-muted-foreground"><strong>Many shops closed</strong></td>
+                    <td className="p-3 text-muted-foreground">About one-third of shops open, mostly restaurants</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3 text-foreground"><strong>National holidays</strong></td>
+                    <td className="p-3 text-muted-foreground"><strong>Many shops closed</strong></td>
+                    <td className="p-3 text-muted-foreground">About one-third of shops open, mostly restaurants</td>
                   </tr>
                 </tbody>
               </table>
@@ -284,7 +289,7 @@ const TsukijiMarketGuide = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">When Tsukiji Market is closed:</strong> Sundays (every week) and a handful of Wednesdays each year that follow the Tokyo Central Wholesale Market holiday calendar. The market also <strong className="text-foreground">closes for the New Year period — typically December 30 through January 4</strong>. Late December (December 28–30) is the busiest stretch of the entire year as locals stock up on traditional New Year ingredients (osechi, fresh seafood, tamagoyaki); the market authority itself asks tourists to consider visiting outside those days.
+              <strong className="text-foreground">When Tsukiji Market is closed:</strong> Many shops close on Sundays and national holidays (about one-third, mostly restaurants, stay open) and on designated Wednesdays that follow the Tokyo Central Wholesale Market calendar. Many shops also take about three days off in mid-August. For New Year, <strong className="text-foreground">most shops are closed until January 4</strong>, though a few open all year. For 2026, the market says all shops are open December 25–30, and December 31 is a free trading day when some shops close or shorten their hours. Late December (December 28–30) is the busiest stretch of the entire year as locals stock up on traditional New Year ingredients (osechi, fresh seafood, tamagoyaki); the market authority itself asks tourists to consider visiting outside those days.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">What time does Tsukiji Market close?</strong> Most food stalls and tamagoyaki shops finish around 1:00–2:00 PM. A handful of sit-down restaurants stay open later, but by 3:00 PM the outer market is effectively done for the day. If you want to actually eat your way through the stalls, plan to arrive no later than 11:00 AM. Always cross-check with the{" "}
@@ -554,13 +559,13 @@ const TsukijiMarketGuide = () => {
                 <div>
                   <h3>What time does Tsukiji Outer Market open and close?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Most shops at Tsukiji Outer Market open around 5:00 AM and close by 2:00 PM, though each shop sets its own hours. The peak window for visitors is 7:00–11:00 AM, when everything is open and stocked. After 2:00 PM the market is effectively shut down for the day.
+                    Each shop sets its own hours, and many open in the early morning, but the official recommendation for visitors is 9:00 AM–2:00 PM. Before 9:00 AM, professional buyers get priority at the Tsukiji Uogashi building. After 2:00 PM most stalls have closed for the day.
                   </p>
                 </div>
                 <div>
                   <h3>Is Tsukiji Outer Market open on Sundays?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    No. Tsukiji Outer Market is closed every Sunday — most shops, food stalls, and restaurants are shut. A handful of cafes near the market may open, but it's not worth a visit. Plan for Tuesday, Thursday, or Friday morning instead.
+                    Partly. Many shops close on Sundays and national holidays, but about one-third, mostly restaurants, stay open. You can eat, but expect far fewer stalls. For the full market, plan for Tuesday, Thursday, or Friday instead.
                   </p>
                 </div>
                 <div>
@@ -572,7 +577,7 @@ const TsukijiMarketGuide = () => {
                 <div>
                   <h3>Is Tsukiji open on weekends?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Saturday mornings are open but very crowded with both tourists and local shoppers. Most stalls are closed on Sundays and on select Wednesdays (following the wholesale market calendar — not every Wednesday). Weekday mornings (Tuesday, Thursday, and Friday) offer the best experience: full selection, fewer crowds, and a more relaxed atmosphere. Check the official market calendar before your visit.
+                    Saturday mornings are open but very crowded with both tourists and local shoppers. Many shops close on Sundays, national holidays and select Wednesdays (following the wholesale market calendar — not every Wednesday). Weekday mornings (Tuesday, Thursday, and Friday) offer the best experience: full selection, fewer crowds, and a more relaxed atmosphere. Check the official market calendar before your visit.
                   </p>
                 </div>
                 <div>
@@ -596,7 +601,7 @@ const TsukijiMarketGuide = () => {
                 <div>
                   <h3>What are the official Tsukiji Market opening hours?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Per the official Tsukiji Outer Market site, the market operates in three windows: 6:00–9:00 AM for professional buyers (chefs, wholesalers), 9:00 AM–2:00 PM for the general public, and flexible hours after 2:00 PM. In practice, individual shops open as early as 4:00 AM and most begin closing by 1:00 PM. The visitor sweet spot is 7:00–11:00 AM, when everything is open and stocked.
+                    The official Tsukiji Outer Market site recommends visiting from 9:00 AM to 2:00 PM. Each shop sets its own hours, and many open earlier for professional buyers; at the Tsukiji Uogashi building, sales before 9:00 AM are prioritised for professionals, and general visitors are asked to come after 9:00 AM.
                   </p>
                 </div>
                 <div>
@@ -608,7 +613,7 @@ const TsukijiMarketGuide = () => {
                 <div>
                   <h3>Is Tsukiji Market open during the New Year holiday?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    No. The Tsukiji Outer Market closes for the New Year holiday, typically from December 30 through January 4. The week leading up to that closure (December 28–30) is the single busiest period of the year. If your Tokyo trip falls in early January, plan to visit from January 5 onward, and check the official calendar for that year's exact reopening date.
+                    Mostly not. Most shops are closed until January 4, though a few open all year. For 2026, the market says all shops are open December 25–30, and December 31 is a free trading day when some shops close or shorten their hours. Late December is the busiest period of the year. If your trip falls in early January, plan to visit from January 5 onward, and check the official calendar for that year's exact reopening date.
                   </p>
                 </div>
               </div>
@@ -632,7 +637,7 @@ const TsukijiMarketGuide = () => {
         headline: "Tsukiji Outer Market Guide 2026: Yes, It's Still Open (Hours & Tips)",
         description: "The inner market closed in 2018. But the outer market is alive. A local guide explains what remains, what's worth eating, and how to visit right.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tsukiji-market-guide" }
       })}} />
@@ -641,16 +646,16 @@ const TsukijiMarketGuide = () => {
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
           { "@type": "Question", name: "Is Tsukiji Outer Market still open after the Toyosu move?", acceptedAnswer: { "@type": "Answer", text: "Yes. The inner wholesale market moved to Toyosu in 2018, but Tsukiji Outer Market with roughly 460 shops, restaurants, and food stalls remains open and thriving in 2026." }},
-          { "@type": "Question", name: "What time does Tsukiji Outer Market open and close?", acceptedAnswer: { "@type": "Answer", text: "Most shops at Tsukiji Outer Market open around 5:00 AM and close by 2:00 PM. The peak window for visitors is 7:00-11:00 AM, when everything is open and stocked. After 2:00 PM the market is effectively shut down for the day." }},
-          { "@type": "Question", name: "Is Tsukiji Outer Market open on Sundays?", acceptedAnswer: { "@type": "Answer", text: "No. Tsukiji Outer Market is closed every Sunday — most shops, food stalls, and restaurants are shut. Plan for Tuesday, Thursday, or Friday morning instead." }},
+          { "@type": "Question", name: "What time does Tsukiji Outer Market open and close?", acceptedAnswer: { "@type": "Answer", text: "Each shop sets its own hours, and many open in the early morning, but the official recommendation for visitors is 9:00 AM-2:00 PM. Before 9:00 AM, professional buyers get priority at the Tsukiji Uogashi building. After 2:00 PM most stalls have closed for the day." }},
+          { "@type": "Question", name: "Is Tsukiji Outer Market open on Sundays?", acceptedAnswer: { "@type": "Answer", text: "Partly. Many shops close on Sundays and national holidays, but about one-third, mostly restaurants, stay open. For the full market, plan for Tuesday, Thursday, or Friday instead." }},
           { "@type": "Question", name: "What time should I arrive at Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "Aim for 8:00 AM. Stalls are fully stocked, grills are hot, and crowds are manageable. Most stalls close by 1-2 PM." }},
-          { "@type": "Question", name: "Is Tsukiji open on weekends?", acceptedAnswer: { "@type": "Answer", text: "Saturday mornings are open but crowded. Most stalls are closed on Sundays and select Wednesdays. Weekday mornings (Tuesday, Thursday, Friday) are best. Check the official market calendar." }},
+          { "@type": "Question", name: "Is Tsukiji open on weekends?", acceptedAnswer: { "@type": "Answer", text: "Saturday mornings are open but crowded. Many shops close on Sundays, national holidays and select Wednesdays. Weekday mornings (Tuesday, Thursday, Friday) are best. Check the official market calendar." }},
           { "@type": "Question", name: "Should I visit Tsukiji or Toyosu?", acceptedAnswer: { "@type": "Answer", text: "For most visitors, Tsukiji is the better choice for food variety and atmosphere. Toyosu is worth it only for the tuna auction, which requires winning a monthly lottery." }},
           { "@type": "Question", name: "How do I get to Tsukiji Market?", acceptedAnswer: { "@type": "Answer", text: "Take the Tokyo Metro Hibiya Line to Tsukiji Station (Exit 1). The outer market is a 2-3 minute walk. Alternatively, Toei Oedo Line stops at Tsukiji-shijo Station (Exit A1, ~1 minute walk). Journey from central Tokyo: 15-25 minutes." }},
           { "@type": "Question", name: "Is 'Tsuki Market' the same as Tsukiji Market?", acceptedAnswer: { "@type": "Answer", text: "Yes. 'Tsuki Market' and 'Tsuki Fish Market' are common typos for Tsukiji Market (築地市場). The correct name is Tsukiji ('tsoo-kee-jee'), as shown on station signs and maps. This guide covers Tsukiji Outer Market in full." }},
-          { "@type": "Question", name: "What are the official Tsukiji Market opening hours?", acceptedAnswer: { "@type": "Answer", text: "Per the official Tsukiji Outer Market site, the market operates in three windows: 6:00-9:00 AM for professional buyers, 9:00 AM-2:00 PM for the general public, and flexible hours after 2:00 PM. Individual shops open as early as 4:00 AM and most begin closing by 1:00 PM. Visitor sweet spot: 7:00-11:00 AM." }},
+          { "@type": "Question", name: "What are the official Tsukiji Market opening hours?", acceptedAnswer: { "@type": "Answer", text: "The official Tsukiji Outer Market site recommends visiting from 9:00 AM to 2:00 PM. Each shop sets its own hours, and many open earlier for professional buyers; at the Tsukiji Uogashi building, sales before 9:00 AM are prioritised for professionals, and general visitors are asked to come after 9:00 AM." }},
           { "@type": "Question", name: "What time does Tsukiji Fish Market close?", acceptedAnswer: { "@type": "Answer", text: "Most stalls at Tsukiji Outer Market close between 1:00 PM and 2:00 PM, and by 3:00 PM the market is effectively shut down. The wholesale auction floor moved to Toyosu in 2018, so today's 'Tsukiji fish market opening hours' refer to the outer market." }},
-          { "@type": "Question", name: "Is Tsukiji Market open during the New Year holiday?", acceptedAnswer: { "@type": "Answer", text: "No. The Tsukiji Outer Market closes for the New Year holiday, typically from December 30 through January 4. The week before that closure (December 28-30) is the single busiest period of the year." }}
+          { "@type": "Question", name: "Is Tsukiji Market open during the New Year holiday?", acceptedAnswer: { "@type": "Answer", text: "Mostly not. Most shops are closed until January 4, though a few open all year. For 2026, the market says all shops are open December 25-30, and December 31 is a free trading day when some shops close or shorten their hours. Late December is the busiest period of the year." }}
         ]
       })}} />
     </div>
