@@ -32,7 +32,7 @@ const ToyosuVsTsukijiOuter = () => {
           eyebrow="Food Guides · Tokyo"
           title="Toyosu Market vs Tsukiji Outer Market: Which to Visit in 2026?"
           subtitle="A licensed Tokyo guide's honest 2026 comparison of the wholesale market and the retail food street, with hours, costs, and a same-morning combo plan."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -52,7 +52,7 @@ const ToyosuVsTsukijiOuter = () => {
 
               <article>
                 <QuickAnswer
-                  answer="In 2026, Toyosu and Tsukiji Outer Market are the two main fish-market experiences in Tokyo, and they are complementary, not interchangeable. Toyosu is the wholesale operation: tuna auction (lottery only), serious sushi breakfast, modern facility, glass-walled visitor flow. Tsukiji Outer is the retail food street: 460+ shops and stalls, no reservation, peak around 8 AM, and the closest thing to the old pre-2018 Tsukiji vibe. For most travelers, pick Tsukiji Outer. For dedicated food fans, do both in one morning — the auction at 5:30 AM, then breakfast at the Outer Market 90 minutes later."
+                  answer="In 2026, Toyosu and Tsukiji Outer Market are the two main fish-market experiences in Tokyo, and they are complementary, not interchangeable. Toyosu is the wholesale operation: tuna auction (lottery only), serious sushi breakfast, modern facility, glass-walled visitor flow. Tsukiji Outer is the retail food street: 460+ shops and stalls, no reservation, best around 9 AM, and the closest thing to the old pre-2018 Tsukiji vibe. For most travelers, pick Tsukiji Outer. For dedicated food fans, do both in one morning — the auction at 5:30 AM, then breakfast at the Outer Market from 9 AM."
                   hook="If you want a 2026-specific decision (not the generic 'Tsukiji vs Toyosu' framing where 'Tsukiji' is ambiguous), this is the article. Below: hours that are actually current, the cost breakdown, and the exact route between them."
                 />
 
@@ -256,7 +256,7 @@ const ToyosuVsTsukijiOuter = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  The catch is the wake-up. You'll need to leave your hotel by around 4:30 AM, which means going to bed early the night before. Most clients tell me afterwards the early start was absolutely worth it. If you can't face a 4:30 AM wake-up, skip Toyosu entirely and just do Tsukiji Outer at 8:00 AM. It's still the better market for most travelers.
+                  The catch is the wake-up. You'll need to leave your hotel by around 4:30 AM, which means going to bed early the night before. Most clients tell me afterwards the early start was absolutely worth it. If you can't face a 4:30 AM wake-up, skip Toyosu entirely and just do Tsukiji Outer at 9:00 AM. It's still the better market for most travelers.
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-8 mt-12 cta-block">
@@ -313,12 +313,12 @@ const ToyosuVsTsukijiOuter = () => {
               </article>
 
               <BlogArticleAside
-                guideNote="My default plan with food clients: Tsukiji Outer at 8 AM. We add a Toyosu dawn visit only if the auction lottery is in hand."
+                guideNote="My default plan with food clients: Tsukiji Outer at 9 AM. We add a Toyosu dawn visit only if the auction lottery is in hand."
                 glance={[
                   { label: "Best for most", value: "Tsukiji Outer Market" },
                   { label: "Best for auction", value: "Toyosu (lottery)" },
                   { label: "No reservation", value: "Tsukiji Outer" },
-                  { label: "Best combo", value: "Toyosu 5:30 AM → Tsukiji 7:30 AM" },
+                  { label: "Best combo", value: "Toyosu 5:30 AM → Tsukiji 9 AM" },
                 ]}
               />
             </div>

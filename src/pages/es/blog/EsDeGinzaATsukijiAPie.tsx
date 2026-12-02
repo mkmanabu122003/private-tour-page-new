@@ -261,7 +261,7 @@ const EsDeGinzaATsukijiAPie = () => {
                   <li><strong className="text-foreground">Muchas tiendas cierran:</strong> domingos, festivos y algunos miércoles designados (en domingos y festivos abre aproximadamente un tercio, sobre todo restaurantes; consulta el calendario antes de ir)</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  <strong className="text-foreground">Mi recomendación:</strong> sal de tu hotel de Ginza hacia las 7:30 y camina. Llegarás cerca de las 8:00 &mdash; lo bastante temprano para ver el mercado en plena actividad, lo bastante tarde para que el caos mayorista ya se haya disipado.
+                  <strong className="text-foreground">Mi recomendación:</strong> sal de tu hotel de Ginza hacia las 8:30 y camina. Llegarás cerca de las 9:00 &mdash; justo cuando el mercado se abre al público general tras el horario de prioridad de los compradores profesionales, con los puestos en plena actividad.
                 </p>
 
                 {/* Cuándo NO caminar */}
@@ -319,12 +319,12 @@ const EsDeGinzaATsukijiAPie = () => {
 
                 <h3>¿Puedo caminar lo bastante temprano para llegar al mercado a primera hora?</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Sí &mdash; la ruta está bien iluminada y es segura a cualquier hora. No hay una hora de apertura única: cada tienda fija su horario, y antes de las 9:00 tienen prioridad los compradores profesionales. La mayoría de puestos amigables para turistas abren entre las 6:00 y las 7:30. Apunta a salir de Ginza entre las 6:30 y las 7:30.
+                  Sí &mdash; la ruta está bien iluminada y es segura a cualquier hora. No hay una hora de apertura única: cada tienda fija su horario, y antes de las 9:00 tienen prioridad los compradores profesionales. Apunta a salir de Ginza hacia las 8:30 para llegar a las 9:00.
                 </p>
 
                 <h3>¿La ruta es accesible para sillas de ruedas y carritos de bebé?</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Sí, todo el trayecto es por aceras anchas y llanas con rebajes en cada cruce. El propio Mercado Exterior de Tsukiji tiene callejones estrechos entre los puestos &mdash; una silla de ruedas cabe, pero las multitudes en hora punta pueden complicar el paso. Las primeras horas (7:00&ndash;8:00) son más cómodas.
+                  Sí, todo el trayecto es por aceras anchas y llanas con rebajes en cada cruce. El propio Mercado Exterior de Tsukiji tiene callejones estrechos entre los puestos &mdash; una silla de ruedas cabe, pero las multitudes en hora punta pueden complicar el paso. Llegar justo a las 9:00, antes de las aglomeraciones de media mañana, es más cómodo.
                 </p>
 
                 <h3>¿Conviene volver caminando a Ginza después de comer en Tsukiji?</h3>
@@ -451,7 +451,7 @@ const EsDeGinzaATsukijiAPie = () => {
                   name: "¿Puedo caminar lo bastante temprano para llegar al mercado a primera hora?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Sí — la ruta está bien iluminada y es segura a cualquier hora. No hay una hora de apertura única: cada tienda fija su horario, y antes de las 9:00 tienen prioridad los compradores profesionales. La mayoría de puestos amigables para turistas abren entre las 6:00 y las 7:30. Apunta a salir de Ginza entre las 6:30 y las 7:30.",
+                    text: "Sí — la ruta está bien iluminada y es segura a cualquier hora. No hay una hora de apertura única: cada tienda fija su horario, y antes de las 9:00 tienen prioridad los compradores profesionales. Apunta a salir de Ginza hacia las 8:30 para llegar a las 9:00.",
                   },
                 },
                 {
@@ -459,7 +459,7 @@ const EsDeGinzaATsukijiAPie = () => {
                   name: "¿La ruta es accesible para sillas de ruedas y carritos de bebé?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Sí, todo el trayecto es por aceras anchas y llanas con rebajes en cada cruce. El propio Mercado Exterior de Tsukiji tiene callejones estrechos entre los puestos — una silla de ruedas cabe, pero las multitudes en hora punta pueden complicar el paso. Las primeras horas (7:00-8:00) son más cómodas.",
+                    text: "Sí, todo el trayecto es por aceras anchas y llanas con rebajes en cada cruce. El propio Mercado Exterior de Tsukiji tiene callejones estrechos entre los puestos — una silla de ruedas cabe, pero las multitudes en hora punta pueden complicar el paso. Llegar justo a las 9:00, antes de las aglomeraciones de media mañana, es más cómodo.",
                   },
                 },
                 {

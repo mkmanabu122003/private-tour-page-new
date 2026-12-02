@@ -31,7 +31,7 @@ const EsTsukijiExteriorVsInterior = () => {
           eyebrow="Guías Gastronómicas · Tokio"
           title="Mercado Exterior vs Interior de Tsukiji: ¿Cuál Es la Diferencia?"
           subtitle="Un guía con licencia explica qué pasó realmente en 2018, qué sigue en Tsukiji en 2026 y qué se trasladó a Toyosu."
-          date="9 de mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -217,7 +217,7 @@ const EsTsukijiExteriorVsInterior = () => {
                   </li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  El mejor momento para visitarlo es alrededor de las 8:00 entre semana (martes, jueves o viernes funcionan mejor). Las parrillas están encendidas, los puestos completamente montados y las peores aglomeraciones de comida aún no han llegado. Hacia las 11:00 los callejones se espesan; hacia las 13:00 muchos puestos empiezan a cerrar. Para una guía más detallada, mira mi <Link to="/es/blog/guia-tsukiji" className="text-accent hover:underline">guía completa de Tsukiji</Link>.
+                  El mejor momento para visitarlo es alrededor de las 9:00 entre semana (martes, jueves o viernes funcionan mejor). Es cuando el mercado recibe al público general, tras el horario de prioridad de los compradores profesionales; las parrillas están encendidas, los puestos completamente montados y las peores aglomeraciones de comida aún no han llegado. Hacia las 11:00 los callejones se espesan; hacia las 13:00 muchos puestos empiezan a cerrar. Para una guía más detallada, mira mi <Link to="/es/blog/guia-tsukiji" className="text-accent hover:underline">guía completa de Tsukiji</Link>.
                 </p>
 
                 <div className="section-eyebrow"><span>Sección 06 · Mitos comunes</span></div>
@@ -231,7 +231,7 @@ const EsTsukijiExteriorVsInterior = () => {
                   <strong className="text-foreground">"Tsukiji está cerrado."</strong> Falso. La operación mayorista cerró en Tsukiji y se trasladó a Toyosu en octubre de 2018. El mercado exterior con 460+ tiendas sigue en Tsukiji y muy abierto. Si tu artículo de viaje dice "Tsukiji está cerrado", está repitiendo un titular de 2018 que ya entonces era engañoso.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">"Hay que madrugar a las 4 para ver Tsukiji."</strong> Ese consejo era para la antigua planta mayorista que ya no existe. El mercado exterior hoy tiene su pico entre las 8:00 y las 10:00. Puedes presentarte a las 9:00 y vivir Tsukiji por completo. La alarma antes del amanecer solo es relevante ya si vas a la subasta de Toyosu.
+                  <strong className="text-foreground">"Hay que madrugar a las 4 para ver Tsukiji."</strong> Ese consejo era para la antigua planta mayorista que ya no existe. El mercado exterior hoy recibe a los visitantes a partir de las 9:00. Puedes presentarte a las 9:00 y vivir Tsukiji por completo. La alarma antes del amanecer solo es relevante ya si vas a la subasta de Toyosu.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   <strong className="text-foreground">"La subasta de atún se mudó al mercado exterior de Tsukiji."</strong> No. La subasta nunca estuvo en el exterior. Las subastas solo ocurren en mercados mayoristas, y el único mercado mayorista de pescado de Tokio es ahora Toyosu. El exterior es una calle minorista de comida y siempre lo ha sido.
@@ -298,7 +298,7 @@ const EsTsukijiExteriorVsInterior = () => {
                   { label: "Mercado exterior", value: "Sigue en Tsukiji, abierto" },
                   { label: "Mercado interior", value: "Ahora Toyosu (desde 2018)" },
                   { label: "Subasta de atún", value: "Solo en Toyosu (lotería)" },
-                  { label: "Mejor hora", value: "~8:00 entre semana" },
+                  { label: "Mejor hora", value: "~9:00 entre semana" },
                 ]}
               />
             </div>

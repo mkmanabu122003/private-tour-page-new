@@ -324,7 +324,7 @@ const TsukijiVsToyosu = () => {
               Beyond the food, Tsukiji is a treasure trove for anyone interested in Japanese culinary culture. The knife shops here supply professional chefs across Tokyo and are famous worldwide for their hand-forged Japanese steel blades. If you're looking for a kitchen souvenir that will last a lifetime, a Tsukiji knife is it. You'll also find shops selling ceramics, lacquerware, dried goods like katsuobushi (bonito flakes) and kombu (kelp), and an astonishing variety of Japanese pickles.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Timing matters.</strong> <span className="hl-gold">The sweet spot is 8:00 AM.</span> Stalls are fully set up, grills are fired, and crowds haven't peaked yet. Between 9 and 10 AM is still good but noticeably busier. After 11 AM, you're competing with lunch crowds, and by 1 to 2 PM many stalls start closing. Weekday mornings (especially Tuesday, Thursday, and Friday) give you the best experience. Saturday mornings are open but crowded. Most stalls are closed on Sundays and select Wednesdays.
+              <strong className="text-foreground">Timing matters.</strong> <span className="hl-gold">The sweet spot is 9:00 AM.</span> That's when the market welcomes general visitors (before 9, professional buyers get priority), stalls are fully set up, grills are fired, and crowds haven't peaked yet. Between 10 and 11 AM is still good but noticeably busier. After 11 AM, you're competing with lunch crowds, and by 1 to 2 PM many stalls start closing. Weekday mornings (especially Tuesday, Thursday, and Friday) give you the best experience. Saturday mornings are open but crowded. Most stalls are closed on Sundays and select Wednesdays.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               What I love about Tsukiji, and what keeps me coming back week after week with my tour guests, is that it feels alive. This isn't a tourist attraction pretending to be a market. It's a working market that happens to welcome visitors. The vendors know their products with an expertise that borders on obsessive, and that passion is contagious. When a fishmonger explains which ocean your otoro came from and how many days it's been aging, you're getting a glimpse into a food culture that runs centuries deep.
@@ -387,13 +387,13 @@ const TsukijiVsToyosu = () => {
                 </p>
               </div>
               <div className="route-row">
-                <div className="route-time">8:00 AM</div>
+                <div className="route-time">8:30 AM</div>
                 <p className="route-desc">
                   <strong>Head to Tsukiji.</strong> The fastest route is a taxi direct from the market to Tsukiji Outer Market — about 10–15 minutes and ¥1,500–2,000. By subway: Yurikamome from Shijo-mae to Toyosu (1 stop, ~3 min) → Tokyo Metro Yurakucho Line to Shintomicho (2 stops, ~5 min) → 7-min walk to Tsukiji. Total subway time around 20–25 minutes.
                 </p>
               </div>
               <div className="route-row">
-                <div className="route-time">8:30 – 11:00</div>
+                <div className="route-time">9:00 – 11:00</div>
                 <p className="route-desc">
                   <strong>Tsukiji food crawl.</strong> This is where the real eating happens. Graze through the outer market at your own pace — tamagoyaki, fresh uni, grilled scallops, standing sushi, Japanese pickles, matcha. Take your time, talk to vendors, and eat until you can't eat anymore.
                 </p>
@@ -486,7 +486,7 @@ const TsukijiVsToyosu = () => {
                 <div>
                   <h3 className="text-foreground">Do I need to book in advance for either market?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Tsukiji requires no reservation at all — just show up (many shops close on Sundays, national holidays and select Wednesdays). Toyosu's tuna auction requires winning a monthly lottery, applied for online about one month ahead. The Toyosu restaurant floor and visitor corridors are open without reservation, but popular restaurants have long queues. For the best Tsukiji experience, I recommend arriving by 8:00 AM on a weekday morning.
+                    Tsukiji requires no reservation at all — just show up (many shops close on Sundays, national holidays and select Wednesdays). Toyosu's tuna auction requires winning a monthly lottery, applied for online about one month ahead. The Toyosu restaurant floor and visitor corridors are open without reservation, but popular restaurants have long queues. For the best Tsukiji experience, I recommend arriving around 9:00 AM on a weekday morning.
                   </p>
                 </div>
               </div>
@@ -516,7 +516,7 @@ const TsukijiVsToyosu = () => {
                   <div><strong>Best for food</strong>Tsukiji Outer Market</div>
                   <div><strong>Best for auction</strong>Toyosu Fish Market</div>
                   <div><strong>No reservation</strong>Tsukiji</div>
-                  <div><strong>Best time</strong>Around 8:00 AM</div>
+                  <div><strong>Best time</strong>Around 9:00 AM</div>
                 </div>
               </div>
             </aside>

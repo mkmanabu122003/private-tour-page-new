@@ -32,7 +32,7 @@ const TokyoItinerary5Days = () => {
         eyebrow="Planning Your Trip"
         title="Tokyo Itinerary 5 Days: What I'd Actually Plan as a Licensed Guide"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) with 500+ tours. This is the itinerary I give my private clients."
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -112,7 +112,7 @@ const TokyoItinerary5Days = () => {
               Day 3: Modern Tokyo and What It Means
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Morning:</strong> Tsukiji outer market for breakfast. Arrive by 8 AM for the freshest food and thinnest crowds. Eat sushi for breakfast (it's a Tokyo tradition, not a tourist gimmick). Then walk to the Imperial Palace East Gardens (free, beautiful, and nearly empty on weekday mornings).
+              <strong className="text-foreground">Morning:</strong> Tsukiji outer market for breakfast. Arrive around 9 AM, when the market welcomes visitors, for the freshest food before the late-morning crowds. Eat sushi for breakfast (it's a Tokyo tradition, not a tourist gimmick). Then walk to the Imperial Palace East Gardens (free, beautiful, and nearly empty on weekday mornings).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Afternoon:</strong> Shibuya and Harajuku. See the famous crossing (it's worth seeing once), walk through Takeshita Street in Harajuku, then escape to Meiji Shrine, the forested sanctuary that sits in the middle of Tokyo's most commercial district. The contrast between Harajuku's retail chaos and Meiji's silent forest path is one of the most powerful moments in any Tokyo itinerary.
@@ -224,7 +224,7 @@ const TokyoItinerary5Days = () => {
         headline: "Tokyo Itinerary 5 Days: What I'd Actually Plan as a Licensed Guide",
         description: "Not the usual tourist circuit. A licensed Tokyo guide shares the 5-day itinerary he gives his private clients.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-itinerary-5-days" }
       })}} />

@@ -31,7 +31,7 @@ const EsToyosuVsTsukijiExterior = () => {
           eyebrow="Guías Gastronómicas · Tokio"
           title="Mercado de Toyosu vs Mercado Exterior de Tsukiji: ¿Cuál Visitar en 2026?"
           subtitle="Comparativa honesta de un guía con licencia entre el mercado mayorista y la calle minorista de comida, con horarios, precios y un plan de mañana combinada."
-          date="9 de mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -56,7 +56,7 @@ const EsToyosuVsTsukijiExterior = () => {
                 <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
                   <p className="font-semibold text-foreground mb-2">Respuesta rápida</p>
                   <p className="text-foreground leading-relaxed">
-                    En 2026, Toyosu y el Mercado Exterior de Tsukiji son las dos experiencias principales de mercado de pescado en Tokio, y son <strong>complementarias, no intercambiables</strong>. Toyosu es la operación mayorista: subasta de atún (solo con lotería), desayuno serio de sushi, instalaciones modernas, recorrido detrás de cristales. Tsukiji Exterior es la calle minorista de comida: más de 460 tiendas y puestos, sin reserva, pico hacia las 8:00 de la mañana, y lo más cercano al ambiente de Tsukiji previo a 2018. Para la mayoría de viajeros, elige Tsukiji Exterior. Para los más entusiastas de la gastronomía, haz los dos en una mañana — la subasta a las 5:30 y el desayuno en el exterior 90 minutos después.
+                    En 2026, Toyosu y el Mercado Exterior de Tsukiji son las dos experiencias principales de mercado de pescado en Tokio, y son <strong>complementarias, no intercambiables</strong>. Toyosu es la operación mayorista: subasta de atún (solo con lotería), desayuno serio de sushi, instalaciones modernas, recorrido detrás de cristales. Tsukiji Exterior es la calle minorista de comida: más de 460 tiendas y puestos, sin reserva, mejor hacia las 9:00 de la mañana, y lo más cercano al ambiente de Tsukiji previo a 2018. Para la mayoría de viajeros, elige Tsukiji Exterior. Para los más entusiastas de la gastronomía, haz los dos en una mañana — la subasta a las 5:30 y el desayuno en el exterior a partir de las 9:00.
                   </p>
                   <p className="text-muted-foreground mt-3 text-sm italic">
                     Si quieres una decisión específica para 2026 (no la versión genérica "Tsukiji vs Toyosu" donde "Tsukiji" es ambiguo), este es el artículo. Abajo: horarios actualizados, desglose de precios y la ruta exacta entre los dos mercados.
@@ -263,7 +263,7 @@ const EsToyosuVsTsukijiExterior = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  La pega es el madrugón. Tendrás que salir del hotel hacia las 4:30 de la mañana, lo que implica acostarse pronto la noche anterior. La mayoría de los clientes me dicen después que el madrugón mereció totalmente la pena. Si no te ves capaz de levantarte a las 4:30, descarta Toyosu y haz solo el Tsukiji Exterior a las 8:00. Sigue siendo el mejor mercado para la mayoría de viajeros.
+                  La pega es el madrugón. Tendrás que salir del hotel hacia las 4:30 de la mañana, lo que implica acostarse pronto la noche anterior. La mayoría de los clientes me dicen después que el madrugón mereció totalmente la pena. Si no te ves capaz de levantarte a las 4:30, descarta Toyosu y haz solo el Tsukiji Exterior a las 9:00. Sigue siendo el mejor mercado para la mayoría de viajeros.
                 </p>
 
                 <div className="bg-secondary/50 rounded-lg p-8 mt-12 cta-block">
@@ -322,12 +322,12 @@ const EsToyosuVsTsukijiExterior = () => {
               <BlogArticleAside
                 guideNoteLabel="Nota del guía"
                 glanceLabel="De un vistazo"
-                guideNote="Mi plan por defecto con clientes gastronómicos: Tsukiji Exterior a las 8:00. Solo añadimos Toyosu al amanecer si tenemos la entrada de la subasta en la mano."
+                guideNote="Mi plan por defecto con clientes gastronómicos: Tsukiji Exterior a las 9:00. Solo añadimos Toyosu al amanecer si tenemos la entrada de la subasta en la mano."
                 glance={[
                   { label: "Mejor para casi todos", value: "Tsukiji Exterior" },
                   { label: "Mejor para subasta", value: "Toyosu (lotería)" },
                   { label: "Sin reserva", value: "Tsukiji Exterior" },
-                  { label: "Mejor combinación", value: "Toyosu 5:30 → Tsukiji 7:30" },
+                  { label: "Mejor combinación", value: "Toyosu 5:30 → Tsukiji 9:00" },
                 ]}
               />
             </div>

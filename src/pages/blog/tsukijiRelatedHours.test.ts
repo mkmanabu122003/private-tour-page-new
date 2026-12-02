@@ -79,6 +79,19 @@ describe("Tsukiji Outer Market hours in related articles", () => {
     }
   });
 
+  it("recommends arriving around 9 AM, not 8 AM", () => {
+    for (const src of Object.values(en)) {
+      expect(src).not.toMatch(/sweet spot is (around )?8:00 AM|arriving by 8:00 AM|Best time[^\n]*8:00 AM|Tsukiji Outer at 8(:00)? AM|arrive around 8:00 AM|Tsukiji 7:30 AM/);
+    }
+    for (const src of Object.values(es)) {
+      expect(src).not.toMatch(/momento ideal es a las 8:00|llegar a las 8:00|~8:00 entre semana|Tsukiji Exterior a las 8:00|Llegarás cerca de las 8:00|Tsukiji 7:30/);
+    }
+    expect(en.vsToyosu).toMatch(/The sweet spot is 9:00 AM/);
+    expect(es.vsToyosu).toMatch(/El momento ideal es a las 9:00/);
+    expect(en.ginzaWalk).toMatch(/You'll arrive around 9:00 AM/);
+    expect(es.ginzaWalk).toMatch(/Llegarás cerca de las 9:00/);
+  });
+
   it("keeps the FAQ structured data in step with the visible answers", () => {
     expect(en.ginzaWalk.match(/catch the market first thing in the morning/g)).toHaveLength(2);
     expect(es.ginzaWalk.match(/llegar al mercado a primera hora/g)).toHaveLength(2);

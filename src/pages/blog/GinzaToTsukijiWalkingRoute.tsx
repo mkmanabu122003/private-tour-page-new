@@ -267,7 +267,7 @@ const GinzaToTsukijiWalkingRoute = () => {
               <li><strong className="text-foreground">Many shops closed:</strong> Sundays, national holidays and designated Wednesdays (about one-third of shops, mostly restaurants, open on Sundays and holidays; check the calendar before you go)</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              <strong className="text-foreground">My recommendation:</strong> leave your Ginza hotel by 7:30 AM and walk. You'll arrive around 8:00 AM &mdash; early enough to see the market in full swing, late enough that the wholesale chaos has moved on.
+              <strong className="text-foreground">My recommendation:</strong> leave your Ginza hotel around 8:30 AM and walk. You'll arrive around 9:00 AM &mdash; just as the market opens up to general visitors after the professional buyers' priority time, with the stalls in full swing.
             </p>
 
             {/* Subway Alternative */}
@@ -331,14 +331,14 @@ const GinzaToTsukijiWalkingRoute = () => {
               Can I walk early enough to catch the market first thing in the morning?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Yes &mdash; the route is well-lit and safe at any hour. There is no single opening time: each shop sets its own hours, and professional buyers get priority before 9:00 AM. Most traveler-friendly food stalls open between 6:00 and 7:30 AM. Aim to leave Ginza around 6:30&ndash;7:30 AM.
+              Yes &mdash; the route is well-lit and safe at any hour. There is no single opening time: each shop sets its own hours, and professional buyers get priority before 9:00 AM. Aim to leave Ginza around 8:30 AM so you arrive at 9:00 AM.
             </p>
 
             <h3>
               Is the route accessible for wheelchairs and strollers?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Yes, the entire walk is on flat, wide sidewalks with curb cuts at every intersection. The Tsukiji Outer Market itself has narrow lanes between stalls &mdash; a wheelchair fits but tight crowds during peak hours can be challenging. The early-morning quiet (7:00&ndash;8:00 AM) is easier.
+              Yes, the entire walk is on flat, wide sidewalks with curb cuts at every intersection. The Tsukiji Outer Market itself has narrow lanes between stalls &mdash; a wheelchair fits but tight crowds during peak hours can be challenging. Arriving right at 9:00 AM, before the late-morning crowds, is easier.
             </p>
 
             <h3>
@@ -470,7 +470,7 @@ const GinzaToTsukijiWalkingRoute = () => {
                 name: "Can I walk early enough to catch the market first thing in the morning?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Yes — the route is well-lit and safe at any hour. There is no single opening time: each shop sets its own hours, and professional buyers get priority before 9:00 AM. Most traveler-friendly food stalls open between 6:00 and 7:30 AM. Aim to leave Ginza around 6:30-7:30 AM.",
+                  text: "Yes — the route is well-lit and safe at any hour. There is no single opening time: each shop sets its own hours, and professional buyers get priority before 9:00 AM. Aim to leave Ginza around 8:30 AM so you arrive at 9:00 AM.",
                 },
               },
               {
@@ -478,7 +478,7 @@ const GinzaToTsukijiWalkingRoute = () => {
                 name: "Is the route accessible for wheelchairs and strollers?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Yes, the entire walk is on flat, wide sidewalks with curb cuts at every intersection. The Tsukiji Outer Market itself has narrow lanes between stalls — a wheelchair fits but tight crowds during peak hours can be challenging. The early-morning quiet (7:00-8:00 AM) is easier.",
+                  text: "Yes, the entire walk is on flat, wide sidewalks with curb cuts at every intersection. The Tsukiji Outer Market itself has narrow lanes between stalls — a wheelchair fits but tight crowds during peak hours can be challenging. Arriving right at 9:00 AM, before the late-morning crowds, is easier.",
                 },
               },
               {

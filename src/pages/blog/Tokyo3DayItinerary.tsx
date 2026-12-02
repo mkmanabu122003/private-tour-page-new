@@ -29,7 +29,7 @@ const Tokyo3DayItinerary = () => {
         imageAlt="Shibuya Crossing in Tokyo, a must-see on any 3-day itinerary"
         eyebrow="Itineraries"
         title="The Perfect 3-Day Tokyo Itinerary: From a Local Guide"
-        date="February 25, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -286,7 +286,7 @@ const Tokyo3DayItinerary = () => {
               Option A: Central Tokyo, Food, Gardens & History
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Morning: Tsukiji Outer Market.</strong> Even though the inner wholesale market moved to Toyosu, Tsukiji Outer Market is still the best food destination in Tokyo. Arrive by 8-9 AM for the freshest offerings: sushi for breakfast (yes, it's a thing), tamagoyaki (Japanese omelet), fresh oysters, and wagyu beef skewers. Take your time and graze. It's the best way to experience the market. Check our{" "}
+              <strong className="text-foreground">Morning: Tsukiji Outer Market.</strong> Even though the inner wholesale market moved to Toyosu, Tsukiji Outer Market is still the best food destination in Tokyo. Arrive around 9 AM for the freshest offerings: sushi for breakfast (yes, it's a thing), tamagoyaki (Japanese omelet), fresh oysters, and wagyu beef skewers. Take your time and graze. It's the best way to experience the market. Check our{" "}
               <Link to="/blog/tsukiji-market-guide" className="text-accent hover:underline">
                 Tsukiji food lover's guide
               </Link>{" "}
@@ -463,6 +463,7 @@ const Tokyo3DayItinerary = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-02-25",
+            "dateModified": "2026-12-02",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

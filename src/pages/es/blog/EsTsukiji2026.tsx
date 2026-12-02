@@ -26,7 +26,7 @@ const EsTsukiji2026 = () => {
         imageAlt="Tamagoyaki en el mercado de Tsukiji 2026"
         eyebrow="Gastronomía Japonesa"
         title="Tsukiji en 2026: Mi Ruta Gastronómica Como Guía Local"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -215,7 +215,7 @@ const EsTsukiji2026 = () => {
               ¿Puedo desayunar en Tsukiji?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Absolutamente, y de hecho es lo que recomiendo. Muchos puestos abren entre las 7:00 y las 8:00 AM, y a esa hora el mercado está tranquilo y la comida está en su punto más fresco. Llega con el estómago vacío. No desayunes en el hotel. Tu desayuno es Tsukiji.
+              Absolutamente, y de hecho es lo que recomiendo. Llega hacia las 9:00, cuando el mercado recibe al público general: los puestos ya están en marcha y la comida está en su punto más fresco. Llega con el estómago vacío. No desayunes en el hotel. Tu desayuno es Tsukiji.
             </p>
 
             <h3>
@@ -295,6 +295,7 @@ const EsTsukiji2026 = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
+            "dateModified": "2026-12-02",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

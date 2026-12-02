@@ -30,7 +30,7 @@ const EsItinerarioTokio3Dias = () => {
         imageAlt="Cruce de Shibuya, itinerario de 3 días por Tokio"
         eyebrow="Itinerarios"
         title="El Itinerario Perfecto de 3 Días en Tokio, De un Guía Local"
-        date="25 de febrero de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -222,7 +222,7 @@ const EsItinerarioTokio3Dias = () => {
               Opción A: Centro de Tokio, Gastronomía, Jardines e Historia
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Mañana, Mercado Exterior de Tsukiji:</strong> Aunque el mercado mayorista interior se trasladó a Toyosu, el Mercado Exterior de Tsukiji sigue siendo el mejor destino gastronómico de Tokio. Llega entre las 8 y las 9 AM para las ofertas más frescas: sushi para desayunar (sí, es algo habitual aquí), tamagoyaki (tortilla japonesa), ostras frescas y brochetas de wagyu. Tómate tu tiempo y picotea, es la mejor forma de vivir el mercado. Consulta nuestra{" "}
+              <strong className="text-foreground">Mañana, Mercado Exterior de Tsukiji:</strong> Aunque el mercado mayorista interior se trasladó a Toyosu, el Mercado Exterior de Tsukiji sigue siendo el mejor destino gastronómico de Tokio. Llega hacia las 9:00 para las ofertas más frescas: sushi para desayunar (sí, es algo habitual aquí), tamagoyaki (tortilla japonesa), ostras frescas y brochetas de wagyu. Tómate tu tiempo y picotea, es la mejor forma de vivir el mercado. Consulta nuestra{" "}
               <Link to="/es/blog/guia-tsukiji" className="text-accent hover:underline">
                 guía de Tsukiji para amantes de la gastronomía
               </Link>{" "}
@@ -374,6 +374,7 @@ const EsItinerarioTokio3Dias = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-02-25",
+            "dateModified": "2026-12-02",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
