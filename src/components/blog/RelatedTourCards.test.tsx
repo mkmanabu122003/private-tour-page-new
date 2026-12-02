@@ -1,0 +1,39 @@
+import { render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import { describe, expect, it, vi } from "vitest";
+import { RelatedTourCards } from "./RelatedTourCards";
+
+vi.mock("@/lib/ga4", () => ({
+  trackBookNowClick: vi.fn(),
+}));
+
+// .btn-accent-sm is py-2.5 + text-sm (40px tall). On phones (<640px) the
+// booking CTA must reach the 44px minimum tap target.
+const MOBILE_TAP_TARGET = "max-sm:min-h-[44px]";
+
+describe("RelatedTourCards booking CTA", () => {
+  it("keeps every English Book Now link at least 44px tall on mobile", () => {
+    render(
+      <MemoryRouter>
+        <RelatedTourCards tourIds={["asakusa", "tsukiji-ginza"]} />
+      </MemoryRouter>
+    );
+    const ctas = screen.getAllByRole("link", { name: /Book Now/i });
+    expect(ctas).toHaveLength(2);
+    for (const cta of ctas) {
+      expect(cta).toHaveClass("btn-accent-sm", MOBILE_TAP_TARGET);
+      expect(cta).toHaveAttribute("href", "/contact");
+    }
+  });
+
+  it("keeps the Spanish Reservar Ahora link at least 44px tall on mobile", () => {
+    render(
+      <MemoryRouter>
+        <RelatedTourCards tourIds={["asakusa"]} lang="es" />
+      </MemoryRouter>
+    );
+    const cta = screen.getByRole("link", { name: /Reservar Ahora/i });
+    expect(cta).toHaveClass("btn-accent-sm", MOBILE_TAP_TARGET);
+    expect(cta).toHaveAttribute("href", "/es/contact");
+  });
+});

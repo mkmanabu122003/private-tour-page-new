@@ -286,7 +286,7 @@ export const RelatedTourCards = ({
                 <Link
                   to={contactPath}
                   data-cta="book-now-blog-related"
-                  className="btn-accent-sm col-span-2 sm:col-span-1 sm:whitespace-nowrap"
+                  className="btn-accent-sm max-sm:min-h-[44px] col-span-2 sm:col-span-1 sm:whitespace-nowrap"
                   onClick={() => trackBookNowClick(labels.bookNow, "blog-related")}
                 >
                   {labels.bookNow}
