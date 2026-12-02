@@ -241,7 +241,7 @@ const GinzaToTsukijiWalkingRoute = () => {
               <li>The morning service (typically around 7:00 AM) is open to visitors</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8 italic">
-              If you're walking to Tsukiji for the morning market, time it so you arrive at Hongan-ji around 6:30 AM &mdash; empty, illuminated, and a quiet moment before the market crowd.
+              If you're walking to Tsukiji for the morning market, time it so you reach Hongan-ji around 8:40 AM &mdash; a quiet stop on the way, just before the market opens to general visitors at 9:00 AM.
             </p>
 
             {/* When to Walk */}
