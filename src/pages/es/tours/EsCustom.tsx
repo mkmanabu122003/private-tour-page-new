@@ -5,6 +5,7 @@ import { Clock, Users, MapPin, Check, ArrowLeft, ArrowRight } from "lucide-react
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
+import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
@@ -187,7 +188,7 @@ const EsCustom = () => {
                     </div>
                   </div>
                 </div>
-                <Link to="/es/contact" className="btn-accent w-full text-center" data-cta="book-now-tour-sidebar" onClick={() => trackBookNowClick("Solicitar Tour Personalizado", "tour-sidebar")}>
+                <Link to={getTourContactHref("es", "custom")} className="btn-accent w-full text-center" data-cta="book-now-tour-sidebar" onClick={() => trackBookNowClick("Solicitar Tour Personalizado", "tour-sidebar")}>
                   Solicitar Tour Personalizado
                   <ArrowRight className="btn-arrow" />
                 </Link>
@@ -206,7 +207,7 @@ const EsCustom = () => {
             ¿Listo para reservar? Asegura tu tour privado →
           </p>
           <Link
-            to="/es/contact"
+            to={getTourContactHref("es", "custom")}
             className="btn-accent-lg mt-6"
             data-cta="book-now-tour-inline"
             onClick={() => trackBookNowClick("Reservar Ahora", "tour-inline")}
@@ -229,7 +230,7 @@ const EsCustom = () => {
             Cuéntanos tus intereses y crearemos un itinerario único solo para ti.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/es/contact" className="btn-accent-on-dark" data-cta="book-now-tour-footer" onClick={() => trackBookNowClick("Contactar", "tour-footer")}>Contactar</Link>
+            <Link to={getTourContactHref("es", "custom")} className="btn-accent-on-dark" data-cta="book-now-tour-footer" onClick={() => trackBookNowClick("Contactar", "tour-footer")}>Contactar</Link>
             <Link to="/es" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">Ver Tours Disponibles</Link>
           </div>
         </div>
