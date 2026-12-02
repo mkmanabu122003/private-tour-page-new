@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
+import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
@@ -162,7 +163,7 @@ const TokyoNightTour = () => {
           <p className="text-lg sm:text-xl font-semibold text-foreground">
             Ready to explore Tokyo at night? →
           </p>
-          <Link to="/contact" className="btn-accent-lg mt-6">
+          <Link to={getTourContactHref("en", "tokyo-night-tour")} className="btn-accent-lg mt-6">
             Book Your Night Tour
             <ArrowRight className="btn-arrow" />
           </Link>
@@ -375,7 +376,7 @@ const TokyoNightTour = () => {
               <p className="text-muted-foreground leading-relaxed">
                 Tour pricing depends on group size and specific requests.{" "}
                 <Link
-                  to="/contact"
+                  to={getTourContactHref("en", "tokyo-night-tour")}
                   className="text-accent hover:underline font-medium"
                 >
                   Contact us for a personalized quote
@@ -405,7 +406,7 @@ const TokyoNightTour = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
-                to="/contact"
+                to={getTourContactHref("en", "tokyo-night-tour")}
                 className="btn-accent-on-dark"
               >
                 Plan Your Night Tour

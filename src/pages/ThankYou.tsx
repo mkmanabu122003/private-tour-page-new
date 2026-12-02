@@ -24,12 +24,12 @@ const ThankYou = () => {
             No booking is confirmed until that exchange is done.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            While you wait, the trip-prep notes (a later guide) collect the practical
-            questions most guests ask before they land.
+            While you wait, the guide on what to expect from a private tour covers the
+            practical questions most guests ask: meeting point, pace, food and rain plans.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
-            <Link to="/prepare-your-trip" className="btn-accent inline-flex justify-center">
-              Trip prep guide
+            <Link to="/blog/what-to-expect-private-tour-tokyo" className="btn-accent inline-flex justify-center">
+              What to expect on the day
             </Link>
             <Link
               to="/tours"

@@ -5,6 +5,7 @@ import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { ValueComparison } from "@/components/tours/ValueComparison";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
+import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
@@ -970,7 +971,7 @@ const TourDetail = () => {
                   </div>
                 </div>
 
-                <Link to="/contact" data-cta="book-now-tour-sidebar" className="btn-accent w-full justify-center" onClick={() => trackBookNowClick("Book This Tour", "tour-sidebar")}>
+                <Link to={getTourContactHref("en", id)} data-cta="book-now-tour-sidebar" className="btn-accent w-full justify-center" onClick={() => trackBookNowClick("Book This Tour", "tour-sidebar")}>
                   Book This Tour
                 </Link>
 
@@ -987,7 +988,7 @@ const TourDetail = () => {
             Ready to book? Secure your private tour →
           </p>
           <Link
-            to="/contact"
+            to={getTourContactHref("en", id)}
             data-cta="book-now-tour-inline"
             className="btn-accent-lg mt-6"
             onClick={() => trackBookNowClick("Book Now", "tour-inline")}
@@ -1012,7 +1013,7 @@ const TourDetail = () => {
               Let's create an unforgettable day trip experience. Contact us to book your private guided tour or customize the itinerary.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/contact" data-cta="book-now-tour-footer" className="btn-accent-on-dark" onClick={() => trackBookNowClick("Book This Tour", "tour-footer")}>
+              <Link to={getTourContactHref("en", id)} data-cta="book-now-tour-footer" className="btn-accent-on-dark" onClick={() => trackBookNowClick("Book This Tour", "tour-footer")}>
                 Book This Tour
               </Link>
               <Link to="/tours/custom" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">

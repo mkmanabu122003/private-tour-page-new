@@ -20,6 +20,7 @@ import {
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
+import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
@@ -259,7 +260,7 @@ const TokyoFoodTour = () => {
           <p className="text-lg sm:text-xl font-semibold text-foreground">
             Ready to book? Plan your private food tour →
           </p>
-          <Link to="/contact" className="btn-accent-lg mt-6">
+          <Link to={getTourContactHref("en", "tokyo-food-tour")} className="btn-accent-lg mt-6">
             Book Your Food Tour
             <ArrowRight className="btn-arrow" />
           </Link>
@@ -446,7 +447,7 @@ const TokyoFoodTour = () => {
                 <li>Pricing depends on duration, group size, and areas covered</li>
                 <li>
                   <Link
-                    to="/contact"
+                    to={getTourContactHref("en", "tokyo-food-tour")}
                     className="text-accent hover:underline font-medium"
                   >
                     Request a quote
@@ -726,7 +727,7 @@ const TokyoFoodTour = () => {
             your guide will handle the rest.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/contact" className="btn-accent-on-dark">
+            <Link to={getTourContactHref("en", "tokyo-food-tour")} className="btn-accent-on-dark">
               Plan Your Food Tour
               <ArrowRight className="btn-arrow" />
             </Link>
