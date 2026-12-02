@@ -17,6 +17,7 @@ const FirstTimeTokyoLocalGuide = () => {
         hreflang={[
           { lang: "en", path: "/blog/first-time-tokyo-local-guide" },
           { lang: "es", path: "/es/blog/primera-vez-tokio-guia-local" },
+          { lang: "x-default", path: "/blog/first-time-tokyo-local-guide" },
         ]}
       />
 

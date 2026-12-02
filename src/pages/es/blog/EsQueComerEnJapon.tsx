@@ -18,6 +18,7 @@ const EsQueComerEnJapon = () => {
         canonicalPath="/es/blog/que-comer-en-japon"
         hreflang={[
           { lang: "es", path: "/es/blog/que-comer-en-japon" },
+          { lang: "x-default", path: "/es/blog/que-comer-en-japon" },
         ]}
       />
 

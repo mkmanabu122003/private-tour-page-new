@@ -18,6 +18,7 @@ const EsComidaCallejeraTokio = () => {
         canonicalPath="/es/blog/comida-callejera-tokio"
         hreflang={[
           { lang: "es", path: "/es/blog/comida-callejera-tokio" },
+          { lang: "x-default", path: "/es/blog/comida-callejera-tokio" },
         ]}
       />
 

@@ -17,6 +17,7 @@ const EsPropinasenJapon = () => {
         canonicalPath="/es/blog/propinas-en-japon"
         hreflang={[
           { lang: "es", path: "/es/blog/propinas-en-japon" },
+          { lang: "x-default", path: "/es/blog/propinas-en-japon" },
         ]}
       />
 

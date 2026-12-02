@@ -17,6 +17,7 @@ const EsExcursionNikkoDesdeTokio = () => {
         canonicalPath="/es/blog/excursion-nikko-desde-tokio"
         hreflang={[
           { lang: "es", path: "/es/blog/excursion-nikko-desde-tokio" },
+          { lang: "x-default", path: "/es/blog/excursion-nikko-desde-tokio" },
         ]}
       />
 

@@ -18,6 +18,7 @@ const EsJapanRailPass = () => {
         canonicalPath="/es/blog/japan-rail-pass-vale-la-pena"
         hreflang={[
           { lang: "es", path: "/es/blog/japan-rail-pass-vale-la-pena" },
+          { lang: "x-default", path: "/es/blog/japan-rail-pass-vale-la-pena" },
         ]}
       />
 

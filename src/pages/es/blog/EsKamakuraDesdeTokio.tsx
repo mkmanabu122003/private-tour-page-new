@@ -17,6 +17,7 @@ const EsKamakuraDesdeTokio = () => {
         canonicalPath="/es/blog/kamakura-desde-tokio"
         hreflang={[
           { lang: "es", path: "/es/blog/kamakura-desde-tokio" },
+          { lang: "x-default", path: "/es/blog/kamakura-desde-tokio" },
         ]}
       />
 

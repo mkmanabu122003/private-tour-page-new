@@ -18,6 +18,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
         hreflang={[
           { lang: "en", path: "/blog/free-walking-tour-vs-private-tokyo" },
           { lang: "es", path: "/es/blog/tour-gratis-vs-guia-privado-tokio" },
+          { lang: "x-default", path: "/blog/free-walking-tour-vs-private-tokyo" },
         ]}
       />
 
