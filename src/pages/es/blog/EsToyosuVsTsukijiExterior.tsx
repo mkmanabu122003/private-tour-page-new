@@ -116,7 +116,7 @@ const EsToyosuVsTsukijiExterior = () => {
                   El Mercado Exterior de Tsukiji es el barrio de 460+ tiendas que creció alrededor del antiguo mercado mayorista interior durante décadas. Cuando el mercado interior se trasladó a Toyosu en 2018, el exterior se quedó exactamente donde estaba. Hoy es lo más cercano al ambiente de Tsukiji previo a 2018, con callejones estrechos llenos de barras de sushi, vendedores de tamagoyaki, tiendas de cuchillos, puestos de ostras, cerámica, productos secos y tiendas de té.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  El horario va aproximadamente de 5:00 a 14:00, y cada tienda fija el suyo. La franja punta para visitantes es entre 7:00 y 11:00 entre semana. La mayoría de los puestos cierra los domingos y ciertos miércoles según el calendario mayorista — el sitio oficial del Mercado Exterior de Tsukiji mantiene un calendario actualizado. No hace falta reserva para nada salvo para un puñado de restaurantes de sushi famosos. Desde el centro de Tokio, la estación más cercana es Tsukiji en la línea Hibiya, a 2 minutos andando del mercado.
+                  Cada tienda fija su horario y muchas abren temprano para los compradores profesionales, pero la recomendación oficial para visitantes es de 9:00 a 14:00. Muchas tiendas cierran los domingos, festivos y ciertos miércoles según el calendario mayorista (en domingos y festivos abre aproximadamente un tercio, sobre todo restaurantes) — el sitio oficial del Mercado Exterior de Tsukiji mantiene un calendario actualizado. No hace falta reserva para nada salvo para un puñado de restaurantes de sushi famosos. Desde el centro de Tokio, la estación más cercana es Tsukiji en la línea Hibiya, a 2 minutos andando del mercado.
                 </p>
 
                 <div className="section-eyebrow"><span>Sección 03 · Comparativa</span></div>
@@ -151,7 +151,7 @@ const EsToyosuVsTsukijiExterior = () => {
                       <tr className="bg-secondary/20">
                         <td className="p-4 font-medium text-foreground">Horario</td>
                         <td className="p-4 text-muted-foreground">5:00–17:00, lun–sáb</td>
-                        <td className="p-4 text-muted-foreground">~5:00–14:00 (varía por tienda)</td>
+                        <td className="p-4 text-muted-foreground">Mejor 9:00–14:00 (el horario varía por tienda)</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-medium text-foreground">Subasta de atún</td>
@@ -308,7 +308,7 @@ const EsToyosuVsTsukijiExterior = () => {
                     <div>
                       <h3 className="scroll-mt-20">¿El Mercado Exterior de Tsukiji abre los domingos?</h3>
                       <p className="text-muted-foreground leading-relaxed">
-                        No — la mayoría de los puestos cierra los domingos. Tsukiji Exterior cierra también ciertos miércoles según el calendario mayorista (no todos los miércoles). El sitio oficial del Mercado Exterior de Tsukiji (tsukiji.or.jp) mantiene un calendario actualizado y la conserjería de tu hotel puede confirmar fechas concretas. Para la mejor experiencia, planifica martes, jueves o viernes por la mañana.
+                        En parte. Muchas tiendas cierran los domingos y festivos, pero aproximadamente un tercio, sobre todo restaurantes, abre. Muchas tiendas cierran también ciertos miércoles según el calendario mayorista (no todos los miércoles). El sitio oficial del Mercado Exterior de Tsukiji (tsukiji.or.jp) mantiene un calendario actualizado y la conserjería de tu hotel puede confirmar fechas concretas. Para la mejor experiencia, planifica martes, jueves o viernes por la mañana.
                       </p>
                     </div>
                   </div>
@@ -342,7 +342,7 @@ const EsToyosuVsTsukijiExterior = () => {
         headline: "Mercado de Toyosu vs Mercado Exterior de Tsukiji: ¿Cuál Visitar en 2026?",
         description: "Toyosu (mercado mayorista moderno con subasta de atún) vs Mercado Exterior de Tsukiji (460+ puestos minoristas en 2026). Comparativa con horarios, precios y plan de mañana combinada.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-05-09",
+        datePublished: "2026-05-09", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/toyosu-vs-tsukiji-exterior" },
         inLanguage: "es"
@@ -354,7 +354,7 @@ const EsToyosuVsTsukijiExterior = () => {
           { "@type": "Question", name: "¿Sigue mereciendo la pena visitar el Mercado Exterior de Tsukiji en 2026?", acceptedAnswer: { "@type": "Answer", text: "Sí — y para la mayoría de viajeros es el más memorable de los dos mercados. Tiene 460+ tiendas y puestos, no exige reserva y ofrece una atmósfera sensorial que la planta de visitantes de Toyosu no puede replicar. Está además a 15 minutos andando de Ginza." }},
           { "@type": "Question", name: "¿Cómo solicito la lotería de la subasta de atún de Toyosu?", acceptedAnswer: { "@type": "Answer", text: "Por internet aproximadamente un mes antes en el sitio oficial de la lotería del Mercado de Toyosu. La ventana abre una semana cada mes. Eliges tres fechas preferidas; si te seleccionan, te asignan una. Se admiten unas 100 personas al día y la observación es a las 5:30. Lleva el pasaporte." }},
           { "@type": "Question", name: "¿Puedo visitar Toyosu sin ganar la lotería?", acceptedAnswer: { "@type": "Answer", text: "Sí. En horario normal (5:00–17:00, lun–sáb) puedes recorrer los pasillos sobre la zona mayorista intermedia sin reserva. No verás la planta principal de la subasta — eso es solo con lotería — pero los restaurantes de la planta visitantes están abiertos sin reserva." }},
-          { "@type": "Question", name: "¿El Mercado Exterior de Tsukiji abre los domingos?", acceptedAnswer: { "@type": "Answer", text: "No — la mayoría cierra domingos. También cierra ciertos miércoles según el calendario mayorista. El sitio oficial mantiene un calendario actualizado. Planifica martes, jueves o viernes por la mañana para la mejor experiencia." }}
+          { "@type": "Question", name: "¿El Mercado Exterior de Tsukiji abre los domingos?", acceptedAnswer: { "@type": "Answer", text: "En parte. Muchas tiendas cierran domingos y festivos, pero aproximadamente un tercio, sobre todo restaurantes, abre. Muchas cierran también ciertos miércoles según el calendario mayorista. El sitio oficial mantiene un calendario actualizado. Planifica martes, jueves o viernes por la mañana para la mejor experiencia." }}
         ]
       })}} />
     </Layout>

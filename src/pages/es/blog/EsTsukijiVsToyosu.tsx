@@ -133,12 +133,12 @@ const EsTsukijiVsToyosu = () => {
                   </tr>
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Horario</td>
-                    <td className="p-4 text-muted-foreground">~5:00 - 14:00 (varía por tienda)</td>
+                    <td className="p-4 text-muted-foreground">Mejor 9:00 - 14:00 (el horario varía por tienda)</td>
                     <td className="p-4 text-muted-foreground">Subasta: 5:30 (lotería obligatoria)</td>
                   </tr>
                   <tr>
                     <td className="p-4 font-medium text-foreground">Días de cierre</td>
-                    <td className="p-4 text-muted-foreground">Domingos + algunos miércoles</td>
+                    <td className="p-4 text-muted-foreground">Muchas tiendas: domingos, festivos y algunos miércoles</td>
                     <td className="p-4 text-muted-foreground">Domingos + festivos</td>
                   </tr>
                   <tr className="bg-secondary/20">
@@ -368,7 +368,7 @@ const EsTsukijiVsToyosu = () => {
                 <div>
                   <h3>¿Necesito reservar con antelación para alguno de los mercados?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Tsukiji no requiere reserva alguna: simplemente preséntate un día que el mercado esté abierto (cierra los domingos y algunos miércoles). La subasta de atún de Toyosu requiere ganar una lotería mensual, solicitada online aproximadamente un mes antes. La planta de restaurantes y los pasillos de visitantes de Toyosu están abiertos sin reserva, pero los restaurantes populares tienen largas colas. Para la mejor experiencia en Tsukiji, recomiendo llegar a las 8:00 de la mañana un día entre semana.
+                    Tsukiji no requiere reserva alguna: simplemente preséntate (muchas tiendas cierran los domingos, festivos y algunos miércoles). La subasta de atún de Toyosu requiere ganar una lotería mensual, solicitada online aproximadamente un mes antes. La planta de restaurantes y los pasillos de visitantes de Toyosu están abiertos sin reserva, pero los restaurantes populares tienen largas colas. Para la mejor experiencia en Tsukiji, recomiendo llegar a las 8:00 de la mañana un día entre semana.
                   </p>
                 </div>
                 <div>
@@ -407,7 +407,7 @@ const EsTsukijiVsToyosu = () => {
         headline: "Tsukiji vs Toyosu 2026: ¿Qué Mercado de Pescado de Tokio Deberías Visitar?",
         description: "Tsukiji (comida callejera, +460 puestos) vs Toyosu (subasta de atún, instalaciones modernas). Un guía local compara ambos mercados y te dice cuál elegir.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Guía Intérprete con Licencia Nacional", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-31", dateModified: "2026-04-06",
+        datePublished: "2026-03-31", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/tsukiji-vs-toyosu" },
         inLanguage: "es"
@@ -420,7 +420,7 @@ const EsTsukijiVsToyosu = () => {
           { "@type": "Question", name: "¿El mercado de Tsukiji está cerrado?", acceptedAnswer: { "@type": "Answer", text: "Solo parcialmente. El mercado mayorista interior se trasladó a Toyosu en octubre de 2018, pero el mercado exterior con más de 460 tiendas, restaurantes y puestos de comida nunca cerró. Sigue completamente abierto en 2026 y es uno de los mejores destinos gastronómicos de Tokio." }},
           { "@type": "Question", name: "¿La subasta de atún está en Tsukiji o en Toyosu?", acceptedAnswer: { "@type": "Answer", text: "La subasta de atún está en el Mercado de Pescado de Toyosu. Se trasladó desde Tsukiji en 2018. Para verla hay que ganar una lotería mensual solicitada online un mes antes. Solo se admiten unas 100 personas por día de subasta." }},
           { "@type": "Question", name: "¿Qué mercado tiene mejor sushi?", acceptedAnswer: { "@type": "Answer", text: "Ambos sirven sushi excelente. Tsukiji ofrece más variedad y valor con barras de sushi de pie (8-10 piezas por ¥2.000-3.000) más picoteo callejero. Toyosu tiene restaurantes con mesa a precios más altos (¥2.000-5.000+) y colas más largas. Para la mayoría, Tsukiji es más accesible y divertido." }},
-          { "@type": "Question", name: "¿Necesito reservar con antelación para alguno de los mercados?", acceptedAnswer: { "@type": "Answer", text: "Tsukiji no requiere reserva: simplemente preséntate (cierra domingos y algunos miércoles). La subasta de Toyosu requiere ganar una lotería mensual solicitada online un mes antes. La planta de restaurantes de Toyosu está abierta sin reserva pero los sitios populares tienen largas colas." }},
+          { "@type": "Question", name: "¿Necesito reservar con antelación para alguno de los mercados?", acceptedAnswer: { "@type": "Answer", text: "Tsukiji no requiere reserva: simplemente preséntate (muchas tiendas cierran domingos, festivos y algunos miércoles). La subasta de Toyosu requiere ganar una lotería mensual solicitada online un mes antes. La planta de restaurantes de Toyosu está abierta sin reserva pero los sitios populares tienen largas colas." }},
           { "@type": "Question", name: "¿Tsukiji sigue abierto en 2026?", acceptedAnswer: { "@type": "Answer", text: "Sí, absolutamente. El mercado exterior de Tsukiji con sus más de 460 puestos sigue abierto y en plena actividad en 2026. Solo el mercado mayorista interior se trasladó a Toyosu en 2018." }},
           { "@type": "Question", name: "¿Cuánto cuesta un tour privado por el mercado de pescado de Tokio?", acceptedAnswer: { "@type": "Answer", text: "Nuestro tour gastronómico privado por Tokio, que incluye Tsukiji, cuesta ¥45.000 por grupo (no por persona), ideal para parejas, familias o grupos pequeños." }}
         ]

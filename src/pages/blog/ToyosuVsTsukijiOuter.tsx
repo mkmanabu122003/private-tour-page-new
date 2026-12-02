@@ -109,7 +109,7 @@ const ToyosuVsTsukijiOuter = () => {
                   Tsukiji's Outer Market is the 460+ shop neighborhood that grew up around the old Inner Wholesale Market over decades. When the Inner Market relocated to Toyosu in 2018, the Outer Market stayed exactly where it was. Today it's the closest thing to the old pre-2018 Tsukiji vibe, with narrow lanes packed with sushi counters, tamagoyaki vendors, knife shops, oyster stands, ceramics, dried goods, and tea shops.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Hours run roughly 5:00 AM to 2:00 PM, with each shop setting its own schedule. The peak window for visitors is 7:00–11:00 AM on weekdays. Most stalls close on Sundays and on select Wednesdays following the wholesale calendar — the official Tsukiji Outer Market site keeps a current calendar. No reservation is needed for anything except a handful of headline sushi restaurants. From central Tokyo, the closest station is Tsukiji on the Hibiya Line, a 2-minute walk from the market.
+                  Each shop sets its own schedule, and many open early for professional buyers, but the official recommendation for visitors is 9:00 AM–2:00 PM. Many shops close on Sundays, national holidays and select Wednesdays following the wholesale calendar (about one-third, mostly restaurants, stay open on Sundays and holidays) — the official Tsukiji Outer Market site keeps a current calendar. No reservation is needed for anything except a handful of headline sushi restaurants. From central Tokyo, the closest station is Tsukiji on the Hibiya Line, a 2-minute walk from the market.
                 </p>
 
                 <div className="section-eyebrow"><span>Section 03 · Comparison</span></div>
@@ -144,7 +144,7 @@ const ToyosuVsTsukijiOuter = () => {
                       <tr className="bg-secondary/20">
                         <td className="p-4 font-medium text-foreground">Hours</td>
                         <td className="p-4 text-muted-foreground">5 AM–5 PM, Mon–Sat</td>
-                        <td className="p-4 text-muted-foreground">~5 AM–2 PM (varies by shop)</td>
+                        <td className="p-4 text-muted-foreground">Best 9 AM–2 PM (shop hours vary)</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-medium text-foreground">Tuna auction</td>
@@ -301,7 +301,7 @@ const ToyosuVsTsukijiOuter = () => {
                     <div>
                       <h3 className="scroll-mt-20">Is Tsukiji Outer Market open on Sundays?</h3>
                       <p className="text-muted-foreground leading-relaxed">
-                        No — most stalls are closed on Sundays. Tsukiji Outer is also closed on select Wednesdays following the wholesale calendar (not every Wednesday). The official Tsukiji Outer Market website (tsukiji.or.jp) keeps a current calendar of closed days, and your hotel concierge can confirm specific dates. For the best experience, plan your visit on a Tuesday, Thursday, or Friday morning.
+                        Partly. Many shops close on Sundays and national holidays, but about one-third, mostly restaurants, stay open. Many shops also close on select Wednesdays following the wholesale calendar (not every Wednesday). The official Tsukiji Outer Market website (tsukiji.or.jp) keeps a current calendar of closed days, and your hotel concierge can confirm specific dates. For the best experience, plan your visit on a Tuesday, Thursday, or Friday morning.
                       </p>
                     </div>
                   </div>
@@ -333,7 +333,7 @@ const ToyosuVsTsukijiOuter = () => {
         headline: "Toyosu Market vs Tsukiji Outer Market: Which to Visit in 2026?",
         description: "Toyosu (modern wholesale market with tuna auction) vs Tsukiji Outer Market (460+ retail stalls in 2026). A licensed Tokyo guide compares both with hours, costs, and a same-morning itinerary.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-05-09",
+        datePublished: "2026-05-09", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/toyosu-vs-tsukiji-outer" }
       })}} />
@@ -344,7 +344,7 @@ const ToyosuVsTsukijiOuter = () => {
           { "@type": "Question", name: "Is Tsukiji Outer Market still worth visiting in 2026?", acceptedAnswer: { "@type": "Answer", text: "Yes — and for most travelers it's the more memorable of the two markets. Tsukiji Outer Market has 460+ shops and stalls, no reservation requirement, and a sensory atmosphere that Toyosu's modern visitor floor can't replicate. It's also a 15-minute walk from Ginza." }},
           { "@type": "Question", name: "How do I apply for the Toyosu tuna auction lottery?", acceptedAnswer: { "@type": "Answer", text: "Apply online roughly one month before your visit through the official Toyosu Market lottery site. The application window opens for about a week each month. You select three preferred dates; if selected you'll be assigned one. Only about 100 visitors are admitted per auction day and viewing happens around 5:30 AM. Bring your passport for check-in." }},
           { "@type": "Question", name: "Can I visit Toyosu without winning the lottery?", acceptedAnswer: { "@type": "Answer", text: "Yes. During regular hours (5 AM–5 PM, Monday through Saturday), you can walk through visitor corridors above the intermediate wholesale area without reservation. You won't see the main tuna auction floor — that's lottery-only — but the visitor restaurants on the upper floor are open without reservation." }},
-          { "@type": "Question", name: "Is Tsukiji Outer Market open on Sundays?", acceptedAnswer: { "@type": "Answer", text: "No — most stalls are closed on Sundays. Tsukiji Outer is also closed on select Wednesdays following the wholesale calendar (not every Wednesday). The official Tsukiji Outer Market website keeps a current calendar of closed days. Plan your visit on a Tuesday, Thursday, or Friday morning for the best experience." }}
+          { "@type": "Question", name: "Is Tsukiji Outer Market open on Sundays?", acceptedAnswer: { "@type": "Answer", text: "Partly. Many shops close on Sundays and national holidays, but about one-third, mostly restaurants, stay open. Many shops also close on select Wednesdays following the wholesale calendar (not every Wednesday). The official Tsukiji Outer Market website keeps a current calendar of closed days. Plan your visit on a Tuesday, Thursday, or Friday morning for the best experience." }}
         ]
       })}} />
     </Layout>

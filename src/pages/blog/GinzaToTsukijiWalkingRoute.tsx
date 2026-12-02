@@ -260,11 +260,11 @@ const GinzaToTsukijiWalkingRoute = () => {
               ):
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-              <li>Most shops: <strong className="text-foreground">5:00 AM &ndash; 2:00 PM</strong></li>
-              <li>Pro buyer rush: 6:00&ndash;9:00 AM</li>
-              <li>Public visitor sweet spot: <strong className="text-foreground">7:00&ndash;10:00 AM</strong></li>
+              <li>No single opening time: each shop sets its own hours</li>
+              <li>Professional buyers' hours: 6:00&ndash;9:00 AM (pros get priority before 9:00 AM)</li>
+              <li>Public hours, the official recommendation for visitors: <strong className="text-foreground">9:00 AM &ndash; 2:00 PM</strong></li>
               <li>After 11:00 AM: half the best stalls are already closing</li>
-              <li><strong className="text-foreground">Closed:</strong> Sundays + select Wednesdays (check the calendar before you go)</li>
+              <li><strong className="text-foreground">Many shops closed:</strong> Sundays, national holidays and designated Wednesdays (about one-third of shops, mostly restaurants, open on Sundays and holidays; check the calendar before you go)</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
               <strong className="text-foreground">My recommendation:</strong> leave your Ginza hotel by 7:30 AM and walk. You'll arrive around 8:00 AM &mdash; early enough to see the market in full swing, late enough that the wholesale chaos has moved on.
@@ -328,10 +328,10 @@ const GinzaToTsukijiWalkingRoute = () => {
             </p>
 
             <h3>
-              Can I walk early enough to catch the 5 AM market opening?
+              Can I walk early enough to catch the market first thing in the morning?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Yes &mdash; the route is well-lit and safe at any hour. Realistically though, you don't need to be there at 5 AM. Most traveler-friendly food stalls open between 6:00 and 7:30 AM. Aim to leave Ginza around 6:30&ndash;7:30 AM.
+              Yes &mdash; the route is well-lit and safe at any hour. There is no single opening time: each shop sets its own hours, and professional buyers get priority before 9:00 AM. Most traveler-friendly food stalls open between 6:00 and 7:30 AM. Aim to leave Ginza around 6:30&ndash;7:30 AM.
             </p>
 
             <h3>
@@ -427,7 +427,7 @@ const GinzaToTsukijiWalkingRoute = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-05-08",
-            dateModified: "2026-05-08",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -467,10 +467,10 @@ const GinzaToTsukijiWalkingRoute = () => {
               },
               {
                 "@type": "Question",
-                name: "Can I walk early enough to catch the 5 AM market opening?",
+                name: "Can I walk early enough to catch the market first thing in the morning?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Yes — the route is well-lit and safe at any hour. Realistically though, you don't need to be there at 5 AM. Most traveler-friendly food stalls open between 6:00 and 7:30 AM. Aim to leave Ginza around 6:30-7:30 AM.",
+                  text: "Yes — the route is well-lit and safe at any hour. There is no single opening time: each shop sets its own hours, and professional buyers get priority before 9:00 AM. Most traveler-friendly food stalls open between 6:00 and 7:30 AM. Aim to leave Ginza around 6:30-7:30 AM.",
                 },
               },
               {
@@ -507,8 +507,11 @@ const GinzaToTsukijiWalkingRoute = () => {
       - Ginza Station Exit A2 toward Chuo-dori/Ginza 4-chome: CONFIRMED
       - Ginza-Itchome Station (Y19) Yurakucho Line: CONFIRMED via Tokyo Metro
       - Ginza-Itchome to Tsukiji ~12-15 min: CONFIRMED via secondary sources
-      - Tsukiji Outer Market hours 5 AM-2 PM, closed Sundays + select Wednesdays:
-        CONFIRMED via tsukiji.or.jp/english/calendar/
+      - Tsukiji Outer Market hours (re-checked 2026-12-02): no single opening time; official
+        windows 6-9 professional buyers, 9-14 public (recommended), after 14 flexible.
+        Many shops close Sundays, national holidays and designated Wednesdays; about 1/3 open
+        on Sundays/holidays, mostly restaurants. Via tsukiji.or.jp english/calendar,
+        english/shopping, ordinary/faq
       - Tsukiji Hongan-ji hours April-Sep 6:00-17:30, Oct-Mar 6:00-17:00, free admission,
         illuminated until 21:00: CONFIRMED via gltjp.com, nightscape.tokyo
       - Tsukiji Hongan-ji designed by Itō Chūta in 1934: CONFIRMED via Wikipedia

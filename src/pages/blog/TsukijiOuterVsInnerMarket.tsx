@@ -77,7 +77,7 @@ const TsukijiOuterVsInnerMarket = () => {
                     <ul>
                       <li>Street food, sushi counters, knife shops, tamagoyaki — all still in Tsukiji.</li>
                       <li>460+ shops and stalls, no reservation needed.</li>
-                      <li>Open ~5 AM to 2 PM, closed Sundays and select Wednesdays.</li>
+                      <li>Best visited 9 AM to 2 PM; many shops close on Sundays, holidays and select Wednesdays.</li>
                     </ul>
                   </div>
                   <div className="choice-card">
@@ -156,12 +156,12 @@ const TsukijiOuterVsInnerMarket = () => {
                       </tr>
                       <tr className="bg-secondary/20">
                         <td className="p-4 font-medium text-foreground">Hours</td>
-                        <td className="p-4 text-muted-foreground">~5 AM–2 PM (varies by shop)</td>
+                        <td className="p-4 text-muted-foreground">Best 9 AM–2 PM (shop hours vary)</td>
                         <td className="p-4 text-muted-foreground">5 AM–5 PM, Mon–Sat</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-medium text-foreground">Closed days</td>
-                        <td className="p-4 text-muted-foreground">Sundays + select Wednesdays</td>
+                        <td className="p-4 text-muted-foreground">Many shops: Sundays, holidays, select Wednesdays</td>
                         <td className="p-4 text-muted-foreground">Sundays, holidays, select Wednesdays</td>
                       </tr>
                       <tr className="bg-secondary/20">
@@ -304,7 +304,7 @@ const TsukijiOuterVsInnerMarket = () => {
         headline: "Tsukiji Outer Market vs Inner Market: What's the Difference?",
         description: "The Inner Market moved to Toyosu in October 2018; the Outer Market with 460+ stalls is still in Tsukiji. A licensed Tokyo guide explains what changed.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-05-09",
+        datePublished: "2026-05-09", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tsukiji-outer-vs-inner-market" }
       })}} />

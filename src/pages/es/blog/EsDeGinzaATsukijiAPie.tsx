@@ -254,11 +254,11 @@ const EsDeGinzaATsukijiAPie = () => {
                   ):
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-                  <li>La mayoría de los puestos: <strong className="text-foreground">5:00&ndash;14:00</strong></li>
-                  <li>Hora punta de mayoristas: 6:00&ndash;9:00</li>
-                  <li>Mejor franja para visitantes: <strong className="text-foreground">7:00&ndash;10:00</strong></li>
+                  <li>No hay una hora de apertura única: cada tienda fija su horario</li>
+                  <li>Horario de compradores profesionales: 6:00&ndash;9:00 (antes de las 9:00 tienen prioridad)</li>
+                  <li>Horario para el público, el recomendado oficialmente para visitantes: <strong className="text-foreground">9:00&ndash;14:00</strong></li>
                   <li>Después de las 11:00: la mitad de los mejores puestos ya están cerrando</li>
-                  <li><strong className="text-foreground">Cerrado:</strong> domingos y algunos miércoles (consulta el calendario antes de ir)</li>
+                  <li><strong className="text-foreground">Muchas tiendas cierran:</strong> domingos, festivos y algunos miércoles designados (en domingos y festivos abre aproximadamente un tercio, sobre todo restaurantes; consulta el calendario antes de ir)</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   <strong className="text-foreground">Mi recomendación:</strong> sal de tu hotel de Ginza hacia las 7:30 y camina. Llegarás cerca de las 8:00 &mdash; lo bastante temprano para ver el mercado en plena actividad, lo bastante tarde para que el caos mayorista ya se haya disipado.
@@ -317,9 +317,9 @@ const EsDeGinzaATsukijiAPie = () => {
                   La salida A2 &mdash; te deja en el cruce de Ginza 4-chome mirando al este por Harumi-dori, la ruta directa hacia Tsukiji.
                 </p>
 
-                <h3>¿Puedo caminar lo bastante temprano para la apertura del mercado a las 5:00?</h3>
+                <h3>¿Puedo caminar lo bastante temprano para llegar al mercado a primera hora?</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Sí &mdash; la ruta está bien iluminada y es segura a cualquier hora. Aunque, en realidad, no necesitas estar allí a las 5:00. La mayoría de puestos amigables para turistas abren entre las 6:00 y las 7:30. Apunta a salir de Ginza entre las 6:30 y las 7:30.
+                  Sí &mdash; la ruta está bien iluminada y es segura a cualquier hora. No hay una hora de apertura única: cada tienda fija su horario, y antes de las 9:00 tienen prioridad los compradores profesionales. La mayoría de puestos amigables para turistas abren entre las 6:00 y las 7:30. Apunta a salir de Ginza entre las 6:30 y las 7:30.
                 </p>
 
                 <h3>¿La ruta es accesible para sillas de ruedas y carritos de bebé?</h3>
@@ -407,7 +407,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 url: "https://tanuki-tabi-travel.com/about",
               },
               datePublished: "2026-05-09",
-              dateModified: "2026-05-09",
+              dateModified: "2026-12-02",
               publisher: {
                 "@type": "Organization",
                 name: "Tanuki Tabi Travel",
@@ -448,10 +448,10 @@ const EsDeGinzaATsukijiAPie = () => {
                 },
                 {
                   "@type": "Question",
-                  name: "¿Puedo caminar lo bastante temprano para la apertura del mercado a las 5:00?",
+                  name: "¿Puedo caminar lo bastante temprano para llegar al mercado a primera hora?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Sí — la ruta está bien iluminada y es segura a cualquier hora. La mayoría de puestos amigables para turistas abren entre las 6:00 y las 7:30. Apunta a salir de Ginza entre las 6:30 y las 7:30.",
+                    text: "Sí — la ruta está bien iluminada y es segura a cualquier hora. No hay una hora de apertura única: cada tienda fija su horario, y antes de las 9:00 tienen prioridad los compradores profesionales. La mayoría de puestos amigables para turistas abren entre las 6:00 y las 7:30. Apunta a salir de Ginza entre las 6:30 y las 7:30.",
                   },
                 },
                 {
