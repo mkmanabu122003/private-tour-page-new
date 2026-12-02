@@ -235,7 +235,7 @@ const EsDeGinzaATsukijiAPie = () => {
                   <li>El servicio matutino (en torno a las 7:00) está abierto a visitantes</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-8 italic">
-                  Si caminas hacia Tsukiji para el mercado de la mañana, calcula llegar al Hongan-ji hacia las 6:30 &mdash; vacío, iluminado y con un momento de calma antes del bullicio del mercado.
+                  Si caminas hacia Tsukiji para el mercado de la mañana, calcula pasar por el Hongan-ji hacia las 8:40 &mdash; una parada tranquila en el camino, justo antes de que el mercado se abra al público general a las 9:00.
                 </p>
 
                 {/* Cuándo caminar */}

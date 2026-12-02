@@ -90,6 +90,8 @@ describe("Tsukiji Outer Market hours in related articles", () => {
     expect(es.vsToyosu).toMatch(/El momento ideal es a las 9:00/);
     expect(en.ginzaWalk).toMatch(/You'll arrive around 9:00 AM/);
     expect(es.ginzaWalk).toMatch(/Llegarás cerca de las 9:00/);
+    expect(en.ginzaWalk).not.toMatch(/Hongan-ji around 6:30 AM/);
+    expect(es.ginzaWalk).not.toMatch(/Hongan-ji hacia las 6:30/);
   });
 
   it("keeps the FAQ structured data in step with the visible answers", () => {
