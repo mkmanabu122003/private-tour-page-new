@@ -32,7 +32,7 @@ const TsukijiOuterVsInnerMarket = () => {
           eyebrow="Food Guides · Tokyo"
           title="Tsukiji Outer Market vs Inner Market: What's the Difference?"
           subtitle="A licensed Tokyo guide explains what really happened in 2018, what's still in Tsukiji in 2026, and what moved to Toyosu."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -210,7 +210,7 @@ const TsukijiOuterVsInnerMarket = () => {
                   </li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  The sweet spot for visiting is around 8:00 AM on a weekday (Tuesday, Thursday, or Friday work best). The grills are fired, the stalls are fully set up, and the worst of the lunch crowds haven't yet arrived. By 11:00 AM the lanes get noticeably thicker; by 1:00 PM many stalls are starting to close. For a deeper guide, see my <Link to="/blog/tsukiji-market-guide" className="text-accent hover:underline">complete Tsukiji Market Guide</Link>.
+                  The sweet spot for visiting is around 9:00 AM on a weekday (Tuesday, Thursday, or Friday work best). That's when the market welcomes general visitors after the professional buyers' priority time, the grills are fired, the stalls are fully set up, and the worst of the lunch crowds haven't yet arrived. By 11:00 AM the lanes get noticeably thicker; by 1:00 PM many stalls are starting to close. For a deeper guide, see my <Link to="/blog/tsukiji-market-guide" className="text-accent hover:underline">complete Tsukiji Market Guide</Link>.
                 </p>
 
                 <div className="section-eyebrow"><span>Section 06 · Misconceptions</span></div>
@@ -224,7 +224,7 @@ const TsukijiOuterVsInnerMarket = () => {
                   <strong className="text-foreground">"Tsukiji is closed."</strong> Wrong. The wholesale operation closed at Tsukiji and moved to Toyosu in October 2018. The Outer Market with 460+ shops is still in Tsukiji and very much open. If your travel article says "Tsukiji is closed," it's repeating a 2018 headline that was misleading even then.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">"You need to wake up at 4 AM to see Tsukiji."</strong> That advice was for the old wholesale floor that no longer exists. The Outer Market today peaks around 8:00 to 10:00 AM. You can show up at 9:00 AM and have a full Tsukiji experience. The pre-dawn alarm clock is now only relevant if you're going to the Toyosu auction.
+                  <strong className="text-foreground">"You need to wake up at 4 AM to see Tsukiji."</strong> That advice was for the old wholesale floor that no longer exists. The Outer Market today welcomes visitors from 9:00 AM. You can show up at 9:00 AM and have a full Tsukiji experience. The pre-dawn alarm clock is now only relevant if you're going to the Toyosu auction.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   <strong className="text-foreground">"The tuna auction moved to Tsukiji's Outer Market."</strong> No. The tuna auction has never been at the Outer Market. Auctions only happen at wholesale markets, and the only wholesale fish market in Tokyo is now Toyosu. The Outer Market is a retail food street and always has been.
@@ -289,7 +289,7 @@ const TsukijiOuterVsInnerMarket = () => {
                   { label: "Outer Market", value: "Still in Tsukiji, open" },
                   { label: "Inner Market", value: "Now Toyosu (since 2018)" },
                   { label: "Tuna auction", value: "Toyosu only (lottery)" },
-                  { label: "Best time", value: "Around 8:00 AM weekday" },
+                  { label: "Best time", value: "Around 9:00 AM weekday" },
                 ]}
               />
             </div>

@@ -38,7 +38,7 @@ const EsTsukijiVsToyosu = () => {
         imageAlt="Tsukiji vs Toyosu — comparativa de los dos mercados de pescado de Tokio"
         eyebrow="Guías Gastronómicas"
         title="Tsukiji vs Toyosu: ¿Qué Mercado de Pescado de Tokio Deberías Visitar?"
-        date="31 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -208,7 +208,7 @@ const EsTsukijiVsToyosu = () => {
               Más allá de la comida, Tsukiji es un tesoro para cualquier persona interesada en la cultura culinaria japonesa. Las tiendas de cuchillos abastecen a chefs profesionales de todo Tokio y son famosas en el mundo entero por sus hojas de acero japonés forjadas a mano. Si buscas un recuerdo de cocina que te dure toda la vida, un cuchillo de Tsukiji es la respuesta. También encontrarás tiendas de cerámica, laca, productos secos como katsuobushi (copos de bonito) y kombu (alga kelp), y una variedad increíble de encurtidos japoneses.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">El horario importa.</strong> El momento ideal es a las 8:00 de la mañana. Los puestos ya están completamente montados, las parrillas encendidas y las multitudes aún no han alcanzado su punto máximo. Entre las 9 y las 10 sigue bien, pero se nota más gente. Después de las 11 ya compites con las multitudes del almuerzo, y entre la 1 y las 2 de la tarde muchos puestos empiezan a cerrar. Las mañanas entre semana (especialmente martes, jueves y viernes) dan la mejor experiencia. Los sábados por la mañana se abre pero hay más gente. La mayoría de los puestos cierran los domingos y algunos miércoles seleccionados.
+              <strong className="text-foreground">El horario importa.</strong> El momento ideal es a las 9:00 de la mañana. Es cuando el mercado recibe al público general (antes de las 9 tienen prioridad los compradores profesionales), los puestos ya están completamente montados, las parrillas encendidas y las multitudes aún no han alcanzado su punto máximo. Entre las 10 y las 11 sigue bien, pero se nota más gente. Después de las 11 ya compites con las multitudes del almuerzo, y entre la 1 y las 2 de la tarde muchos puestos empiezan a cerrar. Las mañanas entre semana (especialmente martes, jueves y viernes) dan la mejor experiencia. Los sábados por la mañana se abre pero hay más gente. La mayoría de los puestos cierran los domingos y algunos miércoles seleccionados.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Lo que me encanta de Tsukiji, y lo que me hace volver semana tras semana con mis clientes, es que se siente vivo. Esto no es una atracción turística disfrazada de mercado. Es un mercado en funcionamiento que da la bienvenida a los visitantes. Los vendedores conocen sus productos con una pericia que roza la obsesión, y esa pasión es contagiosa. Cuando un pescadero te explica de qué océano viene tu otoro y cuántos días lleva madurando, estás vislumbrando una cultura gastronómica con siglos de historia.
@@ -271,10 +271,10 @@ const EsTsukijiVsToyosu = () => {
                 <strong className="text-foreground">7:00 — Desayuno en Toyosu (opcional).</strong> Si tienes hambre, puedes tomar un sushi rápido en uno de los restaurantes. Pero sinceramente, te recomendaría guardar el apetito para Tsukiji.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">8:00 — Dirección Tsukiji.</strong> Lo más rápido es un taxi directo desde el mercado al Mercado Exterior de Tsukiji — unos 10–15 minutos y ¥1.500–2.000. En metro: Yurikamome desde Shijo-mae a Toyosu (1 parada, ~3 min) → Tokyo Metro línea Yurakucho a Shintomicho (2 paradas, ~5 min) → 7 min andando hasta Tsukiji. Tiempo total en metro 20–25 minutos.
+                <strong className="text-foreground">8:30 — Dirección Tsukiji.</strong> Lo más rápido es un taxi directo desde el mercado al Mercado Exterior de Tsukiji — unos 10–15 minutos y ¥1.500–2.000. En metro: Yurikamome desde Shijo-mae a Toyosu (1 parada, ~3 min) → Tokyo Metro línea Yurakucho a Shintomicho (2 paradas, ~5 min) → 7 min andando hasta Tsukiji. Tiempo total en metro 20–25 minutos.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">8:30 - 11:00 — Ruta gastronómica por Tsukiji.</strong> Aquí es donde empieza la comida de verdad. Picotea por el mercado exterior a tu ritmo: tamagoyaki, uni fresco, vieiras a la brasa, sushi de barra, encurtidos japoneses, matcha. Tómate tu tiempo, habla con los vendedores y come hasta que no puedas más.
+                <strong className="text-foreground">9:00 - 11:00 — Ruta gastronómica por Tsukiji.</strong> Aquí es donde empieza la comida de verdad. Picotea por el mercado exterior a tu ritmo: tamagoyaki, uni fresco, vieiras a la brasa, sushi de barra, encurtidos japoneses, matcha. Tómate tu tiempo, habla con los vendedores y come hasta que no puedas más.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">11:00 — Paseo hasta Ginza para comer o comprar.</strong> Tsukiji está a 15 minutos a pie de Ginza, el distrito de compras de lujo de Tokio. Es la siguiente parada natural y supone una transición muy satisfactoria de la energía castiza del mercado a la elegancia pulida de Ginza. (Para el trayecto inverso —<em>caminar a</em> Tsukiji desde un hotel de Ginza— consulta mi <Link to="/es/blog/de-ginza-a-tsukiji-a-pie" className="text-accent hover:underline">guía de Ginza a Tsukiji a pie</Link>.)
@@ -368,7 +368,7 @@ const EsTsukijiVsToyosu = () => {
                 <div>
                   <h3>¿Necesito reservar con antelación para alguno de los mercados?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Tsukiji no requiere reserva alguna: simplemente preséntate (muchas tiendas cierran los domingos, festivos y algunos miércoles). La subasta de atún de Toyosu requiere ganar una lotería mensual, solicitada online aproximadamente un mes antes. La planta de restaurantes y los pasillos de visitantes de Toyosu están abiertos sin reserva, pero los restaurantes populares tienen largas colas. Para la mejor experiencia en Tsukiji, recomiendo llegar a las 8:00 de la mañana un día entre semana.
+                    Tsukiji no requiere reserva alguna: simplemente preséntate (muchas tiendas cierran los domingos, festivos y algunos miércoles). La subasta de atún de Toyosu requiere ganar una lotería mensual, solicitada online aproximadamente un mes antes. La planta de restaurantes y los pasillos de visitantes de Toyosu están abiertos sin reserva, pero los restaurantes populares tienen largas colas. Para la mejor experiencia en Tsukiji, recomiendo llegar hacia las 9:00 de la mañana un día entre semana.
                   </p>
                 </div>
                 <div>
