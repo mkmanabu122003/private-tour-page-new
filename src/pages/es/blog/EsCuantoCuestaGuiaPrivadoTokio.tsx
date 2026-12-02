@@ -17,6 +17,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
         hreflang={[
           { lang: "en", path: "/blog/tokyo-private-tour-guide-cost" },
           { lang: "es", path: "/es/blog/cuanto-cuesta-guia-privado-tokio" },
+          { lang: "x-default", path: "/blog/tokyo-private-tour-guide-cost" },
         ]}
       />
 
