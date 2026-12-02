@@ -190,6 +190,11 @@ const EsCerezosEnFlorTokio = () => {
               <li><strong>Recoge tu basura:</strong> Los parques japoneses tienen muy pocas papeleras</li>
               <li><strong>No te agobies con las fechas:</strong> La caída de pétalos (sakura fubuki) es tan fotogénica como la plena floración</li>
             </ul>
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              ¿Viajas en Semana Santa? Mira mi guía de{" "}
+              <Link to="/es/blog/semana-santa-tokio-2027" className="text-accent hover:underline">Semana Santa 2027 en Tokio</Link>
+              {" "}con las fechas, la previsión de floración y cuatro planes en español.
+            </p>
 
             {/* CTA */}
             <div className="my-12 p-8 bg-accent/5 border border-accent/20 rounded-2xl">

@@ -573,6 +573,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/tours/senso-ji-temple-tokyo.webp",
   },
   {
+    slug: "semana-santa-tokio-2027",
+    title: "Semana Santa 2027 en Tokio: Cerezos y Tours en Español",
+    description:
+      "Semana Santa 2027 (21–28 de marzo) coincide con el inicio de los cerezos en Tokio. Fechas, qué esperar y 4 planes privados en español.",
+    date: "2 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
+  },
+  {
     slug: "cerezos-en-flor-tokio",
     title: "Cerezos en Flor en Tokio 2026: Fechas, Mejores Lugares y Tips",
     description:
