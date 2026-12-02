@@ -22,8 +22,10 @@ describe("RelatedTourCards booking CTA", () => {
     expect(ctas).toHaveLength(2);
     for (const cta of ctas) {
       expect(cta).toHaveClass("btn-accent-sm", MOBILE_TAP_TARGET);
-      expect(cta).toHaveAttribute("href", "/contact");
     }
+    // Each card's booking link opens the inquiry form with its own tour selected.
+    expect(ctas[0]).toHaveAttribute("href", "/contact?tour=asakusa#inquiry-form");
+    expect(ctas[1]).toHaveAttribute("href", "/contact?tour=tsukiji-ginza#inquiry-form");
   });
 
   it("keeps the Spanish Reservar Ahora link at least 44px tall on mobile", () => {
@@ -34,6 +36,6 @@ describe("RelatedTourCards booking CTA", () => {
     );
     const cta = screen.getByRole("link", { name: /Reservar Ahora/i });
     expect(cta).toHaveClass("btn-accent-sm", MOBILE_TAP_TARGET);
-    expect(cta).toHaveAttribute("href", "/es/contact");
+    expect(cta).toHaveAttribute("href", "/es/contact?tour=asakusa#inquiry-form");
   });
 });
