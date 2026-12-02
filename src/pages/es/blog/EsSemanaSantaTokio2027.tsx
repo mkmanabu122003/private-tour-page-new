@@ -78,7 +78,7 @@ const EsSemanaSantaTokio2027 = () => {
     <Layout>
       <SEO
         title="Semana Santa 2027 en Tokio: Cerezos y Tours en Español"
-        description="Semana Santa 2027 (21–28 de marzo) coincide con el inicio de los cerezos en Tokio. Fechas, qué esperar y 4 planes privados en español. Reserva con antelación."
+        description="Semana Santa 2027 (21–28 de marzo) coincide con el inicio de los cerezos en Tokio. Fechas, qué esperar y 4 planes en español. Reserva con antelación."
         canonicalPath="/es/blog/semana-santa-tokio-2027"
         breadcrumbs={[
           { name: "Inicio", path: "/es" },
