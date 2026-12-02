@@ -39,7 +39,7 @@ const TsukijiMarketGuide = () => {
         imageAlt="Seafood skewer stalls at Tsukiji Outer Market in Tokyo"
         eyebrow="Tokyo Area Guides"
         title="Tsukiji Outer Market Guide 2026: Yes, It's Still Open"
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -230,8 +230,8 @@ const TsukijiMarketGuide = () => {
               <strong className="text-foreground">The hour-by-hour reality:</strong>
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>5:00–7:00 AM</strong> — vendors setting up; only a handful of grilled-food stalls open</li>
-              <li><strong>7:00–11:00 AM</strong> — the sweet spot. Everything is open, fully stocked, and not yet packed</li>
+              <li><strong>Before 9:00 AM</strong> — many shops open early for chefs and other professional buyers, who get priority until 9:00 AM</li>
+              <li><strong>9:00–11:00 AM</strong> — the sweet spot for visitors. Shops are open, fully stocked, and not yet packed</li>
               <li><strong>11:00 AM–1:00 PM</strong> — lunch crowds peak; ~30% of stalls start packing up</li>
               <li><strong>1:00–2:00 PM</strong> — most food stalls closing; sit-down restaurants still open</li>
               <li><strong>After 2:00 PM</strong> — the market is effectively shut down. Don't bother arriving this late.</li>
@@ -464,7 +464,7 @@ const TsukijiMarketGuide = () => {
             <InlineCTA message="Want to explore Tsukiji with a guide who knows every stall?" href="/tours/tsukiji-ginza" />
 
             <GuideInsiderNote date="March 28, 2026">
-              <p>The market is noticeably busier this spring compared to last year — cherry blossom season is overlapping with spring break travel. If you're visiting in late March or April, arrive by 7:30 AM instead of the usual 8:00 AM.</p>
+              <p>The market gets noticeably busier in spring, when cherry blossom season overlaps with spring break travel. If you're visiting in late March or April, be there right at 9:00 AM and get your must-try stalls done first.</p>
               <p>Two stalls I'm currently recommending to clients: the grilled mochi shop in the second alley (just reopened after renovation) and the new craft sake tasting counter near the east entrance — they offer 3-pour flights for ¥500.</p>
             </GuideInsiderNote>
 
@@ -477,7 +477,7 @@ const TsukijiMarketGuide = () => {
               Timing is everything at Tsukiji, and this is where a proper tsukiji guide earns its value. The market operates on a rhythm shaped by decades of tradition. Arrive at the right time and you'll have an extraordinary experience. Arrive too late and you'll find shuttered stalls and picked-over displays.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Arrive by 8:00 AM.</strong> This is the sweet spot. The stalls are fully set up and stocked, the grills are fired up, the fish is at peak freshness, and the crowds haven't yet built to their midday density. By 8 AM, you'll have room to browse, ask questions, take photos, and eat without feeling rushed. Between 9 and 10 AM is still good but noticeably busier. After 11 AM, you're competing with lunch crowds. By 1 to 2 PM, many stalls begin closing, and by 3 PM the market is largely shut down for the day.
+              <strong className="text-foreground">Arrive around 9:00 AM.</strong> This is the sweet spot. Before 9:00 AM the market gives priority to chefs and professional buyers, and the official site asks general visitors to come after 9:00 AM. By then the stalls are fully set up and stocked, the grills are fired up, the fish is at peak freshness, and the crowds haven't yet built to their midday density. Arriving right at 9, you'll have room to browse, ask questions, take photos, and eat without feeling rushed. Between 10 and 11 AM is still good but noticeably busier. After 11 AM, you're competing with lunch crowds. By 1 to 2 PM, many stalls begin closing, and by 3 PM the market is largely shut down for the day.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Getting there:</strong> The easiest route is the <strong className="text-foreground">Tokyo Metro Hibiya Line</strong> to Tsukiji Station (Exit 1). You'll be at the market's edge in a two-to-three-minute walk. Alternatively, the Oedo Line stops at Tsukiji-shijo Station, which is slightly closer to the former inner market site. From most central Tokyo hotels, the journey takes 15 to 25 minutes by subway. Staying in Ginza? You can also <Link to="/blog/ginza-to-tsukiji-walking-route" className="text-accent hover:underline">walk from Ginza to Tsukiji in about 15 minutes</Link> along Harumi-dori &mdash; flat, scenic, and past Kabukiza Theatre.
@@ -514,7 +514,7 @@ const TsukijiMarketGuide = () => {
               <strong className="text-foreground">Toyosu Market</strong> is about spectacle and scale. The main attraction is the tuna auction, which takes place at dawn and is genuinely impressive. Watching auctioneers sell multi-million-yen bluefin tuna in a matter of seconds is unlike anything else in the world. But the experience is observed from behind glass on elevated walkways. You're watching, not participating. The auction requires winning a <strong className="text-foreground">monthly lottery</strong> (applied online, with winners chosen at random — not first-come-first-served). About 120 visitors are admitted per day to the premium observation deck — three groups of 40, rotating every 10 minutes between roughly 5:45 and 6:15 AM — and applications open roughly one month in advance. The market itself is a modern, sterile facility that lacks the atmospheric charm of Tsukiji's weathered lanes.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              My honest recommendation: <strong className="text-foreground">if you only have time for one, choose Tsukiji</strong>. The food is better for visitors, the atmosphere is richer, and the experience requires zero advance planning. If you're a serious seafood enthusiast and can secure a Toyosu auction reservation, do both: Toyosu at dawn for the auction, then Tsukiji by 8 AM for breakfast. It makes for an unforgettable morning, though an exhausting one.
+              My honest recommendation: <strong className="text-foreground">if you only have time for one, choose Tsukiji</strong>. The food is better for visitors, the atmosphere is richer, and the experience requires zero advance planning. If you're a serious seafood enthusiast and can secure a Toyosu auction reservation, do both: Toyosu at dawn for the auction, then Tsukiji from 9 AM for breakfast. It makes for an unforgettable morning, though an exhausting one.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               One thing I tell all my guests: Tsukiji's outer market is not a consolation prize for the inner market's departure. It's the main event. Always has been, even when the wholesale floor was still operating next door. The inner market was fascinating for industry insiders, but the outer market is where the food is, and food is what brings people to Tsukiji in the first place.
@@ -571,7 +571,7 @@ const TsukijiMarketGuide = () => {
                 <div>
                   <h3>What time should I arrive at Tsukiji?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Aim for 8:00 AM. The stalls are fully stocked, the grills are hot, and the crowds are still manageable. Between 9 and 10 AM is acceptable but busier. Most stalls begin closing by 1 to 2 PM, so this is strictly a morning destination.
+                    Aim for 9:00 AM. That is when the official site asks general visitors to come, the stalls are fully stocked, the grills are hot, and the crowds are still manageable. Between 10 and 11 AM is acceptable but busier. Most stalls begin closing by 1 to 2 PM, so this is strictly a morning destination.
                   </p>
                 </div>
                 <div>
@@ -583,7 +583,7 @@ const TsukijiMarketGuide = () => {
                 <div>
                   <h3>Should I visit Tsukiji or Toyosu?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    For most visitors, Tsukiji is the better choice. The food variety is greater, the atmosphere is more immersive, and no reservation is needed. Toyosu is worth visiting only if you specifically want to see the tuna auction, which requires winning a monthly lottery (not a simple reservation). If you have time, you can do both in one morning: Toyosu at dawn, Tsukiji by 8 AM.
+                    For most visitors, Tsukiji is the better choice. The food variety is greater, the atmosphere is more immersive, and no reservation is needed. Toyosu is worth visiting only if you specifically want to see the tuna auction, which requires winning a monthly lottery (not a simple reservation). If you have time, you can do both in one morning: Toyosu at dawn, Tsukiji from 9 AM.
                   </p>
                 </div>
                 <div>
@@ -648,7 +648,7 @@ const TsukijiMarketGuide = () => {
           { "@type": "Question", name: "Is Tsukiji Outer Market still open after the Toyosu move?", acceptedAnswer: { "@type": "Answer", text: "Yes. The inner wholesale market moved to Toyosu in 2018, but Tsukiji Outer Market with roughly 460 shops, restaurants, and food stalls remains open and thriving in 2026." }},
           { "@type": "Question", name: "What time does Tsukiji Outer Market open and close?", acceptedAnswer: { "@type": "Answer", text: "Each shop sets its own hours, and many open in the early morning, but the official recommendation for visitors is 9:00 AM-2:00 PM. Before 9:00 AM, professional buyers get priority at the Tsukiji Uogashi building. After 2:00 PM most stalls have closed for the day." }},
           { "@type": "Question", name: "Is Tsukiji Outer Market open on Sundays?", acceptedAnswer: { "@type": "Answer", text: "Partly. Many shops close on Sundays and national holidays, but about one-third, mostly restaurants, stay open. For the full market, plan for Tuesday, Thursday, or Friday instead." }},
-          { "@type": "Question", name: "What time should I arrive at Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "Aim for 8:00 AM. Stalls are fully stocked, grills are hot, and crowds are manageable. Most stalls close by 1-2 PM." }},
+          { "@type": "Question", name: "What time should I arrive at Tsukiji?", acceptedAnswer: { "@type": "Answer", text: "Aim for 9:00 AM. The official site asks general visitors to come after 9:00 AM, when stalls are fully stocked and crowds are still manageable. Most stalls close by 1-2 PM." }},
           { "@type": "Question", name: "Is Tsukiji open on weekends?", acceptedAnswer: { "@type": "Answer", text: "Saturday mornings are open but crowded. Many shops close on Sundays, national holidays and select Wednesdays. Weekday mornings (Tuesday, Thursday, Friday) are best. Check the official market calendar." }},
           { "@type": "Question", name: "Should I visit Tsukiji or Toyosu?", acceptedAnswer: { "@type": "Answer", text: "For most visitors, Tsukiji is the better choice for food variety and atmosphere. Toyosu is worth it only for the tuna auction, which requires winning a monthly lottery." }},
           { "@type": "Question", name: "How do I get to Tsukiji Market?", acceptedAnswer: { "@type": "Answer", text: "Take the Tokyo Metro Hibiya Line to Tsukiji Station (Exit 1). The outer market is a 2-3 minute walk. Alternatively, Toei Oedo Line stops at Tsukiji-shijo Station (Exit A1, ~1 minute walk). Journey from central Tokyo: 15-25 minutes." }},

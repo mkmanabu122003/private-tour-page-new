@@ -106,7 +106,7 @@ const JapanRailPass = () => {
     <Layout>
       <SEO
         title="JR Pass 2026 Price Update: Is It Still Worth It?"
-        description="JR Pass 2026 prices remain ¥50,000 for 7 days before October, with agency prices scheduled to rise to ¥53,000 from October 1. Real fare math by a Tokyo guide."
+        description="JR Pass prices now: ¥50,000 for 7 days on the official site, ¥53,000 via overseas agencies since Oct 1, 2026. Real fare math by a Tokyo guide."
         canonicalPath="/blog/japan-rail-pass-worth-it"
         breadcrumbs={[
           { name: "Home", path: "/" },
@@ -123,7 +123,7 @@ const JapanRailPass = () => {
         eyebrow="Planning Your Trip"
         title="Is the JR Pass Worth It in 2026? A Route-by-Route Breakdown With Real Numbers"
         subtitle="A licensed Tokyo guide's practical verdict on when the Japan Rail Pass saves money, when it loses money, and how to calculate your own route."
-        date="May 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -163,10 +163,12 @@ const JapanRailPass = () => {
                 <div>
                   <p className="font-semibold">Important 2026 update</p>
                   <p className="mt-1 text-sm leading-relaxed">
-                    Overseas agency purchases are scheduled to rise from October
-                    1, 2026. The 7-day Ordinary pass changes from ¥50,000 to
-                    ¥53,000 via overseas sales channels. Always verify the
-                    latest official price before buying.
+                    Since October 1, 2026, the price depends on where you buy.
+                    The official JR Pass website still sells the 7-day Ordinary
+                    pass for ¥50,000, while overseas JR-designated agencies now
+                    charge ¥53,000. JR says the online price is held only for a
+                    limited time and will announce when that ends, so check the
+                    official price before buying.
                   </p>
                 </div>
               </div>
@@ -195,7 +197,7 @@ const JapanRailPass = () => {
               "Should I get the Japan Rail Pass?" is the second most common question I get from clients, right after "when should I visit?" And unlike the timing question, this one has a definitive mathematical answer, if you're willing to sit down with the actual numbers.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The JR Pass underwent a significant price increase in October 2023, roughly 70% higher than the old price. A 7-day Ordinary pass costs ¥50,000 before the October 2026 agency-price change. This higher baseline flipped the calculation for a lot of travelers. Routes and itineraries that used to make the pass an obvious bargain now require more careful math.
+              The JR Pass underwent a significant price increase in October 2023, roughly 70% higher than the old price. A 7-day Ordinary pass costs ¥50,000 on the official website (¥53,000 from overseas agencies since October 2026). This higher baseline flipped the calculation for a lot of travelers. Routes and itineraries that used to make the pass an obvious bargain now require more careful math.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               I'm going to do that math for you, using real 2026 prices and the itineraries my clients actually travel. Just honest numbers from someone who helps travelers plan these trips every week.
@@ -231,7 +233,7 @@ const JapanRailPass = () => {
               JR Pass Price Changes in 2026
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The last JR Pass price increase took effect in October 2023 — a nearly 70% jump that fundamentally changed the math for travelers. As of May 2026, the official website still shows those prices, but overseas agency purchases are scheduled to increase from October 1, 2026. Here is a complete side-by-side comparison so you can see exactly how much the 2023 increase affected each pass type.
+              The last JR Pass price increase took effect in October 2023 — a nearly 70% jump that fundamentally changed the math for travelers. As of December 2026, the official website still sells the pass at those prices, while overseas agency prices rose on October 1, 2026. Here is a complete side-by-side comparison so you can see exactly how much the 2023 increase affected each pass type, and what overseas agencies charge now.
             </p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full text-sm text-muted-foreground border-collapse">
@@ -239,8 +241,9 @@ const JapanRailPass = () => {
                   <tr className="border-b border-border">
                     <th className="text-left py-3 pr-4 text-foreground font-medium">Pass Type</th>
                     <th className="text-left py-3 pr-4 text-foreground font-medium">Before Oct 2023</th>
-                    <th className="text-left py-3 pr-4 text-foreground font-medium">2026 Price Before Oct. 1</th>
-                    <th className="text-left py-3 text-foreground font-medium">% Change</th>
+                    <th className="text-left py-3 pr-4 text-foreground font-medium">Official Website (Now)</th>
+                    <th className="text-left py-3 pr-4 text-foreground font-medium">% Change</th>
+                    <th className="text-left py-3 text-foreground font-medium">Overseas Agency (from Oct 1, 2026)</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -250,7 +253,8 @@ const JapanRailPass = () => {
                     <td className="py-3 pr-4">
                       <a href="#when-worth" className="text-foreground hover:text-accent hover:underline">¥50,000</a>
                     </td>
-                    <td className="py-3">+69%</td>
+                    <td className="py-3 pr-4">+69%</td>
+                    <td className="py-3">¥53,000</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">14-day Ordinary</td>
@@ -258,7 +262,8 @@ const JapanRailPass = () => {
                     <td className="py-3 pr-4">
                       <a href="#when-worth" className="text-foreground hover:text-accent hover:underline">¥80,000</a>
                     </td>
-                    <td className="py-3">+69%</td>
+                    <td className="py-3 pr-4">+69%</td>
+                    <td className="py-3">¥84,000</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">21-day Ordinary</td>
@@ -266,7 +271,8 @@ const JapanRailPass = () => {
                     <td className="py-3 pr-4">
                       <a href="#when-worth" className="text-foreground hover:text-accent hover:underline">¥100,000</a>
                     </td>
-                    <td className="py-3">+65%</td>
+                    <td className="py-3 pr-4">+65%</td>
+                    <td className="py-3">¥105,000</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">7-day Green Car</td>
@@ -274,7 +280,8 @@ const JapanRailPass = () => {
                     <td className="py-3 pr-4">
                       <a href="#when-worth" className="text-foreground hover:text-accent hover:underline">¥70,000</a>
                     </td>
-                    <td className="py-3">+77%</td>
+                    <td className="py-3 pr-4">+77%</td>
+                    <td className="py-3">¥74,000</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">14-day Green Car</td>
@@ -282,7 +289,8 @@ const JapanRailPass = () => {
                     <td className="py-3 pr-4">
                       <a href="#when-worth" className="text-foreground hover:text-accent hover:underline">¥110,000</a>
                     </td>
-                    <td className="py-3">+72%</td>
+                    <td className="py-3 pr-4">+72%</td>
+                    <td className="py-3">¥116,000</td>
                   </tr>
                   <tr>
                     <td className="py-3 pr-4">21-day Green Car</td>
@@ -290,7 +298,8 @@ const JapanRailPass = () => {
                     <td className="py-3 pr-4">
                       <a href="#when-worth" className="text-foreground hover:text-accent hover:underline">¥140,000</a>
                     </td>
-                    <td className="py-3">+68%</td>
+                    <td className="py-3 pr-4">+68%</td>
+                    <td className="py-3">¥147,000</td>
                   </tr>
                 </tbody>
               </table>
@@ -538,7 +547,7 @@ const JapanRailPass = () => {
                 <div>
                   <h3>Did the JR Pass price increase again in 2026?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Yes, a smaller increase is scheduled for some purchase channels from October 1, 2026. The 7-day Ordinary pass remains ¥50,000 before that date, while overseas agency purchases are scheduled to rise to ¥53,000. Prices through the official JR Pass website are expected to remain unchanged for a limited period, but the details can change, so always verify the latest prices on the{" "}
+                    Yes, for some buyers. Since October 1, 2026, passes bought through overseas JR-designated agencies cost more: the 7-day Ordinary pass is ¥53,000 there, the 14-day ¥84,000 and the 21-day ¥105,000. The official JR Pass website still sells them for ¥50,000, ¥80,000 and ¥100,000, but JR says this is only for a limited time and has not yet announced the end date, so always verify the latest prices on the{" "}
                     <a href="https://www.japanrailpass.net/en" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">official JR Pass website</a>{" "}
                     before purchasing.
                   </p>
@@ -573,18 +582,18 @@ const JapanRailPass = () => {
         headline: "Japan Rail Pass in 2026: Is It Actually Worth It? (With Real Numbers)",
         description: "The JR Pass price went up significantly. Is it still worth buying? A licensed guide does the math for common itineraries.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-05-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/japan-rail-pass-worth-it" }
       })}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
-          { "@type": "Question", name: "How much does the Japan Rail Pass cost in 2026?", acceptedAnswer: { "@type": "Answer", text: "Until September 30, 2026, the Japan Rail Pass costs ¥50,000 for 7 days (Ordinary), ¥80,000 for 14 days, and ¥100,000 for 21 days. From October 1, 2026, overseas agency purchases are scheduled to rise to ¥53,000, ¥84,000, and ¥105,000 respectively, while official website prices are expected to remain unchanged for a limited period." }},
+          { "@type": "Question", name: "How much does the Japan Rail Pass cost in 2026?", acceptedAnswer: { "@type": "Answer", text: "On the official JR Pass website, the Ordinary pass costs ¥50,000 for 7 days, ¥80,000 for 14 days, and ¥100,000 for 21 days. Since October 1, 2026, overseas JR-designated agencies charge ¥53,000, ¥84,000, and ¥105,000. JR says the official website price is held only for a limited time." }},
           { "@type": "Question", name: "Where do I buy the Japan Rail Pass?", acceptedAnswer: { "@type": "Answer", text: "Since October 2023, the nationwide JR Pass can only be purchased online through the official website or authorized agents. You pick it up at a JR ticket office with your passport." }},
           { "@type": "Question", name: "What's the difference between IC card and JR Pass?", acceptedAnswer: { "@type": "Answer", text: "IC cards are pay-per-ride cards for all transit. JR Pass is unlimited but only covers JR trains. Most travelers need both." }},
           { "@type": "Question", name: "Does the JR Pass cover the Nozomi Shinkansen?", acceptedAnswer: { "@type": "Answer", text: "Not by default. Since October 2023, JR Pass holders can purchase a supplementary Nozomi/Mizuho Ticket (about ¥4,960 for Tokyo–Kyoto). Without the supplement, use the Hikari, which is only about 5 minutes slower." }},
-          { "@type": "Question", name: "Did the JR Pass price increase again in 2026?", acceptedAnswer: { "@type": "Answer", text: "Yes. From October 1, 2026, overseas agency purchases are scheduled to increase. The 7-day Ordinary pass rises from ¥50,000 to ¥53,000 through those channels, while official website prices are expected to remain unchanged for a limited period." }},
+          { "@type": "Question", name: "Did the JR Pass price increase again in 2026?", acceptedAnswer: { "@type": "Answer", text: "Yes, for overseas agency purchases. Since October 1, 2026, the 7-day Ordinary pass costs ¥53,000 through overseas JR-designated agencies, while the official JR Pass website still sells it for ¥50,000 for a limited time." }},
           { "@type": "Question", name: "Is the JR Pass still worth buying after the 2023 price increase?", acceptedAnswer: { "@type": "Answer", text: "Yes, but only for the right itinerary. For multi-city routes covering Tokyo, Kyoto, Osaka, and Hiroshima in 7 days, the math still works. For Tokyo-focused trips with one or two Shinkansen legs, individual tickets or regional passes are usually cheaper." }},
           { "@type": "Question", name: "What are the cheapest ways to travel Japan without the JR Pass?", acceptedAnswer: { "@type": "Answer", text: "Best budget alternatives: a Suica IC card for local travel, individual Shinkansen tickets via SmartEX for long-distance trips, overnight highway buses for ¥3,000–6,000, and regional JR passes like the JR Kansai Area Pass from ¥2,400." }}
         ]

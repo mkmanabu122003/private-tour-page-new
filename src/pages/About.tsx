@@ -398,7 +398,7 @@ const About = () => {
           </div>
 
           <p className="mt-8 text-center text-sm text-muted-foreground">
-            500+ five-star reviews from travelers worldwide
+            500+ tours guided for travelers worldwide
           </p>
         </div>
       </section>
@@ -439,11 +439,6 @@ const About = () => {
               "@type": "PostalAddress",
               "addressLocality": "Tokyo",
               "addressCountry": "JP",
-            },
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": "4.86",
-              "reviewCount": "500",
             },
             "priceRange": "¥¥¥",
             "knowsLanguage": "en",
