@@ -84,7 +84,7 @@ const EsTsukijiExteriorVsInterior = () => {
                     <ul>
                       <li>Comida callejera, barras de sushi, tiendas de cuchillos, tamagoyaki — todo sigue en Tsukiji.</li>
                       <li>460+ tiendas y puestos, sin reservas.</li>
-                      <li>Abierto ~5:00–14:00, cerrado domingos y ciertos miércoles.</li>
+                      <li>Mejor de 9:00 a 14:00; muchas tiendas cierran domingos, festivos y ciertos miércoles.</li>
                     </ul>
                   </div>
                   <div className="choice-card">
@@ -163,12 +163,12 @@ const EsTsukijiExteriorVsInterior = () => {
                       </tr>
                       <tr className="bg-secondary/20">
                         <td className="p-4 font-medium text-foreground">Horario</td>
-                        <td className="p-4 text-muted-foreground">~5:00–14:00 (varía por tienda)</td>
+                        <td className="p-4 text-muted-foreground">Mejor 9:00–14:00 (el horario varía por tienda)</td>
                         <td className="p-4 text-muted-foreground">5:00–17:00, lun–sáb</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-medium text-foreground">Días cerrados</td>
-                        <td className="p-4 text-muted-foreground">Domingos y ciertos miércoles</td>
+                        <td className="p-4 text-muted-foreground">Muchas tiendas: domingos, festivos, ciertos miércoles</td>
                         <td className="p-4 text-muted-foreground">Domingos, festivos, ciertos miércoles</td>
                       </tr>
                       <tr className="bg-secondary/20">
@@ -213,7 +213,7 @@ const EsTsukijiExteriorVsInterior = () => {
                     <strong className="text-foreground">Cuchillos, cerámica, productos secos:</strong> las tiendas de cuchillos de Tsukiji abastecen a las cocinas profesionales de Tokio y son mundialmente conocidas por sus hojas de acero japonés forjadas a mano. También encontrarás laca, encurtidos tradicionales, katsuobushi (copos de bonito) seco, kombu (alga) y té japonés.
                   </li>
                   <li className="text-muted-foreground leading-relaxed">
-                    <strong className="text-foreground">Centro de información (Plat Tsukiji):</strong> el punto oficial de bienvenida, útil para coger un mapa actualizado y confirmar los miércoles que el mercado cierra.
+                    <strong className="text-foreground">Centro de información (Plat Tsukiji):</strong> el punto oficial de bienvenida, útil para coger un mapa actualizado y confirmar qué miércoles cierran algunas tiendas.
                   </li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-8">
@@ -286,7 +286,7 @@ const EsTsukijiExteriorVsInterior = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-12">
-                  Última actualización: mayo de 2026
+                  Última actualización: diciembre de 2026
                 </p>
               </article>
 
@@ -313,7 +313,7 @@ const EsTsukijiExteriorVsInterior = () => {
         headline: "Mercado Exterior vs Interior de Tsukiji: ¿Cuál Es la Diferencia?",
         description: "El mercado interior se trasladó a Toyosu en octubre de 2018; el mercado exterior con 460+ puestos sigue en Tsukiji. Un guía con licencia explica qué cambió.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-05-09",
+        datePublished: "2026-05-09", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/tsukiji-mercado-exterior-vs-interior" },
         inLanguage: "es"

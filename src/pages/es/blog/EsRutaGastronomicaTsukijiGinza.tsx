@@ -84,7 +84,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
               Parada 1: Mercado Exterior de Tsukiji (9:00 - 10:30)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              {/* <!-- VERIFIED: Tsukiji outer market typically closed Sundays and Wednesdays. Checked: 2026-03-14 --> */}
+              {/* <!-- VERIFIED: many Tsukiji outer market shops close Sundays, national holidays and designated Wednesdays; official recommended visit 9:00-14:00. Checked: 2026-12-02 --> */}
               Empieza en la estación de Tsukiji (Línea Hibiya, Salida 1) y camina hacia el mercado exterior. El mercado exterior es donde está la magia para los visitantes: cientos de pequeños puestos que venden de todo, desde sashimi fresco hasta brochetas de mariscos a la parrilla y dulces japoneses.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -296,7 +296,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
                 <strong className="text-foreground">Los bares de pie de Yurakucho intimidan si vas solo.</strong> Son ruidosos, están llenos, la clientela es mayoritariamente japonesa y el sistema para pedir no es evidente. Con un guía, entras con confianza y sabes exactamente qué hacer.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">El contexto cultural.</strong> ¿Por qué los puestos de Tsukiji abren a las 5 de la mañana? ¿Cuál es la historia de este barrio? ¿Por qué los oficinistas beben bajo las vías del tren? Estas historias convierten un paseo gastronómico en una experiencia cultural.
+                <strong className="text-foreground">El contexto cultural.</strong> ¿Por qué los puestos de Tsukiji abren tan temprano? ¿Cuál es la historia de este barrio? ¿Por qué los oficinistas beben bajo las vías del tren? Estas historias convierten un paseo gastronómico en una experiencia cultural.
               </li>
             </ul>
 
@@ -316,8 +316,8 @@ const EsRutaGastronomicaTsukijiGinza = () => {
                 <strong className="text-foreground">Presupuesto:</strong> ¥3.000-5.000 por persona para degustaciones y un almuerzo ligero. Suma ¥2.000-3.000 para las bebidas y la comida de la tarde en Yurakucho.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Mejores días:</strong> Martes, jueves, viernes y sábado son los más fiables. Muchos puestos de Tsukiji cierran los domingos y miércoles (días de descanso tradicional del mercado), y algunos también los lunes.
-                {/* <!-- VERIFIED: Tsukiji typically closed Sundays and Wednesdays. Individual stalls may vary. Checked: 2026-03-14 --> */}
+                <strong className="text-foreground">Mejores días:</strong> Martes, jueves, viernes y sábado son los más fiables. Muchas tiendas de Tsukiji cierran los domingos, festivos y algunos miércoles designados (cuando cierra el mercado central mayorista); en domingos y festivos abre aproximadamente un tercio, sobre todo restaurantes. Algunas también cierran los lunes.
+                {/* <!-- VERIFIED: many shops close Sundays, national holidays and designated Wednesdays; about 1/3 open Sundays/holidays. Individual stalls may vary. Checked: 2026-12-02 --> */}
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Efectivo necesario:</strong> Muchos puestos del mercado y bares de Yurakucho solo aceptan efectivo. Lleva ¥10.000-15.000 para el día completo.
@@ -373,7 +373,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-03-31",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -400,6 +400,8 @@ const EsRutaGastronomicaTsukijiGinza = () => {
 
       WEB-VERIFIED (2026-03-14):
       - Tsukiji closing days: CONFIRMED Sundays and Wednesdays typical. Article updated.
+        (Re-checked 2026-12-02: many shops close Sundays, national holidays and designated
+        Wednesdays; about 1/3 open on Sundays/holidays. Article updated again.)
       - Tsukiji Honganji Cafe Tsumugi: CONFIRMED still operating. 18-dish breakfast ¥1,800, daily 8:00-10:30 AM, 110 meals/day limit. Article updated with details.
       - Tsukiji Honganji architect (Ito Chuta, 1930s): established fact confirmed
       - Indian-inspired architecture: confirmed

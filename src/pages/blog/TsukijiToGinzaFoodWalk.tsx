@@ -83,7 +83,7 @@ const TsukijiToGinzaFoodWalk = () => {
               Stop 1: Tsukiji Outer Market (9:00 - 10:30 AM)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              {/* <!-- VERIFIED: Tsukiji outer market typically closed Sundays and Wednesdays. Checked: 2026-03-14 --> */}
+              {/* <!-- VERIFIED: many Tsukiji outer market shops close Sundays, national holidays and designated Wednesdays; official recommended visit 9:00-14:00. Checked: 2026-12-02 --> */}
               Start at Tsukiji Station (Hibiya Line, Exit 1) and walk toward the outer market. The outer market is where the magic is for visitors: hundreds of small stalls selling everything from fresh sashimi to grilled seafood skewers to Japanese sweets.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -295,7 +295,7 @@ const TsukijiToGinzaFoodWalk = () => {
                 <strong className="text-foreground">Yurakucho standing bars are intimidating solo.</strong> They're loud, crowded, mostly Japanese, and the ordering system isn't obvious. With a guide, you walk in confidently and know exactly what to do.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">The cultural context.</strong> Why do the stalls at Tsukiji open at 5 AM? What's the history of this neighborhood? Why do salary workers drink under the train tracks? These stories turn a food walk into a cultural experience.
+                <strong className="text-foreground">The cultural context.</strong> Why do the stalls at Tsukiji open so early in the morning? What's the history of this neighborhood? Why do salary workers drink under the train tracks? These stories turn a food walk into a cultural experience.
               </li>
             </ul>
 
@@ -315,8 +315,8 @@ const TsukijiToGinzaFoodWalk = () => {
                 <strong className="text-foreground">Budget:</strong> ¥3,000-5,000 per person for food tastings and a light lunch. Add ¥2,000-3,000 for Yurakucho evening drinks and food.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Best days:</strong> Tuesday, Thursday, Friday, and Saturday are most reliable. Many Tsukiji stalls close on Sundays and Wednesdays (the traditional market rest days), and some close on Mondays too.
-                {/* <!-- VERIFIED: Tsukiji typically closed Sundays and Wednesdays. Individual stalls may vary. Checked: 2026-03-14 --> */}
+                <strong className="text-foreground">Best days:</strong> Tuesday, Thursday, Friday, and Saturday are most reliable. Many Tsukiji shops close on Sundays, national holidays and designated Wednesdays (when the central wholesale market is closed); about one-third, mostly restaurants, stay open on Sundays and holidays. Some close on Mondays too.
+                {/* <!-- VERIFIED: many shops close Sundays, national holidays and designated Wednesdays; about 1/3 open Sundays/holidays. Individual stalls may vary. Checked: 2026-12-02 --> */}
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Cash needed:</strong> Many market stalls and Yurakucho bars are cash-only. Bring ¥10,000-15,000 for the full day.
@@ -372,7 +372,7 @@ const TsukijiToGinzaFoodWalk = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-03-31",
+            dateModified: "2026-12-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -399,6 +399,8 @@ const TsukijiToGinzaFoodWalk = () => {
 
       WEB-VERIFIED (2026-03-14):
       - Tsukiji closing days: CONFIRMED Sundays and Wednesdays typical. Article updated.
+        (Re-checked 2026-12-02: many shops close Sundays, national holidays and designated
+        Wednesdays; about 1/3 open on Sundays/holidays. Article updated again.)
       - Tsukiji Honganji Cafe Tsumugi: CONFIRMED still operating. 18-dish breakfast ¥1,800, daily 8:00-10:30 AM, 110 meals/day limit. Article updated with details.
       - Tsukiji Honganji architect (Ito Chuta, 1930s): established fact confirmed
       - Indian-inspired architecture: confirmed

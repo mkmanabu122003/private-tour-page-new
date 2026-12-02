@@ -79,7 +79,7 @@ const TsukijiVsToyosu = () => {
               <span className="meta-dot-light"></span>
               <span className="flex items-center gap-2">
                 <Calendar className="w-4 h-4" />
-                Last updated March 2026
+                Last updated December 2026
               </span>
               <span className="meta-dot-light"></span>
               <span>8 min read</span>
@@ -227,12 +227,12 @@ const TsukijiVsToyosu = () => {
                   </tr>
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Hours</td>
-                    <td className="p-4 text-muted-foreground">~5 AM - 2 PM (varies by shop)</td>
+                    <td className="p-4 text-muted-foreground">Best 9 AM - 2 PM (shop hours vary)</td>
                     <td className="p-4 text-muted-foreground">Auction viewing: 5:30 AM (lottery required)</td>
                   </tr>
                   <tr>
                     <td className="p-4 font-medium text-foreground">Closed days</td>
-                    <td className="p-4 text-muted-foreground">Sundays + select Wednesdays</td>
+                    <td className="p-4 text-muted-foreground">Many shops: Sundays, holidays, select Wednesdays</td>
                     <td className="p-4 text-muted-foreground">Sundays + holidays</td>
                   </tr>
                   <tr className="bg-secondary/20">
@@ -486,14 +486,14 @@ const TsukijiVsToyosu = () => {
                 <div>
                   <h3 className="text-foreground">Do I need to book in advance for either market?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Tsukiji requires no reservation at all — just show up on a day the market is open (closed Sundays and select Wednesdays). Toyosu's tuna auction requires winning a monthly lottery, applied for online about one month ahead. The Toyosu restaurant floor and visitor corridors are open without reservation, but popular restaurants have long queues. For the best Tsukiji experience, I recommend arriving by 8:00 AM on a weekday morning.
+                    Tsukiji requires no reservation at all — just show up (many shops close on Sundays, national holidays and select Wednesdays). Toyosu's tuna auction requires winning a monthly lottery, applied for online about one month ahead. The Toyosu restaurant floor and visitor corridors are open without reservation, but popular restaurants have long queues. For the best Tsukiji experience, I recommend arriving by 8:00 AM on a weekday morning.
                   </p>
                 </div>
               </div>
             </div>
 
             <p className="text-sm text-muted-foreground mt-12">
-              Last updated: March 2026
+              Last updated: December 2026
             </p>
             </article>
 
@@ -535,7 +535,7 @@ const TsukijiVsToyosu = () => {
         headline: "Tsukiji vs Toyosu 2026: Which Tokyo Fish Market Should You Visit?",
         description: "Tsukiji Outer Market (street food, 460+ stalls) vs Toyosu Fish Market (tuna auction, modern facility). A local guide compares both and tells you which to choose.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-31", dateModified: "2026-03-31",
+        datePublished: "2026-03-31", dateModified: "2026-12-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tsukiji-vs-toyosu" }
       })}} />
@@ -547,7 +547,7 @@ const TsukijiVsToyosu = () => {
           { "@type": "Question", name: "Did Tsukiji Market close?", acceptedAnswer: { "@type": "Answer", text: "Only partially. The inner wholesale market moved to Toyosu in October 2018, but the outer market with over 460 shops, restaurants, and food stalls never closed. It remains fully open in 2026 and is one of Tokyo's best food destinations." }},
           { "@type": "Question", name: "Is the tuna auction at Tsukiji or Toyosu?", acceptedAnswer: { "@type": "Answer", text: "The tuna auction is at Toyosu Fish Market. It moved from Tsukiji in 2018. Viewing requires winning a monthly lottery applied for online about one month in advance. Only about 100 visitors are admitted per auction day." }},
           { "@type": "Question", name: "Which market has better sushi?", acceptedAnswer: { "@type": "Answer", text: "Both serve excellent sushi. Tsukiji offers more variety and value with standing sushi counters (8-10 pieces for 2,000-3,000 yen) plus street food grazing. Toyosu has sit-down restaurants at higher prices (2,000-5,000+ yen) with longer queues. For most visitors, Tsukiji is more accessible and more fun." }},
-          { "@type": "Question", name: "Do I need to book in advance for either market?", acceptedAnswer: { "@type": "Answer", text: "Tsukiji requires no reservation — just show up (closed Sundays and select Wednesdays). Toyosu's tuna auction requires winning a monthly lottery applied online about one month ahead. The Toyosu restaurant floor is open without reservation but popular spots have long queues." }}
+          { "@type": "Question", name: "Do I need to book in advance for either market?", acceptedAnswer: { "@type": "Answer", text: "Tsukiji requires no reservation — just show up (many shops close on Sundays, national holidays and select Wednesdays). Toyosu's tuna auction requires winning a monthly lottery applied online about one month ahead. The Toyosu restaurant floor is open without reservation but popular spots have long queues." }}
         ]
       })}} />
     </Layout>
