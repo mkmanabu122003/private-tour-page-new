@@ -93,7 +93,7 @@ const ArticleSidebar = () => (
           Send your dates and cities. I can suggest whether a pass, individual
           tickets, or a guided day trip fits better.
         </p>
-        <Link to="/contact" className="btn-accent-sm mt-4 w-full">
+        <Link to="/contact" className="btn-accent-sm max-sm:min-h-[44px] mt-4 w-full">
           Ask Manabu
         </Link>
       </div>
