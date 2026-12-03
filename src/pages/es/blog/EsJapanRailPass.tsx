@@ -17,8 +17,9 @@ const EsJapanRailPass = () => {
         description="¿Vale la pena el JR Pass en 2026? Subida de octubre, precios web oficial vs agencias y cálculos ruta por ruta. Actualizado diciembre 2026."
         canonicalPath="/es/blog/japan-rail-pass-vale-la-pena"
         hreflang={[
+          { lang: "en", path: "/blog/japan-rail-pass-worth-it" },
           { lang: "es", path: "/es/blog/japan-rail-pass-vale-la-pena" },
-          { lang: "x-default", path: "/es/blog/japan-rail-pass-vale-la-pena" },
+          { lang: "x-default", path: "/blog/japan-rail-pass-worth-it" },
         ]}
       />
 

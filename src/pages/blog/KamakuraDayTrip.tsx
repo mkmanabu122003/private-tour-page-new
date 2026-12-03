@@ -14,6 +14,11 @@ const KamakuraDayTrip = () => {
         title="Kamakura Day Trip from Tokyo: Guide's Plan"
         description="Kamakura is an easy day trip from Tokyo, but most visitors miss what makes it special. A licensed guide explains what to see and whether to hire a guide."
         canonicalPath="/blog/kamakura-day-trip-from-tokyo"
+        hreflang={[
+          { lang: "en", path: "/blog/kamakura-day-trip-from-tokyo" },
+          { lang: "es", path: "/es/blog/kamakura-desde-tokio" },
+          { lang: "x-default", path: "/blog/kamakura-day-trip-from-tokyo" },
+        ]}
       />
 
       <div className="prose-editorial">

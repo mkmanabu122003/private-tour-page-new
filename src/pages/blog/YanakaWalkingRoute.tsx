@@ -13,6 +13,11 @@ const YanakaWalkingRoute = () => {
         title="Yanaka Tokyo: A Guide's 3-Hour Walking Route"
         description="Yanaka survived the 1923 earthquake and WWII bombing. It's the closest thing to old Tokyo that still exists. Here's how to walk it properly."
         canonicalPath="/blog/yanaka-tokyo-walking-route"
+        hreflang={[
+          { lang: "en", path: "/blog/yanaka-tokyo-walking-route" },
+          { lang: "es", path: "/es/blog/yanaka-tokio-itinerario" },
+          { lang: "x-default", path: "/blog/yanaka-tokyo-walking-route" },
+        ]}
       />
 
       <div className="prose-editorial">

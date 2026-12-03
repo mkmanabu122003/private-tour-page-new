@@ -16,8 +16,9 @@ const EsItinerarioTokio5Dias = () => {
         description="Día 1: Asakusa y Ueno. Día 2: Tsukiji y Ginza. Día 3: Shibuya y Harajuku. Día 4: Excursión. Día 5: Joyas ocultas. Ruta probada de un guía oficial."
         canonicalPath="/es/blog/itinerario-tokio-5-dias"
         hreflang={[
+          { lang: "en", path: "/blog/tokyo-itinerary-5-days" },
           { lang: "es", path: "/es/blog/itinerario-tokio-5-dias" },
-          { lang: "x-default", path: "/es/blog/itinerario-tokio-5-dias" },
+          { lang: "x-default", path: "/blog/tokyo-itinerary-5-days" },
         ]}
       />
 

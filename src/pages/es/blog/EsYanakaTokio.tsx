@@ -17,8 +17,9 @@ const EsYanakaTokio = () => {
         description="Yanaka es el barrio que sobrevivió a los bombardeos de la guerra. Un guía oficial te lleva por sus calles, templos y la vida que desapareció del resto de Tokio."
         canonicalPath="/es/blog/yanaka-tokio-itinerario"
         hreflang={[
+          { lang: "en", path: "/blog/yanaka-tokyo-walking-route" },
           { lang: "es", path: "/es/blog/yanaka-tokio-itinerario" },
-          { lang: "x-default", path: "/es/blog/yanaka-tokio-itinerario" },
+          { lang: "x-default", path: "/blog/yanaka-tokyo-walking-route" },
         ]}
       />
 

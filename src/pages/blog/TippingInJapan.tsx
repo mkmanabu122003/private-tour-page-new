@@ -14,6 +14,11 @@ const TippingInJapan = () => {
         title="Tipping in Japan: No (But Here Are 3 Real Exceptions)"
         description="Don't tip at restaurants, taxis, or hotels — you'll cause confusion or offense. The 3 places where money does change hands (ryokan, private guides, traditional inns) and how to do it right."
         canonicalPath="/blog/tipping-in-japan"
+        hreflang={[
+          { lang: "en", path: "/blog/tipping-in-japan" },
+          { lang: "es", path: "/es/blog/propinas-en-japon" },
+          { lang: "x-default", path: "/blog/tipping-in-japan" },
+        ]}
         breadcrumbs={[
           { name: "Home", path: "/" },
           { name: "Blog", path: "/blog" },

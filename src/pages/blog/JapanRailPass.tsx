@@ -108,6 +108,11 @@ const JapanRailPass = () => {
         title="JR Pass 2026 Price Update: Is It Still Worth It?"
         description="JR Pass prices now: ¥50,000 for 7 days on the official site, ¥53,000 via overseas agencies since Oct 1, 2026. Real fare math by a Tokyo guide."
         canonicalPath="/blog/japan-rail-pass-worth-it"
+        hreflang={[
+          { lang: "en", path: "/blog/japan-rail-pass-worth-it" },
+          { lang: "es", path: "/es/blog/japan-rail-pass-vale-la-pena" },
+          { lang: "x-default", path: "/blog/japan-rail-pass-worth-it" },
+        ]}
         breadcrumbs={[
           { name: "Home", path: "/" },
           { name: "Blog", path: "/blog" },

@@ -15,6 +15,11 @@ const OldTokyoShitamachi = () => {
         title="Shitamachi Tokyo: Where to Find Old Tokyo in 2026"
         description="Explore Shitamachi, Tokyo's historic low city. A licensed guide maps Yanaka, Asakusa & hidden neighborhoods where Edo-era atmosphere still survives."
         canonicalPath="/blog/old-tokyo-shitamachi"
+        hreflang={[
+          { lang: "en", path: "/blog/old-tokyo-shitamachi" },
+          { lang: "es", path: "/es/blog/shitamachi-tokio" },
+          { lang: "x-default", path: "/blog/old-tokyo-shitamachi" },
+        ]}
       />
 
       <div className="prose-editorial">
