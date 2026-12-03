@@ -14,6 +14,11 @@ const NikkoDayTrip = () => {
         title="Nikko Day Trip from Tokyo: Complete Guide (2025) | Tanuki Tabi"
         description="Planning a Nikko day trip from Tokyo? A licensed guide covers trains, top sights, and why a private guided tour makes all the difference."
         canonicalPath="/blog/nikko-day-trip-from-tokyo"
+        hreflang={[
+          { lang: "en", path: "/blog/nikko-day-trip-from-tokyo" },
+          { lang: "es", path: "/es/blog/excursion-nikko-desde-tokio" },
+          { lang: "x-default", path: "/blog/nikko-day-trip-from-tokyo" },
+        ]}
       />
 
       <div className="prose-editorial">

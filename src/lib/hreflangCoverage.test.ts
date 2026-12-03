@@ -40,4 +40,17 @@ describe("hreflang coverage", () => {
       expect(d.langs["x-default"]).toBe(d.langs.en);
     },
   );
+
+  // Blog articles declare hreflang literally in both files of a pair (tour pages
+  // build theirs from shared data, which the prerendered-HTML audit covers).
+  const byCanonical = new Map(declarations.map((d) => [d.canonical, d]));
+  const blogPairs = declarations.filter((d) => d.langs.en && d.langs.es && /^(es\/)?blog\//.test(d.file));
+
+  it.each(blogPairs.map((d) => [d.file, d] as const))(
+    "%s and its translation list each other with the same set",
+    (_file, d) => {
+      const other = d.canonical === d.langs.en ? d.langs.es : d.langs.en;
+      expect(byCanonical.get(other)?.langs).toEqual(d.langs);
+    },
+  );
 });

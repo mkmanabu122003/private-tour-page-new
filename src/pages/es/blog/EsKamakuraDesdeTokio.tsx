@@ -16,8 +16,9 @@ const EsKamakuraDesdeTokio = () => {
         description="Kamakura en un día desde Tokio: el Gran Buda, los templos, la comida y los errores que cometen casi todos los turistas. Guía 2026."
         canonicalPath="/es/blog/kamakura-desde-tokio"
         hreflang={[
+          { lang: "en", path: "/blog/kamakura-day-trip-from-tokyo" },
           { lang: "es", path: "/es/blog/kamakura-desde-tokio" },
-          { lang: "x-default", path: "/es/blog/kamakura-desde-tokio" },
+          { lang: "x-default", path: "/blog/kamakura-day-trip-from-tokyo" },
         ]}
       />
 

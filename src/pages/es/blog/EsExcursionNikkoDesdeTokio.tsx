@@ -16,8 +16,9 @@ const EsExcursionNikkoDesdeTokio = () => {
         description="Cómo ir a Nikko desde Tokio, cuánto tarda, qué ver y si vale la pena ir con guía o solo. Todo lo que necesitas saber antes de salir."
         canonicalPath="/es/blog/excursion-nikko-desde-tokio"
         hreflang={[
+          { lang: "en", path: "/blog/nikko-day-trip-from-tokyo" },
           { lang: "es", path: "/es/blog/excursion-nikko-desde-tokio" },
-          { lang: "x-default", path: "/es/blog/excursion-nikko-desde-tokio" },
+          { lang: "x-default", path: "/blog/nikko-day-trip-from-tokyo" },
         ]}
       />
 

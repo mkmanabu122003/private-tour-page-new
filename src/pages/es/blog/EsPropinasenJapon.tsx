@@ -16,8 +16,9 @@ const EsPropinasenJapon = () => {
         description="No dejes propina en restaurantes, taxis ni hoteles — causarás confusión u ofensa. Los 3 lugares donde el dinero sí cambia de manos (ryokan, guías privados, posadas tradicionales) y cómo hacerlo bien."
         canonicalPath="/es/blog/propinas-en-japon"
         hreflang={[
+          { lang: "en", path: "/blog/tipping-in-japan" },
           { lang: "es", path: "/es/blog/propinas-en-japon" },
-          { lang: "x-default", path: "/es/blog/propinas-en-japon" },
+          { lang: "x-default", path: "/blog/tipping-in-japan" },
         ]}
       />
 

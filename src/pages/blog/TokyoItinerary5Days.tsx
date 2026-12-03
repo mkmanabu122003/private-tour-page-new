@@ -16,6 +16,11 @@ const TokyoItinerary5Days = () => {
         title="Tokyo 5-Day Itinerary 2026: Day-by-Day Plan (Local Guide)"
         description="Day 1: Asakusa & Ueno. Day 2: Tsukiji & Ginza. Day 3: Shibuya & Harajuku. Day 4: Day trip. Day 5: Hidden gems. A licensed guide's tested 5-day route."
         canonicalPath="/blog/tokyo-itinerary-5-days"
+        hreflang={[
+          { lang: "en", path: "/blog/tokyo-itinerary-5-days" },
+          { lang: "es", path: "/es/blog/itinerario-tokio-5-dias" },
+          { lang: "x-default", path: "/blog/tokyo-itinerary-5-days" },
+        ]}
         breadcrumbs={[
           { name: "Home", path: "/" },
           { name: "Blog", path: "/blog" },

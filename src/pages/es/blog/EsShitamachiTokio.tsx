@@ -17,8 +17,9 @@ const EsShitamachiTokio = () => {
         description="Shitamachi significa &quot;ciudad baja&quot;. Es el Tokio que sobrevivió, el que los japoneses ya casi olvidaron. Un guía te lo explica y te lleva por él."
         canonicalPath="/es/blog/shitamachi-tokio"
         hreflang={[
+          { lang: "en", path: "/blog/old-tokyo-shitamachi" },
           { lang: "es", path: "/es/blog/shitamachi-tokio" },
-          { lang: "x-default", path: "/es/blog/shitamachi-tokio" },
+          { lang: "x-default", path: "/blog/old-tokyo-shitamachi" },
         ]}
       />
 
