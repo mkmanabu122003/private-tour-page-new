@@ -100,9 +100,9 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "tokyo-cherry-blossom-guide",
-    title: "Tokyo Cherry Blossoms 2026: Best Spots & Dates",
+    title: "Tokyo Cherry Blossoms 2027: When to Go & Best Spots",
     description:
-      "Tokyo sakura season 2026: bloom starts March 19, full bloom March 27. A local guide ranks the 7 best spots and shares timing tips most visitors miss.",
+      "Planning Tokyo cherry blossoms in 2027? Typical bloom dates, when forecasts come out, and a licensed guide's 7 best spots with fees and booking rules.",
     date: "March 22, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
