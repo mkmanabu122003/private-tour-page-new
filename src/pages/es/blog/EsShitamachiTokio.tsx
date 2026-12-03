@@ -18,6 +18,7 @@ const EsShitamachiTokio = () => {
         canonicalPath="/es/blog/shitamachi-tokio"
         hreflang={[
           { lang: "es", path: "/es/blog/shitamachi-tokio" },
+          { lang: "x-default", path: "/es/blog/shitamachi-tokio" },
         ]}
       />
 

@@ -16,6 +16,7 @@ const EsTemplosFamososJapon = () => {
         canonicalPath="/es/blog/templos-famosos-japon"
         hreflang={[
           { lang: "es", path: "/es/blog/templos-famosos-japon" },
+          { lang: "x-default", path: "/es/blog/templos-famosos-japon" },
         ]}
       />
 

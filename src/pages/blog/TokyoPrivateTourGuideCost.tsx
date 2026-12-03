@@ -15,7 +15,9 @@ const TokyoPrivateTourGuideCost = () => {
         description="Half-day ¥40,000–50,000, full-day ¥60,000–80,000 per group. A licensed Tokyo guide breaks down what affects the price and what you actually get."
         canonicalPath="/blog/tokyo-private-tour-guide-cost"
         hreflang={[
+          { lang: "en", path: "/blog/tokyo-private-tour-guide-cost" },
           { lang: "es", path: "/es/blog/cuanto-cuesta-guia-privado-tokio" },
+          { lang: "x-default", path: "/blog/tokyo-private-tour-guide-cost" },
         ]}
       />
 

@@ -17,6 +17,7 @@ const EsItinerarioTokio5Dias = () => {
         canonicalPath="/es/blog/itinerario-tokio-5-dias"
         hreflang={[
           { lang: "es", path: "/es/blog/itinerario-tokio-5-dias" },
+          { lang: "x-default", path: "/es/blog/itinerario-tokio-5-dias" },
         ]}
       />
 

@@ -17,7 +17,9 @@ const EsAsakusaTokioGuia = () => {
         description="Asakusa recibe millones de turistas al año, pero a las 7am es otro mundo. Un guía local te enseña cómo vivir el barrio como un habitante, no como un turista."
         canonicalPath="/es/blog/asakusa-tokio-guia"
         hreflang={[
+          { lang: "en", path: "/blog/asakusa-guide" },
           { lang: "es", path: "/es/blog/asakusa-tokio-guia" },
+          { lang: "x-default", path: "/blog/asakusa-guide" },
         ]}
       />
 
