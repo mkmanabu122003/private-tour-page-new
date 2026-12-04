@@ -669,6 +669,16 @@ const blogPosts: BlogPost[] = [
     category: "Day Trips from Tokyo",
     image: "/images/blog/autumn-nikko-chuzenji.webp",
   },
+  {
+    slug: "new-year-in-tokyo",
+    title: "New Year in Tokyo 2027: Hatsumode & What's Open",
+    description:
+      "Spending New Year 2026–27 in Tokyo? A licensed guide on hatsumode at Meiji Jingu and Senso-ji, the Jan 2 palace greeting, trains, and what's closed.",
+    date: "December 4, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/tours/asakusa-kaminarimon-gate.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
