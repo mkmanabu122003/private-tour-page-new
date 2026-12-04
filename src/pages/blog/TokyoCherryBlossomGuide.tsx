@@ -157,7 +157,7 @@ const TokyoCherryBlossomGuide = () => {
               Ueno is Tokyo's most famous hanami spot, and for good reason: about 1,200 cherry trees across the park, around 800 paper lanterns lit in the evening during the Ueno Sakura Festival, and a genuinely festive atmosphere. But I'll be honest — it gets extremely crowded, especially on weekends. The ground under the trees is claimed by picnicking groups from early morning.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>Best time:</strong> Weekday mornings, or the evening when the lanterns are lit (5–10 PM during the 2026 festival)</li>
+              <li><strong>Best time:</strong> Weekday mornings, or after dark when the lanterns are lit during the Ueno Sakura Festival</li>
               <li><strong>Access:</strong> Ueno Station (JR / Ginza / Hibiya Lines)</li>
               <li><strong>Combine with:</strong> The{" "}
                 <Link to="/blog/senso-ji-most-visited-temple" className="text-accent hover:underline">Senso-ji area</Link>

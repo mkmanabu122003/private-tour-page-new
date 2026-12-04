@@ -77,7 +77,7 @@ const EsCerezosEnFlorTokio = () => {
               <li><strong>2023:</strong> primera floración el 14 de marzo, plena floración el 22 de marzo</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Como ves, en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Si vas a comprar los vuelos ahora, <strong>una estancia que cubra más o menos del 25 de marzo al 5 de abril</strong> te da las mejores probabilidades de ver los árboles en su punto o muy cerca. Si llegas después, seguramente verás la caída de pétalos, que sigue siendo preciosa, sobre todo con los pétalos flotando en ríos y estanques.
+              Como ves, en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Si vas a comprar los vuelos ahora, <strong>una estadía que cubra más o menos del 25 de marzo al 5 de abril</strong> te da las mejores probabilidades de ver los árboles en su punto o muy cerca. Si llegas después, seguramente verás la caída de pétalos, que sigue siendo preciosa, sobre todo con los pétalos flotando en ríos y estanques.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong>Importante:</strong> cada variedad florece en un momento distinto. En Shinjuku Gyoen, por ejemplo, hay cerezos de flor doble que florecen de principios a finales de abril, así que allí todavía puedes verlos después de la temporada principal.
@@ -139,7 +139,7 @@ const EsCerezosEnFlorTokio = () => {
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
               <li><strong>Horario:</strong> Desde el 15 de marzo, 9:00–18:00 (última entrada 17:30). Normalmente cierra los lunes, pero abre todos los días del 25 de marzo al 24 de abril</li>
-              <li><strong>Entrada:</strong> ¥500 adultos; ¥250 estudiantes (desde bachillerato) y mayores de 65; gratis hasta la secundaria</li>
+              <li><strong>Entrada:</strong> ¥500 adultos; ¥250 estudiantes (de preparatoria en adelante) y mayores de 65; gratis hasta la secundaria</li>
               <li><strong>Reservas:</strong> Los fines de semana de máxima floración de 2025 y 2026, entrar entre las 10:00 y las 16:00 exigía reserva previa. Espera lo mismo en 2027 y revisa la web oficial a principios de marzo</li>
               <li><strong>Acceso:</strong> Estación Shinjuku-Gyoenmae (Línea Marunouchi)</li>
             </ul>
@@ -151,7 +151,7 @@ const EsCerezosEnFlorTokio = () => {
               Ueno es el lugar más famoso de Tokio para el hanami: unos 1.200 cerezos en todo el parque, alrededor de 800 farolillos de papel encendidos por la noche durante el Festival del Sakura de Ueno y un ambiente genuinamente festivo. Pero seré sincero: se llena muchísimo, sobre todo los fines de semana.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>Mejor hora:</strong> Mañanas entre semana, o por la noche con los farolillos (17:00–22:00 durante el festival de 2026)</li>
+              <li><strong>Mejor hora:</strong> Mañanas entre semana, o al anochecer, cuando se encienden los farolillos durante el Festival del Sakura de Ueno</li>
               <li><strong>Acceso:</strong> Estación Ueno (JR / Líneas Ginza / Hibiya)</li>
             </ul>
 
@@ -237,7 +237,7 @@ const EsCerezosEnFlorTokio = () => {
               <div>
                 <h3>¿Cuándo es la mejor época para ver cerezos en flor en Tokio en 2027?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Los pronósticos de 2027 todavía no han salido; los primeros suelen aparecer entre mediados de diciembre y finales de enero. De media, los cerezos de Tokio empiezan a florecer hacia el 24 de marzo y llegan a plena floración hacia el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Una estancia del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades.
+                  Los pronósticos de 2027 todavía no han salido; los primeros suelen aparecer entre mediados de diciembre y finales de enero. En promedio, los cerezos de Tokio empiezan a florecer hacia el 24 de marzo y llegan a plena floración hacia el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Una estadía del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades.
                 </p>
               </div>
               <div>
@@ -285,7 +285,7 @@ const EsCerezosEnFlorTokio = () => {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
-          { "@type": "Question", name: "¿Cuándo es la mejor época para ver cerezos en flor en Tokio en 2027?", acceptedAnswer: { "@type": "Answer", text: "Los pronósticos de 2027 todavía no han salido; los primeros suelen aparecer entre mediados de diciembre y finales de enero. De media, los cerezos de Tokio empiezan a florecer hacia el 24 de marzo y llegan a plena floración hacia el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Una estancia del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades." }},
+          { "@type": "Question", name: "¿Cuándo es la mejor época para ver cerezos en flor en Tokio en 2027?", acceptedAnswer: { "@type": "Answer", text: "Los pronósticos de 2027 todavía no han salido; los primeros suelen aparecer entre mediados de diciembre y finales de enero. En promedio, los cerezos de Tokio empiezan a florecer hacia el 24 de marzo y llegan a plena floración hacia el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Una estadía del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades." }},
           { "@type": "Question", name: "¿Es gratis ver los cerezos en flor en Tokio?", acceptedAnswer: { "@type": "Answer", text: "La mayoría de los lugares son gratuitos, incluidos el río Meguro, Chidorigafuchi, el parque Ueno, el río Sumida y el cementerio de Yanaka. Shinjuku Gyoen cobra ¥500 a los adultos y Rikugien ¥300 de día; la visita nocturna de primavera de Rikugien requiere una entrada aparte." }},
           { "@type": "Question", name: "¿Y si no llego a la plena floración?", acceptedAnswer: { "@type": "Answer", text: "La caída de pétalos justo después de la plena floración es igual de fotogénica. Shinjuku Gyoen tiene variedades tardías que florecen hacia mediados de abril." }},
           { "@type": "Question", name: "¿Cuál es el lugar menos masificado para ver cerezos en Tokio?", acceptedAnswer: { "@type": "Answer", text: "El cementerio de Yanaka es el secreto mejor guardado. El camino principal tiene cerezos magníficos con mucha menos gente que Ueno o Meguro." }}
