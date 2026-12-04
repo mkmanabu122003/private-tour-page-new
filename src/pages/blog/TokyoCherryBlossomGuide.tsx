@@ -6,14 +6,20 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { getTourContactHref } from "@/components/tours/stickyCta";
 
 const TokyoCherryBlossomGuide = () => {
   return (
     <Layout>
       <SEO
-        title="Tokyo Cherry Blossoms 2026: Best Spots & Dates"
-        description="Tokyo sakura season 2026: bloom starts March 19, full bloom March 27. A local guide ranks the 7 best spots and shares timing tips most visitors miss."
+        title="Tokyo Cherry Blossoms 2027: When to Go & Best Spots"
+        description="Planning Tokyo cherry blossoms in 2027? Typical bloom dates, when forecasts come out, and a licensed guide's 7 best spots with fees and booking rules."
         canonicalPath="/blog/tokyo-cherry-blossom-guide"
+        breadcrumbs={[
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+          { name: "Tokyo Cherry Blossoms 2027" },
+        ]}
         hreflang={[
           { lang: "en", path: "/blog/tokyo-cherry-blossom-guide" },
           { lang: "es", path: "/es/blog/cerezos-en-flor-tokio" },
@@ -28,9 +34,9 @@ const TokyoCherryBlossomGuide = () => {
         image="/images/tours/senso-ji-temple-tokyo.webp"
         imageAlt="Cherry blossom trees in bloom near Senso-ji Temple, Tokyo"
         eyebrow="Planning Your Trip"
-        title="Tokyo Cherry Blossoms 2026: A Local Guide's Honest Ranking of the Best Spots"
-        subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who has guided 500+ private tours through Tokyo's cherry blossom season."
-        date="March 22, 2026"
+        title="Tokyo Cherry Blossoms 2027: When to Go and a Local Guide's Ranking of the Best Spots"
+        subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who has guided 500+ private tours in Tokyo."
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -41,7 +47,7 @@ const TokyoCherryBlossomGuide = () => {
         <div className="container-section">
           <div className="grid grid-cols-1 lg:grid-cols-[200px_minmax(0,720px)_220px] gap-y-10 lg:gap-x-9 mx-auto max-w-3xl lg:max-w-[1180px]">
             <BlogArticleToc items={[
-          { num: "01", label: "2026 Cherry Blossom…", href: "#section-01-2026-cherry-blossom-forecast-for-tokyo" },
+          { num: "01", label: "When Will They Bloom…", href: "#section-01-when-will-cherry-blossoms-bloom-in-2027" },
           { num: "02", label: "The 7 Best Cherry Blossom…", href: "#section-02-the-7-best-cherry-blossom-spots-in-tokyo" },
           { num: "03", label: "A Guide's Practical Tips…", href: "#section-03-a-guides-practical-tips-for-cherry-blossom-season" },
           { num: "04", label: "How to Combine Cherry…", href: "#section-04-how-to-combine-cherry-blossoms-with-sightseeing" },
@@ -56,24 +62,26 @@ const TokyoCherryBlossomGuide = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               After guiding hundreds of visitors through sakura season, I've learned that the difference between a magical experience and a frustrating one comes down to three things: timing, location, and time of day. This guide covers all three.
             </p>
-            <div className="section-eyebrow"><span>Section 01 · 2026 Cherry Blossom Forecast for Tokyo</span></div>
-            <h2 id="section-01-2026-cherry-blossom-forecast-for-tokyo" className="scroll-mt-20">
-              2026 Cherry Blossom Forecast for Tokyo
+            <div className="section-eyebrow"><span>Section 01 · When Will Cherry Blossoms Bloom in 2027?</span></div>
+            <h2 id="section-01-when-will-cherry-blossoms-bloom-in-2027" className="scroll-mt-20">
+              When Will Cherry Blossoms Bloom in Tokyo in 2027?
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              According to the Japan Meteorological Corporation's latest forecast (updated March 2026):
+              No one can give you exact 2027 dates yet. The private weather companies publish their first forecasts in winter: in the 2026 season, Japan Meteorological Corporation released its first one in mid-December 2025, Weathernews followed in early January, and the Japan Weather Association (tenki.jp) in late January. Until then, the best planning tool is the Japan Meteorological Agency's long-term average and the last few years.
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-              <li><strong>First bloom (開花):</strong> March 19, 2026 — a few days earlier than average</li>
-              <li><strong>Full bloom (満開):</strong> March 27, 2026</li>
-              <li><strong>Best viewing window:</strong> March 27 – April 2</li>
-              <li><strong>Petal fall (桜吹雪):</strong> Around April 3–7</li>
+              <li><strong>Average first bloom (開花):</strong> March 24 (JMA normal, 1991–2020, measured on the sample tree at Yasukuni Shrine)</li>
+              <li><strong>Average full bloom (満開):</strong> March 31</li>
+              <li><strong>2026:</strong> first bloom March 19, full bloom March 28</li>
+              <li><strong>2025:</strong> first bloom March 24, full bloom March 30</li>
+              <li><strong>2024:</strong> first bloom March 29, full bloom April 4</li>
+              <li><strong>2023:</strong> first bloom March 14, full bloom March 22</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              This year's bloom is earlier than usual due to warmer-than-average temperatures in February. If you're arriving in late March or early April, you're in the sweet spot. If you're coming after April 5, you'll likely catch the tail end — still beautiful, especially with petals floating on rivers and ponds, but not full canopy.
+              As you can see, full bloom has landed anywhere from March 22 to April 4 in recent years. If you're booking flights now, <strong>a stay that covers roughly March 25 to April 5</strong> gives you the best odds of seeing the trees at or near their peak. Arrive later and you'll likely catch the petal fall, which is still beautiful, especially with petals floating on rivers and ponds.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong>Important:</strong> These dates are forecasts and can shift by 2–3 days. Different tree varieties bloom at different times. Shinjuku Gyoen, for example, has early and late-blooming varieties that extend the viewing window by a week or more.
+              <strong>Important:</strong> Different tree varieties bloom at different times. Shinjuku Gyoen, for example, has double-flowered varieties that bloom from early to late April, so you can still see cherry blossoms there after the main season.
             </p>
             <div className="section-eyebrow"><span>Section 02 · The 7 Best Cherry Blossom Spots in Tokyo</span></div>
             <h2 id="section-02-the-7-best-cherry-blossom-spots-in-tokyo" className="scroll-mt-20">
@@ -87,13 +95,13 @@ const TokyoCherryBlossomGuide = () => {
               1. Meguro River (目黒川) — Best Overall Experience
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you only have time for one cherry blossom spot, this is where I take my tour guests. Over 800 cherry trees line both banks of the Meguro River for about 3.8 kilometers. During peak bloom, the branches form a pink tunnel over the water. In the evening, the trees are illuminated, and the reflection on the river is genuinely stunning.
+              If you only have time for one cherry blossom spot, this is where I take my tour guests. About 800 cherry trees line the Meguro River along its roughly 3.8-kilometer course through Meguro City. During peak bloom, the branches form a pink tunnel over the water. In the evening, lanterns light the trees (5–8 PM in the 2026 season), and the reflection on the river is genuinely stunning.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>Best time:</strong> Late afternoon into evening (4–8 PM) for illuminations</li>
+              <li><strong>Best time:</strong> Late afternoon into evening (5–8 PM) for the lanterns, or early morning for fewer people</li>
               <li><strong>Access:</strong> Nakameguro Station (Tokyu Toyoko Line / Hibiya Line)</li>
-              <li><strong>Crowd tip:</strong> Walk upstream from Nakameguro — most tourists stay near the station. The stretch toward Ikejiri-Ohashi is quieter and just as beautiful</li>
-              <li><strong>Food:</strong> Dozens of street food vendors line the river during the festival</li>
+              <li><strong>Crowd tip:</strong> Near Nakameguro Station, Meguro City asks visitors to keep walking in one direction without stopping. The stretch toward Ikejiri-Ohashi is quieter and just as beautiful</li>
+              <li><strong>Food:</strong> The Nakameguro Sakura Festival (one weekend in late March in 2026) adds food and music. Take your food containers back to the shop you bought from</li>
             </ul>
             <figure className="my-8">
               <img
@@ -113,42 +121,43 @@ const TokyoCherryBlossomGuide = () => {
               2. Chidorigafuchi (千鳥ヶ淵) — Most Photogenic
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The moat along the Imperial Palace becomes a 700-meter tunnel of cherry blossoms, and you can rent rowboats to paddle through it. During the illumination period (March 26 – April 6, 2026), the trees glow pink against the dark water. This is the single most photogenic cherry blossom scene in Tokyo.
+              The moat along the Imperial Palace becomes a 700-meter path of cherry blossoms, and you can rent rowboats to paddle beneath them. During the evening illumination (March 26 – April 6 in 2026; the 2027 dates aren't announced yet), the trees glow pink against the dark water. This is the single most photogenic cherry blossom scene in Tokyo.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
               <li><strong>Best time:</strong> Early morning (before 8 AM) for no crowds, or evening for illuminations</li>
               <li><strong>Access:</strong> Kudanshita Station (Tozai / Hanzomon / Shinjuku Lines)</li>
-              <li><strong>Boat rental:</strong> ¥800 for 30 minutes. Expect a 60–90 minute wait during peak weekends</li>
+              <li><strong>Boat rental:</strong> ¥1,500 per boat for 30 minutes during cherry season (Chiyoda City rate since March 2026). Boats don't run on Mondays, and the line gets long on peak weekends</li>
               <li><strong>Combine with:</strong> Walk to Yasukuni Shrine's cherry trees (5 minutes away)</li>
             </ul>
 
             <InlineCTA
-              text="Want to see cherry blossoms with a local who knows the best spots and timing?"
-              tourSlug="custom"
-              tourName="Custom Cherry Blossom Tour"
+              message="Want to see cherry blossoms with a local who knows the best spots and timing?"
+              linkText="Ask about a custom spring tour →"
+              href={getTourContactHref("en", "custom")}
             />
 
             <h3>
               3. Shinjuku Gyoen (新宿御苑) — Best for Families & Hanami Picnics
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Shinjuku Gyoen has over 1,000 cherry trees across 65 types, which means something is always blooming from mid-March through late April. The expansive lawns are perfect for hanami picnics — unlike most spots, you can actually sit comfortably here. Alcohol is prohibited, which keeps the atmosphere calm and family-friendly.
+              Shinjuku Gyoen has about 900 cherry trees of around 70 varieties, which means something is usually blooming from mid-March through late April. The expansive lawns are perfect for hanami picnics — unlike most spots, you can actually sit comfortably here. Alcohol is prohibited, which keeps the atmosphere calm and family-friendly.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>Hours:</strong> 9:00 AM – 5:30 PM (last entry 5:00 PM). Closed Mondays</li>
-              <li><strong>Admission:</strong> ¥500 adults, ¥250 students, free for children under 15</li>
+              <li><strong>Hours:</strong> From March 15, 9:00 AM – 6:00 PM (last entry 5:30 PM). Normally closed Mondays, but open every day from March 25 to April 24</li>
+              <li><strong>Admission:</strong> ¥500 adults; ¥250 for students (high school and older) and visitors 65+; free for junior-high age and younger</li>
+              <li><strong>Reservations:</strong> On peak cherry weekends in 2025 and 2026, entry between 10 AM and 4 PM required an advance reservation. Expect the same in 2027 and check the official site in early March</li>
               <li><strong>Access:</strong> Shinjuku-Gyoenmae Station (Marunouchi Line)</li>
-              <li><strong>Pro tip:</strong> The late-blooming Ichiyo and Kanzan varieties here peak around April 10–15, perfect if you arrive after the main season</li>
+              <li><strong>Pro tip:</strong> The late-blooming Ichiyo and Kanzan varieties here peak around mid-April, perfect if you arrive after the main season</li>
             </ul>
 
             <h3>
               4. Ueno Park (上野公園) — Best for Festival Atmosphere
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Ueno is Tokyo's most famous hanami spot, and for good reason: 1,000+ cherry trees, 800 paper lanterns lit at night, food stalls, and a genuinely festive atmosphere. But I'll be honest — it gets extremely crowded, especially on weekends. The ground under the trees is claimed by picnicking groups from early morning.
+              Ueno is Tokyo's most famous hanami spot, and for good reason: about 1,200 cherry trees across the park, around 800 paper lanterns lit in the evening during the Ueno Sakura Festival, and a genuinely festive atmosphere. But I'll be honest — it gets extremely crowded, especially on weekends. The ground under the trees is claimed by picnicking groups from early morning.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>Best time:</strong> Weekday mornings or after 7 PM when the lanterns are lit</li>
+              <li><strong>Best time:</strong> Weekday mornings, or after dark when the lanterns are lit during the Ueno Sakura Festival</li>
               <li><strong>Access:</strong> Ueno Station (JR / Ginza / Hibiya Lines)</li>
               <li><strong>Combine with:</strong> The{" "}
                 <Link to="/blog/senso-ji-most-visited-temple" className="text-accent hover:underline">Senso-ji area</Link>
@@ -189,11 +198,12 @@ const TokyoCherryBlossomGuide = () => {
               7. Rikugien Garden (六義園) — Best for Evening Illumination
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Rikugien is a traditional Edo-period garden with one famous weeping cherry tree (shidarezakura) that becomes the centerpiece of an annual light-up event. The illuminated tree against the dark garden is genuinely breathtaking. This is a smaller, more intimate experience than the river walks.
+              Rikugien is a traditional Edo-period garden with one famous weeping cherry tree (shidarezakura) that becomes the centerpiece of a short spring night viewing. The illuminated tree against the dark garden is genuinely breathtaking. This is a smaller, more intimate experience than the river walks.
             </p>
             <ul className="list-disc pl-6 space-y-1 text-muted-foreground mb-4">
-              <li><strong>Hours:</strong> 9:00 AM – 5:00 PM (extended to 9:00 PM during illumination period)</li>
-              <li><strong>Admission:</strong> ¥300</li>
+              <li><strong>Hours:</strong> 9:00 AM – 5:00 PM (last entry 4:30 PM)</li>
+              <li><strong>Admission:</strong> ¥300 by day</li>
+              <li><strong>Night viewing:</strong> A separate ticket for about a week in mid-to-late March (in 2026, 6:30–9:00 PM, ¥1,000 online in advance or ¥1,200 on the day). Dates are announced shortly before the bloom</li>
               <li><strong>Access:</strong> Komagome Station (JR Yamanote Line / Namboku Line)</li>
             </ul>
             <div className="section-eyebrow"><span>Section 03 · A Guide's Practical Tips for Cherry Blossom Season</span></div>
@@ -214,9 +224,9 @@ const TokyoCherryBlossomGuide = () => {
               What to Bring for Hanami
             </h3>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-              <li>A blue tarp or picnic sheet (available at any convenience store for ¥300–500)</li>
+              <li>A small picnic sheet (sold at convenience stores and 100-yen shops)</li>
               <li>Food and drinks from a depachika (department store basement) or konbini</li>
-              <li>Warm layers — March evenings in Tokyo are still cool (8–12°C)</li>
+              <li>Warm layers — late-March evenings in Tokyo are cool, and the average overnight low is around 5–7°C</li>
               <li>A portable phone charger — you'll take more photos than you expect</li>
             </ul>
 
@@ -242,7 +252,7 @@ const TokyoCherryBlossomGuide = () => {
                 <Link to="/blog/tsukiji-market-guide" className="text-accent hover:underline">Tsukiji Market</Link>
                 {" "}for fresh seafood</li>
               <li><strong>Afternoon:</strong> Shinjuku Gyoen for a relaxed hanami picnic</li>
-              <li><strong>Evening:</strong> Meguro River illuminations or Chidorigafuchi night boats</li>
+              <li><strong>Evening:</strong> Meguro River lanterns or the Chidorigafuchi illumination</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
               For a{" "}
@@ -256,7 +266,7 @@ const TokyoCherryBlossomGuide = () => {
                 Want a Local Guide for Cherry Blossom Season?
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                I offer custom spring tours that combine the best cherry blossom spots with Tokyo's top sightseeing — timed to avoid the crowds. Whether it's a morning walk through Yanaka's sakura tunnel or an evening boat ride at Chidorigafuchi, I'll plan the perfect spring day for you.
+                I offer custom spring tours that combine the best cherry blossom spots with Tokyo's top sightseeing — timed to avoid the crowds. Whether it's a morning walk through Yanaka's sakura tunnel or an evening stroll under the Chidorigafuchi illumination, I'll plan the perfect spring day for you.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link
@@ -266,7 +276,7 @@ const TokyoCherryBlossomGuide = () => {
                   Book a Custom Spring Tour
                 </Link>
                 <Link
-                  to="/contact"
+                  to={getTourContactHref("en", "custom")}
                   className="btn-outline inline-flex items-center gap-2"
                 >
                   Ask a Question
@@ -278,25 +288,32 @@ const TokyoCherryBlossomGuide = () => {
               Frequently Asked Questions
             </h2>
 
-            <h3 className="text-lg font-semibold text-foreground mt-6 mb-2">When is the best time to see cherry blossoms in Tokyo in 2026?</h3>
-            <p className="text-muted-foreground leading-relaxed mb-4">
-              Full bloom is forecast for March 27, 2026. The best viewing window is approximately March 27 – April 2. However, different varieties bloom at different times, so you can enjoy cherry blossoms from mid-March through mid-April at Shinjuku Gyoen.
-            </p>
-
-            <h3 className="text-lg font-semibold text-foreground mt-6 mb-2">Are cherry blossoms free to see in Tokyo?</h3>
-            <p className="text-muted-foreground leading-relaxed mb-4">
-              Most spots are completely free — including Meguro River, Chidorigafuchi, Ueno Park, Sumida River, and Yanaka Cemetery. Shinjuku Gyoen charges ¥500 and Rikugien charges ¥300 for admission.
-            </p>
-
-            <h3 className="text-lg font-semibold text-foreground mt-6 mb-2">What if I miss peak bloom?</h3>
-            <p className="text-muted-foreground leading-relaxed mb-4">
-              Don't worry. The petal fall (sakura fubuki) during the first week of April is arguably more photogenic than full bloom. And Shinjuku Gyoen has late-blooming varieties that peak around April 10–15. Cherry blossom season in Tokyo is more forgiving than people think.
-            </p>
-
-            <h3 className="text-lg font-semibold text-foreground mt-6 mb-2">Where is the least crowded cherry blossom spot in Tokyo?</h3>
-            <p className="text-muted-foreground leading-relaxed mb-4">
-              Yanaka Cemetery is the best-kept secret among locals. The main path is lined with magnificent old trees, and you'll share it with far fewer people than Ueno or Meguro. The surrounding Yanaka neighborhood is one of Tokyo's most charming areas.
-            </p>
+            <div className="faq-block space-y-8">
+              <div>
+                <h3>When is the best time to see cherry blossoms in Tokyo in 2027?</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  The 2027 forecasts aren't out yet; the first ones usually appear between mid-December and late January. On average, Tokyo's trees start blooming around March 24 and reach full bloom around March 31, and in recent years full bloom has fallen between March 22 and April 4. A stay covering about March 25 to April 5 gives you the best odds.
+                </p>
+              </div>
+              <div>
+                <h3>Are cherry blossoms free to see in Tokyo?</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Most spots are completely free — including Meguro River, Chidorigafuchi, Ueno Park, Sumida River, and Yanaka Cemetery. Shinjuku Gyoen charges ¥500 for adults and Rikugien ¥300 by day; Rikugien's spring night viewing needs a separate ticket.
+                </p>
+              </div>
+              <div>
+                <h3>What if I miss peak bloom?</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Don't worry. The petal fall (sakura fubuki) right after full bloom is arguably more photogenic. And Shinjuku Gyoen has late-blooming varieties that peak around mid-April. Cherry blossom season in Tokyo is more forgiving than people think.
+                </p>
+              </div>
+              <div>
+                <h3>Where is the least crowded cherry blossom spot in Tokyo?</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Yanaka Cemetery is the best-kept secret among locals. The main path is lined with magnificent old trees, and you'll share it with far fewer people than Ueno or Meguro. The surrounding Yanaka neighborhood is one of Tokyo's most charming areas.
+                </p>
+              </div>
+            </div>
 
             {/* Related Tours */}
             <div className="mt-12">
@@ -313,18 +330,18 @@ const TokyoCherryBlossomGuide = () => {
       {/* Schema Markup */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "BlogPosting",
-        headline: "Tokyo Cherry Blossoms 2026: A Local Guide's Honest Ranking of the Best Spots",
+        headline: "Tokyo Cherry Blossoms 2027: When to Go and a Local Guide's Ranking of the Best Spots",
         datePublished: "2026-03-22",
-        dateModified: "2026-03-22",
+        dateModified: "2026-12-04",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" }
       })}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
-          { "@type": "Question", name: "When is the best time to see cherry blossoms in Tokyo in 2026?", acceptedAnswer: { "@type": "Answer", text: "Full bloom is forecast for March 27, 2026. The best viewing window is approximately March 27 – April 2." }},
-          { "@type": "Question", name: "Are cherry blossoms free to see in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Most spots are free, including Meguro River, Chidorigafuchi, Ueno Park, and Sumida River. Shinjuku Gyoen charges ¥500 and Rikugien charges ¥300." }},
-          { "@type": "Question", name: "What if I miss peak bloom?", acceptedAnswer: { "@type": "Answer", text: "The petal fall during the first week of April is arguably more photogenic. Shinjuku Gyoen has late-blooming varieties that peak around April 10–15." }},
+          { "@type": "Question", name: "When is the best time to see cherry blossoms in Tokyo in 2027?", acceptedAnswer: { "@type": "Answer", text: "The 2027 forecasts aren't out yet; the first ones usually appear between mid-December and late January. On average, Tokyo's trees start blooming around March 24 and reach full bloom around March 31, and in recent years full bloom has fallen between March 22 and April 4. A stay covering about March 25 to April 5 gives you the best odds." }},
+          { "@type": "Question", name: "Are cherry blossoms free to see in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Most spots are free, including Meguro River, Chidorigafuchi, Ueno Park, Sumida River, and Yanaka Cemetery. Shinjuku Gyoen charges ¥500 for adults and Rikugien ¥300 by day; Rikugien's spring night viewing needs a separate ticket." }},
+          { "@type": "Question", name: "What if I miss peak bloom?", acceptedAnswer: { "@type": "Answer", text: "The petal fall right after full bloom is arguably more photogenic. Shinjuku Gyoen has late-blooming varieties that peak around mid-April." }},
           { "@type": "Question", name: "Where is the least crowded cherry blossom spot in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Yanaka Cemetery is the best-kept secret. The main path has magnificent old trees with far fewer crowds than Ueno or Meguro." }}
         ]
       })}} />

@@ -584,9 +584,9 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "cerezos-en-flor-tokio",
-    title: "Cerezos en Flor en Tokio 2026: Fechas, Mejores Lugares y Tips",
+    title: "Cerezos en Flor en Tokio 2027: Cuándo Ir y Mejores Lugares",
     description:
-      "Temporada de sakura en Tokio 2026: floración desde el 19 de marzo, plenitud el 27. Un guía local clasifica los 7 mejores lugares y comparte tips que no encontrarás en otras guías.",
+      "¿Planeas ver los cerezos de Tokio en 2027? Fechas habituales de floración, cuándo salen los pronósticos y los 7 mejores lugares con precios y reservas.",
     date: "22 de marzo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Planifica tu Viaje",
