@@ -169,6 +169,8 @@ import EsTemporadaAscensoMonteFuji from "./pages/es/blog/EsTemporadaAscensoMonte
 // 2026-07-20 batch: teamLab Planets vs Borderless (Tier 1 data-driven)
 import TeamLabPlanetsVsBorderless from "./pages/blog/TeamLabPlanetsVsBorderless";
 import EsTeamlabPlanetsVsBorderless from "./pages/es/blog/EsTeamlabPlanetsVsBorderless";
+// 2026-12-04: New Year in Tokyo 2027
+import NewYearInTokyo from "./pages/blog/NewYearInTokyo";
 // 2026-07-20 batch: Autumn Leaves around Tokyo (Tier 1 data-driven)
 import AutumnLeavesAroundTokyo from "./pages/blog/AutumnLeavesAroundTokyo";
 import EsHojasOtonoCercaTokio from "./pages/es/blog/EsHojasOtonoCercaTokio";
@@ -347,6 +349,7 @@ const AppRoutes = () => (
         <Route path="/blog/teamlab-planets-vs-borderless" element={<TeamLabPlanetsVsBorderless />} />
         <Route path="/es/blog/teamlab-planets-vs-borderless" element={<EsTeamlabPlanetsVsBorderless />} />
         <Route path="/blog/autumn-leaves-around-tokyo" element={<AutumnLeavesAroundTokyo />} />
+        <Route path="/blog/new-year-in-tokyo" element={<NewYearInTokyo />} />
         <Route path="/es/blog/hojas-otono-cerca-tokio" element={<EsHojasOtonoCercaTokio />} />
         <Route path="/es/cancellation-policy" element={<EsCancellationPolicy />} />
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
