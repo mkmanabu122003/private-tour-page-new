@@ -86,6 +86,7 @@ export const Footer = () => {
                 <li><Link to="/es/faq" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">FAQ</Link></li>
                 <li><Link to="/es/contact" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">Contacto / Reservar</Link></li>
                 <li><Link to="/es/cancellation-policy" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">Política de Cancelación</Link></li>
+                <li><Link to="/es/affiliate-disclosure" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">Política de Afiliados</Link></li>
               </ul>
 
               <h4 className="text-lg font-medium mb-4 mt-8">Contacto</h4>
@@ -196,6 +197,7 @@ export const Footer = () => {
               <li><Link to="/faq" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">FAQ</Link></li>
               <li><Link to="/contact" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">Contact / Book</Link></li>
               <li><Link to="/cancellation-policy" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">Cancellation Policy</Link></li>
+              <li><Link to="/affiliate-disclosure" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">Affiliate Disclosure</Link></li>
             </ul>
 
             <h4 className="text-lg font-medium mb-4 mt-8">Contact</h4>

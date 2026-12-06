@@ -7,6 +7,7 @@
  * - form_submit: Contact form submitted
  * - tour_page_view: Tour detail page viewed
  * - blog_to_tour_click: Related tour card clicked from blog
+ * - affiliate_click: Outbound affiliate link clicked (any `<a data-affiliate>`)
  *
  * Testing: Use GA4 DebugView to verify events.
  * 1. Install "Google Analytics Debugger" Chrome extension
@@ -96,6 +97,28 @@ export function installBlogToTourClickDelegate() {
       gtag("event", "blog_to_tour_click", {
         source_blog: window.location.pathname,
         destination_tour: href,
+      });
+    },
+    true,
+  );
+}
+
+// Fires affiliate_click for any `<a data-affiliate="...">` on the site.
+// Components only need to set data attributes; tracking lives here so every
+// placement (cards, inline links, emails-turned-pages) is counted the same way.
+export function installAffiliateClickDelegate() {
+  if (typeof document === "undefined") return;
+  document.addEventListener(
+    "click",
+    (e) => {
+      const anchor = (e.target as HTMLElement | null)?.closest?.("a[data-affiliate]");
+      if (!anchor) return;
+      gtag("event", "affiliate_click", {
+        provider: anchor.getAttribute("data-affiliate"),
+        campaign: anchor.getAttribute("data-campaign") ?? undefined,
+        placement: anchor.getAttribute("data-placement") ?? undefined,
+        link_text: anchor.textContent?.trim().slice(0, 100),
+        source_page: window.location.pathname,
       });
     },
     true,
