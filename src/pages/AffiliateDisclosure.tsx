@@ -45,8 +45,8 @@ const AffiliateDisclosure = () => (
             <ul className="list-disc pl-5 space-y-2">
               <li>Articles that contain affiliate links say so near the top of the page.</li>
               <li>
-                Affiliate links sit in boxes marked <strong className="text-foreground">"Affiliate links"</strong>{" "}
-                and open GetYourGuide in a new tab.
+                Affiliate links are ordinary text links inside the article. They always go to
+                GetYourGuide and open in a new tab.
               </li>
               <li>
                 Links to our own private tours and our inquiry form are not affiliate links. Those

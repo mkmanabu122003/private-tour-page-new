@@ -45,9 +45,8 @@ const EsAffiliateDisclosure = () => (
             <ul className="list-disc pl-5 space-y-2">
               <li>Los artículos con enlaces de afiliado lo indican al principio de la página.</li>
               <li>
-                Los enlaces de afiliado aparecen en recuadros marcados como{" "}
-                <strong className="text-foreground">"Enlaces de afiliado"</strong> y abren
-                GetYourGuide en una pestaña nueva.
+                Los enlaces de afiliado son enlaces de texto normales dentro del artículo. Siempre
+                llevan a GetYourGuide y se abren en una pestaña nueva.
               </li>
               <li>
                 Los enlaces a nuestros tours privados y a nuestro formulario de contacto no son
