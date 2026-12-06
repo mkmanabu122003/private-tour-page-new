@@ -268,7 +268,7 @@ const ImperialPalaceTour2026 = () => {
                   <li>Heavy security screening at the gate (bag inspection, no large luggage)</li>
                   <li>Crowds in the tens of thousands across the day</li>
                   <li>Each balcony appearance lasts a few minutes; visitors are asked to leave after one appearance so the next group can come in</li>
-                  <li>Keep bags small: suitcases and large luggage should go in a coin locker, and tripods, selfie sticks and flagpoles aren't allowed</li>
+                  <li>Keep bags small: suitcases and large luggage should go in a coin locker, tripods and selfie sticks can't be used, and flagpoles can get you turned away at the gate</li>
                   <li>No commentary system, no guides allowed (similar to the official tour rule)</li>
                 </ul>
 
@@ -278,7 +278,7 @@ const ImperialPalaceTour2026 = () => {
 
                 <h3>February 23: the Emperor's Birthday Greeting</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The Emperor's Birthday (天皇誕生日) is the second day the inner grounds open for a public greeting. In 2026 the morning entry ran from 9:30 to 11:20 AM through the Main Gate, with three balcony appearances at around 10:20, 11:00 and 11:40 AM. The 2027 details haven't been announced yet; the Imperial Household Agency usually publishes them a few weeks before.
+                  The Emperor's Birthday (天皇誕生日) is the second day the inner grounds open for a public greeting. In 2026 the morning entry ran from 9:30 to 11:20 AM through the Main Gate, with three balcony appearances at around 10:20, 11:00 and 11:40 AM. The 2027 details haven't been announced yet, so check the Imperial Household Agency's notice closer to the date.
                 </p>
 
                 {/* SECTION 06 */}

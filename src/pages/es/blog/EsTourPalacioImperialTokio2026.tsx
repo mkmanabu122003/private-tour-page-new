@@ -269,7 +269,7 @@ const EsTourPalacioImperialTokio2026 = () => {
                   <li>Control de seguridad fuerte en la puerta (inspección de bolsos, sin equipaje grande)</li>
                   <li>Multitudes de decenas de miles a lo largo del día</li>
                   <li>Cada aparición en el balcón dura unos minutos; se pide a los visitantes que salgan después de una aparición para que pueda entrar el siguiente grupo</li>
-                  <li>Lleva poco equipaje: las maletas y bultos grandes van a un casillero, y no se permiten trípodes, palos para selfie ni astas de bandera</li>
+                  <li>Lleva poco equipaje: las maletas y bultos grandes van a un casillero, no se pueden usar trípodes ni palos para selfie, y con un asta de bandera te pueden negar la entrada</li>
                   <li>Sin sistema de comentarios, sin guías permitidos (similar a la regla del tour oficial)</li>
                 </ul>
 
@@ -279,7 +279,7 @@ const EsTourPalacioImperialTokio2026 = () => {
 
                 <h3>23 de febrero: el saludo por el cumpleaños del Emperador</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El cumpleaños del Emperador (天皇誕生日) es el segundo día en que los terrenos interiores se abren para un saludo público. En 2026, la entrada de la mañana fue de 9:30 a 11:20 por la Puerta Principal, con tres apariciones en el balcón hacia las 10:20, 11:00 y 11:40. Los detalles de 2027 aún no se han anunciado; la Agencia de la Casa Imperial suele publicarlos unas semanas antes.
+                  El cumpleaños del Emperador (天皇誕生日) es el segundo día en que los terrenos interiores se abren para un saludo público. En 2026, la entrada de la mañana fue de 9:30 a 11:20 por la Puerta Principal, con tres apariciones en el balcón hacia las 10:20, 11:00 y 11:40. Los detalles de 2027 aún no se han anunciado, así que revisa el aviso de la Agencia de la Casa Imperial cuando se acerque la fecha.
                 </p>
 
                 {/* SECCIÓN 06 */}
