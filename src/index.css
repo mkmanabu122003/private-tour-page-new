@@ -328,6 +328,20 @@
     line-height: 1.7;
   }
 
+  /* Affiliate boxes (GygPicks, AffiliateDisclosure) keep a smaller,
+     secondary type size so they read as an aside, not article body. */
+  .prose-editorial .affiliate-box p,
+  .prose-editorial .affiliate-box li {
+    font-size: 0.9375rem; /* 15px */
+    line-height: 1.6;
+  }
+  .prose-editorial .affiliate-box .affiliate-title {
+    font-size: 1.0625rem; /* 17px */
+  }
+  .prose-editorial .affiliate-box .affiliate-fine {
+    font-size: 0.8125rem; /* 13px */
+  }
+
   /* Gold highlighter on critical claims (max ~2 per section) */
   .prose-editorial .hl-gold {
     background: linear-gradient(transparent 62%, #F4E5B6 62%);

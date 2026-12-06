@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsComidaCallejeraTokio = () => {
   return (
@@ -50,6 +52,7 @@ const EsComidaCallejeraTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -229,6 +232,10 @@ const EsComidaCallejeraTokio = () => {
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Aquí va un consejo importante: <strong className="text-foreground">lleva efectivo</strong>. La mayoría de los puestos de comida callejera en Tokio solo aceptan efectivo. Algunos han empezado a aceptar pagos con IC card (Suica o Pasmo) o QR, pero no cuentes con ello. Mi recomendación es llevar al menos 3.000-5.000 yenes en efectivo cuando salgas a explorar puestos callejeros. Los cajeros de los konbini (7-Eleven, FamilyMart, Lawson) aceptan tarjetas extranjeras sin problema y no cobran comisión por retirada, así que sacar efectivo es fácil.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-4 mt-8">
+              Si prefieres probarlo todo con un grupo, puedes reservar online un <GygLink query="tour comida callejera Tokio" campaign="es-comida-callejera-tokio" lang="es">tour de comida callejera en Tokio</GygLink>.
             </p>
 
             {/* FAQ */}

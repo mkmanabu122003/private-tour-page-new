@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderEsConfig } from "@/data/diagnostics/neighborhoodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsAsakusaTokioGuia = () => {
   return (
@@ -51,6 +53,7 @@ const EsAsakusaTokioGuia = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -215,6 +218,10 @@ const EsAsakusaTokioGuia = () => {
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Si tuviera que diseñar la mañana perfecta en Asakusa, esta sería mi asakusa tokio guia esencial. Llega a las 7 AM. Camina por Kaminarimon y Nakamise vacías, sin prisa. Entra al recinto del Senso-ji, pasa por el incensario, observa el salón principal. Rodea el templo por la izquierda hasta el Santuario de Asakusa y disfruta del silencio. Sal por la puerta este y baja al río Sumida para el paseo matutino. Sobre las 8:30, busca un kissaten para desayunar. A las 9:30, vuelve a Nakamise (que ya estará abriendo) y recorre las calles laterales buscando los santuarios escondidos. A las 10:30, almuerza tempura o soba en uno de los restaurantes artesanales. A las 11, sal de Asakusa antes de que llegue la avalancha turística. Has vivido el barrio completo en menos de cuatro horas y has evitado el 90% de las multitudes.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-4 mt-8">
+              Si prefieres ir en grupo, puedes reservar online <GygLink query="tour gastronómico Asakusa" campaign="es-asakusa-tokio-guia" lang="es">tours gastronómicos en Asakusa</GygLink> o un <GygLink query="alquiler kimono Asakusa" campaign="es-asakusa-tokio-guia" lang="es">alquiler de kimono</GygLink>.
             </p>
 
             {/* FAQ */}

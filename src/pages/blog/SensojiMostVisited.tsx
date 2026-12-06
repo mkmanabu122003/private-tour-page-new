@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const SensojiMostVisited = () => {
   return (
@@ -56,6 +58,7 @@ const SensojiMostVisited = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Quick Answer Box — Featured Snippet target */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -229,6 +232,9 @@ const SensojiMostVisited = () => {
               </Link>
             </section>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              If you'd like to dress up for your visit, you can book a <GygLink query="Asakusa kimono rental" campaign="senso-ji-most-visited-temple">kimono rental in Asakusa</GygLink> or a <GygLink query="Asakusa rickshaw" campaign="senso-ji-most-visited-temple">rickshaw ride</GygLink> online before you go.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>

@@ -9,6 +9,8 @@ import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { neighborhoodFinderConfig } from "@/data/diagnostics/neighborhoodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const AsakusaGuideNew = () => {
   return (
@@ -54,6 +56,7 @@ const AsakusaGuideNew = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -295,7 +298,7 @@ const AsakusaGuideNew = () => {
                   How much time should I spend in Asakusa?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Most tour books suggest one to two hours, but I think that shortchanges the neighborhood. If you only visit Senso-ji and Nakamise-dori, two hours is enough. But if you want to explore Hoppy Street, browse the craft shops, walk along the Sumida River, and sit down for a proper meal, plan for at least half a day. A full day is even better if you include nearby Kappabashi Kitchen Street or a river cruise. The more time you give Asakusa, the more it rewards you.
+                  Most tour books suggest one to two hours, but I think that shortchanges the neighborhood. If you only visit Senso-ji and Nakamise-dori, two hours is enough. But if you want to explore Hoppy Street, browse the craft shops, walk along the Sumida River, and sit down for a proper meal, plan for at least half a day. A full day is even better if you include nearby Kappabashi Kitchen Street or <GygLink query="Sumida river cruise" campaign="asakusa-guide">a river cruise</GygLink>. The more time you give Asakusa, the more it rewards you.
                 </p>
               </div>
               <div>

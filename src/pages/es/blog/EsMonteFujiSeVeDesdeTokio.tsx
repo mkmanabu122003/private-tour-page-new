@@ -6,6 +6,8 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsMonteFujiSeVeDesdeTokio = () => {
   return (
@@ -50,6 +52,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -121,7 +124,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               Shibuya Sky (el nuevo favorito, 360°)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              En la azotea del Shibuya Scramble Square, a 229 metros, Shibuya Sky se ha convertido rápidamente en uno de mis miradores preferidos. El Fuji queda al oeste, así que las franjas de tarde lo dejan a contraluz — y en un día claro, la silueta dorada contra el horizonte de Tokio es difícil de superar. La entrada de adulto cuesta 3.000 yenes antes de las 15:00 y 3.700 yenes después. Un aviso importante: las franjas de puesta de sol se agotan en minutos, literalmente. Reserva con antelación en la web oficial, y si no encuentras hueco al atardecer, una franja a mediodía funciona igual de bien (mejor visibilidad, menos gente).
+              En la azotea del Shibuya Scramble Square, a 229 metros, Shibuya Sky se ha convertido rápidamente en uno de mis miradores preferidos. El Fuji queda al oeste, así que las franjas de tarde lo dejan a contraluz — y en un día claro, la silueta dorada contra el horizonte de Tokio es difícil de superar. <GygLink query="Shibuya Sky" campaign="es-monte-fuji-se-ve-desde-tokio" lang="es">La entrada de adulto</GygLink> cuesta 3.000 yenes antes de las 15:00 y 3.700 yenes después. Un aviso importante: las franjas de puesta de sol se agotan en minutos, literalmente. Reserva con antelación en la web oficial, y si no encuentras hueco al atardecer, una franja a mediodía funciona igual de bien (mejor visibilidad, menos gente).
             </p>
 
             <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 rounded-r-lg p-5 my-8">
@@ -283,7 +286,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               Tour grupal en autobús desde Tokio (Viator, GetYourGuide, JTB)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si prefieres recogida fija, almuerzo y paradas escénicas sin pensar, los tours grupales en autobús al Monte Fuji desde Tokio empiezan en unos $66/persona en Viator y GetYourGuide, y llegan a $150 en tours con más inclusiones. Paquete estándar: recogida en Shinjuku o Hamamatsucho, 5ª Estación del Fuji, Lago Kawaguchiko u Oshino Hakkai, a veces almuerzo. Las contraprestaciones son grupos de 20-45 personas, horario fijo y profundidad lingüística limitada. Es la opción más fácil para quien visita por primera vez y solo quiere ver el Fuji sin preocuparse por la capa cultural.
+              Si prefieres recogida fija, almuerzo y paradas escénicas sin pensar, <GygLink query="excursión monte Fuji desde Tokio" campaign="es-monte-fuji-se-ve-desde-tokio" lang="es">los tours grupales en autobús al Monte Fuji desde Tokio</GygLink> empiezan en unos $66/persona en Viator y GetYourGuide, y llegan a $150 en tours con más inclusiones. Paquete estándar: recogida en Shinjuku o Hamamatsucho, 5ª Estación del Fuji, Lago Kawaguchiko u Oshino Hakkai, a veces almuerzo. Las contraprestaciones son grupos de 20-45 personas, horario fijo y profundidad lingüística limitada. Es la opción más fácil para quien visita por primera vez y solo quiere ver el Fuji sin preocuparse por la capa cultural.
             </p>
 
             <h3>

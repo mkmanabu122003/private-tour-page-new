@@ -9,6 +9,8 @@ import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsGuiaTsukiji = () => {
   return (
@@ -52,6 +54,7 @@ const EsGuiaTsukiji = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Featured Snippet / Summary Box */}
             <div className="bg-accent/5 border border-accent/20 rounded-lg p-6 mb-10">
@@ -389,6 +392,9 @@ const EsGuiaTsukiji = () => {
               Toyosu también tiene un área de restaurantes con locales de sushi y restaurantes de marisco que generalmente son muy buenos; muchos están dirigidos por las mismas familias que operaban en el antiguo mercado interior de Tsukiji. Sin embargo, la atmósfera es estéril e institucional comparada con el encanto orgánico de Tsukiji. Si solo tienes tiempo para uno, elige Tsukiji. Si tienes tiempo para ambos, haz la subasta de Toyosu al amanecer y Tsukiji para el brunch. Es una mañana gastronómica inolvidable.
             </p>
 
+            <p className="text-muted-foreground leading-relaxed mb-8 mt-8">
+              ¿Prefieres recorrerlo en grupo? Puedes reservar online <GygLink query="tour gastronómico Tsukiji" campaign="es-guia-tsukiji" lang="es">tours gastronómicos por Tsukiji</GygLink> o una <GygLink query="clase de sushi Tokio" campaign="es-guia-tsukiji" lang="es">clase de sushi en Tokio</GygLink>.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
               <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>

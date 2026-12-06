@@ -7,6 +7,8 @@ import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { GuideInsiderNoteEs } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsSensojiTemploMasVisitado = () => {
   return (
@@ -58,6 +60,7 @@ const EsSensojiTemploMasVisitado = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Respuesta Rápida — objetivo de fragmento destacado */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -287,6 +290,9 @@ const EsSensojiTemploMasVisitado = () => {
               </Link>
             </section>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              Si quieres vestirte para la ocasión, puedes reservar online un <GygLink query="alquiler kimono Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">alquiler de kimono en Asakusa</GygLink> o un <GygLink query="rickshaw Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">paseo en rickshaw</GygLink>.
+            </p>
             {/* Preguntas Frecuentes */}
             <div className="mt-16">
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>

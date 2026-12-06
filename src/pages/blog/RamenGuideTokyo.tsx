@@ -7,6 +7,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const RamenGuideTokyo = () => {
   return (
@@ -51,6 +53,7 @@ const RamenGuideTokyo = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               Last year, a client from New York (a serious food person, ran a restaurant, knew his stuff) asked me to take him to the "best ramen in Tokyo." I paused. "The best ramen in Tokyo depends on what kind of ramen you mean," I said. "That's like asking for the best pizza in New York without specifying thin-crust, Sicilian, or Neapolitan."
@@ -184,6 +187,9 @@ const RamenGuideTokyo = () => {
               </div>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              Want company for your ramen crawl? <GygLink query="Tokyo ramen tour" campaign="ramen-guide-tokyo">Tokyo ramen tours</GygLink> and <GygLink query="Tokyo food tour" campaign="ramen-guide-tokyo">food tours</GygLink> are easy to book online.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>

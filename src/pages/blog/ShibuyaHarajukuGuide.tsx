@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderConfig } from "@/data/diagnostics/neighborhoodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const ShibuyaHarajukuGuide = () => {
   return (
@@ -50,6 +52,7 @@ const ShibuyaHarajukuGuide = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -68,7 +71,7 @@ const ShibuyaHarajukuGuide = () => {
               Let's start with the obvious. Shibuya Crossing is the world's busiest pedestrian intersection, and yes, it lives up to the hype, but only if you experience it correctly. Too many visitors walk across once, take a selfie, and move on. That's missing the point entirely. The scramble crossing is a living piece of urban theater, and the best way to appreciate it is from above before you wade into it yourself.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The best viewing spots:</strong> The most famous overlook is the Starbucks on the second floor of the Tsutaya building, directly facing the crossing. It's iconic, but expect to wait for a window seat during peak hours. A better option for many visitors is Mag's Park, the rooftop observation space atop the Magnet by Shibuya 109 building. It's free, less crowded than you'd expect, and gives you a wide-angle perspective that photographs beautifully. For the ultimate panorama, Shibuya Sky, the observation deck on top of the Shibuya Scramble Square building, offers a 360-degree view from 230 meters up. It's ticketed and popular, so book online in advance, especially for sunset slots.
+              <strong className="text-foreground">The best viewing spots:</strong> The most famous overlook is the Starbucks on the second floor of the Tsutaya building, directly facing the crossing. It's iconic, but expect to wait for a window seat during peak hours. A better option for many visitors is Mag's Park, the rooftop observation space atop the Magnet by Shibuya 109 building. It's free, less crowded than you'd expect, and gives you a wide-angle perspective that photographs beautifully. For the ultimate panorama, Shibuya Sky, the observation deck on top of the Shibuya Scramble Square building, offers a 360-degree view from 230 meters up. It's ticketed and popular, so <GygLink query="Shibuya Sky" campaign="shibuya-harajuku-guide">book online in advance</GygLink>, especially for sunset slots.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">When to cross:</strong> If you want the full sensory overload, come on a Friday or Saturday evening between 7 and 9 PM. That's when foot traffic peaks and up to 3,000 people flood the intersection every signal change. The neon reflections on the pavement after rain make for especially dramatic photos. Weekday mornings, by contrast, are surprisingly calm. You can cross almost leisurely and see the intersection as the local commuters experience it.

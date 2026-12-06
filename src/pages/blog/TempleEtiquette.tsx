@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TempleEtiquette = () => {
   return (
@@ -58,6 +60,7 @@ const TempleEtiquette = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -245,7 +248,7 @@ const TempleEtiquette = () => {
               At a temple, the prayer ritual is different from a shrine. Approach the main hall, toss a coin into the offering box, and then <strong className="text-foreground">press your palms together (gassho) and bow your head silently</strong>. Close your eyes and offer a moment of silent prayer or reflection. <strong className="text-foreground">Do not clap your hands</strong>. Clapping is a Shinto tradition exclusive to shrines. This is the single most common mistake visitors make, and now that you know the difference, you'll be ahead of many tourists. At a temple: silence. At a shrine: clapping. Simple.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Some temples, particularly those in the Zen tradition, may also have specific seated meditation areas where you can sit quietly for a few minutes. If meditation sessions are offered, they're a wonderful way to experience Buddhist practice directly, but always follow the instructions of the temple staff.
+              Some temples, particularly those in the Zen tradition, may also have specific seated meditation areas where you can sit quietly for a few minutes. If <GygLink query="zen meditation Tokyo" campaign="japan-temple-shrine-etiquette">meditation sessions</GygLink> are offered, they're a wonderful way to experience Buddhist practice directly, but always follow the instructions of the temple staff.
             </p>
 
             <h3>

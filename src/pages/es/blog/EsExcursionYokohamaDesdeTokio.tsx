@@ -7,6 +7,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsExcursionYokohamaDesdeTokio = () => {
   return (
@@ -57,6 +59,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             <QuickAnswer
               answer="Sí, Yokohama merece la visita: está a solo 30 minutos de Tokio y parece una ciudad completamente diferente. Lo ideal es combinarla con media jornada: mañana en Yokohama, tarde en Kamakura."
@@ -119,7 +122,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
               Minato Mirai (literalmente "Puerto del Futuro") es el distrito moderno del paseo marítimo de Yokohama. Está anclado por la Landmark Tower, el Museo del Cup Noodles, la noria Cosmo World y una hilera de almacenes de ladrillo rojo (Akarenga) bellamente restaurados de principios del siglo XX, que ahora albergan tiendas y cafeterías. El paseo que conecta estos puntos es uno de los mejores paseos urbanos de toda el área metropolitana de Tokio, especialmente al atardecer, cuando la bahía refleja las luces del puerto.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Recomiendo especialmente el Museo del Cup Noodles para familias o cualquier persona curiosa sobre la innovación en la cultura pop japonesa. Es genuinamente entretenido (diseñas tu propio vaso de noodles con ingredientes elegidos a mano) y cuenta la historia sorprendentemente apasionante de Momofuku Ando, que inventó el ramen instantáneo en 1958 y cambió literalmente la forma en que el mundo come. Reserva unas 90 minutos.
+              Recomiendo especialmente el <GygLink query="Cup Noodles Museum Yokohama" campaign="es-excursion-yokohama-desde-tokio" lang="es">Museo del Cup Noodles</GygLink> para familias o cualquier persona curiosa sobre la innovación en la cultura pop japonesa. Es genuinamente entretenido (diseñas tu propio vaso de noodles con ingredientes elegidos a mano) y cuenta la historia sorprendentemente apasionante de Momofuku Ando, que inventó el ramen instantáneo en 1958 y cambió literalmente la forma en que el mundo come. Reserva unas 90 minutos.
             </p>
 
             <h3>

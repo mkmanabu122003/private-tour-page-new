@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderEsConfig } from "@/data/diagnostics/neighborhoodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsShitamachiTokio = () => {
   return (
@@ -51,6 +53,7 @@ const EsShitamachiTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -267,6 +270,10 @@ const EsShitamachiTokio = () => {
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Si tienes un día entero dedicado al <strong className="text-foreground">barrio antiguo tokio shitamachi</strong>, la ruta ideal combina la mañana en Yanaka-Nezu-Sendagi con una tarde en Asakusa, donde puedes ver el Senso-ji, perderte por los callejones de Hoppy-dori al atardecer, y cenar algo caliente en un puesto callejero. Y si eres de los que quieren ir más allá, toma la línea Keisei hasta Shibamata y descubrirás un Tokio que ni siquiera la mayoría de los japoneses conoce. Es un día largo pero profundamente satisfactorio. Si quieres hacerlo con un guía que conozca cada rincón, escríbeme. Este tipo de recorridos es lo que más disfruto.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-4 mt-8">
+              Si prefieres ir en grupo, puedes reservar online <GygLink query="tour Yanaka" campaign="es-shitamachi-tokio" lang="es">tours a pie por Yanaka</GygLink> o <GygLink query="clase de cocina Tokio" campaign="es-shitamachi-tokio" lang="es">clases de cocina en Tokio</GygLink>.
             </p>
 
             {/* FAQ */}

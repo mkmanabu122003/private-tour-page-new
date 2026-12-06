@@ -9,6 +9,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TsukijiMarketGuide = () => {
   return (
@@ -58,6 +60,7 @@ const TsukijiMarketGuide = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Quick Answer Box — Featured Snippet target */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -545,6 +548,9 @@ const TsukijiMarketGuide = () => {
               </div>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              Prefer to explore with a group? You can book <GygLink query="Tsukiji food tour" campaign="tsukiji-market-guide">Tsukiji food tours</GygLink> or a <GygLink query="sushi making class Tokyo" campaign="tsukiji-market-guide">sushi-making class in Tokyo</GygLink> online.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>

@@ -65,6 +65,7 @@ import TsukijiOuterVsInnerMarket from "./pages/blog/TsukijiOuterVsInnerMarket";
 import ToyosuVsTsukijiOuter from "./pages/blog/ToyosuVsTsukijiOuter";
 import HakoneVsNikkoDayTrip from "./pages/blog/HakoneVsNikkoDayTrip";
 import CancellationPolicy from "./pages/CancellationPolicy";
+import AffiliateDisclosure from "./pages/AffiliateDisclosure";
 import NotFound from "./pages/NotFound";
 import EsIndex from "./pages/es/EsIndex";
 import EsAsakusa from "./pages/es/tours/EsAsakusa";
@@ -139,6 +140,7 @@ import EsTsukijiExteriorVsInterior from "./pages/es/blog/EsTsukijiExteriorVsInte
 import EsToyosuVsTsukijiExterior from "./pages/es/blog/EsToyosuVsTsukijiExterior";
 import EsHakoneVsNikkoExcursion from "./pages/es/blog/EsHakoneVsNikkoExcursion";
 import EsCancellationPolicy from "./pages/es/EsCancellationPolicy";
+import EsAffiliateDisclosure from "./pages/es/EsAffiliateDisclosure";
 // New 2026-05 batch: Day Trip + Decision Helper + Practical articles
 import BestDayTripsFromTokyo from "./pages/blog/BestDayTripsFromTokyo";
 import KawaguchikoVsHakoneForMtFuji from "./pages/blog/KawaguchikoVsHakoneForMtFuji";
@@ -245,6 +247,7 @@ const AppRoutes = () => (
         <Route path="/blog/toyosu-vs-tsukiji-outer" element={<ToyosuVsTsukijiOuter />} />
         <Route path="/blog/hakone-vs-nikko-day-trip" element={<HakoneVsNikkoDayTrip />} />
         <Route path="/cancellation-policy" element={<CancellationPolicy />} />
+        <Route path="/affiliate-disclosure" element={<AffiliateDisclosure />} />
         {/* Spanish Pages */}
         <Route path="/es" element={<EsIndex />} />
         <Route path="/es/tours" element={<EsTours />} />
@@ -352,6 +355,7 @@ const AppRoutes = () => (
         <Route path="/blog/new-year-in-tokyo" element={<NewYearInTokyo />} />
         <Route path="/es/blog/hojas-otono-cerca-tokio" element={<EsHojasOtonoCercaTokio />} />
         <Route path="/es/cancellation-policy" element={<EsCancellationPolicy />} />
+        <Route path="/es/affiliate-disclosure" element={<EsAffiliateDisclosure />} />
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="*" element={<NotFound />} />
       </Routes>
