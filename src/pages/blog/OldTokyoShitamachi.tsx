@@ -7,7 +7,7 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderConfig } from "@/data/diagnostics/neighborhoodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const OldTokyoShitamachi = () => {
@@ -236,16 +236,11 @@ const OldTokyoShitamachi = () => {
               </div>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              If you'd rather join a group, <GygLink query="Yanaka walking tour" campaign="old-tokyo-shitamachi">Yanaka walking tours</GygLink> and <GygLink query="cooking class Tokyo" campaign="old-tokyo-shitamachi">cooking classes in Tokyo</GygLink> are easy to book online.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="old-tokyo-shitamachi"
-                placement="before-faq"
-                items={[
-                  { label: "Yanaka walking tours", query: "Yanaka walking tour" },
-                  { label: "Cooking classes in Tokyo", query: "cooking class Tokyo" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

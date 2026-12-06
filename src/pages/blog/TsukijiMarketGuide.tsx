@@ -9,7 +9,7 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TsukijiMarketGuide = () => {
@@ -548,16 +548,11 @@ const TsukijiMarketGuide = () => {
               </div>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              Prefer to explore with a group? You can book <GygLink query="Tsukiji food tour" campaign="tsukiji-market-guide">Tsukiji food tours</GygLink> or a <GygLink query="sushi making class Tokyo" campaign="tsukiji-market-guide">sushi-making class in Tokyo</GygLink> online.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="tsukiji-market-guide"
-                placement="before-faq"
-                items={[
-                  { label: "Tsukiji food tours", query: "Tsukiji food tour" },
-                  { label: "Sushi-making classes in Tokyo", query: "sushi making class Tokyo" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

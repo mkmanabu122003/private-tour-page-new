@@ -6,7 +6,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsTeamlabPlanetsVsBorderless = () => {
@@ -60,7 +60,7 @@ const EsTeamlabPlanetsVsBorderless = () => {
                     <span className="hl-gold">teamLab Planets (Toyosu) es descalzo e inmersivo con agua y un recorrido fijo; teamLab Borderless (Azabudai Hills) no tiene mapa ni ruta fija.</span> Las familias con niños pequeños y quienes van por primera vez suelen adorar Planets; los fotógrafos y las parejas tienden a preferir Borderless.
                   </p>
                   <p>
-                    Elijas el que elijas, reserva una entrada con fecha y hora varios días antes: las entradas del mismo día se agotan, sobre todo los fines de semana.
+                    Elijas el que elijas, <GygLink query="teamLab Tokyo" campaign="es-teamlab-planets-vs-borderless" lang="es">reserva una entrada con fecha y hora</GygLink> varios días antes: las entradas del mismo día se agotan, sobre todo los fines de semana.
                   </p>
                 </div>
 
@@ -141,7 +141,7 @@ const EsTeamlabPlanetsVsBorderless = () => {
                   Ambos espacios usan <strong className="text-foreground">entradas con fecha y franja horaria, vendidas en línea por adelantado</strong>, y ambos usan precios dinámicos: el precio varía según fecha y hora. En 2026, las entradas de adulto empiezan en torno a <strong className="text-foreground">¥3,200 en Planets</strong> y a <strong className="text-foreground">¥3,800 en Borderless</strong>, y suben en fechas concurridas. Consulta siempre la web oficial para tu fecha exacta.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <span className="hl-gold">El error más común: los clientes esperan al mismo día y lo encuentran todo agotado.</span> Los fines de semana y festivos, las franjas populares vuelan con días de antelación. Reserva una hora concreta en cuanto tengas fijado el itinerario. teamLab Planets está confirmado abierto hasta finales de 2027, así que no hay prisa por <em>eso</em>: solo por las franjas diarias.
+                  <span className="hl-gold">El error más común: los clientes esperan al mismo día y lo encuentran todo agotado.</span> Los fines de semana y festivos, las franjas populares vuelan con días de antelación. <GygLink query="teamLab Planets" campaign="es-teamlab-planets-vs-borderless" lang="es">Reserva una hora concreta</GygLink> en cuanto tengas fijado el itinerario. teamLab Planets está confirmado abierto hasta finales de 2027, así que no hay prisa por <em>eso</em>: solo por las franjas diarias.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Un apunte sobre la ropa en Planets: te subirás los pantalones para caminar por el agua, así que <strong className="text-foreground">lleva pantalones cortos o que se suban por encima de la rodilla, y evita las faldas largas</strong>. Hay taquillas para zapatos y bolsos.
@@ -204,15 +204,6 @@ const EsTeamlabPlanetsVsBorderless = () => {
                 />
 
                 {/* FAQ */}
-                <GygPicks
-                  campaign="es-teamlab-planets-vs-borderless"
-                  lang="es"
-                  placement="before-faq"
-                  items={[
-                    { label: "Entradas para teamLab Planets", query: "teamLab Planets" },
-                    { label: "Entradas para teamLab Borderless", query: "teamLab Borderless" },
-                  ]}
-                />
                 <div className="section-eyebrow"><span>Sección 05 · Preguntas Frecuentes</span></div>
                 <h2 id="section-05-faq" className="scroll-mt-20">
                   Preguntas Frecuentes

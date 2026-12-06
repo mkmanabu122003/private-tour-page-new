@@ -6,7 +6,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const SensojiMostVisited = () => {
@@ -232,17 +232,11 @@ const SensojiMostVisited = () => {
               </Link>
             </section>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              If you'd like to dress up for your visit, you can book a <GygLink query="Asakusa kimono rental" campaign="senso-ji-most-visited-temple">kimono rental in Asakusa</GygLink> or a <GygLink query="Asakusa rickshaw" campaign="senso-ji-most-visited-temple">rickshaw ride</GygLink> online before you go.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="senso-ji-most-visited-temple"
-                placement="before-faq"
-                items={[
-                  { label: "Asakusa walking tours", query: "Asakusa walking tour" },
-                  { label: "Kimono rental in Asakusa", query: "Asakusa kimono rental" },
-                  { label: "Rickshaw rides in Asakusa", query: "Asakusa rickshaw" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

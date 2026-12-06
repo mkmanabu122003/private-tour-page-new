@@ -7,7 +7,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsExcursionYokohamaDesdeTokio = () => {
@@ -122,7 +122,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
               Minato Mirai (literalmente "Puerto del Futuro") es el distrito moderno del paseo marítimo de Yokohama. Está anclado por la Landmark Tower, el Museo del Cup Noodles, la noria Cosmo World y una hilera de almacenes de ladrillo rojo (Akarenga) bellamente restaurados de principios del siglo XX, que ahora albergan tiendas y cafeterías. El paseo que conecta estos puntos es uno de los mejores paseos urbanos de toda el área metropolitana de Tokio, especialmente al atardecer, cuando la bahía refleja las luces del puerto.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Recomiendo especialmente el Museo del Cup Noodles para familias o cualquier persona curiosa sobre la innovación en la cultura pop japonesa. Es genuinamente entretenido (diseñas tu propio vaso de noodles con ingredientes elegidos a mano) y cuenta la historia sorprendentemente apasionante de Momofuku Ando, que inventó el ramen instantáneo en 1958 y cambió literalmente la forma en que el mundo come. Reserva unas 90 minutos.
+              Recomiendo especialmente el <GygLink query="Cup Noodles Museum Yokohama" campaign="es-excursion-yokohama-desde-tokio" lang="es">Museo del Cup Noodles</GygLink> para familias o cualquier persona curiosa sobre la innovación en la cultura pop japonesa. Es genuinamente entretenido (diseñas tu propio vaso de noodles con ingredientes elegidos a mano) y cuenta la historia sorprendentemente apasionante de Momofuku Ando, que inventó el ramen instantáneo en 1958 y cambió literalmente la forma en que el mundo come. Reserva unas 90 minutos.
             </p>
 
             <h3>
@@ -230,15 +230,6 @@ const EsExcursionYokohamaDesdeTokio = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="es-excursion-yokohama-desde-tokio"
-                lang="es"
-                placement="before-faq"
-                items={[
-                  { label: "Tours por Yokohama", query: "tour Yokohama" },
-                  { label: "Museo Cup Noodles de Yokohama", query: "Cup Noodles Museum Yokohama" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas frecuentes</h2>
               <div className="faq-block space-y-8">

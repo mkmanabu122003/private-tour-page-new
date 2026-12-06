@@ -6,7 +6,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TempleEtiquette = () => {
@@ -248,7 +248,7 @@ const TempleEtiquette = () => {
               At a temple, the prayer ritual is different from a shrine. Approach the main hall, toss a coin into the offering box, and then <strong className="text-foreground">press your palms together (gassho) and bow your head silently</strong>. Close your eyes and offer a moment of silent prayer or reflection. <strong className="text-foreground">Do not clap your hands</strong>. Clapping is a Shinto tradition exclusive to shrines. This is the single most common mistake visitors make, and now that you know the difference, you'll be ahead of many tourists. At a temple: silence. At a shrine: clapping. Simple.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Some temples, particularly those in the Zen tradition, may also have specific seated meditation areas where you can sit quietly for a few minutes. If meditation sessions are offered, they're a wonderful way to experience Buddhist practice directly, but always follow the instructions of the temple staff.
+              Some temples, particularly those in the Zen tradition, may also have specific seated meditation areas where you can sit quietly for a few minutes. If <GygLink query="zen meditation Tokyo" campaign="japan-temple-shrine-etiquette">meditation sessions</GygLink> are offered, they're a wonderful way to experience Buddhist practice directly, but always follow the instructions of the temple staff.
             </p>
 
             <h3>
@@ -503,14 +503,6 @@ const TempleEtiquette = () => {
 
             {/* FAQ Section */}
             <div className="mt-16">
-              <GygPicks
-                campaign="japan-temple-shrine-etiquette"
-                placement="before-faq"
-                items={[
-                  { label: "Tea ceremony experiences in Tokyo", query: "tea ceremony Tokyo" },
-                  { label: "Zen meditation in Tokyo", query: "zen meditation Tokyo" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 09 · FAQ</span></div>
               <h2 id="section-09-faq" className="scroll-mt-20">
                 Frequently Asked Questions

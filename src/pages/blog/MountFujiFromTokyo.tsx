@@ -8,7 +8,7 @@ import { InlineCTA } from "@/components/blog/InlineCTA";
 import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const MountFujiFromTokyo = () => {
@@ -138,7 +138,7 @@ const MountFujiFromTokyo = () => {
               2. Shibuya Sky (newer, 360°, sunset magic)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Shibuya Sky, on the roof of Shibuya Scramble Square at 229 meters, is the newer contender and has quickly become one of my favorite viewpoints. Fuji is to the west, so late afternoon sessions catch it backlit — and on a clear day, the golden-hour silhouette over Tokyo's skyline is genuinely hard to beat. Adult tickets are ¥3,000 before 3:00 PM and ¥3,700 after. One warning: sunset slots sell out fast — often within minutes of being released. Book ahead on the official site, and if sunset is taken, a midday slot still delivers Fuji on a clear day (better visibility, less crowd).
+              Shibuya Sky, on the roof of Shibuya Scramble Square at 229 meters, is the newer contender and has quickly become one of my favorite viewpoints. Fuji is to the west, so late afternoon sessions catch it backlit — and on a clear day, the golden-hour silhouette over Tokyo's skyline is genuinely hard to beat. <GygLink query="Shibuya Sky" campaign="mount-fuji-from-tokyo">Adult tickets</GygLink> are ¥3,000 before 3:00 PM and ¥3,700 after. One warning: sunset slots sell out fast — often within minutes of being released. Book ahead on the official site, and if sunset is taken, a midday slot still delivers Fuji on a clear day (better visibility, less crowd).
             </p>
 
             <h3>
@@ -323,7 +323,7 @@ const MountFujiFromTokyo = () => {
               Group bus tour from Tokyo (Viator, GetYourGuide, JTB)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you want fixed pickup, lunch, and scenic stops without thinking, group bus tours to Mt. Fuji from Tokyo start around $66/person on Viator and GetYourGuide and reach $150 for tours with more inclusions. Standard package: Shinjuku or Hamamatsucho pickup, Fuji 5th Station, Lake Kawaguchiko or Oshino Hakkai, sometimes lunch. The trade-offs are groups of 20-45 people, a fixed schedule, and limited English depth. It's the easiest option for first-time visitors who just want to see Fuji and don't care about the cultural layer.
+              If you want fixed pickup, lunch, and scenic stops without thinking, <GygLink query="Mount Fuji day trip from Tokyo" campaign="mount-fuji-from-tokyo">group bus tours to Mt. Fuji from Tokyo</GygLink> start around $66/person on Viator and GetYourGuide and reach $150 for tours with more inclusions. Standard package: Shinjuku or Hamamatsucho pickup, Fuji 5th Station, Lake Kawaguchiko or Oshino Hakkai, sometimes lunch. The trade-offs are groups of 20-45 people, a fixed schedule, and limited English depth. It's the easiest option for first-time visitors who just want to see Fuji and don't care about the cultural layer.
             </p>
 
             <h3>
@@ -428,13 +428,6 @@ const MountFujiFromTokyo = () => {
             />
 
             {/* FAQ */}
-            <GygPicks
-              campaign="mount-fuji-from-tokyo"
-              placement="before-faq"
-              items={[
-                { label: "Mt Fuji day tours from Tokyo", query: "Mount Fuji day trip from Tokyo" },
-              ]}
-            />
             <div className="section-eyebrow"><span>Section 08 · FAQ</span></div>
             <h2 id="section-08-faq" className="scroll-mt-20">
               Frequently Asked Questions

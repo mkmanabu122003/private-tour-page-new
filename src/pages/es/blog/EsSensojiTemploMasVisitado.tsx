@@ -7,7 +7,7 @@ import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { GuideInsiderNoteEs } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsSensojiTemploMasVisitado = () => {
@@ -290,18 +290,11 @@ const EsSensojiTemploMasVisitado = () => {
               </Link>
             </section>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              Si quieres vestirte para la ocasión, puedes reservar online un <GygLink query="alquiler kimono Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">alquiler de kimono en Asakusa</GygLink> o un <GygLink query="rickshaw Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">paseo en rickshaw</GygLink>.
+            </p>
             {/* Preguntas Frecuentes */}
             <div className="mt-16">
-              <GygPicks
-                campaign="es-sensoji-templo-mas-visitado"
-                lang="es"
-                placement="before-faq"
-                items={[
-                  { label: "Tours a pie por Asakusa", query: "tour Asakusa" },
-                  { label: "Alquiler de kimono en Asakusa", query: "alquiler kimono Asakusa" },
-                  { label: "Paseos en rickshaw por Asakusa", query: "rickshaw Asakusa" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">

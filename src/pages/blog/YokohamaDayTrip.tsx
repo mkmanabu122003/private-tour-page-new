@@ -6,7 +6,7 @@ import { QuickAnswer } from "@/components/blog/QuickAnswer";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const YokohamaDayTrip = () => {
@@ -106,7 +106,7 @@ const YokohamaDayTrip = () => {
               Minato Mirai (literally "Port of the Future") is Yokohama's modern waterfront district. It's anchored by the Landmark Tower, the Cup Noodles Museum, the Cosmo World Ferris wheel, and a row of beautifully restored red-brick warehouses (Akarenga) from the early 1900s that now house shops and cafes. The waterfront promenade connecting these landmarks is one of the best urban walks in the greater Tokyo area, especially around sunset, when the bay reflects the lights of the harbor.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              I particularly recommend the Cup Noodles Museum for families or anyone curious about Japanese pop culture innovation. It's genuinely entertaining (you design your own custom cup noodle with hand-picked toppings), and it tells the surprisingly compelling story of Momofuku Ando, who invented instant ramen in 1958 and quite literally changed how the world eats. Allow about 90 minutes.
+              I particularly recommend the <GygLink query="Cup Noodles Museum Yokohama" campaign="yokohama-day-trip-from-tokyo">Cup Noodles Museum</GygLink> for families or anyone curious about Japanese pop culture innovation. It's genuinely entertaining (you design your own custom cup noodle with hand-picked toppings), and it tells the surprisingly compelling story of Momofuku Ando, who invented instant ramen in 1958 and quite literally changed how the world eats. Allow about 90 minutes.
             </p>
 
             <h3>Sankeien Garden</h3>
@@ -211,14 +211,6 @@ const YokohamaDayTrip = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="yokohama-day-trip-from-tokyo"
-                placement="before-faq"
-                items={[
-                  { label: "Yokohama tours", query: "Yokohama tour" },
-                  { label: "Cup Noodles Museum Yokohama", query: "Cup Noodles Museum Yokohama" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

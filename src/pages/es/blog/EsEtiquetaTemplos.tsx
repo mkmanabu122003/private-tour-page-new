@@ -7,7 +7,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsEtiquetaTemplos = () => {
@@ -244,7 +244,7 @@ const EsEtiquetaTemplos = () => {
               En un templo, el ritual de oración es diferente al de un santuario. Acércate al salón principal, lanza una moneda en la caja de ofrendas, y luego <strong className="text-foreground">junta las palmas de las manos (gassho) e inclina la cabeza en silencio</strong>. Cierra los ojos y ofrece un momento de oración silenciosa o reflexión. <strong className="text-foreground">No aplaudas</strong>, ya que aplaudir es una tradición sintoísta exclusiva de los santuarios. Este es el error más común que cometen los visitantes, y ahora que conoces la diferencia, estarás por delante de muchos turistas. En un templo: silencio. En un santuario: aplausos. Así de sencillo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Algunos templos, particularmente los de la tradición Zen, también pueden tener áreas específicas de meditación sentada donde puedes sentarte tranquilamente durante unos minutos. Si se ofrecen sesiones de meditación, son una manera maravillosa de experimentar la práctica budista directamente, pero siempre sigue las instrucciones del personal del templo.
+              Algunos templos, particularmente los de la tradición Zen, también pueden tener áreas específicas de meditación sentada donde puedes sentarte tranquilamente durante unos minutos. Si se ofrecen <GygLink query="meditación zen Tokio" campaign="es-etiqueta-templos-santuarios" lang="es">sesiones de meditación</GygLink>, son una manera maravillosa de experimentar la práctica budista directamente, pero siempre sigue las instrucciones del personal del templo.
             </p>
 
             <h3>
@@ -499,15 +499,6 @@ const EsEtiquetaTemplos = () => {
 
             {/* FAQ Section */}
             <div className="mt-16">
-              <GygPicks
-                campaign="es-etiqueta-templos-santuarios"
-                lang="es"
-                placement="before-faq"
-                items={[
-                  { label: "Ceremonias del té en Tokio", query: "ceremonia del té Tokio" },
-                  { label: "Meditación zen en Tokio", query: "meditación zen Tokio" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 09 · FAQ</span></div>
               <h2 id="section-09-faq" className="scroll-mt-20">
                 Preguntas Frecuentes

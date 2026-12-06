@@ -5,7 +5,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TeamLabPlanetsVsBorderless = () => {
@@ -59,7 +59,7 @@ const TeamLabPlanetsVsBorderless = () => {
                     <span className="hl-gold">teamLab Planets (Toyosu) is barefoot and water-immersive with a set path; teamLab Borderless (Azabudai Hills) has no map and no fixed route.</span> Families with young kids and first-timers usually love Planets; photographers and couples tend to prefer Borderless.
                   </p>
                   <p>
-                    Whichever you choose, book a dated, time-slotted ticket several days ahead — walk-up tickets sell out, especially on weekends.
+                    Whichever you choose, <GygLink query="teamLab Tokyo tickets" campaign="teamlab-planets-vs-borderless">book a dated, time-slotted ticket</GygLink> several days ahead — walk-up tickets sell out, especially on weekends.
                   </p>
                 </div>
 
@@ -140,7 +140,7 @@ const TeamLabPlanetsVsBorderless = () => {
                   Both venues use <strong className="text-foreground">dated, time-slotted tickets sold online in advance</strong>, and both use dynamic pricing — the price varies by date and time. As of 2026, adult tickets start around <strong className="text-foreground">¥3,200 for Planets</strong> and around <strong className="text-foreground">¥3,800 for Borderless</strong>, rising on busy dates. Always check the official site for your exact date.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <span className="hl-gold">The mistake I see most: guests wait until the day and find everything sold out.</span> On weekends and holidays, popular slots go days ahead. Book a specific time as soon as your itinerary is fixed. teamLab Planets is currently confirmed open through the end of 2027, so there's no rush on <em>that</em> front — just on the daily slots.
+                  <span className="hl-gold">The mistake I see most: guests wait until the day and find everything sold out.</span> On weekends and holidays, popular slots go days ahead. <GygLink query="teamLab Planets" campaign="teamlab-planets-vs-borderless">Book a specific time</GygLink> as soon as your itinerary is fixed. teamLab Planets is currently confirmed open through the end of 2027, so there's no rush on <em>that</em> front — just on the daily slots.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   One packing note for Planets: you'll roll up your trousers to wade through water, so <strong className="text-foreground">wear shorts or trousers that roll above the knee, and skip long skirts</strong>. Lockers are provided for shoes and bags.
@@ -203,14 +203,6 @@ const TeamLabPlanetsVsBorderless = () => {
                 />
 
                 {/* FAQ */}
-                <GygPicks
-                  campaign="teamlab-planets-vs-borderless"
-                  placement="before-faq"
-                  items={[
-                    { label: "teamLab Planets tickets", query: "teamLab Planets" },
-                    { label: "teamLab Borderless tickets", query: "teamLab Borderless" },
-                  ]}
-                />
                 <div className="section-eyebrow"><span>Section 05 · FAQ</span></div>
                 <h2 id="section-05-faq" className="scroll-mt-20">
                   Frequently Asked Questions

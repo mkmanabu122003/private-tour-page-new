@@ -7,7 +7,7 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const RamenGuideTokyo = () => {
@@ -187,16 +187,11 @@ const RamenGuideTokyo = () => {
               </div>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              Want company for your ramen crawl? <GygLink query="Tokyo ramen tour" campaign="ramen-guide-tokyo">Tokyo ramen tours</GygLink> and <GygLink query="Tokyo food tour" campaign="ramen-guide-tokyo">food tours</GygLink> are easy to book online.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="ramen-guide-tokyo"
-                placement="before-faq"
-                items={[
-                  { label: "Tokyo ramen tours", query: "Tokyo ramen tour" },
-                  { label: "Tokyo food tours", query: "Tokyo food tour" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

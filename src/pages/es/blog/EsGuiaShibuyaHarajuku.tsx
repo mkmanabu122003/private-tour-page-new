@@ -9,7 +9,7 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderEsConfig } from "@/data/diagnostics/neighborhoodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsGuiaShibuyaHarajuku = () => {
@@ -73,7 +73,7 @@ const EsGuiaShibuyaHarajuku = () => {
               Empecemos por lo obvio. El Cruce de Shibuya es la intersección peatonal más transitada del mundo, y sí, está a la altura de las expectativas, pero solo si lo vives correctamente. Demasiados visitantes cruzan una vez, se toman un selfie y siguen adelante. Eso es perder el sentido por completo. El cruce es una pieza viva de teatro urbano, y la mejor forma de apreciarlo es desde arriba antes de sumergirte en él tú mismo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Los mejores puntos de observación:</strong> El mirador más famoso es el Starbucks en la segunda planta del edificio Tsutaya, directamente frente al cruce. Es icónico, pero espera cola para un asiento junto a la ventana en horas punta. Una opción mejor para muchos visitantes es Mag's Park, el espacio de observación en la azotea del edificio Magnet by Shibuya 109. Es gratuito, menos concurrido de lo que esperarías, y te da una perspectiva de gran angular que fotografía de maravilla. Para el panorama definitivo, Shibuya Sky, el mirador en la cima del edificio Shibuya Scramble Square, ofrece una vista de 360 grados desde 230 metros de altura. Requiere entrada y es popular, así que reserva online con antelación, especialmente para los horarios al atardecer.
+              <strong className="text-foreground">Los mejores puntos de observación:</strong> El mirador más famoso es el Starbucks en la segunda planta del edificio Tsutaya, directamente frente al cruce. Es icónico, pero espera cola para un asiento junto a la ventana en horas punta. Una opción mejor para muchos visitantes es Mag's Park, el espacio de observación en la azotea del edificio Magnet by Shibuya 109. Es gratuito, menos concurrido de lo que esperarías, y te da una perspectiva de gran angular que fotografía de maravilla. Para el panorama definitivo, Shibuya Sky, el mirador en la cima del edificio Shibuya Scramble Square, ofrece una vista de 360 grados desde 230 metros de altura. Requiere entrada y es popular, así que <GygLink query="Shibuya Sky" campaign="es-guia-shibuya-harajuku" lang="es">reserva online con antelación</GygLink>, especialmente para los horarios al atardecer.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Cuándo cruzar:</strong> Si quieres la sobrecarga sensorial total, ven un viernes o sábado por la noche entre las 7 y las 9 PM. Es cuando el tráfico peatonal alcanza su máximo y hasta 3.000 personas inundan la intersección en cada cambio de semáforo. Los reflejos del neón en el pavimento después de la lluvia dan fotos especialmente dramáticas. Las mañanas entre semana, por el contrario, son sorprendentemente tranquilas; puedes cruzar casi con calma y ver la intersección como la viven los commuters locales.
@@ -308,15 +308,6 @@ const EsGuiaShibuyaHarajuku = () => {
               </div>
             </div>
           
-              <GygPicks
-                campaign="es-guia-shibuya-harajuku"
-                lang="es"
-                placement="article-end"
-                items={[
-                  { label: "Entradas para Shibuya Sky", query: "Shibuya Sky" },
-                  { label: "Tours gastronómicos en Harajuku", query: "tour gastronómico Harajuku" },
-                ]}
-              />
             </article>
 
             <BlogArticleAside />

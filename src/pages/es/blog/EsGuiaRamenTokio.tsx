@@ -8,7 +8,7 @@ import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
-import { GygPicks } from "@/components/affiliate/GygPicks";
+import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsGuiaRamenTokio = () => {
@@ -216,17 +216,11 @@ const EsGuiaRamenTokio = () => {
               </div>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
+              ¿Quieres compañía para tu ruta de ramen? Puedes reservar online <GygLink query="tour de ramen Tokio" campaign="es-guia-ramen-tokio" lang="es">tours de ramen en Tokio</GygLink> o <GygLink query="tour gastronómico Tokio" campaign="es-guia-ramen-tokio" lang="es">tours gastronómicos</GygLink>.
+            </p>
             {/* FAQ */}
             <div className="mt-16">
-              <GygPicks
-                campaign="es-guia-ramen-tokio"
-                lang="es"
-                placement="before-faq"
-                items={[
-                  { label: "Tours de ramen en Tokio", query: "tour de ramen Tokio" },
-                  { label: "Tours gastronómicos en Tokio", query: "tour gastronómico Tokio" },
-                ]}
-              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">
