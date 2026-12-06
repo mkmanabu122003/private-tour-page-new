@@ -9,24 +9,25 @@
 
 | ファイル（public/images/home/） | 枠 | 写真ページ | 撮影者 | 撮影場所 |
 |---|---|---|---|---|
-| hero-fuji-lake-*.webp | ヒーロー | https://unsplash.com/photos/u27Rrbs9Dwc | Clay Banks | 富士山（富士宮） |
-| process-hakone-station-*.webp | 申し込みの流れ | https://unsplash.com/photos/gpeh1Ry-Ihg | Xuedi Liu | 箱根の駅のホーム |
-| guides-koyasan-lanterns-*.webp | ガイドについて | https://unsplash.com/photos/_qQhsYx86QE | Soyoung HAN | 高野山奥之院 |
+| hero-fuji-reflection-*.webp | ヒーロー | https://unsplash.com/photos/WJAl9CtgdyA | Steven Lynn | 河口湖（日の出の逆さ富士） |
 | tour-asakusa-pagoda-900.webp | ツアー：浅草 | https://unsplash.com/photos/NE0VncKtevA | Ryunosuke Kikuno | 浅草寺（五重塔・宝蔵門） |
 | tour-tsukiji-kaisendon-900.webp | ツアー：築地・銀座 | https://unsplash.com/photos/i9TGriScRD8 | Joshua Ang | 築地 |
 | tour-hakone-ashi-fuji-900.webp | ツアー：箱根 | https://unsplash.com/photos/ieHfF8tDyn8 | Kunal Sahu | 芦ノ湖と富士山 |
-| tour-nikko-kegon-falls-900.webp | ツアー：日光 | https://unsplash.com/photos/JWPaHbLSU6I | Muhammad Rahiman Abdulmanab | 華厳の滝 |
-| inquiry-moss-garden-*.webp | 問い合わせの帯 | https://unsplash.com/photos/AXZbr5Adbqk | Yu | 京都（瑠璃光院） |
+| tour-nikko-kegon-winter-900.webp | ツアー：日光 | https://unsplash.com/photos/1FlWhPSySI8 | Pablo Herrera | 華厳の滝（冬・虹） |
+| tour-kamakura-coast-fuji-900.webp | ツアー：鎌倉 | https://unsplash.com/photos/lgbCK1cddys | note thanun | 鎌倉の海岸と富士山（ページに場所の表記なし） |
+| inquiry-moss-sunlit-*.webp | 問い合わせの帯 | https://unsplash.com/photos/HIhekFjWjro | Syadza Salsabyla | 京都の苔庭（寺名の表記なし） |
 | blog-stone-steps-900.webp | ブログ：ガイドの選び方 | https://unsplash.com/photos/4rzJsZhxF7Y | Jayrome Balicol | 鹽竈神社（宮城） |
-| blog-tokyo-dusk-900.webp | ブログ：東京の宿 | https://unsplash.com/photos/FqWMzwQnE44 | P C | 池袋から見た東京の夕景 |
+| blog-tokyo-tower-900.webp | ブログ：東京の宿 | https://unsplash.com/photos/IocJwyqRv3M | Louie Martinez | 芝公園周辺（東京タワーと街並み。東京タワーは商標だが風景の一部として写る） |
 
 ## サイトの既存写真（オーナー撮影・所有）
 - Manabu の写真：`src/assets/About_page_Manabu_team_photo.webp`
-- 紹介の写真（Manabu が浅草で案内中）：`public/images/tour-photos/asakusa-matcha-shop-guiding.webp`
-- ツアー：皇居 `src/assets/imperial-palace.webp`、鎌倉 `public/images/blog/kamakura-serene-temple-garden.webp`
+- 紹介の写真（Manabu が浅草寺でおみくじを案内中）：`public/images/tour-photos/asakusa-omikuji-fortune-drawing.webp`
+- 申し込みの流れ（Manabu がグループに説明中）：`public/images/tour-photos/group-photo.webp`
+- ガイドについて（Manabu が浅草の路地を案内中）：`public/images/tour-photos/asakusa-backstreet-guiding.webp`
+- ツアー：皇居 `src/assets/imperial-palace.webp`
 - ブログ：ラーメン `public/images/blog/ramen-guide-hero.webp`
 
 ## 使わなかったもの
 - Juice が生成した写真（AI 生成の人物・風景）はすべて差し替えた。特に「Manabu」として載っていた人物は本人ではない。
 - 寺社が商用掲載に許可を求めているとされる写真（厳島神社の大鳥居、鎌倉大仏など）。
-- 瑠璃光院（問い合わせの帯）、浅草寺・高野山・鹽竈神社は寺社の写真。商用の掲載方針は、必要に応じて各寺社に確認する。
+- 2026-12-06 の見直しで、瑠璃光院（寺院の庭）の写真は寺名の写らない苔庭に替えた。浅草寺・鹽竈神社は寺社の写真。商用の掲載方針は、必要に応じて各寺社に確認する。

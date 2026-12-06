@@ -501,9 +501,10 @@
 .jh-inquiry__wash {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.38);
+  background: rgba(0, 0, 0, 0.55);
 }
 .jh-inquiry__content {
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
   position: relative;
   z-index: 2;
   padding: 0 24px;

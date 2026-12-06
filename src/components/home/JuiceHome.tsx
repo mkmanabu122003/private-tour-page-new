@@ -46,14 +46,14 @@ const TOURS: { id: TourId; image: string; en: [string, string, string]; es: [str
   { id: "tsukiji-ginza", image: `${IMG}/tour-tsukiji-kaisendon-900.webp`, en: ["Food", "Tsukiji & Ginza Tour", "3 hours"], es: ["Gastronomía", "Tsukiji y Ginza", "3 horas"] },
   { id: "hakone-day-trip", image: `${IMG}/tour-hakone-ashi-fuji-900.webp`, en: ["Nature", "Hakone Day Trip", "8–10 hours"], es: ["Naturaleza", "Excursión a Hakone", "8–10 horas"] },
   { id: "imperial-palace", image: imperialPalace, en: ["History", "Imperial Palace & Marunouchi", "2.5 hours"], es: ["Historia", "Palacio Imperial y Marunouchi", "2,5 horas"] },
-  { id: "kamakura-day-trip", image: "/images/blog/kamakura-serene-temple-garden.webp", en: ["Day trip", "Kamakura Day Trip", "7–8 hours"], es: ["Excursión", "Excursión a Kamakura", "7–8 horas"] },
-  { id: "nikko-day-trip", image: `${IMG}/tour-nikko-kegon-falls-900.webp`, en: ["Day trip", "Nikko Day Trip", "9–10 hours"], es: ["Excursión", "Excursión a Nikko", "9–10 horas"] },
+  { id: "kamakura-day-trip", image: `${IMG}/tour-kamakura-coast-fuji-900.webp`, en: ["Day trip", "Kamakura Day Trip", "7–8 hours"], es: ["Excursión", "Excursión a Kamakura", "7–8 horas"] },
+  { id: "nikko-day-trip", image: `${IMG}/tour-nikko-kegon-winter-900.webp`, en: ["Day trip", "Nikko Day Trip", "9–10 hours"], es: ["Excursión", "Excursión a Nikko", "9–10 horas"] },
 ];
 
 const COPY = {
   en: {
     base: "",
-    heroAlt: "Mount Fuji above a dark, still lake at dusk",
+    heroAlt: "Mount Fuji glowing at sunrise, mirrored in Lake Kawaguchi",
     h1: ["Private tours across Japan", "with licensed local guides"],
     heroSub: "Explore Japan at your own pace, with a personal guide who knows the place like no one else.",
     heroCta: "Book a tour",
@@ -67,7 +67,7 @@ const COPY = {
       ", a guide with 500+ tours. He selects the guide best suited to your interests and travel style, then coordinates everything from the first message to the day of the tour. On special occasions, Manabu himself will be your guide.",
     ],
     introCta: "About us",
-    introAlt: "Manabu explaining a traditional matcha shop to guests on a private tour in Asakusa",
+    introAlt: "Manabu helping guests draw omikuji fortunes at Senso-ji in Asakusa",
     figures: [
       ["20+", "Guides"],
       ["2", "Languages"],
@@ -76,7 +76,7 @@ const COPY = {
     ],
     procEyebrow: "How it works",
     procH2: "From inquiry to tour day",
-    procAlt: "An empty railway platform in Hakone surrounded by green hills",
+    procAlt: "Manabu talking with a group of guests at a shrine during a private tour",
     steps: [
       ["Inquiry", "Tell us your travel dates, region, and interests."],
       ["Matching", "Manabu reviews your request and selects the guide best suited to your trip."],
@@ -86,7 +86,7 @@ const COPY = {
     guidesEyebrow: "Guides",
     guidesH2: ["Access to Japan's best", "local guides"],
     guidesLead: "Our guides know their own regions deeply, from food and history to art and everyday local life.",
-    guidesAlt: "Moss-covered stone lanterns among tall cedars at Koyasan Okunoin",
+    guidesAlt: "Manabu showing guests a quiet backstreet in Asakusa",
     tabs: [
       [
         "Licensed & experienced",
@@ -112,20 +112,20 @@ const COPY = {
     toursCta: "View all tours",
     from: "From",
     langs: "English · Spanish",
-    inqAlt: "A stone lantern in a quiet moss garden in Kyoto",
+    inqAlt: "Sunlight on a quiet moss garden in Kyoto",
     inqH2: "Let's plan your Japan tour",
     inqText: "Tell us about your trip and Manabu will personally find the right guide for you. We typically respond within 24 hours.",
     inqCta: "Send an inquiry",
     blog: [
       { tag: "Food", title: "Ramen Guide Tokyo: What a Local Guide Orders", href: "/blog/ramen-guide-tokyo", image: "/images/blog/ramen-guide-hero.webp" },
       { tag: "Guides", title: "How to Choose a Private Tokyo Guide: 7 Questions to Ask", href: "/blog/how-to-choose-private-tokyo-guide", image: `${IMG}/blog-stone-steps-900.webp` },
-      { tag: "Plan your trip", title: "Where to Stay in Tokyo: 7 Areas Ranked", href: "/blog/where-to-stay-in-tokyo-area-guide", image: `${IMG}/blog-tokyo-dusk-900.webp` },
+      { tag: "Plan your trip", title: "Where to Stay in Tokyo: 7 Areas Ranked", href: "/blog/where-to-stay-in-tokyo-area-guide", image: `${IMG}/blog-tokyo-tower-900.webp` },
     ],
     blogCta: "View all articles",
   },
   es: {
     base: "/es",
-    heroAlt: "El monte Fuji sobre un lago oscuro y en calma al atardecer",
+    heroAlt: "El monte Fuji iluminado al amanecer y reflejado en el lago Kawaguchi",
     h1: ["Tours privados por todo Japón", "con guías locales con licencia"],
     heroSub: "Descubre Japón a tu ritmo, con un guía personal que conoce cada lugar como nadie.",
     heroCta: "Reserva un tour",
@@ -139,7 +139,7 @@ const COPY = {
       ", un guía con más de 500 tours. Él selecciona al guía que mejor encaja con tus intereses y tu forma de viajar, y coordina todo desde el primer mensaje hasta el día del tour. En ocasiones especiales, el propio Manabu será tu guía.",
     ],
     introCta: "Sobre nosotros",
-    introAlt: "Manabu explicando una tienda tradicional de matcha a sus clientes durante un tour privado en Asakusa",
+    introAlt: "Manabu ayudando a sus clientes a sacar su omikuji (papel de la fortuna) en el templo Senso-ji de Asakusa",
     figures: [
       ["20+", "Guías"],
       ["2", "Idiomas"],
@@ -148,7 +148,7 @@ const COPY = {
     ],
     procEyebrow: "Cómo funciona",
     procH2: "De la consulta al día del tour",
-    procAlt: "Un andén vacío en Hakone rodeado de colinas verdes",
+    procAlt: "Manabu conversando con un grupo de clientes en un santuario durante un tour privado",
     steps: [
       ["Consulta", "Cuéntanos tus fechas, la zona y tus intereses."],
       ["Asignación", "Manabu revisa tu solicitud y elige al guía más adecuado para tu viaje."],
@@ -158,7 +158,7 @@ const COPY = {
     guidesEyebrow: "Guías",
     guidesH2: ["Los mejores guías", "locales de Japón"],
     guidesLead: "Nuestros guías conocen a fondo su región: la gastronomía, la historia, el arte y la vida local. Incluye guías de habla hispana, algo poco común en Japón.",
-    guidesAlt: "Linternas de piedra cubiertas de musgo entre cedros en Koyasan Okunoin",
+    guidesAlt: "Manabu mostrando a sus clientes una tranquila calle secundaria de Asakusa",
     tabs: [
       [
         "Con licencia y experiencia",
@@ -184,14 +184,14 @@ const COPY = {
     toursCta: "Ver todos los tours",
     from: "Desde",
     langs: "Español · Inglés",
-    inqAlt: "Una linterna de piedra en un tranquilo jardín de musgo en Kioto",
+    inqAlt: "Luz del sol sobre un tranquilo jardín de musgo en Kioto",
     inqH2: "Planifiquemos tu viaje a Japón",
     inqText: "Cuéntanos tu viaje y Manabu buscará personalmente el guía adecuado para ti. Solemos responder en menos de 24 horas.",
     inqCta: "Enviar consulta",
     blog: [
       { tag: "Gastronomía", title: "Guía de ramen en Tokio: lo que pide un guía local", href: "/es/blog/guia-ramen-tokio", image: "/images/blog/ramen-guide-hero.webp" },
       { tag: "Guías", title: "Cómo elegir un guía privado en Tokio: 7 preguntas", href: "/es/blog/como-elegir-guia-privado-tokio", image: `${IMG}/blog-stone-steps-900.webp` },
-      { tag: "Planifica tu viaje", title: "Dónde alojarse en Tokio: 7 zonas clasificadas", href: "/es/blog/donde-alojarse-en-tokio", image: `${IMG}/blog-tokyo-dusk-900.webp` },
+      { tag: "Planifica tu viaje", title: "Dónde alojarse en Tokio: 7 zonas clasificadas", href: "/es/blog/donde-alojarse-en-tokio", image: `${IMG}/blog-tokyo-tower-900.webp` },
     ],
     blogCta: "Ver todos los artículos",
   },
@@ -210,8 +210,8 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
       <section className="jh-hero" aria-labelledby="jh-hero-title">
         <img
           className="jh-hero__img"
-          src={`${IMG}/hero-fuji-lake-2000.webp`}
-          srcSet={`${IMG}/hero-fuji-lake-800.webp 800w, ${IMG}/hero-fuji-lake-1200.webp 1200w, ${IMG}/hero-fuji-lake-2000.webp 2000w`}
+          src={`${IMG}/hero-fuji-reflection-2000.webp`}
+          srcSet={`${IMG}/hero-fuji-reflection-800.webp 800w, ${IMG}/hero-fuji-reflection-1200.webp 1200w, ${IMG}/hero-fuji-reflection-2000.webp 2000w`}
           sizes="100vw"
           alt={t.heroAlt}
           width={2000}
@@ -273,11 +273,12 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
           </div>
           <div className="jh-intro__media">
             <img
-              src="/images/tour-photos/asakusa-matcha-shop-guiding.webp"
+              src="/images/tour-photos/asakusa-omikuji-fortune-drawing.webp"
               alt={t.introAlt}
               loading="lazy"
-              width={1200}
-              height={1600}
+              width={1600}
+              height={1200}
+              style={{ objectPosition: "58% 50%" }}
             />
           </div>
         </div>
@@ -306,13 +307,12 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
           </div>
           <div className="jh-process__media">
             <img
-              src={`${IMG}/process-hakone-station-1600.webp`}
-              srcSet={`${IMG}/process-hakone-station-800.webp 800w, ${IMG}/process-hakone-station-1600.webp 1600w`}
-              sizes="(max-width: 1440px) 100vw, 1380px"
+              src="/images/tour-photos/group-photo.webp"
               alt={t.procAlt}
               loading="lazy"
               width={1600}
-              height={900}
+              height={1067}
+              style={{ objectPosition: "50% 40%" }}
             />
           </div>
           <ol className="jh-process__steps">
@@ -334,13 +334,12 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
         <div className="jh-container jh-guides__grid">
           <div className="jh-guides__media">
             <img
-              src={`${IMG}/guides-koyasan-lanterns-1000.webp`}
-              srcSet={`${IMG}/guides-koyasan-lanterns-600.webp 600w, ${IMG}/guides-koyasan-lanterns-1000.webp 1000w`}
-              sizes="(max-width: 800px) 100vw, 50vw"
+              src="/images/tour-photos/asakusa-backstreet-guiding.webp"
               alt={t.guidesAlt}
               loading="lazy"
-              width={1000}
-              height={1250}
+              width={1600}
+              height={1200}
+              style={{ objectPosition: "58% 50%" }}
             />
           </div>
           <div className="jh-guides__content">
@@ -469,8 +468,8 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
       {/* Inquiry banner */}
       <section className="jh-inquiry">
         <img
-          src={`${IMG}/inquiry-moss-garden-2000.webp`}
-          srcSet={`${IMG}/inquiry-moss-garden-1000.webp 1000w, ${IMG}/inquiry-moss-garden-2000.webp 2000w`}
+          src={`${IMG}/inquiry-moss-sunlit-2000.webp`}
+          srcSet={`${IMG}/inquiry-moss-sunlit-1000.webp 1000w, ${IMG}/inquiry-moss-sunlit-2000.webp 2000w`}
           sizes="100vw"
           alt={t.inqAlt}
           loading="lazy"
