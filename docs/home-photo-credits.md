@@ -16,14 +16,14 @@
 | tour-nikko-kegon-winter-900.webp | ツアー：日光 | https://unsplash.com/photos/1FlWhPSySI8 | Pablo Herrera | 華厳の滝（冬・虹） |
 | tour-kamakura-coast-fuji-900.webp | ツアー：鎌倉 | https://unsplash.com/photos/lgbCK1cddys | note thanun | 鎌倉の海岸と富士山（ページに場所の表記なし） |
 | inquiry-moss-sunlit-*.webp | 問い合わせの帯 | https://unsplash.com/photos/HIhekFjWjro | Syadza Salsabyla | 京都の苔庭（寺名の表記なし） |
+| guides-kyoto-yasaka-night-*.webp | ガイドについて | https://unsplash.com/photos/fqqneZ8Fwxs | Tobias Reich | 京都・東山（八坂の塔へ続く夜の石畳。塔は公道からの遠景） |
 | blog-stone-steps-900.webp | ブログ：ガイドの選び方 | https://unsplash.com/photos/4rzJsZhxF7Y | Jayrome Balicol | 鹽竈神社（宮城） |
 | blog-tokyo-tower-900.webp | ブログ：東京の宿 | https://unsplash.com/photos/IocJwyqRv3M | Louie Martinez | 芝公園周辺（東京タワーと街並み。東京タワーは商標だが風景の一部として写る） |
 
 ## サイトの既存写真（オーナー撮影・所有）
 - Manabu の写真：`src/assets/About_page_Manabu_team_photo.webp`
-- 紹介の写真（Manabu が浅草寺でおみくじを案内中）：`public/images/tour-photos/asakusa-omikuji-fortune-drawing.webp`
+- 紹介の写真（Manabu が隅田川沿いでスカイツリーを背に案内中）：`public/images/tour-photos/asakusa-skytree-guests-manabu.webp`
 - 申し込みの流れ（Manabu がグループに説明中）：`public/images/tour-photos/group-photo.webp`
-- ガイドについて（Manabu が浅草の路地を案内中）：`public/images/tour-photos/asakusa-backstreet-guiding.webp`
 - ツアー：皇居 `src/assets/imperial-palace.webp`
 - ブログ：ラーメン `public/images/blog/ramen-guide-hero.webp`
 

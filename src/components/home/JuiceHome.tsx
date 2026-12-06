@@ -67,7 +67,7 @@ const COPY = {
       ", a guide with 500+ tours. He selects the guide best suited to your interests and travel style, then coordinates everything from the first message to the day of the tour. On special occasions, Manabu himself will be your guide.",
     ],
     introCta: "About us",
-    introAlt: "Manabu helping guests draw omikuji fortunes at Senso-ji in Asakusa",
+    introAlt: "Manabu guiding guests along the Sumida River with Tokyo Skytree in view",
     figures: [
       ["20+", "Guides"],
       ["2", "Languages"],
@@ -86,7 +86,7 @@ const COPY = {
     guidesEyebrow: "Guides",
     guidesH2: ["Access to Japan's best", "local guides"],
     guidesLead: "Our guides know their own regions deeply, from food and history to art and everyday local life.",
-    guidesAlt: "Manabu showing guests a quiet backstreet in Asakusa",
+    guidesAlt: "A lantern-lit stone lane leading to the Yasaka Pagoda in Kyoto at night",
     tabs: [
       [
         "Licensed & experienced",
@@ -139,7 +139,7 @@ const COPY = {
       ", un guía con más de 500 tours. Él selecciona al guía que mejor encaja con tus intereses y tu forma de viajar, y coordina todo desde el primer mensaje hasta el día del tour. En ocasiones especiales, el propio Manabu será tu guía.",
     ],
     introCta: "Sobre nosotros",
-    introAlt: "Manabu ayudando a sus clientes a sacar su omikuji (papel de la fortuna) en el templo Senso-ji de Asakusa",
+    introAlt: "Manabu guiando a sus clientes junto al río Sumida, con la Tokyo Skytree al fondo",
     figures: [
       ["20+", "Guías"],
       ["2", "Idiomas"],
@@ -158,7 +158,7 @@ const COPY = {
     guidesEyebrow: "Guías",
     guidesH2: ["Los mejores guías", "locales de Japón"],
     guidesLead: "Nuestros guías conocen a fondo su región: la gastronomía, la historia, el arte y la vida local. Incluye guías de habla hispana, algo poco común en Japón.",
-    guidesAlt: "Manabu mostrando a sus clientes una tranquila calle secundaria de Asakusa",
+    guidesAlt: "Un callejón empedrado iluminado por faroles hacia la pagoda Yasaka en Kioto, de noche",
     tabs: [
       [
         "Con licencia y experiencia",
@@ -273,12 +273,11 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
           </div>
           <div className="jh-intro__media">
             <img
-              src="/images/tour-photos/asakusa-omikuji-fortune-drawing.webp"
+              src="/images/tour-photos/asakusa-skytree-guests-manabu.webp"
               alt={t.introAlt}
               loading="lazy"
-              width={1600}
-              height={1200}
-              style={{ objectPosition: "58% 50%" }}
+              width={1200}
+              height={1600}
             />
           </div>
         </div>
@@ -334,12 +333,13 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
         <div className="jh-container jh-guides__grid">
           <div className="jh-guides__media">
             <img
-              src="/images/tour-photos/asakusa-backstreet-guiding.webp"
+              src={`${IMG}/guides-kyoto-yasaka-night-1000.webp`}
+              srcSet={`${IMG}/guides-kyoto-yasaka-night-600.webp 600w, ${IMG}/guides-kyoto-yasaka-night-1000.webp 1000w`}
+              sizes="(max-width: 800px) 100vw, 50vw"
               alt={t.guidesAlt}
               loading="lazy"
-              width={1600}
-              height={1200}
-              style={{ objectPosition: "58% 50%" }}
+              width={1000}
+              height={1250}
             />
           </div>
           <div className="jh-guides__content">
