@@ -67,7 +67,7 @@ const COPY = {
       ", a guide with 500+ tours. He selects the guide best suited to your interests and travel style, then coordinates everything from the first message to the day of the tour. On special occasions, Manabu himself will be your guide.",
     ],
     introCta: "About us",
-    introAlt: "Manabu guiding guests along the Sumida River with Tokyo Skytree in view",
+    introAlt: "Manabu talking with a group of guests at a shrine during a tour",
     figures: [
       ["20+", "Guides"],
       ["2", "Languages"],
@@ -76,7 +76,7 @@ const COPY = {
     ],
     procEyebrow: "How it works",
     procH2: "From inquiry to tour day",
-    procAlt: "Manabu talking with a group of guests at a shrine during a private tour",
+    procAlt: "Manabu showing guests a quiet backstreet in Asakusa",
     steps: [
       ["Inquiry", "Tell us your travel dates, region, and interests."],
       ["Matching", "Manabu reviews your request and selects the guide best suited to your trip."],
@@ -139,7 +139,7 @@ const COPY = {
       ", un guía con más de 500 tours. Él selecciona al guía que mejor encaja con tus intereses y tu forma de viajar, y coordina todo desde el primer mensaje hasta el día del tour. En ocasiones especiales, el propio Manabu será tu guía.",
     ],
     introCta: "Sobre nosotros",
-    introAlt: "Manabu guiando a sus clientes junto al río Sumida, con la Tokyo Skytree al fondo",
+    introAlt: "Manabu conversando con un grupo de clientes en un santuario durante un tour",
     figures: [
       ["20+", "Guías"],
       ["2", "Idiomas"],
@@ -148,7 +148,7 @@ const COPY = {
     ],
     procEyebrow: "Cómo funciona",
     procH2: "De la consulta al día del tour",
-    procAlt: "Manabu conversando con un grupo de clientes en un santuario durante un tour privado",
+    procAlt: "Manabu mostrando a sus clientes una tranquila calle secundaria de Asakusa",
     steps: [
       ["Consulta", "Cuéntanos tus fechas, la zona y tus intereses."],
       ["Asignación", "Manabu revisa tu solicitud y elige al guía más adecuado para tu viaje."],
@@ -273,11 +273,12 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
           </div>
           <div className="jh-intro__media">
             <img
-              src="/images/tour-photos/asakusa-skytree-guests-manabu.webp"
+              src="/images/tour-photos/group-photo.webp"
               alt={t.introAlt}
               loading="lazy"
-              width={1200}
-              height={1600}
+              width={1600}
+              height={1067}
+              style={{ objectPosition: "62% 50%" }}
             />
           </div>
         </div>
@@ -306,12 +307,12 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
           </div>
           <div className="jh-process__media">
             <img
-              src="/images/tour-photos/group-photo.webp"
+              src="/images/tour-photos/asakusa-backstreet-guiding.webp"
               alt={t.procAlt}
               loading="lazy"
               width={1600}
-              height={1067}
-              style={{ objectPosition: "50% 40%" }}
+              height={1200}
+              style={{ objectPosition: "50% 42%" }}
             />
           </div>
           <ol className="jh-process__steps">

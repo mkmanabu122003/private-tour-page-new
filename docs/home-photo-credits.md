@@ -22,8 +22,8 @@
 
 ## サイトの既存写真（オーナー撮影・所有）
 - Manabu の写真：`src/assets/About_page_Manabu_team_photo.webp`
-- 紹介の写真（Manabu が隅田川沿いでスカイツリーを背に案内中）：`public/images/tour-photos/asakusa-skytree-guests-manabu.webp`
-- 申し込みの流れ（Manabu がグループに説明中）：`public/images/tour-photos/group-photo.webp`
+- 紹介の写真（Manabu がグループに説明中）：`public/images/tour-photos/group-photo.webp`
+- 申し込みの流れ（Manabu が浅草の路地を案内中）：`public/images/tour-photos/asakusa-backstreet-guiding.webp`
 - ツアー：皇居 `src/assets/imperial-palace.webp`
 - ブログ：ラーメン `public/images/blog/ramen-guide-hero.webp`
 
