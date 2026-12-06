@@ -7,6 +7,8 @@ import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { GuideInsiderNoteEs } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsSensojiTemploMasVisitado = () => {
   return (
@@ -58,6 +60,7 @@ const EsSensojiTemploMasVisitado = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Respuesta Rápida — objetivo de fragmento destacado */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -289,6 +292,16 @@ const EsSensojiTemploMasVisitado = () => {
 
             {/* Preguntas Frecuentes */}
             <div className="mt-16">
+              <GygPicks
+                campaign="es-sensoji-templo-mas-visitado"
+                lang="es"
+                placement="before-faq"
+                items={[
+                  { label: "Tours a pie por Asakusa", query: "tour Asakusa" },
+                  { label: "Alquiler de kimono en Asakusa", query: "alquiler kimono Asakusa" },
+                  { label: "Paseos en rickshaw por Asakusa", query: "rickshaw Asakusa" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">

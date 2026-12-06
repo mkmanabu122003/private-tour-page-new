@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsComidaCallejeraTokio = () => {
   return (
@@ -50,6 +52,7 @@ const EsComidaCallejeraTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -232,6 +235,15 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* FAQ */}
+            <GygPicks
+              campaign="es-comida-callejera-tokio"
+              lang="es"
+              placement="before-faq"
+              items={[
+                { label: "Tours gastronómicos en Tokio", query: "tour gastronómico Tokio" },
+                { label: "Tours de comida callejera en Tokio", query: "tour comida callejera Tokio" },
+              ]}
+            />
             <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre comida callejera en Tokio

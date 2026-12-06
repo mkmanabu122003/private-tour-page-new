@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const SensojiMostVisited = () => {
   return (
@@ -56,6 +58,7 @@ const SensojiMostVisited = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Quick Answer Box — Featured Snippet target */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -231,6 +234,15 @@ const SensojiMostVisited = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="senso-ji-most-visited-temple"
+                placement="before-faq"
+                items={[
+                  { label: "Asakusa walking tours", query: "Asakusa walking tour" },
+                  { label: "Kimono rental in Asakusa", query: "Asakusa kimono rental" },
+                  { label: "Rickshaw rides in Asakusa", query: "Asakusa rickshaw" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

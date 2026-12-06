@@ -9,6 +9,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TsukijiMarketGuide = () => {
   return (
@@ -58,6 +60,7 @@ const TsukijiMarketGuide = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Quick Answer Box — Featured Snippet target */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -547,6 +550,14 @@ const TsukijiMarketGuide = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="tsukiji-market-guide"
+                placement="before-faq"
+                items={[
+                  { label: "Tsukiji food tours", query: "Tsukiji food tour" },
+                  { label: "Sushi-making classes in Tokyo", query: "sushi making class Tokyo" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

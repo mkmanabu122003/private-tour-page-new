@@ -5,6 +5,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TeamLabPlanetsVsBorderless = () => {
   return (
@@ -49,6 +51,7 @@ const TeamLabPlanetsVsBorderless = () => {
               ]} />
 
               <article>
+                <AffiliateDisclosure />
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Quick answer</p>
                   <h2>Pick Planets if you want a shorter, structured, hands-in-the-water experience — pick Borderless if you want to get lost and photograph.</h2>
@@ -200,6 +203,14 @@ const TeamLabPlanetsVsBorderless = () => {
                 />
 
                 {/* FAQ */}
+                <GygPicks
+                  campaign="teamlab-planets-vs-borderless"
+                  placement="before-faq"
+                  items={[
+                    { label: "teamLab Planets tickets", query: "teamLab Planets" },
+                    { label: "teamLab Borderless tickets", query: "teamLab Borderless" },
+                  ]}
+                />
                 <div className="section-eyebrow"><span>Section 05 · FAQ</span></div>
                 <h2 id="section-05-faq" className="scroll-mt-20">
                   Frequently Asked Questions

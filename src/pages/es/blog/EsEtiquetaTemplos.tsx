@@ -7,6 +7,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsEtiquetaTemplos = () => {
   return (
@@ -54,6 +56,7 @@ const EsEtiquetaTemplos = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -496,6 +499,15 @@ const EsEtiquetaTemplos = () => {
 
             {/* FAQ Section */}
             <div className="mt-16">
+              <GygPicks
+                campaign="es-etiqueta-templos-santuarios"
+                lang="es"
+                placement="before-faq"
+                items={[
+                  { label: "Ceremonias del té en Tokio", query: "ceremonia del té Tokio" },
+                  { label: "Meditación zen en Tokio", query: "meditación zen Tokio" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 09 · FAQ</span></div>
               <h2 id="section-09-faq" className="scroll-mt-20">
                 Preguntas Frecuentes

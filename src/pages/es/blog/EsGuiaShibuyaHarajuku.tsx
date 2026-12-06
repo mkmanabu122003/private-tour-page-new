@@ -9,6 +9,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderEsConfig } from "@/data/diagnostics/neighborhoodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsGuiaShibuyaHarajuku = () => {
   return (
@@ -52,6 +54,7 @@ const EsGuiaShibuyaHarajuku = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -305,6 +308,15 @@ const EsGuiaShibuyaHarajuku = () => {
               </div>
             </div>
           
+              <GygPicks
+                campaign="es-guia-shibuya-harajuku"
+                lang="es"
+                placement="article-end"
+                items={[
+                  { label: "Entradas para Shibuya Sky", query: "Shibuya Sky" },
+                  { label: "Tours gastronómicos en Harajuku", query: "tour gastronómico Harajuku" },
+                ]}
+              />
             </article>
 
             <BlogArticleAside />

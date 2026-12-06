@@ -9,6 +9,8 @@ import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { neighborhoodFinderConfig } from "@/data/diagnostics/neighborhoodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const AsakusaGuideNew = () => {
   return (
@@ -54,6 +56,7 @@ const AsakusaGuideNew = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -285,6 +288,15 @@ const AsakusaGuideNew = () => {
             </ul>
 
             {/* FAQ Section */}
+            <GygPicks
+              campaign="asakusa-guide"
+              placement="before-faq"
+              items={[
+                { label: "Asakusa food tours", query: "Asakusa food tour" },
+                { label: "Kimono rental in Asakusa", query: "Asakusa kimono rental" },
+                { label: "Sumida River cruises", query: "Sumida river cruise" },
+              ]}
+            />
             <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Frequently Asked Questions About Asakusa

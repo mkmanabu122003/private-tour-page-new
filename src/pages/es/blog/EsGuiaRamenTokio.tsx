@@ -8,6 +8,8 @@ import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsGuiaRamenTokio = () => {
   return (
@@ -52,6 +54,7 @@ const EsGuiaRamenTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               El año pasado, un cliente de Nueva York (un tipo serio con la comida, tenía su propio restaurante, sabía de lo que hablaba) me pidió que lo llevara al "mejor ramen de Tokio". Me detuve un momento. "El mejor ramen de Tokio depende de qué tipo de ramen te refieras", le dije. "Es como pedir la mejor pizza de Nueva York sin especificar si quieres masa fina, siciliana o napolitana."
@@ -215,6 +218,15 @@ const EsGuiaRamenTokio = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="es-guia-ramen-tokio"
+                lang="es"
+                placement="before-faq"
+                items={[
+                  { label: "Tours de ramen en Tokio", query: "tour de ramen Tokio" },
+                  { label: "Tours gastronómicos en Tokio", query: "tour gastronómico Tokio" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">

@@ -8,6 +8,8 @@ import { InlineCTA } from "@/components/blog/InlineCTA";
 import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const MountFujiFromTokyo = () => {
   return (
@@ -59,6 +61,7 @@ const MountFujiFromTokyo = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             <QuickAnswer
               answer="Yes, you can see Mt. Fuji from Tokyo — on roughly 40-60% of winter days (November through February), dropping to 10-20% in summer (May through September). The 100 km distance isn't the problem; humidity is. On the right morning, from the right viewpoint, Fuji-san looks close enough to reach out and touch from a tower in central Tokyo."
@@ -425,6 +428,13 @@ const MountFujiFromTokyo = () => {
             />
 
             {/* FAQ */}
+            <GygPicks
+              campaign="mount-fuji-from-tokyo"
+              placement="before-faq"
+              items={[
+                { label: "Mt Fuji day tours from Tokyo", query: "Mount Fuji day trip from Tokyo" },
+              ]}
+            />
             <div className="section-eyebrow"><span>Section 08 · FAQ</span></div>
             <h2 id="section-08-faq" className="scroll-mt-20">
               Frequently Asked Questions

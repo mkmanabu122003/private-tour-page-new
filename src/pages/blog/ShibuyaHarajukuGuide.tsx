@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderConfig } from "@/data/diagnostics/neighborhoodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const ShibuyaHarajukuGuide = () => {
   return (
@@ -50,6 +52,7 @@ const ShibuyaHarajukuGuide = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -315,6 +318,14 @@ const ShibuyaHarajukuGuide = () => {
               </div>
             </div>
           
+              <GygPicks
+                campaign="shibuya-harajuku-guide"
+                placement="article-end"
+                items={[
+                  { label: "Shibuya Sky tickets", query: "Shibuya Sky" },
+                  { label: "Harajuku food tours", query: "Harajuku food tour" },
+                ]}
+              />
             </article>
 
             <BlogArticleAside />

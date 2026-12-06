@@ -7,6 +7,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsExcursionYokohamaDesdeTokio = () => {
   return (
@@ -57,6 +59,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             <QuickAnswer
               answer="Sí, Yokohama merece la visita: está a solo 30 minutos de Tokio y parece una ciudad completamente diferente. Lo ideal es combinarla con media jornada: mañana en Yokohama, tarde en Kamakura."
@@ -227,6 +230,15 @@ const EsExcursionYokohamaDesdeTokio = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="es-excursion-yokohama-desde-tokio"
+                lang="es"
+                placement="before-faq"
+                items={[
+                  { label: "Tours por Yokohama", query: "tour Yokohama" },
+                  { label: "Museo Cup Noodles de Yokohama", query: "Cup Noodles Museum Yokohama" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas frecuentes</h2>
               <div className="faq-block space-y-8">

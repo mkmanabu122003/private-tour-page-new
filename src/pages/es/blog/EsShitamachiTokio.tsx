@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderEsConfig } from "@/data/diagnostics/neighborhoodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsShitamachiTokio = () => {
   return (
@@ -51,6 +53,7 @@ const EsShitamachiTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -270,6 +273,15 @@ const EsShitamachiTokio = () => {
             </p>
 
             {/* FAQ */}
+            <GygPicks
+              campaign="es-shitamachi-tokio"
+              lang="es"
+              placement="before-faq"
+              items={[
+                { label: "Tours a pie por Yanaka", query: "tour Yanaka" },
+                { label: "Clases de cocina en Tokio", query: "clase de cocina Tokio" },
+              ]}
+            />
             <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre el shitamachi de Tokio

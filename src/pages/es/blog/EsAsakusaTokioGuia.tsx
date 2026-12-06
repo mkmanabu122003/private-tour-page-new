@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderEsConfig } from "@/data/diagnostics/neighborhoodFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsAsakusaTokioGuia = () => {
   return (
@@ -51,6 +53,7 @@ const EsAsakusaTokioGuia = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -218,6 +221,16 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* FAQ */}
+            <GygPicks
+              campaign="es-asakusa-tokio-guia"
+              lang="es"
+              placement="before-faq"
+              items={[
+                { label: "Tours gastronómicos en Asakusa", query: "tour gastronómico Asakusa" },
+                { label: "Alquiler de kimono en Asakusa", query: "alquiler kimono Asakusa" },
+                { label: "Cruceros por el río Sumida", query: "crucero río Sumida" },
+              ]}
+            />
             <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas Frecuentes Sobre Asakusa

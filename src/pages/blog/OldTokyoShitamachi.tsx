@@ -7,6 +7,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { neighborhoodFinderConfig } from "@/data/diagnostics/neighborhoodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const OldTokyoShitamachi = () => {
   return (
@@ -51,6 +53,7 @@ const OldTokyoShitamachi = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               A guest from London once looked at me halfway through a tour of Asakusa and asked: "Where did old Tokyo go?" It's a fair question. You land in a city of glass towers, LED screens, and train stations that process more passengers daily than most airports handle in a year. The Tokyo you see from the bullet train window looks like it was built last Tuesday.
@@ -235,6 +238,14 @@ const OldTokyoShitamachi = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="old-tokyo-shitamachi"
+                placement="before-faq"
+                items={[
+                  { label: "Yanaka walking tours", query: "Yanaka walking tour" },
+                  { label: "Cooking classes in Tokyo", query: "cooking class Tokyo" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

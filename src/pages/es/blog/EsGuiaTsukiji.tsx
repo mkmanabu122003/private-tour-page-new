@@ -9,6 +9,8 @@ import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsGuiaTsukiji = () => {
   return (
@@ -52,6 +54,7 @@ const EsGuiaTsukiji = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Featured Snippet / Summary Box */}
             <div className="bg-accent/5 border border-accent/20 rounded-lg p-6 mb-10">
@@ -391,6 +394,15 @@ const EsGuiaTsukiji = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="es-guia-tsukiji"
+                lang="es"
+                placement="before-faq"
+                items={[
+                  { label: "Tours gastronómicos en Tsukiji", query: "tour gastronómico Tsukiji" },
+                  { label: "Clases de sushi en Tokio", query: "clase de sushi Tokio" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">

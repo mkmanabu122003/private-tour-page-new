@@ -6,6 +6,8 @@ import { QuickAnswer } from "@/components/blog/QuickAnswer";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const YokohamaDayTrip = () => {
   return (
@@ -55,6 +57,7 @@ const YokohamaDayTrip = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             <QuickAnswer
               answer="Yes, Yokohama is worth visiting — it's only 30 minutes from Tokyo and feels like a completely different city. Best combined with a half-day: morning in Yokohama, afternoon in Kamakura."
@@ -208,6 +211,14 @@ const YokohamaDayTrip = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="yokohama-day-trip-from-tokyo"
+                placement="before-faq"
+                items={[
+                  { label: "Yokohama tours", query: "Yokohama tour" },
+                  { label: "Cup Noodles Museum Yokohama", query: "Cup Noodles Museum Yokohama" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">

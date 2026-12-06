@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsTeamlabPlanetsVsBorderless = () => {
   return (
@@ -50,6 +52,7 @@ const EsTeamlabPlanetsVsBorderless = () => {
               ]} />
 
               <article>
+                <AffiliateDisclosure lang="es" />
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Respuesta rápida</p>
                   <h2>Elige Planets si quieres una experiencia más corta, guiada y con los pies en el agua; elige Borderless si quieres perderte y fotografiar.</h2>
@@ -201,6 +204,15 @@ const EsTeamlabPlanetsVsBorderless = () => {
                 />
 
                 {/* FAQ */}
+                <GygPicks
+                  campaign="es-teamlab-planets-vs-borderless"
+                  lang="es"
+                  placement="before-faq"
+                  items={[
+                    { label: "Entradas para teamLab Planets", query: "teamLab Planets" },
+                    { label: "Entradas para teamLab Borderless", query: "teamLab Borderless" },
+                  ]}
+                />
                 <div className="section-eyebrow"><span>Sección 05 · Preguntas Frecuentes</span></div>
                 <h2 id="section-05-faq" className="scroll-mt-20">
                   Preguntas Frecuentes

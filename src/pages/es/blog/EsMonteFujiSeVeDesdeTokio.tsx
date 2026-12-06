@@ -6,6 +6,8 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsMonteFujiSeVeDesdeTokio = () => {
   return (
@@ -50,6 +52,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -379,6 +382,14 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </p>
 
             {/* Preguntas frecuentes */}
+            <GygPicks
+              campaign="es-monte-fuji-se-ve-desde-tokio"
+              lang="es"
+              placement="before-faq"
+              items={[
+                { label: "Excursiones al monte Fuji desde Tokio", query: "excursión monte Fuji desde Tokio" },
+              ]}
+            />
             <div className="section-eyebrow"><span>Sección 07 · FAQ</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas Frecuentes

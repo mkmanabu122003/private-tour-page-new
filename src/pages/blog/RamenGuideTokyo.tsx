@@ -7,6 +7,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygPicks } from "@/components/affiliate/GygPicks";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const RamenGuideTokyo = () => {
   return (
@@ -51,6 +53,7 @@ const RamenGuideTokyo = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               Last year, a client from New York (a serious food person, ran a restaurant, knew his stuff) asked me to take him to the "best ramen in Tokyo." I paused. "The best ramen in Tokyo depends on what kind of ramen you mean," I said. "That's like asking for the best pizza in New York without specifying thin-crust, Sicilian, or Neapolitan."
@@ -186,6 +189,14 @@ const RamenGuideTokyo = () => {
 
             {/* FAQ */}
             <div className="mt-16">
+              <GygPicks
+                campaign="ramen-guide-tokyo"
+                placement="before-faq"
+                items={[
+                  { label: "Tokyo ramen tours", query: "Tokyo ramen tour" },
+                  { label: "Tokyo food tours", query: "Tokyo food tour" },
+                ]}
+              />
               <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Frequently Asked Questions</h2>
               <div className="faq-block space-y-8">
