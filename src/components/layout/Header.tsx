@@ -102,12 +102,12 @@ export const Header = () => {
 
   if (isEs) {
     return (
-      <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[#fcfbf9]/90 backdrop-blur-md border-b border-[#dddddd]/70">
         <nav className="container-section">
           <div className="flex items-center justify-between h-16 md:h-20">
             <Link to="/es" className="flex items-center gap-3" aria-label="Tanuki Tabi Travel">
               <img src="/images/logo-mark.webp" alt="" className="h-10 w-10 md:h-12 md:w-12" width={48} height={48} />
-              <span className="font-serif text-lg md:text-2xl font-medium tracking-[0.02em] text-foreground">
+              <span className="font-sans text-[12px] md:text-[13px] font-normal uppercase tracking-[0.1em] text-foreground">
                 Tanuki Tabi Travel
               </span>
             </Link>
@@ -116,7 +116,7 @@ export const Header = () => {
             <div className="hidden md:flex items-center gap-8">
               <Link
                 to="/es"
-                className={`text-sm font-medium transition-colors link-underline ${
+                className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                   location.pathname === "/es" || location.pathname === "/es/"
                     ? "text-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -129,7 +129,7 @@ export const Header = () => {
               <div className="relative" ref={dropdownRef}>
                 <button
                   onClick={() => setToursDropdownOpen(!toursDropdownOpen)}
-                  className={`flex items-center gap-1 text-sm font-medium transition-colors link-underline ${
+                  className={`flex items-center gap-1 text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                     location.pathname.startsWith("/es/tours")
                       ? "text-foreground"
                       : "text-muted-foreground hover:text-foreground"
@@ -188,7 +188,7 @@ export const Header = () => {
               <div className="relative" ref={blogDropdownRef}>
                 <button
                   onClick={() => setBlogDropdownOpen(!blogDropdownOpen)}
-                  className={`flex items-center gap-1 text-sm font-medium transition-colors link-underline ${
+                  className={`flex items-center gap-1 text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                     location.pathname.startsWith("/es/blog")
                       ? "text-foreground"
                       : "text-muted-foreground hover:text-foreground"
@@ -238,7 +238,7 @@ export const Header = () => {
 
               <Link
                 to="/es/faq"
-                className={`text-sm font-medium transition-colors link-underline ${
+                className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                   location.pathname === "/es/faq"
                     ? "text-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -249,7 +249,7 @@ export const Header = () => {
 
               <Link
                 to="/es/about"
-                className={`text-sm font-medium transition-colors link-underline ${
+                className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                   location.pathname === "/es/about"
                     ? "text-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -260,7 +260,7 @@ export const Header = () => {
 
               <Link
                 to="/es/contact"
-                className={`text-sm font-medium transition-colors link-underline ${
+                className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                   location.pathname === "/es/contact"
                     ? "text-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -463,13 +463,13 @@ export const Header = () => {
 
   // English Header (original)
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[#fcfbf9]/90 backdrop-blur-md border-b border-[#dddddd]/70">
       <nav className="container-section">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3" aria-label="Tanuki Tabi Travel">
             <img src="/images/logo-mark.webp" alt="" className="h-10 w-10 md:h-12 md:w-12" width={48} height={48} />
-            <span className="font-serif text-lg md:text-2xl font-medium tracking-[0.02em] text-foreground">
+            <span className="font-sans text-[12px] md:text-[13px] font-normal uppercase tracking-[0.1em] text-foreground">
               Tanuki Tabi Travel
             </span>
           </Link>
@@ -478,7 +478,7 @@ export const Header = () => {
           <div className="hidden md:flex items-center gap-8">
             <Link
               to="/"
-              className={`text-sm font-medium transition-colors link-underline ${
+              className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                 location.pathname === "/"
                   ? "text-foreground"
                   : "text-muted-foreground hover:text-foreground"
@@ -491,7 +491,7 @@ export const Header = () => {
             <div className="relative" ref={dropdownRef}>
               <button
                 onClick={() => setToursDropdownOpen(!toursDropdownOpen)}
-                className={`flex items-center gap-1 text-sm font-medium transition-colors link-underline ${
+                className={`flex items-center gap-1 text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                   location.pathname.startsWith("/tours")
                     ? "text-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -563,7 +563,7 @@ export const Header = () => {
             <div className="relative" ref={blogDropdownRef}>
               <button
                 onClick={() => setBlogDropdownOpen(!blogDropdownOpen)}
-                className={`flex items-center gap-1 text-sm font-medium transition-colors link-underline ${
+                className={`flex items-center gap-1 text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                   location.pathname.startsWith("/blog")
                     ? "text-foreground"
                     : "text-muted-foreground hover:text-foreground"
@@ -613,7 +613,7 @@ export const Header = () => {
 
             <Link
               to="/faq"
-              className={`text-sm font-medium transition-colors link-underline ${
+              className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                 location.pathname === "/faq"
                   ? "text-foreground"
                   : "text-muted-foreground hover:text-foreground"
@@ -624,7 +624,7 @@ export const Header = () => {
 
             <Link
               to="/about"
-              className={`text-sm font-medium transition-colors link-underline ${
+              className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                 location.pathname === "/about"
                   ? "text-foreground"
                   : "text-muted-foreground hover:text-foreground"
@@ -635,7 +635,7 @@ export const Header = () => {
 
             <Link
               to="/contact"
-              className={`text-sm font-medium transition-colors link-underline ${
+              className={`text-[12px] font-normal uppercase tracking-[0.06em] transition-colors link-underline ${
                 location.pathname === "/contact"
                   ? "text-foreground"
                   : "text-muted-foreground hover:text-foreground"
