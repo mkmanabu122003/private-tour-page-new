@@ -34,7 +34,7 @@ const ImperialPalaceTour2026 = () => {
           eyebrow="Booking Guide · Imperial Palace"
           title="Tokyo Imperial Palace Tour 2026: A Licensed Guide's Complete Guide"
           subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who walks the Imperial Palace grounds with clients almost weekly."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -48,7 +48,7 @@ const ImperialPalaceTour2026 = () => {
                   { num: "02", label: "Official tour: the 5 AM JST trap", href: "#section-02-official-tour" },
                   { num: "03", label: "East Gardens (no reservation)", href: "#section-03-east-gardens" },
                   { num: "04", label: "The walking route I use", href: "#section-04-walking-route" },
-                  { num: "05", label: "January 2 (一般参賀)", href: "#section-05-january-2" },
+                  { num: "05", label: "January 2, 2027 (一般参賀)", href: "#section-05-january-2" },
                   { num: "06", label: "Licensed guide vs audio tour", href: "#section-06-vs-audio" },
                   { num: "07", label: "How I run my tour", href: "#section-07-how-i-run" },
                   { num: "08", label: "FAQ", href: "#section-08-faq" },
@@ -249,27 +249,36 @@ const ImperialPalaceTour2026 = () => {
                 {/* SECTION 05 */}
                 <div className="section-eyebrow"><span>Section 05 · January 2</span></div>
                 <h2 id="section-05-january-2" className="scroll-mt-20">
-                  January 2: the one day the Emperor appears in person
+                  January 2: the New Year Greeting, when the Emperor appears in person
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Once a year, the inner palace grounds — normally closed except by official tour — are opened to the general public for the <strong className="text-foreground">New Year Greeting (新年一般参賀)</strong>. The Emperor and Empress appear on a balcony of the Chowa-Den hall and address the crowd assembled in the East Court.
+                  Twice a year, the inner palace grounds — normally closed except by official tour — are opened to the general public without a reservation. The bigger of the two is the <strong className="text-foreground">New Year Greeting (新年一般参賀)</strong> on January 2: the Emperor and Empress appear on a balcony of the Chowa-Den hall and address the crowd assembled in the East Court. The other is the Emperor's Birthday Greeting on February 23 (more below).
                 </p>
 
-                <h3>2026 schedule (reference)</h3>
+                <h3>2027 schedule (Saturday, January 2)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  In 2026, the New Year Greeting took place on <strong className="text-foreground">January 2</strong>. The main entrance gate (Nijubashi) was open from 9:30 AM to 2:10 PM. The Imperial Family made five balcony appearances throughout the day (approximately 10:10, 11:00, 11:50, 13:30, and 14:20). Exit gates included Sakashita-mon, Kikyo-mon, Ote-mon, and Inui-mon.
+                  According to the Imperial Household Agency's notice, entry through the <strong className="text-foreground">Main Gate (正門, the Nijubashi gate)</strong> runs from <strong className="text-foreground">9:30 AM to 2:10 PM</strong>, with bag checks accepted until around 2:00 PM. The Emperor and Empress are scheduled to appear about five times: around <strong className="text-foreground">10:10, 11:00, 11:50, 1:30 PM and 2:20 PM</strong>. You leave through Sakashita-mon, Kikyo-mon, Ote-mon or Inui-mon. Admission is free.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  The agency asks people not to line up near the Outer Garden on the evening of January 1 or in the small hours of January 2, and the event can be cancelled for snow or severe weather. Check the official notice again the day before.
                 </p>
 
                 <h3>What to expect</h3>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li>Heavy security screening at the gate (bag inspection, no large luggage)</li>
                   <li>Crowds in the tens of thousands across the day</li>
-                  <li>Each balcony appearance lasts a few minutes; visitors are asked to attend only one appearance to make room for others</li>
+                  <li>Each balcony appearance lasts a few minutes; visitors are asked to leave after one appearance so the next group can come in</li>
+                  <li>Keep bags small: suitcases and large luggage should go in a coin locker, and tripods, selfie sticks and flagpoles aren't allowed</li>
                   <li>No commentary system, no guides allowed (similar to the official tour rule)</li>
                 </ul>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  This is the only time of year you can walk into the inner palace grounds without a reservation. If you're in Tokyo on January 2 and want a once-in-a-lifetime moment, it's worth going early. For everyone else, this is interesting context but not a planning consideration.
+                  If you're in Tokyo on January 2 and want a once-in-a-lifetime moment, it's worth going early. The East Gardens are closed from December 28 to January 3, so you can't add them on the same day.
+                </p>
+
+                <h3>February 23: the Emperor's Birthday Greeting</h3>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  The Emperor's Birthday (天皇誕生日) is the second day the inner grounds open for a public greeting. In 2026 the morning entry ran from 9:30 to 11:20 AM through the Main Gate, with three balcony appearances at around 10:20, 11:00 and 11:40 AM. The 2027 details haven't been announced yet; the Imperial Household Agency usually publishes them a few weeks before.
                 </p>
 
                 {/* SECTION 06 */}
@@ -420,7 +429,7 @@ const ImperialPalaceTour2026 = () => {
                   <div>
                     <h3 className="text-foreground">Can you see the Emperor at the Imperial Palace?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Only on January 2 (New Year Greeting / 新年一般参賀), when the Emperor and Empress appear on a balcony of the Chowa-Den hall and address the public from the East Court. The main gate (Nijubashi) opens at 9:30 AM, with five balcony appearances throughout the day. Heavy security screening, no guides allowed on the inner grounds that day either.
+                      Yes, on two days a year. On January 2 (New Year Greeting / 新年一般参賀), the Emperor and Empress appear on a balcony of the Chowa-Den hall about five times; in 2027 the Main Gate is open for entry from 9:30 AM to 2:10 PM. On February 23 (the Emperor's Birthday) there is a shorter morning greeting with a few appearances. Both are free, with heavy security screening at the gate.
                     </p>
                   </div>
                   <div>

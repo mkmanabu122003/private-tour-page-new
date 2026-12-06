@@ -35,7 +35,7 @@ const EsTourPalacioImperialTokio2026 = () => {
           eyebrow="Guía de Reserva · Palacio Imperial"
           title="Tour del Palacio Imperial de Tokio 2026: Guía Completa de un Guía Oficial"
           subtitle="Escrito por Manabu, Guía Intérprete Oficial Nacional (全国通訳案内士) que recorre los terrenos del Palacio Imperial con clientes casi cada semana."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -49,7 +49,7 @@ const EsTourPalacioImperialTokio2026 = () => {
                   { num: "02", label: "Tour oficial: la trampa de las 5 AM JST", href: "#section-02-tour-oficial" },
                   { num: "03", label: "Jardines del Este (sin reserva)", href: "#section-03-jardines" },
                   { num: "04", label: "La ruta a pie que uso", href: "#section-04-ruta" },
-                  { num: "05", label: "2 de enero (一般参賀)", href: "#section-05-enero-2" },
+                  { num: "05", label: "2 de enero de 2027 (一般参賀)", href: "#section-05-enero-2" },
                   { num: "06", label: "Guía oficial vs audio tour", href: "#section-06-vs-audio" },
                   { num: "07", label: "Cómo organizo mi tour", href: "#section-07-como" },
                   { num: "08", label: "FAQ", href: "#section-08-faq" },
@@ -250,27 +250,36 @@ const EsTourPalacioImperialTokio2026 = () => {
                 {/* SECCIÓN 05 */}
                 <div className="section-eyebrow"><span>Sección 05 · 2 de Enero</span></div>
                 <h2 id="section-05-enero-2" className="scroll-mt-20">
-                  2 de enero: el único día en que el Emperador aparece en persona
+                  2 de enero: el Saludo de Año Nuevo, cuando el Emperador aparece en persona
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Una vez al año, los terrenos interiores del palacio — normalmente cerrados salvo por tour oficial — se abren al público general para el <strong className="text-foreground">Saludo de Año Nuevo (新年一般参賀)</strong>. El Emperador y la Emperatriz aparecen en el balcón de la sala Chowa-Den y se dirigen al público reunido en la Corte Oriental.
+                  Dos veces al año, los terrenos interiores del palacio — normalmente cerrados salvo por tour oficial — se abren al público general sin reserva. La ocasión más grande es el <strong className="text-foreground">Saludo de Año Nuevo (新年一般参賀)</strong> del 2 de enero: el Emperador y la Emperatriz aparecen en el balcón de la sala Chowa-Den y se dirigen al público reunido en la Corte Oriental. La otra es el saludo por el cumpleaños del Emperador, el 23 de febrero (más abajo).
                 </p>
 
-                <h3>Programa de 2026 (referencia)</h3>
+                <h3>Programa de 2027 (sábado 2 de enero)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  En 2026, el Saludo de Año Nuevo tuvo lugar el <strong className="text-foreground">2 de enero</strong>. La puerta principal de entrada (Nijubashi) estuvo abierta de 9:30 a 14:10. La Familia Imperial realizó cinco apariciones en el balcón a lo largo del día (aproximadamente a las 10:10, 11:00, 11:50, 13:30 y 14:20). Las puertas de salida incluyeron Sakashita-mon, Kikyo-mon, Ote-mon e Inui-mon.
+                  Según el aviso de la Agencia de la Casa Imperial, la entrada por la <strong className="text-foreground">Puerta Principal (正門, la del puente Nijubashi)</strong> será de <strong className="text-foreground">9:30 a 14:10</strong>, y la revisión de bolsos se acepta hasta alrededor de las 14:00. El Emperador y la Emperatriz saldrán al balcón unas cinco veces: hacia las <strong className="text-foreground">10:10, 11:00, 11:50, 13:30 y 14:20</strong>. La salida es por Sakashita-mon, Kikyo-mon, Ote-mon o Inui-mon. La entrada es gratuita.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  La Agencia pide no hacer fila cerca del Jardín Exterior la tarde del 1 de enero ni de madrugada el día 2, y el evento puede cancelarse por nieve o mal tiempo. Revisa el aviso oficial otra vez el día anterior.
                 </p>
 
                 <h3>Qué esperar</h3>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li>Control de seguridad fuerte en la puerta (inspección de bolsos, sin equipaje grande)</li>
                   <li>Multitudes de decenas de miles a lo largo del día</li>
-                  <li>Cada aparición en el balcón dura unos minutos; se pide a los visitantes que asistan solo a una aparición para dejar sitio a otros</li>
+                  <li>Cada aparición en el balcón dura unos minutos; se pide a los visitantes que salgan después de una aparición para que pueda entrar el siguiente grupo</li>
+                  <li>Lleva poco equipaje: las maletas y bultos grandes van a un casillero, y no se permiten trípodes, palos para selfie ni astas de bandera</li>
                   <li>Sin sistema de comentarios, sin guías permitidos (similar a la regla del tour oficial)</li>
                 </ul>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Es la única época del año en que puedes entrar a los terrenos interiores del palacio sin reserva. Si estás en Tokio el 2 de enero y quieres un momento único en la vida, vale la pena ir temprano. Para todos los demás, esto es contexto interesante pero no una consideración de planificación.
+                  Si estás en Tokio el 2 de enero y quieres un momento único en la vida, vale la pena ir temprano. Los Jardines del Este cierran del 28 de diciembre al 3 de enero, así que no podrás sumarlos ese mismo día.
+                </p>
+
+                <h3>23 de febrero: el saludo por el cumpleaños del Emperador</h3>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  El cumpleaños del Emperador (天皇誕生日) es el segundo día en que los terrenos interiores se abren para un saludo público. En 2026, la entrada de la mañana fue de 9:30 a 11:20 por la Puerta Principal, con tres apariciones en el balcón hacia las 10:20, 11:00 y 11:40. Los detalles de 2027 aún no se han anunciado; la Agencia de la Casa Imperial suele publicarlos unas semanas antes.
                 </p>
 
                 {/* SECCIÓN 06 */}
@@ -417,7 +426,7 @@ const EsTourPalacioImperialTokio2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Se puede ver al Emperador en el Palacio Imperial?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Solo el 2 de enero (Saludo de Año Nuevo / 新年一般参賀), cuando el Emperador y la Emperatriz aparecen en el balcón de la sala Chowa-Den y se dirigen al público desde la Corte Oriental. La puerta principal (Nijubashi) abre a las 9:30, con cinco apariciones en balcón a lo largo del día. Control de seguridad fuerte; tampoco se admiten guías en los terrenos interiores ese día.
+                      Sí, dos días al año. El 2 de enero (Saludo de Año Nuevo / 新年一般参賀), el Emperador y la Emperatriz salen al balcón de la sala Chowa-Den unas cinco veces; en 2027 la Puerta Principal admite la entrada de 9:30 a 14:10. El 23 de febrero (cumpleaños del Emperador) hay un saludo más corto por la mañana, con pocas apariciones. Ambos son gratuitos y con un control de seguridad fuerte en la puerta.
                     </p>
                   </div>
                   <div>
