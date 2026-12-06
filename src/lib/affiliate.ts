@@ -19,7 +19,7 @@
  * Must match "Account Details" in the GetYourGuide Partner Portal. If it is
  * wrong, every click goes unattributed — check it there before deploying.
  */
-export const GYG_PARTNER_ID = "R298411";
+export const GYG_PARTNER_ID = "CFU5FYK";
 
 export type AffiliateLang = "en" | "es";
 
