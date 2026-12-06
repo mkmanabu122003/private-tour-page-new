@@ -17,7 +17,7 @@ export const Footer = () => {
                 <span className="font-serif text-base font-semibold tracking-[0.15em] text-primary-foreground uppercase">Tanuki Tabi Travel</span>
               </Link>
               <p className="mt-4 text-primary-foreground/70 max-w-sm leading-relaxed">
-                Tours privados por todo Japón con guías locales con licencia, elegidos personalmente por Manabu. Guías de habla hispana disponibles.
+                Tours privados a pie por Tokio y excursiones de día con guía con licencia oficial del gobierno.
                 Más de 500 tours completados. Valoración media de 4.86★.
               </p>
               <div className="flex items-center gap-4 mt-6">
@@ -108,7 +108,7 @@ export const Footer = () => {
           <div className="mt-12 pt-8 border-t border-primary-foreground/10">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/50">
               <p>&copy; {new Date().getFullYear()} Tanuki Tabi Travel por Manabu. Todos los derechos reservados.</p>
-              <p>Guías Privados por Todo Japón · Con base en Tokio</p>
+              <p>Guía Turístico Privado con Licencia Oficial · Tokio, Japón</p>
             </div>
           </div>
         </div>
@@ -128,7 +128,7 @@ export const Footer = () => {
               <span className="font-serif text-base font-semibold tracking-[0.15em] text-primary-foreground uppercase">Tanuki Tabi Travel</span>
             </Link>
             <p className="mt-4 text-primary-foreground/70 max-w-sm leading-relaxed">
-              Private tours across Japan with licensed local guides, personally matched by Manabu.
+              Private walking tours of Tokyo and day trips with a government-licensed guide.
               500+ tours completed. 4.86★ average rating.
             </p>
             <div className="flex items-center gap-4 mt-6">
@@ -219,7 +219,7 @@ export const Footer = () => {
         <div className="mt-12 pt-8 border-t border-primary-foreground/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/50">
             <p>&copy; {new Date().getFullYear()} Tanuki Tabi Travel by Manabu. All rights reserved.</p>
-            <p>Private Tour Guides Across Japan · Based in Tokyo</p>
+            <p>Government-Licensed Private Tour Guide · Tokyo, Japan</p>
           </div>
         </div>
       </div>

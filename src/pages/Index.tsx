@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Star } from "lucide-react";
+import { ArrowRight, Clock3, MessageSquare, ShieldCheck, Sparkles, Star, UsersRound, MapPin, CheckCircle2 } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { trackBookNowClick } from "@/lib/ga4";
 import { TourCard } from "@/components/tours/TourCard";
-import { AgencyHero, NetworkStats, HowItWorks, GuideNetwork, FounderNote } from "@/components/home/AgencySections";
 import { siteDisplayPrice } from "@/data/tourPrices";
 import {
   Carousel,
@@ -14,7 +13,10 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 
+// Hero image: group-photo.jpg from public/images/tour-photos/
+const heroGroupPhoto = "/images/tour-photos/group-photo.webp";
 import tourUeno from "@/assets/tour-ueno.webp";
+import guidePortrait from "@/assets/About_page_Manabu_team_photo.webp";
 import imperialPalace from "@/assets/imperial-palace.webp";
 
 const tours = [
@@ -120,6 +122,29 @@ const testimonials = [
   },
 ];
 
+const heroTrustSignals = [
+  {
+    icon: ShieldCheck,
+    label: "Licensed",
+    value: "Government certified",
+  },
+  {
+    icon: Sparkles,
+    label: "4.86★",
+    value: "Average rating",
+  },
+  {
+    icon: UsersRound,
+    label: "100%",
+    value: "Private, never shared",
+  },
+  {
+    icon: Clock3,
+    label: "24h",
+    value: "Typical reply time",
+  },
+];
+
 const tourMatchCards = [
   {
     title: "First Time in Tokyo",
@@ -147,6 +172,41 @@ const tourMatchCards = [
   },
 ];
 
+// Custom thin-line gold SVG icons for the "How It Works" section
+// (Plan A "Editorial Trust" idiom — Envelope / Itinerary scroll / Seal & ribbon)
+const InquireIcon = () => (
+  <svg viewBox="0 0 64 64" className="w-12 h-12 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="10" y="18" width="44" height="30" rx="1.5" />
+    <path d="M10 19 L32 36 L54 19" />
+    <path d="M10 47 L24 32" strokeWidth="1.25" opacity="0.7" />
+    <path d="M54 47 L40 32" strokeWidth="1.25" opacity="0.7" />
+    <circle cx="46" cy="14" r="3" fill="currentColor" fillOpacity="0.55" strokeWidth="1.1" />
+  </svg>
+);
+
+const PlanIcon = () => (
+  <svg viewBox="0 0 64 64" className="w-12 h-12 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="14" y="9" width="36" height="46" rx="1.5" />
+    <line x1="20" y1="20" x2="44" y2="20" strokeWidth="1.4" />
+    <line x1="20" y1="27" x2="44" y2="27" strokeWidth="1.4" />
+    <line x1="20" y1="34" x2="36" y2="34" strokeWidth="1.4" />
+    <line x1="20" y1="41" x2="40" y2="41" strokeWidth="1.4" />
+    <circle cx="42" cy="50" r="5.5" fill="currentColor" fillOpacity="0.55" strokeWidth="1.6" />
+    <path d="M39.2 50 L41.2 52 L45 47.5" stroke="#fffdf8" strokeWidth="1.75" />
+  </svg>
+);
+
+const ConfirmIcon = () => (
+  <svg viewBox="0 0 64 64" className="w-12 h-12 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <circle cx="32" cy="28" r="16" />
+    <circle cx="32" cy="28" r="11" strokeWidth="1" strokeDasharray="2 2" />
+    <path d="M25 28 L30 33 L40 22" strokeWidth="2" />
+    <path d="M22 42 L28 56 L32 50 L36 56 L42 42" fill="currentColor" fillOpacity="0.5" strokeWidth="1.4" />
+  </svg>
+);
+
+const highlightStyle = { background: "linear-gradient(transparent 62%, #f4e5b6 62%)" };
+
 const Index = () => {
   return (
     <Layout>
@@ -161,14 +221,175 @@ const Index = () => {
         ]}
       />
 
-      {/* Agency positioning (docs/design-proposal.md, direction A):
-          hero → network in numbers → how it works → guide network → founder.
-          Sections are shared with /es via components/home/AgencySections. */}
-      <AgencyHero lang="en" />
-      <NetworkStats lang="en" />
-      <HowItWorks lang="en" />
-      <GuideNetwork lang="en" />
-      <FounderNote lang="en" />
+      {/* Hero Section */}
+      <section className="relative min-h-[78vh] md:min-h-[82vh] flex items-center overflow-hidden">
+        {/* Background image — clicking the visible area (around the headline)
+            scrolls to Featured Tours, capturing dead-click intent observed in
+            Clarity (PC dead click 17% in the 2026-04-26 window). The CTA
+            buttons sit in a sibling <div> above this and remain unaffected. */}
+        <div
+          className="absolute inset-0 cursor-pointer"
+          onClick={() => {
+            document
+              .getElementById("featured-tours")
+              ?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }}
+          role="button"
+          tabIndex={0}
+          aria-label="See featured tours"
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              document
+                .getElementById("featured-tours")
+                ?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          }}
+        >
+          <img
+            src={heroGroupPhoto}
+            alt="Group photo with guests during a private Tokyo walking tour"
+            className="w-full h-full object-cover"
+            fetchpriority="high"
+            width={1600}
+            height={900}
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.68)_0%,rgba(0,0,0,0.52)_42%,rgba(0,0,0,0.18)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/30 to-transparent" />
+        </div>
+
+        <div className="relative container-section py-20 md:py-24">
+          <div className="max-w-[690px]">
+            <h1
+              className="max-w-3xl text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl animate-fade-in-up"
+              style={{
+                animationDelay: "0.16s",
+                textShadow: "0 1px 2px rgba(0,0,0,0.55), 0 2px 24px rgba(0,0,0,0.45)",
+              }}
+            >
+              Tokyo Private Walking Tours{" "}
+              <span className="text-[#f4e5b6]">with a Licensed Local Guide</span>
+            </h1>
+            <p
+              className="mt-6 max-w-2xl text-lg leading-[1.6] text-white/95 md:text-xl animate-fade-in-up"
+              style={{
+                animationDelay: "0.26s",
+                textShadow: "0 1px 14px rgba(0,0,0,0.45)",
+              }}
+            >
+              A private Tokyo tour shaped around your interests, pace, and questions.
+            </p>
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center animate-fade-in-up" style={{ animationDelay: "0.34s" }}>
+              <Link to="/contact" data-cta="book-now-hero" className="btn-accent-lg" onClick={() => trackBookNowClick("Request Your Private Tour", "hero")}>
+                Request Your Private Tour
+                <ArrowRight className="btn-arrow" />
+              </Link>
+              <Link to="/tours" className="group inline-flex items-center justify-center rounded-full bg-[#fffdf8] px-7 py-4 text-base font-semibold text-[#171717] shadow-[0_2px_10px_rgba(0,0,0,0.18)] transition-all duration-300 ease-out hover:bg-[#f8f7f1] hover:shadow-[0_6px_22px_rgba(0,0,0,0.30)] hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#fffdf8]">
+                See Tour Options
+                <ArrowRight className="btn-arrow" />
+              </Link>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Signals */}
+      <section className="border-b border-border bg-card">
+        <div className="container-section">
+          <div
+            className="grid gap-y-7 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-border"
+            aria-label="Trust signals"
+          >
+            {heroTrustSignals.map((signal) => (
+              <div
+                key={signal.label}
+                className="flex items-center gap-5 lg:px-8 first:lg:pl-0 last:lg:pr-0"
+              >
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-background border-[1.5px] border-border text-muted-foreground">
+                  <signal.icon className="h-[22px] w-[22px]" strokeWidth={1.75} aria-hidden="true" />
+                </div>
+                <div>
+                  <p className="font-serif text-[2rem] font-semibold leading-none tracking-tight text-foreground lining-nums">
+                    {signal.label}
+                  </p>
+                  <p className="mt-2 text-[11px] font-bold uppercase tracking-[0.18em] text-muted-foreground">
+                    {signal.value}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About / Meet Manabu — moved up to put the personal-brand differentiator
+          right after Trust strip. Funnel: brand → credentials → person → voice
+          (testimonials) → product. */}
+      <section className="py-20 md:py-28">
+        <div className="container-section">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
+                <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
+                Your Guide
+              </p>
+              <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
+                Meet Manabu, Your Licensed Tokyo Guide
+              </h2>
+              <p className="mt-4 text-body">
+                I'm Manabu, a National Government Licensed Guide Interpreter
+                (全国通訳案内士) with over 500 tours completed and a 4.86-star
+                average rating. Born in Kanazawa, raised in Kyoto, and now based
+                in Tokyo, I bring insights from across Japan's rich cultural
+                regions.
+              </p>
+              <p className="mt-4 text-body">
+                My approach is simple: in the first 30 minutes, I learn what
+                excites you, then{" "}
+                <span className="font-semibold text-foreground" style={highlightStyle}>
+                  I adapt the tour in real time.
+                </span>{" "}
+                It's not a lecture. It's a conversation.
+              </p>
+
+              <div className="mt-8 flex flex-wrap gap-x-12 gap-y-5 py-5 border-y border-border">
+                <div>
+                  <p className="font-serif text-[2.25rem] font-semibold text-accent leading-none tracking-tight mb-1.5 lining-nums">500+</p>
+                  <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-muted-foreground">Private tours</p>
+                </div>
+                <div>
+                  <p className="font-serif text-[2.25rem] font-semibold text-accent leading-none tracking-tight mb-1.5">Native</p>
+                  <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-muted-foreground">Japanese guide</p>
+                </div>
+                <div>
+                  <p className="font-serif text-[2.25rem] font-semibold text-accent leading-none tracking-tight mb-1.5">EN · ES</p>
+                  <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-muted-foreground">Languages</p>
+                </div>
+              </div>
+
+              <Link to="/about" className="btn-outline mt-8 inline-flex">
+                Learn more about your guide
+                <ArrowRight className="btn-arrow" />
+              </Link>
+            </div>
+
+            <div className="relative">
+              <div className="aspect-[3/4] rounded-lg overflow-hidden shadow-[var(--shadow-medium)]">
+                <img
+                  src={guidePortrait}
+                  alt="Manabu, government-licensed Tokyo tour guide, ready to lead a private walking tour"
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                  width={600}
+                  height={800}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Testimonials — moved up from below Featured Tours so credibility
           via real guest words reaches users before the 30% scroll dropoff
@@ -177,8 +398,9 @@ const Index = () => {
       <section className="py-20 md:py-28 bg-card border-b border-border">
         <div className="container-section">
           <div className="mb-12 max-w-3xl">
-            <p className="eyebrow mb-4">
-              Reviews from Manabu's tours
+            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
+              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
+              Guest Reviews
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
               What Travelers Say
@@ -252,11 +474,75 @@ const Index = () => {
         </div>
       </section>
 
+      {/* How It Works — moved up so the booking process appears before product
+          discovery, removing friction ("is this complicated?") before users
+          invest in evaluating tours. */}
+      <section className="py-20 md:py-28 bg-accent/5 border-y border-accent/10">
+        <div className="container-section">
+          <div className="mb-14 max-w-3xl">
+            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
+              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
+              Simple Booking
+            </p>
+            <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
+              How It Works
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-12">
+            <div className="text-center">
+              <div className="w-24 h-24 rounded-full bg-accent/[0.06] border-[1.5px] border-accent/30 mx-auto mb-6 flex items-center justify-center shadow-[0_0_0_6px_rgba(201,168,76,0.05)]">
+                <InquireIcon />
+              </div>
+              <p className="text-xs font-semibold text-accent tracking-widest uppercase mb-3">Step 1 · 2 min</p>
+              <h3 className="font-serif text-2xl md:text-[1.625rem] font-semibold leading-[1.2] tracking-tight text-foreground mb-4">
+                Send Your Request
+              </h3>
+              <p className="text-base text-muted-foreground leading-[1.65]">
+                Tell me your dates and what excites you about Tokyo.{" "}
+                <span className="font-semibold text-foreground" style={highlightStyle}>
+                  Free to ask anything — no commitment.
+                </span>
+              </p>
+            </div>
+            <div className="text-center">
+              <div className="w-24 h-24 rounded-full bg-accent/[0.06] border-[1.5px] border-accent/30 mx-auto mb-6 flex items-center justify-center shadow-[0_0_0_6px_rgba(201,168,76,0.05)]">
+                <PlanIcon />
+              </div>
+              <p className="text-xs font-semibold text-accent tracking-widest uppercase mb-3">Step 2 · Within 24h</p>
+              <h3 className="font-serif text-2xl md:text-[1.625rem] font-semibold leading-[1.2] tracking-tight text-foreground mb-4">
+                Get Your Custom Plan
+              </h3>
+              <p className="text-base text-muted-foreground leading-[1.65]">
+                I reply within 24 hours with a personalized itinerary and quote. Adjust as much as you want before paying.
+              </p>
+            </div>
+            <div className="text-center">
+              <div className="w-24 h-24 rounded-full bg-accent/[0.06] border-[1.5px] border-accent/30 mx-auto mb-6 flex items-center justify-center shadow-[0_0_0_6px_rgba(201,168,76,0.05)]">
+                <ConfirmIcon />
+              </div>
+              <p className="text-xs font-semibold text-accent tracking-widest uppercase mb-3">Step 3 · Tour Day</p>
+              <h3 className="font-serif text-2xl md:text-[1.625rem] font-semibold leading-[1.2] tracking-tight text-foreground mb-4">
+                Confirm Your Day
+              </h3>
+              <p className="text-base text-muted-foreground leading-[1.65]">
+                Approve the plan,{" "}
+                <span className="font-semibold text-foreground" style={highlightStyle}>
+                  pay only when you're ready,
+                </span>{" "}
+                then meet me in Tokyo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Tour Finder */}
       <section className="py-16 md:py-20 bg-background border-b border-border">
         <div className="container-section">
           <div className="max-w-3xl mb-10">
-            <p className="eyebrow mb-4">
+            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
+              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
               Start Here
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
@@ -291,7 +577,7 @@ const Index = () => {
                   <p className="mt-3 text-[0.95rem] leading-[1.6] text-muted-foreground">
                     {card.description}
                   </p>
-                  <div className="mt-auto pt-6 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-accent-ink">
+                  <div className="mt-auto pt-6 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-accent">
                     <span>See recommended tour</span>
                     <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </div>
@@ -302,11 +588,11 @@ const Index = () => {
 
           <div className="mt-8 rounded-lg border border-border bg-card px-5 py-4 sm:flex sm:items-center sm:justify-between sm:gap-6">
             <p className="text-sm leading-[1.6] text-muted-foreground">
-              Not sure where to start? Tell us your dates, interests, and pace, and we will suggest a route.
+              Not sure where to start? Tell me your dates, interests, and pace, and I will suggest a route.
             </p>
             <Link
               to="/tours/custom"
-              className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-ink sm:mt-0"
+              className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent sm:mt-0"
             >
               Custom private tour
               <ArrowRight className="h-4 w-4" />
@@ -319,7 +605,8 @@ const Index = () => {
       <section id="featured-tours" className="py-20 md:py-28 bg-secondary/30 scroll-mt-20">
         <div className="container-section">
           <div className="mb-12 max-w-3xl">
-            <p className="eyebrow mb-4">
+            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
+              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
               Explore Tokyo
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
@@ -363,7 +650,8 @@ const Index = () => {
       <section aria-label="Tour photos" className="py-20 md:py-28 bg-secondary/30">
         <div className="container-section">
           <div className="mb-12 max-w-3xl">
-            <p className="eyebrow mb-4">
+            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
+              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
               Real Tours
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
@@ -417,17 +705,17 @@ const Index = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 md:py-28 bg-indigo text-indigo-foreground">
+      <section className="py-20 md:py-28 bg-primary text-primary-foreground">
         <div className="container-section text-center">
-          <p className="inline-flex items-center justify-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#f4e5b6] mb-4">
+          <p className="inline-flex items-center justify-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent mb-4">
             <span className="h-px w-8 bg-accent" aria-hidden="true" />
-            Plan your trip
+            Plan your Tokyo day
             <span className="h-px w-8 bg-accent" aria-hidden="true" />
           </p>
-          <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight">Ready to Explore Japan?</h2>
-          <p className="mt-4 text-indigo-foreground/80 max-w-xl mx-auto">
-            Tell us your dates and interests — we'll reply within 24 hours with a matched guide
-            and a personalized plan. Pay only when the plan feels right.
+          <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight">Ready to Explore Tokyo?</h2>
+          <p className="mt-4 text-primary-foreground/75 max-w-xl mx-auto">
+            Tell me your dates and interests — I'll send a personalized itinerary within 24 hours.
+            Pay only when the plan feels right.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -439,11 +727,11 @@ const Index = () => {
               Request a Tour
               <ArrowRight className="btn-arrow" />
             </Link>
-            <Link to="/tours" className="inline-flex items-center justify-center px-6 py-3 border-2 border-indigo-foreground/30 text-indigo-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-indigo-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-foreground/50">
+            <Link to="/tours" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">
               Browse Tours
             </Link>
           </div>
-          <p className="mt-5 text-xs text-indigo-foreground/65 tracking-wide">
+          <p className="mt-5 text-xs text-primary-foreground/55 tracking-wide">
             Reply within 24 hours · No deposit until you approve
           </p>
         </div>

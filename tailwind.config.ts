@@ -38,11 +38,6 @@ export default {
         accent: {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
-          ink: "hsl(var(--accent-ink))",
-        },
-        indigo: {
-          DEFAULT: "hsl(var(--indigo))",
-          foreground: "hsl(var(--indigo-foreground))",
         },
         highlight: {
           DEFAULT: "hsl(var(--highlight))",

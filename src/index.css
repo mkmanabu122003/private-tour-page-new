@@ -37,14 +37,6 @@
     --accent: 44 54% 54%;
     --accent-foreground: 0 0% 5%;
 
-    /* Text-safe gold — use for small gold text (eyebrows, step labels, links).
-       --accent (#C9A84C) is only ~2.2:1 on the background; this is ~5.8:1. */
-    --accent-ink: 40 62% 30%;
-
-    /* Indigo (ai-iro) — surfaces for the guide-network band and final CTA. */
-    --indigo: 222 38% 18%;
-    --indigo-foreground: 60 20% 97%;
-
     /* Subtle sage green for highlights */
     --highlight: 150 20% 45%;
     --highlight-foreground: 60 20% 97%;
@@ -104,10 +96,6 @@
 
     --accent: 44 54% 50%;
     --accent-foreground: 0 0% 5%;
-    --accent-ink: 44 54% 62%;
-
-    --indigo: 222 30% 14%;
-    --indigo-foreground: 60 10% 92%;
 
     --highlight: 150 25% 40%;
     --highlight-foreground: 60 10% 92%;
@@ -167,15 +155,6 @@
 
   .text-body {
     @apply text-base leading-relaxed text-muted-foreground;
-  }
-
-  /* Gold-rule eyebrow above section headings (site pages). */
-  .eyebrow {
-    @apply inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent-ink;
-  }
-  .eyebrow::before {
-    content: "";
-    @apply inline-block h-0.5 w-14 bg-accent;
   }
 
   .text-label {
@@ -338,7 +317,7 @@
     text-transform: uppercase;
     letter-spacing: 0.18em;
     font-weight: 700;
-    color: hsl(var(--accent-ink));
+    color: hsl(var(--accent));
   }
 
   /* Body sizing — overrides utility classes via element+class specificity */
@@ -386,7 +365,7 @@
     text-transform: uppercase;
     letter-spacing: 0.18em;
     font-weight: 700;
-    color: hsl(var(--accent-ink));
+    color: hsl(var(--accent));
     margin-bottom: 0.75rem;
   }
   .prose-editorial .quick-decision h2 {
