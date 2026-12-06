@@ -1,10 +1,11 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { Link } from "react-router-dom";
-import { ArrowRight, BadgeCheck, Footprints, Key, Star, MessageSquare, MapPin, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Star } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { trackBookNowClick } from "@/lib/ga4";
 import { TourCard } from "@/components/tours/TourCard";
+import { AgencyHero, NetworkStats, HowItWorks, GuideNetwork, FounderNote } from "@/components/home/AgencySections";
 import { siteDisplayPrice } from "@/data/tourPrices";
 import {
   Carousel,
@@ -13,12 +14,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import heroImage from "@/assets/sumida.webp";
 
-// Hero image: group-photo.jpg from public/images/tour-photos/
-const heroGroupPhoto = "/images/tour-photos/group-photo.webp";
 import tourUeno from "@/assets/tour-ueno.webp";
-import guidePortrait from "@/assets/About_page_Manabu_team_photo.webp";
 import imperialPalace from "@/assets/imperial-palace.webp";
 import hamarikyu from "@/assets/hamarikyu.webp";
 
@@ -108,33 +105,6 @@ const tours = [
   },
 ];
 
-const trustSignals = [
-  {
-    icon: BadgeCheck,
-    stat: "Oficial",
-    label: "Guía Certificado",
-    description: "Intérprete-guía nacional (全国通訳案内士)",
-  },
-  {
-    icon: Footprints,
-    stat: "500+",
-    label: "Tours Completados",
-    description: "Desde 2018, viajeros de 40+ países",
-  },
-  {
-    icon: Star,
-    stat: "4.86★",
-    label: "Valoración Media",
-    description: "De reseñas verificadas de huéspedes",
-  },
-  {
-    icon: Key,
-    stat: "100%",
-    label: "Tours Privados",
-    description: "Solo tu grupo. Sin extraños.",
-  },
-];
-
 const testimonials = [
   {
     text: "We did 3 tours in Tokyo and Manabu's was by far the most informative and engaging. He was very clear in his delivery and offered interesting cultural insights as sidebars to each venue we visited. Highly recommended!",
@@ -153,41 +123,6 @@ const testimonials = [
   },
 ];
 
-// Custom thin-line gold SVG icons for the "Cómo Reservar" section
-// (Plan A "Editorial Trust" idiom — Envelope / Itinerary scroll / Seal & ribbon)
-const InquireIcon = () => (
-  <svg viewBox="0 0 64 64" className="w-12 h-12 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <rect x="10" y="18" width="44" height="30" rx="1.5" />
-    <path d="M10 19 L32 36 L54 19" />
-    <path d="M10 47 L24 32" strokeWidth="1.25" opacity="0.7" />
-    <path d="M54 47 L40 32" strokeWidth="1.25" opacity="0.7" />
-    <circle cx="46" cy="14" r="3" fill="currentColor" fillOpacity="0.55" strokeWidth="1.1" />
-  </svg>
-);
-
-const PlanIcon = () => (
-  <svg viewBox="0 0 64 64" className="w-12 h-12 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <rect x="14" y="9" width="36" height="46" rx="1.5" />
-    <line x1="20" y1="20" x2="44" y2="20" strokeWidth="1.4" />
-    <line x1="20" y1="27" x2="44" y2="27" strokeWidth="1.4" />
-    <line x1="20" y1="34" x2="36" y2="34" strokeWidth="1.4" />
-    <line x1="20" y1="41" x2="40" y2="41" strokeWidth="1.4" />
-    <circle cx="42" cy="50" r="5.5" fill="currentColor" fillOpacity="0.55" strokeWidth="1.6" />
-    <path d="M39.2 50 L41.2 52 L45 47.5" stroke="#fffdf8" strokeWidth="1.75" />
-  </svg>
-);
-
-const ConfirmIcon = () => (
-  <svg viewBox="0 0 64 64" className="w-12 h-12 text-accent" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <circle cx="32" cy="28" r="16" />
-    <circle cx="32" cy="28" r="11" strokeWidth="1" strokeDasharray="2 2" />
-    <path d="M25 28 L30 33 L40 22" strokeWidth="2" />
-    <path d="M22 42 L28 56 L32 50 L36 56 L42 42" fill="currentColor" fillOpacity="0.5" strokeWidth="1.4" />
-  </svg>
-);
-
-const highlightStyle = { background: "linear-gradient(transparent 62%, #f4e5b6 62%)" };
-
 const EsIndex = () => {
   return (
     <Layout>
@@ -202,165 +137,20 @@ const EsIndex = () => {
         ]}
       />
 
-      {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center">
-        <div className="absolute inset-0">
-          <img
-            src={heroGroupPhoto}
-            alt="Foto grupal con invitados durante un tour privado a pie por Tokio"
-            className="w-full h-full object-cover"
-            fetchpriority="high"
-            width={1600}
-            height={900}
-          />
-          <div className="absolute inset-0 bg-black/50" />
-        </div>
-
-        <div className="relative container-section py-20">
-          <div className="max-w-2xl">
-            <h1
-              className="heading-display text-white animate-fade-in-up"
-              style={{
-                animationDelay: "0.2s",
-                textShadow: "0 1px 2px rgba(0,0,0,0.55), 0 2px 24px rgba(0,0,0,0.45)",
-              }}
-            >
-              Tours Privados a Pie por Tokio{" "}
-              <span className="text-[#f4e5b6]">con Guía Local Certificado</span>
-            </h1>
-            <p
-              className="mt-6 text-lg text-white/95 leading-relaxed animate-fade-in-up"
-              style={{
-                animationDelay: "0.3s",
-                textShadow: "0 1px 14px rgba(0,0,0,0.45)",
-              }}
-            >
-              Más de 500 tours completados. Valoración media de 4.86★. Guía con licencia oficial del gobierno japonés.
-            </p>
-            <p
-              className="mt-3 text-base text-white/85 leading-relaxed animate-fade-in-up"
-              style={{
-                animationDelay: "0.35s",
-                textShadow: "0 1px 12px rgba(0,0,0,0.45)",
-              }}
-            >
-              Cada tour comienza con una pregunta simple: ¿Qué es lo que más te
-              emociona de Tokio? A partir de ahí, el recorrido es tuyo. No sigo un
-              guión, sigo tu curiosidad.
-            </p>
-
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
-              <Link to="/es/contact" data-cta="book-now-hero" className="btn-accent-lg" onClick={() => trackBookNowClick("Reserva Tu Tour Privado", "hero")}>
-                Reserva Tu Tour Privado
-                <ArrowRight className="btn-arrow" />
-              </Link>
-              <Link to="/es/tours/custom" className="group inline-flex items-center justify-center rounded-full bg-[#fffdf8] px-8 py-4 text-base font-semibold text-[#171717] tracking-wide shadow-[0_2px_10px_rgba(0,0,0,0.18)] transition-all duration-300 ease-out hover:bg-[#f8f7f1] hover:shadow-[0_6px_22px_rgba(0,0,0,0.30)] hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#fffdf8]">
-                Tour Personalizado
-                <ArrowRight className="btn-arrow" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Signals — thin band under hero (synced with EN layout) */}
-      <section className="border-b border-border bg-card">
-        <div className="container-section">
-          <div
-            className="grid gap-y-7 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-border"
-            aria-label="Trust signals"
-          >
-            {trustSignals.map((signal) => (
-              <div
-                key={signal.label}
-                className="flex items-center gap-5 lg:px-8 first:lg:pl-0 last:lg:pr-0"
-              >
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-background border-[1.5px] border-border text-muted-foreground">
-                  <signal.icon className="h-[22px] w-[22px]" strokeWidth={1.75} aria-hidden="true" />
-                </div>
-                <div>
-                  <p className="font-serif text-[2rem] font-semibold leading-none tracking-tight text-foreground lining-nums">
-                    {signal.stat}
-                  </p>
-                  <p className="mt-2 text-[11px] font-bold uppercase tracking-[0.18em] text-muted-foreground">
-                    {signal.label}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* About / Meet Manabu — moved up to put the personal-brand differentiator
-          right after Trust strip. Funnel: brand → credentials → person → voice
-          (testimonials) → product. Synced with EN layout. */}
-      <section className="py-20 md:py-28">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
-                <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
-                Tu Guía
-              </p>
-              <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
-                Conoce a Manabu, Tu Guía Oficial en Tokio
-              </h2>
-              <p className="mt-4 text-body">
-                Soy Manabu, intérprete-guía con licencia nacional del gobierno japonés (全国通訳案内士), con más de 500 tours completados y una valoración media de 4.86 estrellas. Nacido en Kanazawa, criado en Kioto y ahora viviendo en Tokio. Conozco Japón desde dentro y en profundidad.
-              </p>
-              <p className="mt-4 text-body">
-                Mi forma de guiar es simple: en los primeros 30 minutos aprendo qué es lo que más te emociona, y{" "}
-                <span className="font-semibold text-foreground" style={highlightStyle}>
-                  adapto el tour en tiempo real.
-                </span>{" "}
-                No es una clase magistral, es una conversación.
-              </p>
-
-              <div className="mt-8 flex flex-wrap gap-x-12 gap-y-5 py-5 border-y border-border">
-                <div>
-                  <p className="font-serif text-[2.25rem] font-semibold text-accent leading-none tracking-tight mb-1.5 lining-nums">500+</p>
-                  <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-muted-foreground">Tours privados</p>
-                </div>
-                <div>
-                  <p className="font-serif text-[2.25rem] font-semibold text-accent leading-none tracking-tight mb-1.5">Nativo</p>
-                  <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-muted-foreground">Guía japonés</p>
-                </div>
-                <div>
-                  <p className="font-serif text-[2.25rem] font-semibold text-accent leading-none tracking-tight mb-1.5">EN · ES</p>
-                  <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-muted-foreground">Idiomas</p>
-                </div>
-              </div>
-
-              <Link to="/es/about" className="btn-outline mt-8 inline-flex">
-                Más Información
-                <ArrowRight className="btn-arrow" />
-              </Link>
-            </div>
-
-            <div className="relative">
-              <div className="aspect-[3/4] rounded-lg overflow-hidden shadow-[var(--shadow-medium)]">
-                <img
-                  src={guidePortrait}
-                  alt="Manabu, guía privado con licencia oficial en Tokio"
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                  width={600}
-                  height={800}
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Agency positioning (docs/design-proposal.md, direction A) — same
+          sections as the English home, via components/home/AgencySections. */}
+      <AgencyHero lang="es" />
+      <NetworkStats lang="es" />
+      <HowItWorks lang="es" />
+      <GuideNetwork lang="es" />
+      <FounderNote lang="es" />
 
       {/* Testimonials — moved up to deliver credibility before Tours (synced with EN) */}
       <section className="py-20 md:py-28 bg-card border-b border-border">
         <div className="container-section">
           <div className="mb-12 max-w-3xl">
-            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
-              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
-              Opiniones
+            <p className="eyebrow mb-4">
+              Opiniones de los tours de Manabu
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
               Lo Que Dicen los Viajeros
@@ -434,75 +224,11 @@ const EsIndex = () => {
         </div>
       </section>
 
-      {/* How to Book — moved up so the booking process appears before product
-          discovery, removing friction before users invest in evaluating tours.
-          Synced with EN layout. */}
-      <section className="py-20 md:py-28 bg-accent/5 border-y border-accent/10">
-        <div className="container-section">
-          <div className="mb-14 max-w-3xl">
-            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
-              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
-              Reserva Fácil
-            </p>
-            <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
-              Cómo Reservar
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-12">
-            <div className="text-center">
-              <div className="w-24 h-24 rounded-full bg-accent/[0.06] border-[1.5px] border-accent/30 mx-auto mb-6 flex items-center justify-center shadow-[0_0_0_6px_rgba(201,168,76,0.05)]">
-                <InquireIcon />
-              </div>
-              <p className="text-xs font-semibold text-accent tracking-widest uppercase mb-3">Paso 1 · 2 min</p>
-              <h3 className="font-serif text-2xl md:text-[1.625rem] font-semibold leading-[1.2] tracking-tight text-foreground mb-4">
-                Envía tu Solicitud
-              </h3>
-              <p className="text-base text-muted-foreground leading-[1.65]">
-                Cuéntame tus fechas y lo que te emociona de Tokio.{" "}
-                <span className="font-semibold text-foreground" style={highlightStyle}>
-                  Pregunta lo que quieras — sin compromiso.
-                </span>
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-24 h-24 rounded-full bg-accent/[0.06] border-[1.5px] border-accent/30 mx-auto mb-6 flex items-center justify-center shadow-[0_0_0_6px_rgba(201,168,76,0.05)]">
-                <PlanIcon />
-              </div>
-              <p className="text-xs font-semibold text-accent tracking-widest uppercase mb-3">Paso 2 · En 24 h</p>
-              <h3 className="font-serif text-2xl md:text-[1.625rem] font-semibold leading-[1.2] tracking-tight text-foreground mb-4">
-                Recibe tu Plan a Medida
-              </h3>
-              <p className="text-base text-muted-foreground leading-[1.65]">
-                Te respondo en menos de 24 horas con un itinerario personalizado y presupuesto. Ajústalo todo lo que quieras antes de pagar.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-24 h-24 rounded-full bg-accent/[0.06] border-[1.5px] border-accent/30 mx-auto mb-6 flex items-center justify-center shadow-[0_0_0_6px_rgba(201,168,76,0.05)]">
-                <ConfirmIcon />
-              </div>
-              <p className="text-xs font-semibold text-accent tracking-widest uppercase mb-3">Paso 3 · Día del Tour</p>
-              <h3 className="font-serif text-2xl md:text-[1.625rem] font-semibold leading-[1.2] tracking-tight text-foreground mb-4">
-                Confirma tu Día
-              </h3>
-              <p className="text-base text-muted-foreground leading-[1.65]">
-                Aprueba el plan,{" "}
-                <span className="font-semibold text-foreground" style={highlightStyle}>
-                  paga solo cuando estés listo,
-                </span>{" "}
-                y nos vemos en Tokio.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Tours Available */}
-      <section className="py-20 md:py-28 bg-secondary/30">
+      <section id="featured-tours" className="py-20 md:py-28 bg-secondary/30 scroll-mt-20">
         <div className="container-section">
           <div className="mb-12 max-w-3xl">
-            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
-              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
+            <p className="eyebrow mb-4">
               Explora Tokio
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
@@ -575,8 +301,7 @@ const EsIndex = () => {
       <section aria-label="Fotos de tours" className="py-20 md:py-28 bg-secondary/30">
         <div className="container-section">
           <div className="mb-12 max-w-3xl">
-            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
-              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
+            <p className="eyebrow mb-4">
               Tours Reales
             </p>
             <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
@@ -628,41 +353,18 @@ const EsIndex = () => {
         </div>
       </section>
 
-      {/* Why Choose a Native Japanese Guide */}
-      <section className="py-20 md:py-28">
-        <div className="container-section">
-          <div className="max-w-3xl mx-auto">
-            <p className="inline-flex items-center gap-3.5 text-[12px] font-bold uppercase tracking-[0.18em] text-accent mb-4">
-              <span className="inline-block h-0.5 w-14 bg-accent" aria-hidden="true" />
-              Diferencia
-            </p>
-            <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight text-foreground">
-              ¿Por qué elegir un guía japonés nativo?
-            </h2>
-            <div className="mt-8 text-muted-foreground leading-relaxed space-y-4">
-              <p>
-                La mayoría de los guías en español en Tokio son hispanohablantes que aprendieron japonés. Manabu es al revés: japonés nativo que habla español.
-              </p>
-              <p>
-                Eso marca la diferencia. Conoce Tokio desde dentro, su historia, sus costumbres, los lugares donde come la gente local, y te lo cuenta directamente en español, sin filtros de traducción ni malentendidos culturales.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* CTA Section */}
-      <section className="py-20 md:py-28 bg-primary text-primary-foreground">
+      <section className="py-20 md:py-28 bg-indigo text-indigo-foreground">
         <div className="container-section text-center">
-          <p className="inline-flex items-center justify-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent mb-4">
+          <p className="inline-flex items-center justify-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#f4e5b6] mb-4">
             <span className="h-px w-8 bg-accent" aria-hidden="true" />
-            Planifica tu día en Tokio
+            Planifica tu viaje
             <span className="h-px w-8 bg-accent" aria-hidden="true" />
           </p>
-          <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight">¿Listo para Explorar Tokio?</h2>
-          <p className="mt-4 text-primary-foreground/75 max-w-xl mx-auto">
-            Cuéntame tus fechas e intereses — te enviaré un itinerario personalizado en menos de 24 horas.
-            Paga solo cuando el plan te encaje.
+          <h2 className="font-serif text-[2rem] md:text-[2.75rem] font-semibold leading-[1.15] tracking-tight">¿Listo para Explorar Japón?</h2>
+          <p className="mt-4 text-indigo-foreground/80 max-w-xl mx-auto">
+            Cuéntanos tus fechas e intereses: en menos de 24 horas te respondemos con un guía
+            asignado y un plan personalizado. Paga solo cuando el plan te encaje.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -674,11 +376,11 @@ const EsIndex = () => {
               Solicitar un Tour
               <ArrowRight className="btn-arrow" />
             </Link>
-            <Link to="/es/tours" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">
+            <Link to="/es/tours" className="inline-flex items-center justify-center px-6 py-3 border-2 border-indigo-foreground/30 text-indigo-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-indigo-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-foreground/50">
               Ver Tours
             </Link>
           </div>
-          <p className="mt-5 text-xs text-primary-foreground/55 tracking-wide">
+          <p className="mt-5 text-xs text-indigo-foreground/65 tracking-wide">
             Respuesta en menos de 24 horas · Sin depósito hasta que apruebes
           </p>
         </div>
