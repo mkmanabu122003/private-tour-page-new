@@ -33,7 +33,7 @@ const EsDiaDeLluviaEnTokio = () => {
           eyebrow="Planifica Tu Viaje"
           title="Día de Lluvia en Tokio: 14 Cosas que Hacer Cuando el Clima Cambia"
           subtitle="Mercados cubiertos, museos, cafés escondidos — y tres lugares que son genuinamente mejores bajo la lluvia. De un guía oficial de Tokio."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

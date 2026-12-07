@@ -33,7 +33,7 @@ const EsDondeAlojarseEnTokio = () => {
           eyebrow="Planifica Tu Viaje"
           title="Dónde Alojarse en Tokio: 7 Zonas Clasificadas por Tipo de Viaje"
           subtitle="Olvida las clasificaciones de hoteles. La zona correcta depende de qué vas a hacer. Un guía oficial de Tokio elige dónde basarte para cada tipo de viaje."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

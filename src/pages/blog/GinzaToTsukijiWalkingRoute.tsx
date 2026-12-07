@@ -29,7 +29,7 @@ const GinzaToTsukijiWalkingRoute = () => {
         eyebrow="Tokyo Neighborhoods"
         title="Walking from Ginza to Tsukiji: 3 Routes Compared (2026)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who guides this exact route every week."
-        date="Last updated: December 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />

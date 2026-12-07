@@ -22,7 +22,23 @@ export interface BlogArticleHeroProps {
   backHref?: string;
   /** Back-link label (default: "Back to Blog") */
   backLabel?: string;
+  /** Language of the byline and date labels. Defaults to "es" when backHref
+   *  points into /es, otherwise "en". */
+  locale?: "en" | "es";
 }
+
+const LABELS = {
+  en: {
+    author: "Manabu, Licensed Tour Guide",
+    by: "By",
+    updated: "Last updated",
+  },
+  es: {
+    author: "Manabu, guía-intérprete con licencia nacional",
+    by: "Por",
+    updated: "Última actualización:",
+  },
+} as const;
 
 /**
  * Standard blog article hero — overlaid title on a full-bleed image.
@@ -35,12 +51,18 @@ export const BlogArticleHero = ({
   eyebrow,
   title,
   subtitle,
-  author = "Manabu, Licensed Tour Guide",
+  author,
   date,
   readTime,
   backHref = "/blog",
   backLabel = "Back to Blog",
-}: BlogArticleHeroProps) => (
+  locale,
+}: BlogArticleHeroProps) => {
+  const labels =
+    LABELS[locale ?? (backHref.startsWith("/es") ? "es" : "en")];
+  const byline = author ?? labels.author;
+
+  return (
   <section className="relative w-full h-[540px] md:h-[620px] lg:h-[660px] overflow-hidden">
     <img
       src={image}
@@ -88,20 +110,20 @@ export const BlogArticleHero = ({
             {subtitle}
           </p>
         )}
-        {(author || date || readTime) && (
+        {(byline || date || readTime) && (
           <div className="mt-7 flex items-center flex-wrap gap-x-1 gap-y-2 text-sm text-white/75">
-            {author && (
+            {byline && (
               <span className="flex items-center gap-2">
                 <User className="w-4 h-4" />
-                By {author}
+                {labels.by} {byline}
               </span>
             )}
             {date && (
               <>
-                {author && <span className="meta-dot-light"></span>}
+                {byline && <span className="meta-dot-light"></span>}
                 <span className="flex items-center gap-2">
                   <Calendar className="w-4 h-4" />
-                  Last updated {date}
+                  {labels.updated} {date}
                 </span>
               </>
             )}
@@ -116,6 +138,7 @@ export const BlogArticleHero = ({
       </div>
     </div>
   </section>
-);
+  );
+};
 
 export default BlogArticleHero;

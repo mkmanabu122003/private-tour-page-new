@@ -33,7 +33,7 @@ const EsExcursionEnoshimaDesdeTokio = () => {
           eyebrow="Excursiones de un Día"
           title="Excursión a Enoshima desde Tokio: Playa, Santuarios y Atardecer"
           subtitle="Una isla pequeña, una cueva sagrada, un atardecer en la playa y el Monte Fuji en días despejados — todo a una hora de Tokio. Más cómo combinarla con Kamakura."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

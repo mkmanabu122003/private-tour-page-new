@@ -31,7 +31,7 @@ const TokyoIzakayaGuide = () => {
         eyebrow="Food & Nightlife"
         title="Tokyo Izakaya Guide: Where a Local Guide Actually Drinks"
         subtitle="Written by Manabu, a National Government Licensed Guide who has spent more evenings in Tokyo's izakaya alleys than he'd like to admit."
-        date="Last updated: April 2026"
+        date="April 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
