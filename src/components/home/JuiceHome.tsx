@@ -74,7 +74,7 @@ const COPY = {
     figures: [
       ["500", "+", "walking tours guided by Manabu"],
       ["4.86", "★", "average rating from guests on Manabu's walking tours"],
-      ["20", "+", "local guides across Japan in our network"],
+      ["40", "+", "local guides across Japan in our network"],
       ["24", "h", "to hear back from a real person"],
     ],
     procEyebrow: "How it works",
@@ -149,7 +149,7 @@ const COPY = {
     figures: [
       ["500", "+", "tours a pie guiados por Manabu"],
       ["4,86", "★", "valoración media de los clientes de los tours a pie de Manabu"],
-      ["20", "+", "guías locales en todo Japón en nuestra red"],
+      ["40", "+", "guías locales en todo Japón en nuestra red"],
       ["24", "h", "para recibir respuesta de una persona real"],
     ],
     procEyebrow: "Cómo funciona",
