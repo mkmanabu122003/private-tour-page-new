@@ -176,7 +176,7 @@ const Logistics = () => {
                   An eSIM is a digital SIM profile you install by scanning a QR code. No physical card, no shop visit. The Japan eSIM we link to runs on SoftBank (5G) or IIJ (docomo 4G), depending on the plan you choose. The listing says hotspot and tethering are supported, and you can add more data if you run out.
                 </p>
                 <p><strong>How it works, step by step</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Check that your phone supports eSIM and is unlocked, then buy a plan that covers your dates.</li>
                   <li>Install it through the booking app or by scanning the QR code while you're still on home WiFi — don't leave this for the airport.</li>
                   <li>On landing, select the Japan eSIM as your data line and turn on data roaming for that line.</li>
@@ -196,7 +196,7 @@ const Logistics = () => {
                   One small router, one shared connection. The Ninja WiFi router we link to runs on SoftBank's network, connects up to <strong>5 devices</strong>, and is listed at about 9 hours of battery, with a free power bank. Data is unlimited, but speed drops to 128 kbps after heavy use and resets the next day — fine for maps and messages, slow for video calls. You collect it at an airport counter (Narita, Haneda, Kansai, New Chitose, Naha and more) and can drop it in the return box at any of those airports.
                 </p>
                 <p><strong>How it works, step by step</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Book online and choose your pickup airport and dates.</li>
                   <li>Show your voucher at the counter on arrival and collect the router and power bank. Counters keep business hours, so check them against your landing time.</li>
                   <li>Switch it on, connect your devices to its network name and password.</li>
@@ -267,7 +267,7 @@ const Logistics = () => {
                 </HubTable>
 
                 <p><strong>How it works, step by step</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Book the route, date, and time online; choose reserved seats and how many travelers. If a bag is over 160 cm in total, add the oversized-baggage space at checkout (Tokaido, Sanyo and Kyushu lines).</li>
                   <li>Receive your QR code in the booking app.</li>
                   <li>On most routes, scan the QR code at the Shinkansen gate. If your booking says pickup is required, scan it at a JR ticket machine first to print your tickets.</li>
@@ -276,7 +276,7 @@ const Logistics = () => {
                 </ol>
 
                 <p><strong>When this helps most</strong></p>
-                <ul>
+                <ul className="list-disc pl-6 space-y-2 mb-6">
                   <li>First Japan trip, English UI preferred over SmartEX / eki-net</li>
                   <li>Guaranteed reserved seats on busy weekends, cherry blossom, Golden Week, year-end</li>
                   <li>Family of four who want to sit together</li>
@@ -299,7 +299,7 @@ const Logistics = () => {
                 </p>
 
                 <h3 id="bus-who" className="scroll-mt-20">Who it suits</h3>
-                <ul>
+                <ul className="list-disc pl-6 space-y-2 mb-6">
                   <li>Solo or couple travelers with time and a daypack rather than a trunk</li>
                   <li>A Fuji-area day (Tokyo–Kawaguchiko), where the bus goes direct from Shinjuku</li>
                   <li>Overnight Tokyo–Osaka/Kyoto to save a hotel night — with the caveat below</li>
@@ -310,7 +310,7 @@ const Logistics = () => {
                   Overnight buses are common on the Tokyo–Osaka/Kyoto corridor. Expect rest stops every 2–3 hours, lights-out rules after departure, and quiet expectations. You'll arrive early morning. Bring an eye mask and a neck pillow; check the seat type before booking — three seats across is roomier than four.
                 </p>
                 <p><strong>How it works, step by step</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Search the route and date; compare departure times and seat types.</li>
                   <li>Book online. For the Tokyo–Kawaguchiko tickets we link to, the e-ticket on your phone is all you need.</li>
                   <li>Find the boarding point — highway bus stops are sometimes a walk from the main station.</li>
@@ -376,7 +376,7 @@ const Logistics = () => {
                   For international arrivals, plan roughly 60–90 minutes for immigration, baggage, and customs before your pickup time. Book with your flight number, and check on the listing how the operator handles delays and waiting time.
                 </p>
                 <p><strong>How it works, step by step</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Book online with flight number, arrival date, passenger count, and luggage count.</li>
                   <li>Receive the confirmation with the meeting point and how to contact the driver.</li>
                   <li>Clear immigration and customs; contact the driver if you're delayed.</li>

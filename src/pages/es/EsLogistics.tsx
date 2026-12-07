@@ -30,7 +30,7 @@ const EsLogistics = () => {
           <div className="container-section">
             <div className="max-w-3xl">
               <p className="text-label text-accent mb-3">Planificación del viaje</p>
-              <h1 className="text-foreground">Armén la logística — después disfruten el viaje</h1>
+              <h1 className="text-foreground">Armen la logística — después disfruten el viaje</h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
                 Casi todo lo que hace que un viaje a Japón se sienta fácil depende de dos cosas: una conexión de datos y un asiento.
               </p>
@@ -172,7 +172,7 @@ const EsLogistics = () => {
                   Una eSIM es un perfil SIM digital que se instala escaneando un código QR. Sin tarjeta física y sin pasar por una tienda. La eSIM para Japón que enlazamos funciona con SoftBank (5G) o con IIJ (docomo 4G), según el plan que elijan. El anuncio indica que admite hotspot y tethering, y que pueden agregar más datos si se les acaban.
                 </p>
                 <p><strong>Cómo funciona, paso a paso</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Confirmen que su celular es compatible con eSIM y está liberado, y compren un plan que cubra sus fechas.</li>
                   <li>Instálenla desde la app de reservas o escaneando el código QR mientras todavía están en el WiFi de casa — no lo dejen para el aeropuerto.</li>
                   <li>Al aterrizar, seleccionen la eSIM de Japón como línea de datos y activen el roaming de datos en esa línea.</li>
@@ -189,7 +189,7 @@ const EsLogistics = () => {
                   Un router pequeño, una conexión compartida. El router de Ninja WiFi que enlazamos usa la red de SoftBank, conecta hasta <strong>5 dispositivos</strong> y anuncia unas 9 horas de batería, con power bank gratis. Los datos son ilimitados, pero la velocidad baja a 128 kbps tras un uso intenso y se restablece al día siguiente: suficiente para mapas y mensajes, lento para videollamadas. Se recoge en un mostrador del aeropuerto (Narita, Haneda, Kansai, New Chitose, Naha y otros) y se puede devolver en el buzón de devolución de cualquiera de esos aeropuertos.
                 </p>
                 <p><strong>Cómo funciona, paso a paso</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Reserven en línea y elijan el aeropuerto de recogida y las fechas.</li>
                   <li>Al llegar, muestren el voucher en el mostrador y recojan el router y el power bank. Los mostradores tienen horario de atención, así que compárenlo con su hora de aterrizaje.</li>
                   <li>Enciéndanlo y conecten sus dispositivos al nombre de red y contraseña.</li>
@@ -254,13 +254,22 @@ const EsLogistics = () => {
                 </HubTable>
 
                 <p><strong>Cómo funciona, paso a paso</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Reserven ruta, fecha y hora en línea; elijan asientos reservados y cantidad de viajeros. Si una maleta supera los 160 cm en total, agreguen el espacio para equipaje grande al pagar (líneas Tokaido, Sanyo y Kyushu).</li>
                   <li>Reciban su código QR en la app de reservas.</li>
                   <li>En la mayoría de las rutas, escaneen el QR en el torniquete del shinkansen. Si la reserva indica que hay que recoger boletos, escanéenlo primero en una máquina de boletos de JR para imprimirlos.</li>
                   <li>Aborden su vagón reservado.</li>
                   <li>Guarden el QR o los boletos hasta salir en destino.</li>
                 </ol>
+
+                <p><strong>Cuándo ayuda más</strong></p>
+                <ul className="list-disc pl-6 space-y-2 mb-6">
+                  <li>Primer viaje a Japón, y prefieren una interfaz en su idioma antes que SmartEX / eki-net</li>
+                  <li>Asientos reservados garantizados en fines de semana, temporada de cerezos, Golden Week y fin de año</li>
+                  <li>Familia de cuatro que quiere viajar junta</li>
+                  <li>Equipaje grande: el asiento con espacio para equipaje grande se reserva junto con el boleto</li>
+                  <li>Conexión ajustada: un día de tour privado en Kioto que empieza a media mañana después de salir de Tokio</li>
+                </ul>
                 <p className="my-8">
                   <AffiliateLink slug="shinkansen-es" className="btn-outline">
                     Ver boletos de shinkansen →
@@ -274,7 +283,7 @@ const EsLogistics = () => {
                 </p>
 
                 <h3 id="bus-who" className="scroll-mt-20">A quién le conviene</h3>
-                <ul>
+                <ul className="list-disc pl-6 space-y-2 mb-6">
                   <li>Viajeros solos o parejas con tiempo y una mochila</li>
                   <li>Un día en la zona del Fuji (Tokio–Kawaguchiko), con autobús directo desde Shinjuku</li>
                   <li>Nocturno Tokyo–Osaka/Kyoto para ahorrar una noche de hotel</li>
@@ -285,7 +294,7 @@ const EsLogistics = () => {
                   Los nocturnos son habituales en el corredor Tokyo–Osaka/Kyoto. Esperen paradas cada 2–3 h, reglas de luces apagadas y silencio. Lleven antifaz y almohada de cuello; revisen el tipo de asiento antes de reservar: tres asientos por fila es más cómodo que cuatro.
                 </p>
                 <p><strong>Cómo funciona, paso a paso</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Busquen ruta y fecha; comparen horarios y tipos de asiento.</li>
                   <li>Reserven en línea. Para los boletos Tokio–Kawaguchiko que enlazamos, basta con el boleto electrónico en el celular.</li>
                   <li>Ubiquen el punto de abordaje.</li>
@@ -351,7 +360,7 @@ const EsLogistics = () => {
                   Tras un vuelo internacional, calculen ~60–90 minutos de inmigración, equipaje y aduana antes de la hora de recogida. Reserven con su número de vuelo y revisen en el anuncio cómo maneja el operador los retrasos y el tiempo de espera.
                 </p>
                 <p><strong>Cómo funciona, paso a paso</strong></p>
-                <ol>
+                <ol className="list-decimal pl-6 space-y-2 mb-6">
                   <li>Reserven en línea con número de vuelo, fecha, cantidad de pasajeros y de maletas.</li>
                   <li>Reciban la confirmación con el punto de encuentro y la forma de contactar al conductor.</li>
                   <li>Pasen inmigración y aduana; avisen al conductor si hay demora.</li>
