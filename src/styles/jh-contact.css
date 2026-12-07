@@ -90,3 +90,9 @@
     letter-spacing: -4px;
   }
 }
+
+/* One line under the steps: email fallback and lead time */
+.jh-contact-mailnote {
+  font-size: 14px;
+  line-height: 22px;
+}

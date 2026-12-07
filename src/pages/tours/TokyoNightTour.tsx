@@ -11,7 +11,6 @@ import { CtaBand } from "@/components/jh/CtaBand";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
 import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
-import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
 import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
@@ -232,6 +231,10 @@ const TokyoNightTour = () => {
                 </div>
               </section>
 
+              <section>
+                <Gallery images={galleryImages} />
+              </section>
+
               {/* What to expect */}
               <section>
                 <span className="jh-eyebrow">On the night</span>
@@ -342,10 +345,6 @@ const TokyoNightTour = () => {
                 <span className="jh-eyebrow jh-experience-eyebrow">Pricing</span>
                 <TourInclusions lang="en" />
               </section>
-
-              <section>
-                <TourTrustBlock lang="en" />
-              </section>
             </div>
 
             <aside className="jh-detail__aside">
@@ -362,12 +361,6 @@ const TokyoNightTour = () => {
             </aside>
           </div>
         </div>
-
-        <section className="jh-experience-gallery">
-          <div className="jh-container">
-            <Gallery images={galleryImages} />
-          </div>
-        </section>
 
         {/* Value Comparison */}
         <ValueComparison tourPrice={50000} tourName="Tokyo Night Tour" />

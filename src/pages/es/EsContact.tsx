@@ -86,34 +86,13 @@ const EsContact = () => {
                 </ol>
               </div>
 
-              <div>
-                <span className="jh-eyebrow">Contacto</span>
-                <h2 className="jh-h3">Información de contacto</h2>
-                <dl className="jh-facts-list">
-                  <div>
-                    <dt>Email</dt>
-                    <dd>
-                      <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
-                        info@tanuki-tabi-travel.com
-                      </a>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Ubicación</dt>
-                    <dd>Tokio, Japón</dd>
-                  </div>
-                </dl>
-              </div>
-
-              <div>
-                <span className="jh-eyebrow">Para tener en cuenta</span>
-                <h2 className="jh-h3">Información rápida</h2>
-                <ul className="jh-list jh-list--muted">
-                  <li>Respuesta en menos de 24 horas</li>
-                  <li>Reserva con al menos 48 horas de antelación</li>
-                  <li>Tours personalizados disponibles</li>
-                </ul>
-              </div>
+              <p className="jh-muted jh-contact-mailnote">
+                ¿Prefieres el correo? Escríbenos a{" "}
+                <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
+                  info@tanuki-tabi-travel.com
+                </a>
+                . Reserva con al menos 48 horas de antelación.
+              </p>
             </aside>
           </div>
         </section>

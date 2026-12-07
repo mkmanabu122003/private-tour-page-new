@@ -6,7 +6,6 @@ import { ValueComparison } from "@/components/tours/ValueComparison";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
 import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
-import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { siteDisplayPrice, fixedTourAmount, peakSeasonLine, withFrom, perGroupNote } from "@/data/tourPrices";
 import { JhPage } from "@/components/jh/JhPage";
@@ -732,6 +731,12 @@ const TourDetail = () => {
                 </ol>
               </section>
 
+              {tour.images.length > 2 && (
+                <section>
+                  <Gallery images={tour.images.slice(1, 4)} />
+                </section>
+              )}
+
               <section>
                 <h2 className="jh-h2">Itinerary</h2>
                 <ol className={tour.itinerary.some((i) => i.time) ? "jh-timeline" : "jh-timeline jh-timeline--untimed"}>
@@ -746,9 +751,6 @@ const TourDetail = () => {
 
               <section>
                 <TourInclusions lang="en" tourIncluded={tour.includes} tourExcluded={tour.notIncluded} />
-                <div className="jh-detail__trust">
-                  <TourTrustBlock lang="en" />
-                </div>
               </section>
 
               {tour.whyGuide && (
@@ -795,8 +797,6 @@ const TourDetail = () => {
             </aside>
           </div>
         </section>
-
-        {tour.images.length > 1 && <Gallery images={tour.images.slice(1, 4)} />}
 
         {schema?.price && (
           <ValueComparison

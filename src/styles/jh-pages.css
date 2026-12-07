@@ -1050,11 +1050,6 @@
     font-size: 17px;
   }
 }
-
-/* Tour detail: trust note sits under the inclusions inside one section */
-.jh-detail__trust {
-  margin-top: 32px;
-}
 .jh-detail__main .jh-h2 + dl,
 .jh-detail__main .jh-h2 + .jh-tags {
   margin-top: 22px;
