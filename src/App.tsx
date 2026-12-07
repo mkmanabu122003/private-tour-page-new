@@ -1,13 +1,9 @@
 import { BrowserRouter } from "react-router-dom";
-import AppRoutes from "./AppRoutes";
-import ScrollToTop from "./components/ScrollToTop";
-import HtmlLang from "./components/HtmlLang";
+import AppShell from "./AppShell";
 
 const App = () => (
   <BrowserRouter>
-    <ScrollToTop />
-    <HtmlLang />
-    <AppRoutes />
+    <AppShell />
   </BrowserRouter>
 );
 

@@ -1,7 +1,7 @@
 import { renderToString } from "react-dom/server";
 import { StaticRouter } from "react-router-dom/server";
 import { HelmetProvider, HelmetServerState } from "react-helmet-async";
-import AppRoutes from "./AppRoutes";
+import AppShell from "./AppShell";
 
 export function render(url: string) {
   const helmetContext: { helmet?: HelmetServerState } = {};
@@ -9,7 +9,7 @@ export function render(url: string) {
   const html = renderToString(
     <HelmetProvider context={helmetContext}>
       <StaticRouter location={url}>
-        <AppRoutes />
+        <AppShell />
       </StaticRouter>
     </HelmetProvider>
   );
