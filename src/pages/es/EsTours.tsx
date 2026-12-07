@@ -232,7 +232,7 @@ const EsTours = () => {
               </h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li>• Solo tours privados</li>
-                <li>• Guía en español</li>
+                <li>• Guía en español o inglés</li>
                 <li>• Horarios de mañana o tarde</li>
                 <li>• Con lluvia o sol (con ajustes)</li>
               </ul>
@@ -243,7 +243,7 @@ const EsTours = () => {
               </h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li>• Reserva con al menos 48 horas de antelación</li>
-                <li>• Pago el día del tour</li>
+                <li>• Pago completo al reservar (PayPal o Wise)</li>
                 <li>• Tours personalizados disponibles</li>
               </ul>
             </div>

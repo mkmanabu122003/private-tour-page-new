@@ -214,7 +214,7 @@ const Tours = () => {
               </h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li>• Private tours only</li>
-                <li>• English guided</li>
+                <li>• Guided in English or Spanish</li>
                 <li>• Morning or afternoon slots</li>
                 <li>• Rain or shine (with adjustments)</li>
               </ul>
@@ -225,7 +225,7 @@ const Tours = () => {
               </h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li>• Book at least 48 hours ahead</li>
-                <li>• Payment on the day</li>
+                <li>• Full payment at booking (PayPal or Wise)</li>
                 <li>• Custom tours available</li>
               </ul>
             </div>

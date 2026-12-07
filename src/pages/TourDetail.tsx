@@ -31,7 +31,7 @@ const tourSEO: Record<string, { title: string; description: string; h1: string }
   },
   yanaka: {
     title: `Private Yanaka Walking Tour 2026: Hidden Old Tokyo (${siteDisplayPrice("yanaka", "en")}~)`,
-    description: `Private 3-hour Yanaka & Ueno walk with a licensed guide. Tokyo's most nostalgic neighborhood: temples, vintage shops, local life. Groups 1-6 from ${siteDisplayPrice("yanaka", "en")}.`,
+    description: `Private 4-hour Yanaka & Ueno walk with a licensed guide. Tokyo's most nostalgic neighborhood: temples, vintage shops, local life. Groups 1-6 from ${siteDisplayPrice("yanaka", "en")}.`,
     h1: "Yanaka Private Walking Tour: Discover Tokyo's Hidden Old Town",
   },
   "shibuya-harajuku": {
@@ -51,7 +51,7 @@ const tourSEO: Record<string, { title: string; description: string; h1: string }
   },
   custom: {
     title: "Custom Private Tokyo Tour 2026: Design Your Own Itinerary",
-    description: "Custom private Tokyo tour designed around your interests with a licensed guide. Half-day or full-day, groups 1-6, from ¥45,000. 500+ tours completed.",
+    description: "Custom private Tokyo tour designed around your interests with a licensed guide. Half-day or full-day, groups 1-6, priced to your plan. 500+ tours completed.",
     h1: "Custom Private Tour: Your Tokyo, Your Way",
   },
   "kamakura-day-trip": {
@@ -71,13 +71,13 @@ const tourSEO: Record<string, { title: string; description: string; h1: string }
   },
 };
 
-const tourSchemaData: Record<string, { name: string; area: string; price: string }> = {
+const tourSchemaData: Record<string, { name: string; area: string; price?: string }> = {
   asakusa: { name: "Asakusa Private Walking Tour", area: "Asakusa", price: String(fixedTourAmount("asakusa", "en")) },
   yanaka: { name: "Yanaka Private Walking Tour", area: "Yanaka", price: String(fixedTourAmount("yanaka", "en")) },
   "shibuya-harajuku": { name: "Shibuya & Harajuku Private Walking Tour", area: "Shibuya & Harajuku", price: String(fixedTourAmount("shibuya-harajuku", "en")) },
   "tsukiji-ginza": { name: "Tsukiji & Ginza Private Walking Tour", area: "Tsukiji & Ginza", price: String(fixedTourAmount("tsukiji-ginza", "en")) },
   "imperial-palace": { name: "Imperial Palace Private Walking Tour", area: "Imperial Palace & Marunouchi", price: String(fixedTourAmount("imperial-palace", "en")) },
-  custom: { name: "Custom Private Tokyo Tour", area: "Tokyo", price: "45000" },
+  custom: { name: "Custom Private Tokyo Tour", area: "Tokyo" },
   "kamakura-day-trip": { name: "Kamakura Day Trip from Tokyo", area: "Kamakura", price: String(fixedTourAmount("kamakura-day-trip", "en")) },
   "hakone-day-trip": { name: "Hakone Day Trip from Tokyo", area: "Hakone", price: String(fixedTourAmount("hakone-day-trip", "en")) },
   "nikko-day-trip": { name: "Nikko Day Trip from Tokyo", area: "Nikko", price: String(fixedTourAmount("nikko-day-trip", "en")) },
@@ -137,7 +137,7 @@ const tourData = {
     duration: "4 hours",
     price: siteDisplayPrice("yanaka", "en"),
     difficulty: "Easy",
-    groupSize: "1-4 people",
+    groupSize: "1-6 people",
     startTime: "9:30 AM or 1:30 PM",
     meetingPoint: "Nippori Station, North Exit",
     images: [
@@ -1076,7 +1076,7 @@ const TourDetail = () => {
       )}
 
       {/* Value Comparison */}
-      {schema && (
+      {schema?.price && (
         <ValueComparison
           tourPrice={parseInt(schema.price, 10)}
           tourName={schema.name}
@@ -1104,7 +1104,7 @@ const TourDetail = () => {
                   "name": h,
                 })),
               },
-              ...(id !== "custom"
+              ...(schema.price
                 ? {
                     offers: {
                       "@type": "Offer",
@@ -1136,7 +1136,7 @@ const TourDetail = () => {
                 "@type": "Organization",
                 "name": "Tanuki Tabi Travel",
               },
-              ...(id !== "custom"
+              ...(schema.price
                 ? {
                     offers: {
                       "@type": "Offer",

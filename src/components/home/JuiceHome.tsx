@@ -85,7 +85,7 @@ const COPY = {
     steps: [
       ["Inquiry", "Tell us your travel dates, region, and interests."],
       ["Matching", "Manabu reviews your request and selects the guide best suited to your trip."],
-      ["Quote & Deposit", "You receive a quote within 24 hours. Larger bookings are confirmed with a deposit via PayPal."],
+      ["Quote & Payment", "You receive a quote within 24 hours. Your booking is confirmed with full payment by PayPal or Wise."],
       ["Tour Day", "Your guide meets you at the arranged spot. Just enjoy the tour."],
     ],
     guidesEyebrow: "Guides",
@@ -167,7 +167,7 @@ const COPY = {
     steps: [
       ["Consulta", "Cuéntanos tus fechas, la zona y tus intereses."],
       ["Asignación", "Manabu revisa tu solicitud y elige al guía más adecuado para tu viaje."],
-      ["Presupuesto y depósito", "Recibes un presupuesto en 24 horas. Las reservas grandes se confirman con un depósito por PayPal."],
+      ["Presupuesto y pago", "Recibes un presupuesto en 24 horas. La reserva se confirma con el pago completo por PayPal o Wise."],
       ["Día del tour", "Tu guía te espera en el punto acordado. Solo tienes que disfrutar."],
     ],
     guidesEyebrow: "Guías",
