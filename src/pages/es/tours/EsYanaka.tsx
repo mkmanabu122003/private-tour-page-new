@@ -24,7 +24,7 @@ const EsYanaka = () => {
     <Layout>
       <SEO
         title={`Tour Privado por Yanaka y Ueno 2026: Tokio Antiguo (${siteDisplayPrice("yanaka", "es")}~)`}
-        description={`Tour privado de 3 horas por Yanaka y Ueno con guía nativo en español. El Tokio más nostálgico: templos, tiendas vintage, vida local. Grupos 1-6 desde ${siteDisplayPrice("yanaka", "es")}.`}
+        description={`Tour privado de 4 horas por Yanaka y Ueno con guía nativo en español. El Tokio más nostálgico: templos, tiendas vintage, vida local. Grupos 1-6 desde ${siteDisplayPrice("yanaka", "es")}.`}
         canonicalPath="/es/tours/yanaka"
         hreflang={[
           { lang: "en", path: "/tours/yanaka" },

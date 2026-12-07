@@ -31,7 +31,7 @@ const tourSEO: Record<string, { title: string; description: string; h1: string }
   },
   yanaka: {
     title: `Private Yanaka Walking Tour 2026: Hidden Old Tokyo (${siteDisplayPrice("yanaka", "en")}~)`,
-    description: `Private 3-hour Yanaka & Ueno walk with a licensed guide. Tokyo's most nostalgic neighborhood: temples, vintage shops, local life. Groups 1-6 from ${siteDisplayPrice("yanaka", "en")}.`,
+    description: `Private 4-hour Yanaka & Ueno walk with a licensed guide. Tokyo's most nostalgic neighborhood: temples, vintage shops, local life. Groups 1-6 from ${siteDisplayPrice("yanaka", "en")}.`,
     h1: "Yanaka Private Walking Tour: Discover Tokyo's Hidden Old Town",
   },
   "shibuya-harajuku": {
