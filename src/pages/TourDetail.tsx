@@ -669,7 +669,7 @@ const TourDetail = () => {
   const related = relatedTours[id] || [];
   const faqs = tourFAQs[id] || [];
   const bookHref = getTourContactHref("en", id);
-  const areaName = tour.title.replace(/ (Day Trip|Walking Tour|Tour)$/, "");
+  const areaName = tour.title.replace(/ (Day Trip|Walking Tour|Tour|Discovery)$/, "");
   const crumbs = [
     { name: "Home", path: "/" },
     { name: "Tours", path: "/tours" },
