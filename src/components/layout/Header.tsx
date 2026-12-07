@@ -276,7 +276,7 @@ export const Header = () => {
                 <Globe className="w-4 h-4" />
                 EN
               </Link>
-              <Link to="/es/contact" data-cta="book-now-header" className="btn-accent-sm" onClick={() => trackBookNowClick("Solicitar Tour", "header")}>
+              <Link to="/es/contact" data-cta="book-now-header" className="btn-header" onClick={() => trackBookNowClick("Solicitar Tour", "header")}>
                 Solicitar Tour
               </Link>
             </div>
@@ -651,7 +651,7 @@ export const Header = () => {
               <Globe className="w-4 h-4" />
               ES
             </Link>
-            <Link to="/contact" data-cta="book-now-header" className="btn-accent-sm" onClick={() => trackBookNowClick("Request a Tour", "header")}>
+            <Link to="/contact" data-cta="book-now-header" className="btn-header" onClick={() => trackBookNowClick("Request a Tour", "header")}>
               Request a Tour
             </Link>
           </div>

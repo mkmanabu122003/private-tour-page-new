@@ -12,7 +12,8 @@ interface HeroImage {
 }
 
 interface PageHeroProps {
-  crumbs: Crumb[];
+  /** Omit (or pass []) on pages without breadcrumbs, e.g. Thank you and 404. */
+  crumbs?: Crumb[];
   crumbsLabel?: string;
   eyebrow: string;
   title: ReactNode;
@@ -39,7 +40,7 @@ export const PageHero = ({ crumbs, crumbsLabel, eyebrow, title, sub, image }: Pa
       </>
     )}
     <div className="jh-container jh-phero__content">
-      <Breadcrumbs items={crumbs} label={crumbsLabel} />
+      {crumbs && crumbs.length > 0 && <Breadcrumbs items={crumbs} label={crumbsLabel} />}
       <span className="jh-eyebrow">{eyebrow}</span>
       <h1 className="jh-phero__title">{title}</h1>
       {sub && <p className="jh-phero__sub">{sub}</p>}

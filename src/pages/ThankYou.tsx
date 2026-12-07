@@ -2,6 +2,18 @@ import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
+import { Arrow } from "@/components/jh/Arrow";
+import "@/styles/jh-contact.css";
+
+// Built only from what this page already says (24-hour reply, no booking
+// until that exchange is done).
+const steps: [string, string][] = [
+  ["Inquiry received", "The request has reached us."],
+  ["Reply within 24 hours", "A coordinator replies with availability and a suggested plan."],
+  ["Booking confirmation", "No booking is confirmed until that exchange is done."],
+];
 
 const ThankYou = () => {
   return (
@@ -15,41 +27,62 @@ const ThankYou = () => {
         <meta name="robots" content="noindex, follow" />
       </Helmet>
 
-      <section className="pt-16 pb-20">
-        <div className="container-section max-w-2xl">
-          <p className="text-label text-accent mb-3">Inquiry received</p>
-          <h1 className="heading-display text-foreground">Thanks. The request is in.</h1>
-          <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            A coordinator will reply within 24 hours with availability and a suggested plan.
-            No booking is confirmed until that exchange is done.
-          </p>
-          <p className="mt-4 text-muted-foreground leading-relaxed">
-            While you wait, the guide on what to expect from a private tour covers the
-            practical questions most guests ask: meeting point, pace, food and rain plans.
-          </p>
-          <div className="mt-10 flex flex-col sm:flex-row gap-4">
-            <Link to="/blog/what-to-expect-private-tour-tokyo" className="btn-accent inline-flex justify-center">
-              What to expect on the day
-            </Link>
-            <Link
-              to="/tours"
-              className="inline-flex items-center justify-center px-6 py-3 rounded-md border border-border text-foreground hover:bg-secondary transition-colors"
-            >
-              Browse tours
-            </Link>
+      <JhPage>
+        <PageHero
+          crumbs={[]}
+          eyebrow="Inquiry received"
+          title="Thanks. The request is in."
+          sub="A coordinator will reply within 24 hours with availability and a suggested plan. No booking is confirmed until that exchange is done."
+        />
+
+        <section className="jh-sec">
+          <div className="jh-container">
+            <div className="jh-contact-narrow">
+              <div>
+                <p className="jh-text">
+                  While you wait, the guide on what to expect from a private tour covers the
+                  practical questions most guests ask: meeting point, pace, food and rain plans.
+                </p>
+                <div className="jh-contact-actions">
+                  <Link to="/blog/what-to-expect-private-tour-tokyo" className="jh-pill jh-pill--dark">
+                    What to expect on the day
+                    <Arrow />
+                  </Link>
+                  <Link to="/tours" className="jh-gold-link">
+                    View all tours
+                  </Link>
+                </div>
+              </div>
+
+              <div>
+                <span className="jh-eyebrow">Next steps</span>
+                <h2 className="jh-h2">What happens next</h2>
+                <ol className="jh-steps">
+                  {steps.map(([title, desc]) => (
+                    <li key={title}>
+                      <div>
+                        <b>{title}</b>
+                        <span>{desc}</span>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              <p className="jh-text jh-muted">
+                Questions in the meantime:{" "}
+                <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
+                  info@tanuki-tabi-travel.com
+                </a>
+                {" · "}
+                <Link to="/faq" className="jh-gold-link">
+                  FAQ
+                </Link>
+              </p>
+            </div>
           </div>
-          <p className="mt-8 text-sm text-muted-foreground">
-            Questions in the meantime:{" "}
-            <a href="mailto:info@tanuki-tabi-travel.com" className="text-accent hover:underline">
-              info@tanuki-tabi-travel.com
-            </a>
-            {" · "}
-            <Link to="/faq" className="text-accent hover:underline">
-              FAQ
-            </Link>
-          </p>
-        </div>
-      </section>
+        </section>
+      </JhPage>
     </Layout>
   );
 };

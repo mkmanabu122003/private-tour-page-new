@@ -1,12 +1,24 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { Mail, MapPin, Check } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
 import { InquiryForm } from "@/components/contact/InquiryForm";
 import { trackContactPageView } from "@/lib/ga4";
 import guidePortrait from "@/assets/About_page_Manabu_team_photo.webp";
+import "@/styles/jh-contact.css";
+
+const crumbs = [{ name: "Inicio", path: "/es" }, { name: "Contacto" }];
+
+// Mismos cuatro pasos que la sección de proceso de la página de inicio (JuiceHome.tsx).
+const steps: [string, string][] = [
+  ["Consulta", "Cuéntanos tus fechas, la zona y tus intereses."],
+  ["Asignación", "Manabu revisa tu solicitud y elige al guía más adecuado para tu viaje."],
+  ["Presupuesto y pago", "Recibes un presupuesto en 24 horas. La reserva se confirma con el pago completo por PayPal o Wise."],
+  ["Día del tour", "Tu guía te espera en el punto acordado. Solo tienes que disfrutar."],
+];
 
 const EsContact = () => {
   const [searchParams] = useSearchParams();
@@ -27,99 +39,85 @@ const EsContact = () => {
           { lang: "es", path: "/es/contact" },
           { lang: "x-default", path: "/contact" },
         ]}
+        breadcrumbs={crumbs}
       />
+      <JhPage>
+        <PageHero
+          crumbs={crumbs}
+          crumbsLabel="Ruta de navegación"
+          eyebrow="Contacto"
+          title="Reserva tu tour o contáctanos"
+          sub="¿Listo para explorar Tokio? Completa el formulario y te responderé en menos de 24 horas para confirmar tu reserva o responder tus preguntas."
+        />
 
-      {/* Header */}
-      <section className="pt-16 pb-12 bg-secondary/30">
-        <div className="container-section">
-          <div className="max-w-2xl">
-            <p className="text-label text-accent mb-3">Contacto</p>
-            <h1 className="heading-display text-foreground">Reserva tu Tour o Contáctanos</h1>
-            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              ¿Listo para explorar Tokio? Completa el formulario y te responderé en menos de 24 horas para confirmar tu reserva o responder tus preguntas.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Personal Touch */}
-      <section className="py-8 bg-secondary/30 border-b border-border">
-        <div className="container-section">
-          <div className="flex items-center gap-4 max-w-2xl">
-            <img
-              src={guidePortrait}
-              alt="Manabu, tu guía turístico con licencia en Tokio"
-              className="w-14 h-14 rounded-full object-cover border-2 border-accent shrink-0"
-              loading="lazy"
-              width={56}
-              height={56}
-            />
-            <p className="text-muted-foreground text-sm leading-relaxed italic">
-              "Leo personalmente cada mensaje y respondo en menos de 24 horas." — <span className="text-foreground font-medium not-italic">Manabu</span>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Form */}
-      <section id="inquiry-form" className="py-16 scroll-mt-24">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-3 gap-12">
-            <div className="lg:col-span-2">
+        <section id="inquiry-form" className="jh-sec scroll-mt-24">
+          <div className="jh-container jh-contact-grid">
+            <div>
+              <div className="jh-contact-note">
+                <div className="jh-contact-note__img">
+                  <img
+                    src={guidePortrait}
+                    alt="Manabu, tu guía turístico con licencia en Tokio"
+                    loading="lazy"
+                    width={56}
+                    height={56}
+                  />
+                </div>
+                <p>
+                  "Leo personalmente cada mensaje y respondo en menos de 24 horas." — <b>Manabu</b>
+                </p>
+              </div>
               <InquiryForm lang="es" initialTour={initialTour} />
             </div>
 
-            {/* Sidebar */}
-            <div className="lg:col-span-1">
-              <div className="bg-card border border-border rounded-lg p-6 space-y-6">
-                <div>
-                  <h3 className="text-lg font-medium text-foreground mb-4">
-                    Información de Contacto
-                  </h3>
-                  <div className="space-y-4">
-                    <div className="flex items-start gap-3">
-                      <Mail className="w-5 h-5 text-accent mt-0.5" />
+            <aside className="jh-contact-aside">
+              <div>
+                <span className="jh-eyebrow">Cómo funciona</span>
+                <h2 className="jh-h3">Qué pasa después</h2>
+                <ol className="jh-steps">
+                  {steps.map(([title, desc]) => (
+                    <li key={title}>
                       <div>
-                        <p className="text-sm font-medium text-foreground">Email</p>
-                        <a href="mailto:info@tanuki-tabi-travel.com" className="text-sm text-muted-foreground hover:text-accent transition-colors">
-                          info@tanuki-tabi-travel.com
-                        </a>
+                        <b>{title}</b>
+                        <span>{desc}</span>
                       </div>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <MapPin className="w-5 h-5 text-accent mt-0.5" />
-                      <div>
-                        <p className="text-sm font-medium text-foreground">Ubicación</p>
-                        <p className="text-sm text-muted-foreground">Tokio, Japón</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-6 border-t border-border">
-                  <h3 className="text-lg font-medium text-foreground mb-4">
-                    Información Rápida
-                  </h3>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <Check className="w-4 h-4 text-highlight mt-0.5 shrink-0" />
-                      Respuesta en menos de 24 horas
                     </li>
-                    <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <Check className="w-4 h-4 text-highlight mt-0.5 shrink-0" />
-                      Reserva con al menos 48 horas de antelación
-                    </li>
-                    <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <Check className="w-4 h-4 text-highlight mt-0.5 shrink-0" />
-                      Tours personalizados disponibles
-                    </li>
-                  </ul>
-                </div>
+                  ))}
+                </ol>
               </div>
-            </div>
+
+              <div>
+                <span className="jh-eyebrow">Contacto</span>
+                <h2 className="jh-h3">Información de contacto</h2>
+                <dl className="jh-facts-list">
+                  <div>
+                    <dt>Email</dt>
+                    <dd>
+                      <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
+                        info@tanuki-tabi-travel.com
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Ubicación</dt>
+                    <dd>Tokio, Japón</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div>
+                <span className="jh-eyebrow">Para tener en cuenta</span>
+                <h2 className="jh-h3">Información rápida</h2>
+                <ul className="jh-list jh-list--muted">
+                  <li>Respuesta en menos de 24 horas</li>
+                  <li>Reserva con al menos 48 horas de antelación</li>
+                  <li>Tours personalizados disponibles</li>
+                </ul>
+              </div>
+            </aside>
           </div>
-        </div>
-      </section>
+        </section>
+      </JhPage>
     </Layout>
   );
 };
