@@ -1,6 +1,12 @@
 import { Link } from "react-router-dom";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
+import { CtaBand } from "@/components/jh/CtaBand";
+import "@/styles/jh-policy.css";
+
+const crumbs = [{ name: "Home", path: "/" }, { name: "Affiliate disclosure" }];
 
 const AffiliateDisclosure = () => (
   <Layout>
@@ -13,36 +19,30 @@ const AffiliateDisclosure = () => (
         { lang: "es", path: "/es/affiliate-disclosure" },
         { lang: "x-default", path: "/affiliate-disclosure" },
       ]}
+      breadcrumbs={crumbs}
     />
 
-    <section className="pt-16 pb-12 bg-secondary/30">
-      <div className="container-section">
-        <div className="max-w-2xl">
-          <p className="text-label text-accent mb-3">Policy</p>
-          <h1 className="heading-display text-foreground">Affiliate Disclosure</h1>
-          <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-            Some links on this site earn us a commission. Here's exactly how that works.
-          </p>
-        </div>
-      </div>
-    </section>
+    <JhPage>
+      <PageHero
+        crumbs={crumbs}
+        eyebrow="Policy"
+        title="Affiliate Disclosure"
+        sub="Some links on this site earn us a commission. Here's exactly how that works."
+      />
 
-    <section className="py-12">
-      <div className="container-section">
-        <div className="max-w-2xl space-y-8 text-muted-foreground leading-relaxed">
-          <div>
-            <h2 className="text-xl font-medium text-foreground mb-3">What an affiliate link is</h2>
+      <section className="jh-sec">
+        <div className="jh-container">
+          <div className="jh-prose jh-policy-prose">
+            <h2>What an affiliate link is</h2>
             <p>
               Some of our articles link to tours, tickets and experiences on GetYourGuide. If you
               click one of those links and book, GetYourGuide pays us a small commission.{" "}
-              <strong className="text-foreground">You pay the same price</strong> as you would
+              <strong>You pay the same price</strong> as you would
               going to GetYourGuide directly.
             </p>
-          </div>
 
-          <div>
-            <h2 className="text-xl font-medium text-foreground mb-3">How you can tell</h2>
-            <ul className="list-disc pl-5 space-y-2">
+            <h2>How you can tell</h2>
+            <ul>
               <li>Articles that contain affiliate links say so near the top of the page.</li>
               <li>
                 Affiliate links are ordinary text links inside the article. They always go to
@@ -53,10 +53,8 @@ const AffiliateDisclosure = () => (
                 tours are run by Tanuki Tabi Travel and booked with us directly.
               </li>
             </ul>
-          </div>
 
-          <div>
-            <h2 className="text-xl font-medium text-foreground mb-3">How we decide what to recommend</h2>
+            <h2>How we decide what to recommend</h2>
             <p>
               We arrange private tours with licensed guides, and we think that's the best way to
               see Japan for many travelers — but not for everyone. Group tours, entry tickets and
@@ -64,40 +62,41 @@ const AffiliateDisclosure = () => (
               single attraction. When that's the case, we point you to GetYourGuide, where you can
               compare options, reviews and cancellation terms yourself.
             </p>
-            <p className="mt-3">
+            <p>
               A commission never decides what we write. We don't accept payment for reviews, and
               GetYourGuide has no say over our content.
             </p>
-          </div>
 
-          <div>
-            <h2 className="text-xl font-medium text-foreground mb-3">Bookings made on GetYourGuide</h2>
+            <h2>Bookings made on GetYourGuide</h2>
             <p>
               A booking made through an affiliate link is a contract between you, GetYourGuide and
               the tour provider. Prices, availability, refunds and customer service are handled by
               GetYourGuide under its own terms. Our{" "}
-              <Link to="/cancellation-policy" className="text-accent hover:underline">
-                cancellation policy
-              </Link>{" "}
+<Link to="/cancellation-policy">cancellation policy</Link>{" "}
               applies only to tours booked with us.
             </p>
-          </div>
 
-          <div>
-            <h2 className="text-xl font-medium text-foreground mb-3">Questions</h2>
+            <h2>Questions</h2>
             <p>
               If anything here is unclear, please{" "}
-              <Link to="/contact" className="text-accent hover:underline">
+              <Link to="/contact">
                 get in touch
               </Link>
               .
             </p>
-          </div>
 
-          <p className="text-sm">Last updated: December 2026</p>
+            <p className="jh-updated">Last updated: December 2026</p>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+      <CtaBand
+        heading="Still have questions?"
+        text="Tell us about your trip and Manabu will personally find the right guide for you. We typically respond within 24 hours."
+        ctaLabel="Send an inquiry"
+        to="/contact"
+        imageAlt="Sunlight on a quiet moss garden in Kyoto"
+      />
+    </JhPage>
   </Layout>
 );
 

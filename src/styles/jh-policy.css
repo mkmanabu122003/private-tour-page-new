@@ -1,0 +1,113 @@
+/*
+ * FAQ, cancellation policy and affiliate disclosure pages ("Juice" design).
+ * Builds on jh-base.css and jh-pages.css.
+ */
+
+/* FAQ: one row per category, name on the left, questions on the right */
+.jh-policy-cats {
+  padding-top: 30px;
+  padding-bottom: 90px;
+}
+.jh-policy-cat {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: 60px;
+  padding: 60px 0;
+}
+.jh-policy-cat + .jh-policy-cat {
+  border-top: 1px solid var(--jh-rule);
+}
+.jh-policy-cat .jh-eyebrow + .jh-h2 {
+  margin-top: 12px;
+}
+.jh-policy-cat .jh-faq {
+  max-width: none;
+}
+
+/* Rich answers (paragraphs, lists, tables, links) inside .jh-faq */
+.jh-policy-answer > * + * {
+  margin-top: 14px;
+}
+.jh-policy-answer a {
+  color: var(--jh-gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.jh-policy-answer .jh-list {
+  margin-top: 10px;
+}
+.jh-policy-answer .jh-compare {
+  margin-top: 4px;
+}
+.jh-policy-answer .jh-compare thead th {
+  font-size: 17px;
+  line-height: 22px;
+}
+.jh-policy-small {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--jh-muted);
+}
+.jh-policy-table {
+  overflow-x: auto;
+}
+
+/* Policy section titles are h2s inside <summary> */
+.jh .jh-faq summary h2 {
+  font: inherit;
+  letter-spacing: inherit;
+  margin: 0;
+}
+
+/* At-a-glance tiles */
+.jh-policy-head .jh-eyebrow + .jh-h2 {
+  margin-top: 12px;
+}
+.jh-policy-full {
+  margin-top: 24px;
+}
+.jh-policy-tiles {
+  margin-top: 36px;
+}
+.jh-policy-tile__term {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 21px;
+}
+.jh-policy-after {
+  margin-top: 28px;
+  max-width: 860px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 30px;
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .jh-policy-cats {
+    padding-top: 10px;
+    padding-bottom: 60px;
+  }
+  .jh-policy-cat {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 44px 0;
+  }
+  .jh-policy-tiles .jh-tile__num {
+    font-size: 30px;
+    line-height: 34px;
+    letter-spacing: -0.8px;
+  }
+}
+
+/* Prose pages: no extra gap above the first heading */
+.jh .jh-prose > h2:first-child {
+  margin-top: 0;
+}
+.jh-policy-prose ul {
+  list-style: disc;
+}
+.jh-policy-prose li::marker {
+  color: var(--jh-gold);
+}

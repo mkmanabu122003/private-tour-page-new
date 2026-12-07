@@ -20,7 +20,7 @@ export const TourHero = ({ crumbs, crumbsLabel, eyebrow, title, sub, image, fact
       alt={image.alt}
       width={1600}
       height={900}
-      fetchPriority="high"
+      fetchpriority="high"
       style={image.position ? { objectPosition: image.position } : undefined}
     />
     <div className="jh-phero__wash" aria-hidden="true" />

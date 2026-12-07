@@ -1,0 +1,78 @@
+/* Experience tour pages (Tokyo food tour, Tokyo night tour). */
+
+/* Small gold label line on sample experience cards (foods / area). */
+.jh-experience-label {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 17px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--jh-gold);
+}
+.jh-experience-label--top {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* Itinerary steps: time + heading + text. */
+.jh .jh-experience-step h3 {
+  font-size: 19px;
+  line-height: 24px;
+  letter-spacing: -0.3px;
+}
+.jh-experience-step p {
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 24px;
+  color: #333;
+}
+
+/* Sub-topics inside a main-column section ("What to expect"). */
+.jh-experience-topics {
+  margin-top: 28px;
+}
+.jh-experience-topics > div + div {
+  margin-top: 26px;
+}
+.jh-experience-topics .jh-text {
+  margin-top: 8px;
+}
+
+/* Spacing for blocks that follow a card grid inside a section. */
+.jh-experience-after {
+  margin-top: 36px;
+}
+.jh-experience-after .jh-text {
+  margin-top: 8px;
+}
+
+/* Eyebrow above a shared block that renders its own h2. */
+.jh-experience-eyebrow {
+  margin-bottom: 12px;
+}
+
+.jh-experience-link {
+  color: var(--jh-gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+/* Simple link cards ("From the blog"). */
+.jh-experience-blog {
+  display: block;
+  transition: border-color 0.2s ease;
+}
+.jh-experience-blog:hover {
+  border-color: var(--jh-gold-soft);
+}
+
+.jh-experience-gallery {
+  padding: 40px 0 90px;
+}
+@media (max-width: 800px) {
+  .jh-experience-gallery {
+    padding: 20px 0 60px;
+  }
+}

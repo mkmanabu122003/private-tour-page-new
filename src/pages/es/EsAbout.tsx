@@ -152,7 +152,7 @@ const EsAbout = () => {
                 <img
                   src={guidePortrait}
                   alt="Manabu, guía privado con licencia oficial en Tokio"
-                  fetchPriority="high"
+                  fetchpriority="high"
                   width={600}
                   height={800}
                 />

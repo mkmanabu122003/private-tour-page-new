@@ -33,7 +33,7 @@ export const PageHero = ({ crumbs, crumbsLabel, eyebrow, title, sub, image }: Pa
           alt={image.alt}
           width={image.width}
           height={image.height}
-          fetchPriority="high"
+          fetchpriority="high"
           style={image.position ? { objectPosition: image.position } : undefined}
         />
         <div className="jh-phero__wash" aria-hidden="true" />

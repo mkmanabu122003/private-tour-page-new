@@ -151,7 +151,7 @@ const About = () => {
                 <img
                   src={guidePortrait}
                   alt="Manabu, government-licensed Tokyo private tour guide"
-                  fetchPriority="high"
+                  fetchpriority="high"
                   width={600}
                   height={800}
                 />
