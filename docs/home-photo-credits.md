@@ -37,5 +37,5 @@
 |---|---|
 | guests-asakusa-omikuji-{400,800}.webp | tour-photos/asakusa-omikuji-fortune-drawing.webp |
 | guests-sumida-family-{400,800}.webp | tour-photos/sumida-river-group-selfie.webp |
-| guests-asakusa-matcha-{400,800}.webp | tour-photos/asakusa-matcha-shop-guiding.webp |
-| guests-sumida-skytree-{400,800}.webp | tour-photos/asakusa-skytree-guests-manabu.webp |
+| guests-nakamise-walk-{400,800}.webp | tour-photos/asakusa-nakamise-morning-walk.webp |
+| guests-old-house-{400,800}.webp | tour-photos/guests-old-wooden-house.webp（オーナー提供・2026-12） |

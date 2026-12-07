@@ -437,14 +437,14 @@
 .jh-reviews__grid {
   margin-top: 40px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 .jh-review {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 285px;
+  min-height: 230px;
   padding: 20px 20px 35px;
   background: var(--jh-card);
   border: 1px solid var(--jh-rule);
@@ -458,6 +458,13 @@
 .jh-review__stars svg {
   width: 13px;
   height: 13px;
+}
+.jh-review__source {
+  font-size: 11px;
+  line-height: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jh-muted);
 }
 .jh-review__quote {
   margin-top: 20px;

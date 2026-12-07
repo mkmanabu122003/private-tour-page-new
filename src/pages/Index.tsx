@@ -14,9 +14,14 @@ const testimonials: Testimonial[] = [
     rating: 5,
   },
   {
-    text: "This was an excellent tour. Manabu was entertaining, charismatic and knowledgeable. All places visited were awesome and he provided very interesting tips. A great start to our Japan trip.",
-    author: "First-time visitors to Japan",
-    rating: 5,
+    text: "Our children loved it and as we wrap up our stay in Japan my daughter is still saying it was one of her favorite parts.",
+    author: "Family of five, Asakusa tour with Nozomi",
+    source: "email",
+  },
+  {
+    text: "Nozomi was great and we had a nice tour. Thanks for your responsiveness!",
+    author: "Couple, Tokyo walking tour with Nozomi",
+    source: "email",
   },
 ];
 

@@ -21,7 +21,9 @@ export type HomeLang = "en" | "es";
 export interface Testimonial {
   text: string;
   author: string;
-  rating: number;
+  /** Star rating from a review platform. Omit for feedback sent by email. */
+  rating?: number;
+  source?: "email";
 }
 
 const IMG = "/images/home";
@@ -108,12 +110,13 @@ const COPY = {
       "“I have guided more than 500 tours in Tokyo. The best ones were never about the guide showing off — they were about travelers seeing a place through the eyes of someone who truly knows it. That is why I now focus on finding the right guide for each traveler.”",
     founderRole: "Founder · Licensed guide · 500+ tours · 4.86★",
     reviewsH2: "What travelers say",
-    reviewsNote: "Reviews from tours guided by Manabu.",
+    reviewsNote: "From guests on tours with Manabu and our local guides.",
+    fromEmail: "From a guest’s email",
     guestPhotos: [
       ["guests-asakusa-omikuji", "Manabu helping guests draw an omikuji fortune at Senso-ji in Asakusa"],
       ["guests-sumida-family", "Manabu with a family of guests on the Sumida River promenade"],
-      ["guests-asakusa-matcha", "Manabu explaining a matcha shop to guests in Asakusa"],
-      ["guests-sumida-skytree", "Manabu showing guests the view of Tokyo Skytree across the Sumida River"],
+      ["guests-nakamise-walk", "Guests walking with their guide down Nakamise shopping street in Asakusa"],
+      ["guests-old-house", "Two guests smiling in front of an old wooden townhouse in Tokyo"],
     ],
     stars: "5 out of 5 stars",
     toursEyebrow: "Featured tours",
@@ -189,12 +192,13 @@ const COPY = {
       "“He guiado más de 500 tours en Tokio. Los mejores nunca consistieron en que el guía se luciera, sino en que el viajero descubriera un lugar a través de los ojos de alguien que lo conoce de verdad. Por eso ahora me dedico a encontrar el guía adecuado para cada viajero.”",
     founderRole: "Fundador · Guía con licencia · 500+ tours · 4,86★",
     reviewsH2: "Lo que dicen los viajeros",
-    reviewsNote: "Opiniones de tours guiados por Manabu.",
+    reviewsNote: "De clientes de tours con Manabu y nuestros guías locales.",
+    fromEmail: "De un correo de un cliente",
     guestPhotos: [
       ["guests-asakusa-omikuji", "Manabu ayudando a unos clientes a sacar un omikuji (papel de la fortuna) en Senso-ji, Asakusa"],
       ["guests-sumida-family", "Manabu con una familia de clientes en el paseo del río Sumida"],
-      ["guests-asakusa-matcha", "Manabu explicando una tienda de matcha a unos clientes en Asakusa"],
-      ["guests-sumida-skytree", "Manabu mostrando a unos clientes la vista de la Tokyo Skytree desde el río Sumida"],
+      ["guests-nakamise-walk", "Clientes paseando con su guía por la calle comercial Nakamise, en Asakusa"],
+      ["guests-old-house", "Dos clientes sonriendo frente a una antigua casa de madera en Tokio"],
     ],
     stars: "5 de 5 estrellas",
     toursEyebrow: "Tours destacados",
@@ -457,15 +461,19 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
             ))}
           </ul>
           <div className="jh-reviews__grid">
-            {testimonials.slice(0, 3).map((r) => (
+            {testimonials.map((r) => (
               <figure key={r.author} className="jh-review">
                 <div>
-                  <div className="jh-review__stars" role="img" aria-label={t.stars}>
-                    {Array.from({ length: r.rating }).map((_, i) => (
-                      <Star key={i} />
-                    ))}
-                  </div>
-                  <blockquote className="jh-review__quote">“{r.text}”</blockquote>
+                  {r.rating ? (
+                    <div className="jh-review__stars" role="img" aria-label={t.stars}>
+                      {Array.from({ length: r.rating }).map((_, i) => (
+                        <Star key={i} />
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="jh-review__source">{t.fromEmail}</div>
+                  )}
+                  <blockquote className="jh-review__quote" lang="en">“{r.text}”</blockquote>
                 </div>
                 <figcaption className="jh-review__author">{r.author}</figcaption>
               </figure>
