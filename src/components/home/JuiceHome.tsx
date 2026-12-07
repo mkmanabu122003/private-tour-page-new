@@ -47,7 +47,7 @@ const TOURS: { id: TourId; image: string; en: [string, string, string]; es: [str
   { id: "hakone-day-trip", image: `${IMG}/tour-hakone-ashi-fuji-900.webp`, en: ["Nature", "Hakone Day Trip", "8–10 hours"], es: ["Naturaleza", "Excursión a Hakone", "8–10 horas"] },
   { id: "imperial-palace", image: imperialPalace, en: ["History", "Imperial Palace & Marunouchi", "2.5 hours"], es: ["Historia", "Palacio Imperial y Marunouchi", "2,5 horas"] },
   { id: "kamakura-day-trip", image: `${IMG}/tour-kamakura-coast-fuji-900.webp`, en: ["Day trip", "Kamakura Day Trip", "7–8 hours"], es: ["Excursión", "Excursión a Kamakura", "7–8 horas"] },
-  { id: "nikko-day-trip", image: `${IMG}/tour-nikko-kegon-winter-900.webp`, en: ["Day trip", "Nikko Day Trip", "9–10 hours"], es: ["Excursión", "Excursión a Nikko", "9–10 horas"] },
+  { id: "nikko-day-trip", image: `${IMG}/tour-nikko-autumn-falls-900.webp`, en: ["Day trip", "Nikko Day Trip", "9–10 hours"], es: ["Excursión", "Excursión a Nikko", "9–10 horas"] },
 ];
 
 const COPY = {
@@ -109,6 +109,12 @@ const COPY = {
     founderRole: "Founder · Licensed guide · 500+ tours · 4.86★",
     reviewsH2: "What travelers say",
     reviewsNote: "Reviews from tours guided by Manabu.",
+    guestPhotos: [
+      ["guests-sumida-couple", "Manabu taking a selfie with a couple by the Sumida River"],
+      ["guests-sumida-family", "Manabu with a family of guests on the Sumida River promenade"],
+      ["guests-sumida-friends", "Manabu with two guests by the Sumida River, Tokyo Skytree behind"],
+      ["guests-asakusa-couple", "Manabu with a couple of guests at the end of a tour in Asakusa"],
+    ],
     stars: "5 out of 5 stars",
     toursEyebrow: "Featured tours",
     toursH2: "Tours we offer",
@@ -184,6 +190,12 @@ const COPY = {
     founderRole: "Fundador · Guía con licencia · 500+ tours · 4,86★",
     reviewsH2: "Lo que dicen los viajeros",
     reviewsNote: "Opiniones de tours guiados por Manabu.",
+    guestPhotos: [
+      ["guests-sumida-couple", "Manabu haciéndose un selfie con una pareja junto al río Sumida"],
+      ["guests-sumida-family", "Manabu con una familia de clientes en el paseo del río Sumida"],
+      ["guests-sumida-friends", "Manabu con dos clientes junto al río Sumida, con la Tokyo Skytree detrás"],
+      ["guests-asakusa-couple", "Manabu con una pareja de clientes al final de un tour en Asakusa"],
+    ],
     stars: "5 de 5 estrellas",
     toursEyebrow: "Tours destacados",
     toursH2: "Nuestros tours",
@@ -429,6 +441,21 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
         <div className="jh-container">
           <h2 className="jh-heading">{t.reviewsH2}</h2>
           <p className="jh-reviews__note">{t.reviewsNote}</p>
+          <ul className="jh-reviews__photos">
+            {t.guestPhotos.map(([file, alt]) => (
+              <li key={file}>
+                <img
+                  src={`${IMG}/${file}-800.webp`}
+                  srcSet={`${IMG}/${file}-400.webp 400w, ${IMG}/${file}-800.webp 800w`}
+                  sizes="(max-width: 800px) 50vw, 25vw"
+                  alt={alt}
+                  loading="lazy"
+                  width={800}
+                  height={800}
+                />
+              </li>
+            ))}
+          </ul>
           <div className="jh-reviews__grid">
             {testimonials.slice(0, 3).map((r) => (
               <figure key={r.author} className="jh-review">

@@ -13,7 +13,7 @@
 | tour-asakusa-pagoda-900.webp | ツアー：浅草 | https://unsplash.com/photos/NE0VncKtevA | Ryunosuke Kikuno | 浅草寺（五重塔・宝蔵門） |
 | tour-tsukiji-kaisendon-900.webp | ツアー：築地・銀座 | https://unsplash.com/photos/i9TGriScRD8 | Joshua Ang | 築地 |
 | tour-hakone-ashi-fuji-900.webp | ツアー：箱根 | https://unsplash.com/photos/ieHfF8tDyn8 | Kunal Sahu | 芦ノ湖と富士山 |
-| tour-nikko-kegon-winter-900.webp | ツアー：日光 | https://unsplash.com/photos/1FlWhPSySI8 | Pablo Herrera | 華厳の滝（冬・虹） |
+| tour-nikko-autumn-falls-900.webp | ツアー：日光 | https://unsplash.com/photos/qrKpr0FwSwc | Pratik Bisht | 紅葉の中の滝（日光） |
 | tour-kamakura-coast-fuji-900.webp | ツアー：鎌倉 | https://unsplash.com/photos/lgbCK1cddys | note thanun | 鎌倉の海岸と富士山（ページに場所の表記なし） |
 | inquiry-moss-sunlit-*.webp | 問い合わせの帯 | https://unsplash.com/photos/HIhekFjWjro | Syadza Salsabyla | 京都の苔庭（寺名の表記なし） |
 | process-takayama-old-town-*.webp | 申し込みの流れ | https://unsplash.com/photos/OpxKM8WDoUE | Rogério Toledo | 高山の古い町並み（雪） |
@@ -31,3 +31,11 @@
 - Juice が生成した写真（AI 生成の人物・風景）はすべて差し替えた。特に「Manabu」として載っていた人物は本人ではない。
 - 寺社が商用掲載に許可を求めているとされる写真（厳島神社の大鳥居、鎌倉大仏など）。
 - 2026-12-06 の見直しで、瑠璃光院（寺院の庭）の写真は寺名の写らない苔庭に替えた。浅草寺・鹽竈神社は寺社の写真。商用の掲載方針は、必要に応じて各寺社に確認する。
+
+### ゲスト写真（オーナー撮影・Reviews セクション）
+| ファイル | 元画像 |
+|---|---|
+| guests-sumida-couple-{400,800}.webp | tour-photos/photo1.webp |
+| guests-sumida-family-{400,800}.webp | tour-photos/sumida-river-group-selfie.webp |
+| guests-sumida-friends-{400,800}.webp | tour-photos/photo2.webp |
+| guests-asakusa-couple-{400,800}.webp | tour-photos/asakusa-guest-selfie.webp |
