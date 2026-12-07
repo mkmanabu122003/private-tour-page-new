@@ -84,6 +84,7 @@ export const Footer = () => {
                 <li><Link to="/es/blog" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Blog</Link></li>
                 <li><Link to="/es/about" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Sobre Manabu</Link></li>
                 <li><Link to="/es/faq" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">FAQ</Link></li>
+                <li><Link to="/es/logistics" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Logística del viaje</Link></li>
                 <li><Link to="/es/contact" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Contacto / Reservar</Link></li>
                 <li><Link to="/es/cancellation-policy" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Política de Cancelación</Link></li>
                 <li><Link to="/es/affiliate-disclosure" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Política de Afiliados</Link></li>
@@ -195,6 +196,7 @@ export const Footer = () => {
               <li><Link to="/blog" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Blog</Link></li>
               <li><Link to="/about" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">About Manabu</Link></li>
               <li><Link to="/faq" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">FAQ</Link></li>
+              <li><Link to="/logistics" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Trip Logistics</Link></li>
               <li><Link to="/contact" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Contact / Book</Link></li>
               <li><Link to="/cancellation-policy" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Cancellation Policy</Link></li>
               <li><Link to="/affiliate-disclosure" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Affiliate Disclosure</Link></li>
