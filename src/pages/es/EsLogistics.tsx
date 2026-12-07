@@ -13,6 +13,8 @@ const EsLogistics = () => {
       <SEO
         title="Logística Japón 2026: eSIM, shinkansen y aeropuerto"
         description="Lista práctica: eSIM o Pocket WiFi, boletos de shinkansen, autobús y traslado al aeropuerto. Después, consulten un tour privado por Tokio."
+        ogImage="https://tanuki-tabi-travel.com/images/og/logistics.jpg"
+        ogImageAlt="Vestíbulo de llegadas de una terminal aeroportuaria de Tokio"
         canonicalPath="/es/logistics"
         hreflang={[
           { lang: "en", path: "/logistics" },
@@ -26,15 +28,28 @@ const EsLogistics = () => {
       />
 
       <div className="prose-editorial">
-        <section className="pt-16 pb-12 bg-secondary/30">
-          <div className="container-section">
+        <section className="relative w-full h-[460px] md:h-[540px] overflow-hidden">
+          <img
+            src="/images/blog/tokyo-airport-terminal.webp"
+            alt="Vestíbulo de llegadas de una terminal aeroportuaria de Tokio"
+            className="absolute inset-0 w-full h-full object-cover"
+            loading="eager"
+            fetchPriority="high"
+            width={1600}
+            height={1067}
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 to-black/15"
+            aria-hidden="true"
+          />
+          <div className="relative h-full container-section flex flex-col justify-end pb-12 md:pb-14">
             <div className="max-w-3xl">
-              <p className="text-label text-accent mb-3">Planificación del viaje</p>
-              <h1 className="text-foreground">Armen la logística — después disfruten el viaje</h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent mb-4">Planificación del viaje</p>
+              <h1 className="text-white" style={{ textShadow: "0 2px 32px rgba(0,0,0,0.45)" }}>Armen la logística — después disfruten el viaje</h1>
+              <p className="mt-6 text-xl text-white/85 leading-relaxed max-w-2xl">
                 Casi todo lo que hace que un viaje a Japón se sienta fácil depende de dos cosas: una conexión de datos y un asiento.
               </p>
-              <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
+              <p className="mt-6 flex items-center gap-2 text-sm text-white/75">
                 <Calendar className="w-4 h-4" />
                 Última actualización: diciembre 2026
               </p>
@@ -48,14 +63,13 @@ const EsLogistics = () => {
               <aside className="article-toc hidden lg:block">
                 <p className="toc-label">En esta página</p>
                 <a href="#section-01"><span className="toc-num">01</span><span>Tour privado</span></a>
-                <a href="#section-02"><span className="toc-num">02</span><span>Divulgación</span></a>
-                <a href="#section-03"><span className="toc-num">03</span><span>Qué necesitan</span></a>
-                <a href="#section-04"><span className="toc-num">04</span><span>Conexión</span></a>
-                <a href="#section-05"><span className="toc-num">05</span><span>Shinkansen</span></a>
-                <a href="#section-06"><span className="toc-num">06</span><span>Autobús</span></a>
-                <a href="#section-07"><span className="toc-num">07</span><span>Traslado al aeropuerto</span></a>
-                <a href="#section-faq"><span className="toc-num">08</span><span>Preguntas frecuentes</span></a>
-                <a href="#section-closing"><span className="toc-num">09</span><span>Nota final</span></a>
+                <a href="#section-02"><span className="toc-num">02</span><span>Qué necesitan</span></a>
+                <a href="#section-03"><span className="toc-num">03</span><span>Conexión</span></a>
+                <a href="#section-04"><span className="toc-num">04</span><span>Shinkansen</span></a>
+                <a href="#section-05"><span className="toc-num">05</span><span>Autobús</span></a>
+                <a href="#section-06"><span className="toc-num">06</span><span>Traslado al aeropuerto</span></a>
+                <a href="#section-faq"><span className="toc-num">07</span><span>Preguntas frecuentes</span></a>
+                <a href="#section-closing"><span className="toc-num">08</span><span>Nota final</span></a>
               </aside>
 
               <article>
@@ -76,17 +90,12 @@ const EsLogistics = () => {
                     Consultar un tour privado →
                   </Link>
                 </p>
-
-                <div className="section-eyebrow"><span>Sección 02 · Divulgación</span></div>
-                <h2 id="section-02" className="scroll-mt-20">Divulgación de afiliados</h2>
-                <div className="affiliate-disclosure">
-                  <p>
-                    Algunos enlaces de abajo son enlaces de afiliados. Si reservan a través de ellos, Tanuki Tabi Travel puede recibir una comisión sin costo adicional para ustedes.
-                  </p>
+                <div className="affiliate-box">
+                  <p className="affiliate-fine text-muted-foreground">Algunos enlaces de abajo son enlaces de afiliados; podemos recibir una comisión sin costo adicional para ustedes.</p>
                 </div>
 
-                <div className="section-eyebrow"><span>Sección 03 · Qué necesitan</span></div>
-                <h2 id="section-03" className="scroll-mt-20">¿Cuáles de estas herramientas necesitan realmente?</h2>
+                <div className="section-eyebrow"><span>Sección 02 · Qué necesitan</span></div>
+                <h2 id="section-02" className="scroll-mt-20">¿Cuáles de estas herramientas necesitan realmente?</h2>
                 <HubTable caption="Según el tipo de viaje">
                   <table className="cost-table">
                     <thead>
@@ -126,8 +135,8 @@ const EsLogistics = () => {
                   </table>
                 </HubTable>
 
-                <div className="section-eyebrow"><span>Sección 04 · Conexión</span></div>
-                <h2 id="section-04" className="scroll-mt-20">1) Conexión: ¿eSIM o Pocket WiFi?</h2>
+                <div className="section-eyebrow"><span>Sección 03 · Conexión</span></div>
+                <h2 id="section-03" className="scroll-mt-20">1) Conexión: ¿eSIM o Pocket WiFi?</h2>
                 <p>
                   El problema más común del primer día es aterrizar sin datos. Bajan del avión, abren Maps y no carga nada. La solución es decidir <em>antes</em> de volar si el celular llevará su propia conexión (eSIM) o se colgará de un router compartido (Pocket WiFi).
                 </p>
@@ -207,8 +216,8 @@ const EsLogistics = () => {
                   En circuitos solo urbanos casi cualquier plan sirve. En montaña, zonas rurales e islas es donde se notan las diferencias entre redes. Si su ruta sale del circuito turístico principal — senderismo en los Alpes japoneses, islas del Setouchi, onsen remotos — confirmen qué red de operadora usa el plan antes de comprar; los anuncios lo indican.
                 </p>
 
-                <div className="section-eyebrow"><span>Sección 05 · Shinkansen</span></div>
-                <h2 id="section-05" className="scroll-mt-20">2) Entre ciudades: shinkansen</h2>
+                <div className="section-eyebrow"><span>Sección 04 · Shinkansen</span></div>
+                <h2 id="section-04" className="scroll-mt-20">2) Entre ciudades: shinkansen</h2>
 
                 <h3 id="book-ahead" className="scroll-mt-20">Por qué reservar con anticipación</h3>
                 <p>
@@ -276,8 +285,8 @@ const EsLogistics = () => {
                   </AffiliateLink>
                 </p>
 
-                <div className="section-eyebrow"><span>Sección 06 · Autobús</span></div>
-                <h2 id="section-06" className="scroll-mt-20">3) Trayectos largos con presupuesto: autobús</h2>
+                <div className="section-eyebrow"><span>Sección 05 · Autobús</span></div>
+                <h2 id="section-05" className="scroll-mt-20">3) Trayectos largos con presupuesto: autobús</h2>
                 <p>
                   Para un día en la zona del Fuji, los boletos de autobús Tokio–Kawaguchiko que enlazamos son sencillos: desde Shinjuku el viaje dura alrededor de 1 hora 45 minutos, hay muchas salidas al día y basta con el boleto electrónico, incluso si reservan el mismo día. Para el trayecto largo Tokio–Osaka/Kioto, los autobuses nocturnos tardan unas 8–9 horas.
                 </p>
@@ -307,8 +316,8 @@ const EsLogistics = () => {
                   </AffiliateLink>
                 </p>
 
-                <div className="section-eyebrow"><span>Sección 07 · Traslado al aeropuerto</span></div>
-                <h2 id="section-07" className="scroll-mt-20">4) Aeropuerto: traslado privado</h2>
+                <div className="section-eyebrow"><span>Sección 06 · Traslado al aeropuerto</span></div>
+                <h2 id="section-06" className="scroll-mt-20">4) Aeropuerto: traslado privado</h2>
 
                 <h3 id="train-vs-car" className="scroll-mt-20">Tren vs auto desde el aeropuerto</h3>
                 <HubTable caption="Tren vs auto desde el aeropuerto">
@@ -373,7 +382,7 @@ const EsLogistics = () => {
                   </AffiliateLink>
                 </p>
 
-                <div className="section-eyebrow"><span>Sección 08 · Preguntas Frecuentes</span></div>
+                <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
                 <h2 id="section-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
                 <div className="faq-block space-y-8">
                   <div>
@@ -414,7 +423,7 @@ const EsLogistics = () => {
                   </div>
                 </div>
 
-                <div className="section-eyebrow"><span>Sección 09 · Nota final</span></div>
+                <div className="section-eyebrow"><span>Sección 08 · Nota final</span></div>
                 <h2 id="section-closing" className="scroll-mt-20">Nota final</h2>
                 <p>
                   Son herramientas de terceros opcionales para <strong>su</strong> planificación. Tanuki Tabi Travel no gestiona transporte ni alojamiento por ustedes — y es a propósito. ¿Prefieren fijar primero los días memorables y completar la logística después? Empiecen con la consulta de tour privado al{" "}

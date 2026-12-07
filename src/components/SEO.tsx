@@ -15,6 +15,7 @@ interface SEOProps {
   description: string;
   canonicalPath: string;
   ogImage?: string;
+  ogImageAlt?: string;
   hreflang?: HreflangEntry[];
   breadcrumbs?: BreadcrumbItem[];
   robots?: string;
@@ -22,6 +23,8 @@ interface SEOProps {
 
 const BASE_URL = "https://tanuki-tabi-travel.com";
 const DEFAULT_OG_IMAGE = `${BASE_URL}/og-image.jpg`;
+const DEFAULT_OG_IMAGE_ALT =
+  "Manabu, a government-licensed guide, talking with a small tour group in Tokyo";
 
 const removeTrailingSlash = (p: string) =>
   p === "/" ? p : p.replace(/\/+$/, "");
@@ -43,6 +46,7 @@ export const SEO = ({
   description,
   canonicalPath,
   ogImage = DEFAULT_OG_IMAGE,
+  ogImageAlt = DEFAULT_OG_IMAGE_ALT,
   hreflang,
   breadcrumbs,
   robots,
@@ -63,12 +67,11 @@ export const SEO = ({
       <meta property="og:type" content="website" />
       <meta property="og:image" content={ogImage} />
       {/* Dimensions let a platform lay the card out on first scrape, before it
-          has fetched the image. Both match og-image.jpg; no page overrides
-          ogImage today, so a caller passing a differently-sized one would need
-          to pass its dimensions too. */}
+          has fetched the image. Every ogImage passed in must be 1200x630 like
+          og-image.jpg, or these values would need to become props too. */}
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content="Manabu, a government-licensed guide, talking with a small tour group in Tokyo" />
+      <meta property="og:image:alt" content={ogImageAlt} />
       <meta property="og:site_name" content="Tanuki Tabi Travel" />
 
       {/* Twitter Card */}

@@ -13,6 +13,8 @@ const Logistics = () => {
       <SEO
         title="Japan Logistics 2026: eSIM, Shinkansen & Airport"
         description="A practical checklist for eSIM or Pocket WiFi, Shinkansen tickets, highway buses, and airport transfers — then inquire about a private Tokyo sightseeing day."
+        ogImage="https://tanuki-tabi-travel.com/images/og/logistics.jpg"
+        ogImageAlt="Arrivals hall at a Tokyo airport terminal"
         canonicalPath="/logistics"
         hreflang={[
           { lang: "en", path: "/logistics" },
@@ -26,15 +28,28 @@ const Logistics = () => {
       />
 
       <div className="prose-editorial">
-        <section className="pt-16 pb-12 bg-secondary/30">
-          <div className="container-section">
+        <section className="relative w-full h-[460px] md:h-[540px] overflow-hidden">
+          <img
+            src="/images/blog/tokyo-airport-terminal.webp"
+            alt="Arrivals hall at a Tokyo airport terminal"
+            className="absolute inset-0 w-full h-full object-cover"
+            loading="eager"
+            fetchPriority="high"
+            width={1600}
+            height={1067}
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 to-black/15"
+            aria-hidden="true"
+          />
+          <div className="relative h-full container-section flex flex-col justify-end pb-12 md:pb-14">
             <div className="max-w-3xl">
-              <p className="text-label text-accent mb-3">Trip planning</p>
-              <h1 className="text-foreground">Plan the logistics — then enjoy the trip</h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent mb-4">Trip planning</p>
+              <h1 className="text-white" style={{ textShadow: "0 2px 32px rgba(0,0,0,0.45)" }}>Plan the logistics — then enjoy the trip</h1>
+              <p className="mt-6 text-xl text-white/85 leading-relaxed max-w-2xl">
                 Almost everything that makes a Japan trip feel easy runs on two things: a data connection and a seat.
               </p>
-              <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
+              <p className="mt-6 flex items-center gap-2 text-sm text-white/75">
                 <Calendar className="w-4 h-4" />
                 Last updated: December 2026
               </p>
@@ -48,14 +63,13 @@ const Logistics = () => {
               <aside className="article-toc hidden lg:block">
                 <p className="toc-label">On this page</p>
                 <a href="#section-01"><span className="toc-num">01</span><span>Private tour</span></a>
-                <a href="#section-02"><span className="toc-num">02</span><span>Disclosure</span></a>
-                <a href="#section-03"><span className="toc-num">03</span><span>What you need</span></a>
-                <a href="#section-04"><span className="toc-num">04</span><span>Stay online</span></a>
-                <a href="#section-05"><span className="toc-num">05</span><span>Shinkansen</span></a>
-                <a href="#section-06"><span className="toc-num">06</span><span>Highway bus</span></a>
-                <a href="#section-07"><span className="toc-num">07</span><span>Airport transfer</span></a>
-                <a href="#section-faq"><span className="toc-num">08</span><span>FAQ</span></a>
-                <a href="#section-closing"><span className="toc-num">09</span><span>Closing</span></a>
+                <a href="#section-02"><span className="toc-num">02</span><span>What you need</span></a>
+                <a href="#section-03"><span className="toc-num">03</span><span>Stay online</span></a>
+                <a href="#section-04"><span className="toc-num">04</span><span>Shinkansen</span></a>
+                <a href="#section-05"><span className="toc-num">05</span><span>Highway bus</span></a>
+                <a href="#section-06"><span className="toc-num">06</span><span>Airport transfer</span></a>
+                <a href="#section-faq"><span className="toc-num">07</span><span>FAQ</span></a>
+                <a href="#section-closing"><span className="toc-num">08</span><span>Closing</span></a>
               </aside>
 
               <article>
@@ -76,17 +90,12 @@ const Logistics = () => {
                     Inquire about a private tour →
                   </Link>
                 </p>
-
-                <div className="section-eyebrow"><span>Section 02 · Disclosure</span></div>
-                <h2 id="section-02" className="scroll-mt-20">Affiliate disclosure</h2>
-                <div className="affiliate-disclosure">
-                  <p>
-                    Some links below are affiliate links. If you book through them, Tanuki Tabi Travel may earn a commission at no extra cost to you.
-                  </p>
+                <div className="affiliate-box">
+                  <p className="affiliate-fine text-muted-foreground">Some links below are affiliate links; we may earn a commission at no extra cost to you.</p>
                 </div>
 
-                <div className="section-eyebrow"><span>Section 03 · What you need</span></div>
-                <h2 id="section-03" className="scroll-mt-20">Which of these do you actually need?</h2>
+                <div className="section-eyebrow"><span>Section 02 · What you need</span></div>
+                <h2 id="section-02" className="scroll-mt-20">Which of these do you actually need?</h2>
                 <p>Not everyone needs all four. A quick match by trip type:</p>
                 <HubTable caption="Match by trip type">
                   <table className="cost-table">
@@ -127,8 +136,8 @@ const Logistics = () => {
                   </table>
                 </HubTable>
 
-                <div className="section-eyebrow"><span>Section 04 · Stay online</span></div>
-                <h2 id="section-04" className="scroll-mt-20">1) Stay online: eSIM or Pocket WiFi?</h2>
+                <div className="section-eyebrow"><span>Section 03 · Stay online</span></div>
+                <h2 id="section-03" className="scroll-mt-20">1) Stay online: eSIM or Pocket WiFi?</h2>
                 <p>
                   The single most common day-one problem is landing with no working data. You step off the plane, open Maps, and nothing loads. The fix is deciding <em>before</em> you fly whether your phone will carry its own connection (eSIM) or ride on a shared router (Pocket WiFi).
                 </p>
@@ -217,8 +226,8 @@ const Logistics = () => {
                   City-only itineraries are forgiving; almost any plan works in Tokyo, Kyoto, or Osaka. Rural, mountain, and island days are where differences between underlying networks show. If your route leaves the main tourist circuit — Japan Alps hiking, Setouchi islands, remote onsen — check which carrier's network your plan uses before you buy — the listings name it.
                 </p>
 
-                <div className="section-eyebrow"><span>Section 05 · Shinkansen</span></div>
-                <h2 id="section-05" className="scroll-mt-20">2) City to city: Shinkansen</h2>
+                <div className="section-eyebrow"><span>Section 04 · Shinkansen</span></div>
+                <h2 id="section-04" className="scroll-mt-20">2) City to city: Shinkansen</h2>
                 <p>
                   Once you're online, the next fixed point is the big intercity hop. The Shinkansen is fast, frequent, and famously punctual — the friction is in getting the ticket, not the ride.
                 </p>
@@ -289,8 +298,8 @@ const Logistics = () => {
                   </AffiliateLink>
                 </p>
 
-                <div className="section-eyebrow"><span>Section 06 · Highway bus</span></div>
-                <h2 id="section-06" className="scroll-mt-20">3) Budget longer hops: highway buses</h2>
+                <div className="section-eyebrow"><span>Section 05 · Highway bus</span></div>
+                <h2 id="section-05" className="scroll-mt-20">3) Budget longer hops: highway buses</h2>
                 <p>
                   If the Shinkansen is the "fast and settled" option, the highway bus is the "slow and cheap" one.
                 </p>
@@ -323,8 +332,8 @@ const Logistics = () => {
                   </AffiliateLink>
                 </p>
 
-                <div className="section-eyebrow"><span>Section 07 · Airport transfer</span></div>
-                <h2 id="section-07" className="scroll-mt-20">4) Airport run: private transfer</h2>
+                <div className="section-eyebrow"><span>Section 06 · Airport transfer</span></div>
+                <h2 id="section-06" className="scroll-mt-20">4) Airport run: private transfer</h2>
 
                 <h3 id="train-vs-car" className="scroll-mt-20">Train vs car from the airport</h3>
                 <HubTable caption="Airport train vs fixed-fare car">
@@ -389,7 +398,7 @@ const Logistics = () => {
                   </AffiliateLink>
                 </p>
 
-                <div className="section-eyebrow"><span>Section 08 · FAQ</span></div>
+                <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
                 <h2 id="section-faq" className="scroll-mt-20">FAQ</h2>
                 <div className="faq-block space-y-8">
                   <div>
@@ -430,7 +439,7 @@ const Logistics = () => {
                   </div>
                 </div>
 
-                <div className="section-eyebrow"><span>Section 09 · Closing</span></div>
+                <div className="section-eyebrow"><span>Section 08 · Closing</span></div>
                 <h2 id="section-closing" className="scroll-mt-20">Closing note</h2>
                 <p>
                   These are optional third-party tools for <strong>your own</strong> planning. Tanuki Tabi Travel does not arrange transport or lodging on your behalf — and that's deliberate: your flights, trains, and hotels should be yours to change without going through us. Prefer to lock in the memorable days first and fill in logistics afterward? Start with the private tour inquiry at the{" "}

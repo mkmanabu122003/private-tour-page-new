@@ -70,7 +70,6 @@ const orderKeysEn = [
   "Plan the logistics — then enjoy the trip",
   "Start with a private tour",
   "Inquire about a private tour",
-  "Affiliate disclosure",
   "Which of these do you actually need?",
   "1) Stay online: eSIM or Pocket WiFi?",
   "2) City to city: Shinkansen",
