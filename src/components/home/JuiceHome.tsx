@@ -76,7 +76,7 @@ const COPY = {
     ],
     procEyebrow: "How it works",
     procH2: "From inquiry to tour day",
-    procAlt: "Manabu showing guests a quiet backstreet in Asakusa",
+    procAlt: "A quiet, snow-dusted street of old wooden houses in Takayama",
     steps: [
       ["Inquiry", "Tell us your travel dates, region, and interests."],
       ["Matching", "Manabu reviews your request and selects the guide best suited to your trip."],
@@ -148,7 +148,7 @@ const COPY = {
     ],
     procEyebrow: "Cómo funciona",
     procH2: "De la consulta al día del tour",
-    procAlt: "Manabu mostrando a sus clientes una tranquila calle secundaria de Asakusa",
+    procAlt: "Una calle tranquila de casas antiguas de madera en Takayama, con restos de nieve",
     steps: [
       ["Consulta", "Cuéntanos tus fechas, la zona y tus intereses."],
       ["Asignación", "Manabu revisa tu solicitud y elige al guía más adecuado para tu viaje."],
@@ -307,12 +307,14 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
           </div>
           <div className="jh-process__media">
             <img
-              src="/images/tour-photos/asakusa-backstreet-guiding.webp"
+              src={`${IMG}/process-takayama-old-town-1600.webp`}
+              srcSet={`${IMG}/process-takayama-old-town-800.webp 800w, ${IMG}/process-takayama-old-town-1600.webp 1600w`}
+              sizes="(max-width: 1440px) 100vw, 1380px"
               alt={t.procAlt}
               loading="lazy"
               width={1600}
-              height={1200}
-              style={{ objectPosition: "50% 42%" }}
+              height={900}
+              style={{ objectPosition: "50% 60%" }}
             />
           </div>
           <ol className="jh-process__steps">
