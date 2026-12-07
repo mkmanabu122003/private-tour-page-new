@@ -460,11 +460,22 @@
   height: 13px;
 }
 .jh-review__source {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 13px;
   font-size: 11px;
   line-height: 13px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--jh-muted);
+  color: var(--jh-gold-soft);
+}
+.jh-review__source::before {
+  content: "\201C";
+  font-family: var(--jh-serif);
+  font-size: 30px;
+  line-height: 1;
+  transform: translateY(5px);
 }
 .jh-review__quote {
   margin-top: 20px;
