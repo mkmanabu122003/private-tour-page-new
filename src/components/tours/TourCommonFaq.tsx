@@ -10,10 +10,12 @@ interface TourCommonFaqProps {
   lang?: TourLang;
   extraFaqs?: TourFaqItem[];
   heading?: string;
+  /** Shared questions to leave out when the page asks the same thing in extraFaqs. */
+  omitCommon?: string[];
 }
 
-export const TourCommonFaq = ({ lang = "en", extraFaqs = [], heading }: TourCommonFaqProps) => {
-  const common = getCommonTourFaqs(lang);
+export const TourCommonFaq = ({ lang = "en", extraFaqs = [], heading, omitCommon = [] }: TourCommonFaqProps) => {
+  const common = getCommonTourFaqs(lang).filter((f) => !omitCommon.includes(f.question));
   const faqs = [...extraFaqs, ...common];
   const policyHref = getCancellationPolicyHref(lang);
   const title =

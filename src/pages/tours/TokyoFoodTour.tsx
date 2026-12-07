@@ -438,7 +438,7 @@ const TokyoFoodTour = () => {
         {/* Value Comparison */}
         <ValueComparison tourPrice={50000} tourName="Tokyo Food Tour" />
 
-        <TourCommonFaq lang="en" extraFaqs={foodTourFaqs} />
+        <TourCommonFaq lang="en" extraFaqs={foodTourFaqs} omitCommon={["Can the tour work around dietary restrictions?"]} />
 
         <RelatedTours
           eyebrow="Related tours"

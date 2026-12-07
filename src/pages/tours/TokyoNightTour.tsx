@@ -66,7 +66,7 @@ const nightTourFaqs: TourFaqItem[] = [
   {
     question: "How much should I budget for food and drinks?",
     answer:
-      "Budget ¥3,000-6,000 per person for drinks and food. Izakaya dishes are typically ¥300-800 each, and drinks ¥500-1,000. Your guide will recommend spots at various price points.",
+      "Budget ¥5,000-8,000 per person for drinks and food. Izakaya dishes are typically ¥300-800 each, and drinks ¥500-1,000. Your guide will recommend spots at various price points.",
   },
 ];
 
@@ -310,10 +310,10 @@ const TokyoNightTour = () => {
                   <div className="jh-card">
                     <h3>Budget for food &amp; drinks</h3>
                     <p>
-                      Plan for approximately ~5,000-~8,000 per person for food and
+                      Plan for approximately ¥5,000-8,000 per person for food and
                       drinks throughout the evening. This typically covers 2-3 venues
                       with food and beverages at each. Some Golden Gai bars have a
-                      small cover charge (~500-~1,000), which your guide will explain
+                      small cover charge (¥500-1,000), which your guide will explain
                       in advance.
                     </p>
                   </div>
@@ -330,11 +330,7 @@ const TokyoNightTour = () => {
                   <div className="jh-card">
                     <h3>Pricing</h3>
                     <p>
-                      Tour pricing depends on group size and specific requests.{" "}
-                      <Link to={contactHref} className="jh-experience-link">
-                        Contact us for a personalized quote
-                      </Link>
-                      . The guide fee covers planning, guiding, and all local
+                      The guide fee covers planning, guiding, and all local
                       expertise. Food and drink costs are paid directly at each venue.
                     </p>
                   </div>
