@@ -1,35 +1,38 @@
 import { Link } from "react-router-dom";
-import { Award, Globe, Briefcase, Heart, MapPin, Languages, Shield, Users, BookOpen, Utensils, Star } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
+import { JhPage } from "@/components/jh/JhPage";
+import { Breadcrumbs } from "@/components/jh/Breadcrumbs";
+import { ReviewCard } from "@/components/jh/ReviewCard";
+import { CtaBand } from "@/components/jh/CtaBand";
+import { Arrow } from "@/components/jh/Arrow";
+import "@/styles/jh-about.css";
 import guidePortrait from "@/assets/About_page_Manabu_team_photo.webp";
 import heroImage from "@/assets/asakusa-temple.webp";
 
+const crumbs = [{ name: "Home", path: "/" }, { name: "About" }];
+
 const stats = [
-  { label: "Tours Completed", value: "500+" },
-  { label: "Average Rating", value: "4.86★" },
+  { label: "Tours completed", value: "500+" },
+  { label: "Average rating", value: "4.86★" },
   { label: "Languages", value: "3" },
-  { label: "Tour Areas", value: "5+" },
+  { label: "Tour areas", value: "5+" },
 ];
 
 const credentials = [
   {
-    icon: Shield,
-    title: "Government-Licensed Guide",
+    title: "Government-licensed guide",
     description: "National Government Licensed Guide Interpreter (全国通訳案内士), the highest professional guiding certification in Japan, requiring extensive knowledge of history, culture, geography, and fluency in English.",
   },
   {
-    icon: Globe,
-    title: "International Experience",
+    title: "International experience",
     description: "Extensive overseas work experience bringing global perspective and cross-cultural communication skills to every tour.",
   },
   {
-    icon: Briefcase,
-    title: "Business Background",
+    title: "Business background",
     description: "Professional business experience ensures smooth, well-organized tours with excellent communication and attention to detail.",
   },
   {
-    icon: Languages,
     title: "Multilingual",
     description: "Fluent in Japanese, English, and Spanish for seamless communication with guests worldwide.",
   },
@@ -37,24 +40,55 @@ const credentials = [
 
 const whyChooseGuide = [
   {
-    icon: Users,
-    title: "Your Pace, Your Way",
+    title: "Your pace, your way",
     description: "Private tours mean no waiting for strangers. Walk at your speed, linger where you're curious, and skip what doesn't interest you.",
   },
   {
-    icon: Shield,
-    title: "Certified Quality",
+    title: "Certified quality",
     description: "A nationally licensed guide has passed rigorous government exams covering Japanese history, geography, culture, and language proficiency.",
   },
   {
-    icon: BookOpen,
-    title: "Beyond the Guidebook",
+    title: "Beyond the guidebook",
     description: "Discover hidden temples, local-only shops, and neighborhood stories that you won't find in any travel app or blog.",
   },
   {
-    icon: Utensils,
-    title: "Full Travel Support",
+    title: "Full travel support",
     description: "From restaurant reservations and train navigation to cultural etiquette tips, your guide handles the details so you can enjoy the journey.",
+  },
+];
+
+const areas = [
+  { area: "Asakusa & Sumida", link: "/tours/asakusa" },
+  { area: "Ueno & Yanaka", link: "/tours/yanaka" },
+  { area: "Tsukiji & Ginza", link: "/tours/tsukiji-ginza" },
+  { area: "Shibuya & Harajuku", link: "/tours/shibuya-harajuku" },
+  { area: "Imperial Palace & Marunouchi", link: "/tours/imperial-palace" },
+  { area: "Kamakura (Day Trip)", link: "/tours/kamakura-day-trip" },
+  { area: "Hakone (Day Trip)", link: "/tours/hakone-day-trip" },
+  { area: "Nikko (Day Trip)", link: "/tours/nikko-day-trip" },
+];
+
+const guestPhotos = [
+  {
+    src: "/images/tour-photos/asakusa-guest-selfie.webp",
+    alt: "Manabu with tour guests by the Sumida River in Asakusa",
+    width: 800,
+    height: 533,
+    caption: "With guests along the Sumida River in Asakusa — every tour is a new conversation",
+  },
+  {
+    src: "/images/tour-photos/sumida-river-skytree-view.webp",
+    alt: "Tour guests taking in views of Tokyo Skytree from the Sumida River promenade with Manabu",
+    width: 1600,
+    height: 1200,
+    caption: "Pausing for Skytree views during a riverside walk in Asakusa",
+  },
+  {
+    src: "/images/tour-photos/sumida-river-group-selfie.webp",
+    alt: "Manabu and tour guests on a private walking tour along the Sumida River in Tokyo",
+    width: 800,
+    height: 600,
+    caption: "A multi-generational family group exploring the riverside on a private tour",
   },
 ];
 
@@ -105,323 +139,209 @@ const About = () => {
           { lang: "es", path: "/es/about" },
           { lang: "x-default", path: "/about" },
         ]}
+        breadcrumbs={crumbs}
       />
-
-      {/* Hero Section */}
-      <section className="relative py-20 bg-secondary/30">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <p className="text-label text-accent mb-3">About Your Guide</p>
-              <h1 className="heading-display text-foreground">
-                Meet Your Guide: <span className="text-accent">Manabu</span>
-              </h1>
-              <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-                I'm Manabu, a National Government Licensed Guide Interpreter
-                (全国通訳案内士) based in Tokyo. This is a national certification
-                issued by the Japanese government, requiring extensive knowledge
-                of Japanese history, culture, geography, and fluency in English.
-                Only certified guides are legally recognized as professional
-                tour guides in Japan.
-              </p>
-              <p className="mt-4 text-muted-foreground leading-relaxed">
-                Born in Kanazawa, raised in Kyoto, and now living in Tokyo, I
-                bring a unique perspective from Japan's most culturally rich
-                regions. With over 500 tours completed and a 4.86-star average
-                rating, I'm passionate about sharing Japan's stories with
-                travelers from around the world.
-              </p>
-
-              <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-6">
-                {stats.map((stat) => (
-                  <div key={stat.label} className="text-center sm:text-left">
-                    <p className="text-2xl font-serif font-semibold text-foreground">{stat.value}</p>
-                    <p className="text-sm text-muted-foreground">{stat.label}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="relative">
-              <div className="aspect-[3/4] rounded-lg overflow-hidden shadow-[var(--shadow-medium)]">
+      <JhPage>
+        {/* Intro: portrait + h1 */}
+        <section className="jh-about-intro">
+          <div className="jh-container">
+            <Breadcrumbs items={crumbs} />
+            <div className="jh-about-intro__grid">
+              <div className="jh-about-intro__media">
                 <img
                   src={guidePortrait}
                   alt="Manabu, government-licensed Tokyo private tour guide"
-                  className="w-full h-full object-cover"
-                  fetchpriority="high"
+                  fetchPriority="high"
                   width={600}
                   height={800}
                 />
               </div>
+              <div className="jh-about-intro__content">
+                <span className="jh-eyebrow">About your guide</span>
+                <h1 className="jh-heading">Meet Your Guide: Manabu</h1>
+                <p>
+                  I'm Manabu, a National Government Licensed Guide Interpreter
+                  (全国通訳案内士) based in Tokyo. This is a national certification
+                  issued by the Japanese government, requiring extensive knowledge
+                  of Japanese history, culture, geography, and fluency in English.
+                  Only certified guides are legally recognized as professional
+                  tour guides in Japan.
+                </p>
+                <p>
+                  Born in Kanazawa, raised in Kyoto, and now living in Tokyo, I
+                  bring a unique perspective from Japan's most culturally rich
+                  regions. With over 500 tours completed and a 4.86-star average
+                  rating, I'm passionate about sharing Japan's stories with
+                  travelers from around the world.
+                </p>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* My Guiding Philosophy */}
-      <section className="py-20">
-        <div className="container-section">
-          <div className="max-w-3xl mx-auto text-center">
-            <p className="text-label text-accent mb-3">My Approach</p>
-            <h2 className="heading-section text-foreground">
-              How I Guide
-            </h2>
-            <div className="mt-8 text-muted-foreground leading-relaxed space-y-4 text-left">
-              <p>
-                My guiding philosophy is built on one principle: <strong className="text-foreground">every traveler
+        {/* Figures */}
+        <section className="jh-band" aria-label="Manabu at a glance">
+          <div className="jh-container">
+            <dl className="jh-about-figures">
+              {stats.map((stat) => (
+                <div key={stat.label}>
+                  <dt>{stat.label}</dt>
+                  <dd>{stat.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        {/* How I guide */}
+        <section className="jh-sec">
+          <div className="jh-container jh-about-approach">
+            <div>
+              <span className="jh-eyebrow">My approach</span>
+              <h2 className="jh-heading">How I guide</h2>
+            </div>
+            <div>
+              <p className="jh-text">
+                My guiding philosophy is built on one principle: <strong>every traveler
                 is different</strong>. In the first 30 minutes of every tour, I pay close
                 attention to what excites you, whether it's architecture, street
                 food, historical trivia, or photography, and I adapt the route
                 in real time.
               </p>
-              <p>
+              <p className="jh-text">
                 I don't deliver scripted monologues. My tours are conversations.
                 I'll share stories and cultural context, but I also want to hear
                 your questions, your observations, and what surprises you about
                 Japan. That back-and-forth is what makes the experience memorable.
               </p>
-              <p>
+              <p className="jh-text">
                 My years in business gave me the opportunity to travel and work with
                 people from diverse backgrounds. I noticed how visitors to Japan often
                 missed the context and meaning behind what they were seeing, the "why"
                 that makes experiences truly meaningful.
               </p>
-              <p className="font-medium text-foreground">
+              <blockquote className="jh-about-quote">
                 Today, nothing brings me more joy than seeing the moment of understanding
                 in a guest's eyes: when a temple isn't just old stones, but a living
                 connection to centuries of belief and craftsmanship.
-              </p>
+              </blockquote>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Guest Photo */}
-      <section className="py-12">
-        <div className="container-section">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
-            <figure>
+        {/* Guest photos */}
+        <section className="jh-sec">
+          <div className="jh-container">
+            <ul className="jh-about-photos">
+              {guestPhotos.map((photo) => (
+                <li key={photo.src}>
+                  <figure>
+                    <div className="jh-about-photos__img">
+                      <img
+                        src={photo.src}
+                        alt={photo.alt}
+                        loading="lazy"
+                        width={photo.width}
+                        height={photo.height}
+                      />
+                    </div>
+                    <figcaption>{photo.caption}</figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* Why a licensed guide + professional background */}
+        <section className="jh-sec">
+          <div className="jh-container">
+            <div className="jh-about-group">
+              <span className="jh-eyebrow">Advantages</span>
+              <h2 className="jh-heading jh-h2">Why choose a licensed private guide?</h2>
+              <div className="jh-cards">
+                {whyChooseGuide.map((item) => (
+                  <div key={item.title} className="jh-card">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="jh-about-group">
+              <span className="jh-eyebrow">Credentials</span>
+              <h2 className="jh-heading jh-h2">Professional background</h2>
+              <div className="jh-cards">
+                {credentials.map((item) => (
+                  <div key={item.title} className="jh-card">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Areas */}
+        <section className="jh-sec">
+          <div className="jh-container jh-about-areas">
+            <div className="jh-about-areas__media">
               <img
-                src="/images/tour-photos/asakusa-guest-selfie.webp"
-                alt="Manabu with tour guests by the Sumida River in Asakusa"
-                className="w-full h-[300px] md:h-[360px] object-cover rounded-lg shadow-md"
-                loading="lazy"
-                width={800}
-                height={533}
-              />
-              <figcaption className="mt-3 text-sm text-muted-foreground text-center">
-                With guests along the Sumida River in Asakusa — every tour is a new conversation
-              </figcaption>
-            </figure>
-            <figure>
-              <img
-                src="/images/tour-photos/sumida-river-skytree-view.webp"
-                alt="Tour guests taking in views of Tokyo Skytree from the Sumida River promenade with Manabu"
-                className="w-full h-[300px] md:h-[360px] object-cover rounded-lg shadow-md"
+                src={heroImage}
+                alt="Historic Asakusa district in Tokyo with Senso-ji temple and traditional architecture"
                 loading="lazy"
                 width={1600}
-                height={1200}
+                height={900}
               />
-              <figcaption className="mt-3 text-sm text-muted-foreground text-center">
-                Pausing for Skytree views during a riverside walk in Asakusa
-              </figcaption>
-            </figure>
-            <figure>
-              <img
-                src="/images/tour-photos/sumida-river-group-selfie.webp"
-                alt="Manabu and tour guests on a private walking tour along the Sumida River in Tokyo"
-                className="w-full h-[300px] md:h-[360px] object-cover rounded-lg shadow-md"
-                loading="lazy"
-                width={800}
-                height={600}
-              />
-              <figcaption className="mt-3 text-sm text-muted-foreground text-center">
-                A multi-generational family group exploring the riverside on a private tour
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      {/* Why Choose a Licensed Private Guide */}
-      <section className="py-20 bg-secondary/30">
-        <div className="container-section">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="text-label text-accent mb-3">Advantages</p>
-            <h2 className="heading-section text-foreground">
-              Why Choose a Licensed Private Guide?
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8">
-            {whyChooseGuide.map((item) => (
-              <div key={item.title} className="flex gap-5 p-6 bg-card border border-border rounded-lg">
-                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
-                  <item.icon className="w-6 h-6 text-accent" />
-                </div>
-                <div>
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-muted-foreground leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Credentials */}
-      <section className="py-20 bg-card border-y border-border">
-        <div className="container-section">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="text-label text-accent mb-3">Credentials</p>
-            <h2 className="heading-section text-foreground">
-              Professional Background
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8">
-            {credentials.map((item) => (
-              <div key={item.title} className="flex gap-5 p-6 bg-background rounded-lg">
-                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
-                  <item.icon className="w-6 h-6 text-accent" />
-                </div>
-                <div>
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-muted-foreground leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Tour Areas */}
-      <section className="py-20 bg-secondary/30">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div className="order-2 lg:order-1">
-              <div className="aspect-video rounded-lg overflow-hidden shadow-[var(--shadow-medium)]">
-                <img
-                  src={heroImage}
-                  alt="Historic Asakusa district in Tokyo with Senso-ji temple and traditional architecture"
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                  width={1600}
-                  height={900}
-                />
-              </div>
             </div>
-
-            <div className="order-1 lg:order-2">
-              <p className="text-label text-accent mb-3">Expertise</p>
-              <h2 className="heading-section text-foreground">
-                Areas I Know Best
-              </h2>
-              <p className="mt-4 text-muted-foreground leading-relaxed">
+            <div>
+              <span className="jh-eyebrow">Expertise</span>
+              <h2 className="jh-heading">Areas I know best</h2>
+              <p className="jh-about-areas__intro">
                 Each neighborhood in Tokyo has its own character and stories.
                 Here are the areas where I've developed deep knowledge and local
                 connections:
               </p>
-
-              <div className="mt-8 space-y-4">
-                {[
-                  { area: "Asakusa & Sumida", link: "/tours/asakusa" },
-                  { area: "Ueno & Yanaka", link: "/tours/yanaka" },
-                  { area: "Tsukiji & Ginza", link: "/tours/tsukiji-ginza" },
-                  { area: "Shibuya & Harajuku", link: "/tours/shibuya-harajuku" },
-                  { area: "Imperial Palace & Marunouchi", link: "/tours/imperial-palace" },
-                  { area: "Kamakura (Day Trip)", link: "/tours/kamakura-day-trip" },
-                  { area: "Hakone (Day Trip)", link: "/tours/hakone-day-trip" },
-                  { area: "Nikko (Day Trip)", link: "/tours/nikko-day-trip" },
-                ].map((item) => (
-                  <Link
-                    key={item.area}
-                    to={item.link}
-                    className="flex items-center gap-3 group"
-                  >
-                    <MapPin className="w-5 h-5 text-accent" />
-                    <span className="text-foreground group-hover:text-accent transition-colors">
-                      {item.area}
-                    </span>
-                  </Link>
+              <ul className="jh-about-arealist">
+                {areas.map((item) => (
+                  <li key={item.area}>
+                    <Link to={item.link}>{item.area}</Link>
+                  </li>
                 ))}
-              </div>
-
-              <Link to="/tours" className="btn-accent mt-8 inline-flex">
-                Explore Tours
+              </ul>
+              <Link to="/tours" className="jh-pill jh-pill--dark">
+                View all tours
+                <Arrow />
               </Link>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Testimonials */}
-      <section className="py-20">
-        <div className="container-section">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="text-label text-accent mb-3">Guest Reviews</p>
-            <h2 className="heading-section text-foreground">What Travelers Say</h2>
+        {/* Reviews */}
+        <section className="jh-sec">
+          <div className="jh-container">
+            <div className="jh-sec__head">
+              <span className="jh-eyebrow">Guest reviews</span>
+              <h2 className="jh-heading">What travelers say</h2>
+            </div>
+            <div className="jh-about-reviews">
+              {allReviews.map((review) => (
+                <ReviewCard key={review.author} review={{ ...review, rating: 5 }} lang="en" />
+              ))}
+            </div>
+            <p className="jh-about-reviews__note">500+ tours guided for travelers worldwide</p>
           </div>
+        </section>
 
-          <div className="grid md:grid-cols-2 gap-6">
-            {allReviews.map((review) => (
-              <blockquote
-                key={review.author}
-                className="bg-card border border-border rounded-lg p-6"
-              >
-                <div className="flex gap-1 mb-3">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star
-                      key={i}
-                      className="w-4 h-4 fill-gold text-gold"
-                    />
-                  ))}
-                </div>
-                <p className="text-muted-foreground leading-relaxed mb-4 text-sm">
-                  "{review.text}"
-                </p>
-                <footer>
-                  <cite className="not-italic font-medium text-foreground text-sm">
-                    - {review.author}
-                  </cite>
-                </footer>
-              </blockquote>
-            ))}
-          </div>
-
-          <p className="mt-8 text-center text-sm text-muted-foreground">
-            500+ tours guided for travelers worldwide
-          </p>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-20 bg-primary text-primary-foreground">
-        <div className="container-section text-center">
-          <Heart className="w-12 h-12 mx-auto mb-6 text-accent" />
-          <h2 className="heading-section">Let's Explore Tokyo Together</h2>
-          <p className="mt-4 text-primary-foreground/70 max-w-xl mx-auto">
-            I look forward to sharing my favorite places and the stories that
-            make Tokyo such a special city. Let's create memories together.
-          </p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/tours" className="btn-accent-on-dark">
-              Browse Tours
-            </Link>
-            <Link to="/tours/custom" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">
-              Book a Custom Tour
-            </Link>
-          </div>
-        </div>
-      </section>
+        <CtaBand
+          heading="Let's explore Tokyo together"
+          text="I look forward to sharing my favorite places and the stories that make Tokyo such a special city. Let's create memories together."
+          ctaLabel="Send an inquiry"
+          to="/contact"
+          imageAlt="Sunlight on a quiet moss garden in Kyoto"
+        />
+      </JhPage>
 
       {/* JSON-LD LocalBusiness + TouristInformationCenter Schema */}
       <script

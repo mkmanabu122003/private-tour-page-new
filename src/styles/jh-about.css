@@ -1,0 +1,252 @@
+/*
+ * About page (/about, /es/about) in the "Juice" design.
+ * Layout follows the home page founder block; tokens come from jh-base.css.
+ */
+
+/* Intro: breadcrumbs + portrait | eyebrow, h1, intro */
+.jh-about-intro {
+  padding: 40px 0 110px;
+}
+.jh-about-intro .jh-crumbs {
+  margin-bottom: 40px;
+}
+.jh-about-intro__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 75px;
+  align-items: center;
+}
+.jh-about-intro__media {
+  height: 640px;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.jh-about-intro__media img {
+  object-position: 50% 20%;
+}
+.jh-about-intro__content .jh-heading {
+  margin-top: 20px;
+}
+.jh-about-intro__content p {
+  max-width: 620px;
+  margin-top: 22px;
+  font-size: 16px;
+  line-height: 26px;
+  color: #333;
+}
+.jh-about-intro__content .jh-heading + p {
+  margin-top: 36px;
+}
+
+/* Figures in the dark band */
+.jh-about-figures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin: 0;
+}
+.jh-about-figures div {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  padding-top: 18px;
+}
+.jh-about-figures dt {
+  font-size: 12px;
+  line-height: 17px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #c9ad6a;
+}
+.jh-about-figures dd {
+  margin: 10px 0 0;
+  font-family: var(--jh-serif);
+  font-size: 56px;
+  line-height: 60px;
+  letter-spacing: -1.8px;
+  color: #fff;
+}
+
+/* How I guide */
+.jh-about-approach {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 75px;
+  align-items: start;
+}
+.jh-about-approach .jh-heading {
+  margin-top: 14px;
+}
+.jh-about-approach strong {
+  font-weight: 600;
+}
+.jh-about-quote {
+  margin: 44px 0 0;
+  padding-top: 32px;
+  max-width: 760px;
+  border-top: 1px solid var(--jh-rule);
+  font-family: var(--jh-serif);
+  font-size: 34px;
+  line-height: 42px;
+  letter-spacing: -1px;
+  color: var(--jh-ink);
+}
+
+/* Guest photo row */
+.jh-about-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.jh-about-photos figure {
+  margin: 0;
+}
+.jh-about-photos__img {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.jh-about-photos figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--jh-muted);
+}
+
+/* Two card groups inside one section */
+.jh-about-group + .jh-about-group {
+  margin-top: 70px;
+}
+.jh-about-group .jh-cards {
+  margin-top: 30px;
+}
+.jh-about-group .jh-h2 {
+  margin-top: 12px;
+}
+
+/* Areas I know best */
+.jh-about-areas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: start;
+}
+.jh-about-areas__media {
+  height: 460px;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.jh-about-areas .jh-heading {
+  margin-top: 14px;
+}
+.jh-about-areas__intro {
+  margin-top: 16px;
+  max-width: 560px;
+  font-size: 16px;
+  line-height: 25px;
+  color: var(--jh-muted);
+}
+.jh-about-arealist {
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+}
+.jh-about-arealist li {
+  border-top: 1px solid var(--jh-rule);
+}
+.jh-about-arealist a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--jh-ink);
+  text-decoration: none;
+}
+.jh-about-arealist a::after {
+  content: "\2192";
+  color: var(--jh-gold);
+}
+.jh-about-arealist a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.jh-about-areas .jh-pill {
+  margin-top: 32px;
+}
+
+/* Reviews */
+.jh-about-reviews {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.jh-about-reviews__note {
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--jh-muted);
+}
+
+@media (max-width: 1100px) {
+  .jh-about-figures dd {
+    font-size: 44px;
+    line-height: 48px;
+  }
+  .jh-about-approach {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 800px) {
+  .jh-about-intro {
+    padding: 28px 0 60px;
+  }
+  .jh-about-intro .jh-crumbs {
+    margin-bottom: 24px;
+  }
+  .jh-about-intro__grid,
+  .jh-about-areas {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .jh-about-intro__media {
+    height: 460px;
+  }
+  .jh-about-areas__media {
+    height: 260px;
+  }
+  .jh-about-figures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+  .jh-about-figures dd {
+    font-size: 40px;
+    line-height: 44px;
+  }
+  .jh-about-quote {
+    font-size: 26px;
+    line-height: 33px;
+  }
+  .jh-about-photos {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .jh-about-arealist {
+    grid-template-columns: 1fr;
+  }
+  .jh-about-group + .jh-about-group {
+    margin-top: 50px;
+  }
+  .jh-about-reviews {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
