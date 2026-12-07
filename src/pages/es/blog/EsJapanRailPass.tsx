@@ -595,7 +595,8 @@ const EsJapanRailPass = () => {
                 ¿Necesitas ayuda para planificar tu transporte en Japón?
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                En nuestros tours privados me encargo de toda la logística: te digo exactamente qué pases comprar (o no comprar), te ayudo con las reservas de shinkansen y diseño un itinerario que maximice tu tiempo y tu presupuesto. Sin sorpresas, sin gastos innecesarios.
+                En un tour privado planificamos la ruta del día entre los lugares que quieres ver, para que no tengas que descifrar líneas y transbordos sobre la marcha. Para el resto del viaje (pases, shinkansen y traslados desde el aeropuerto) tienes la{" "}
+                <Link to="/es/logistics" className="text-accent hover:underline">lista de logística del viaje</Link>, y si tienes dudas sobre tu itinerario, escríbenos.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/es/tours" className="btn-accent">

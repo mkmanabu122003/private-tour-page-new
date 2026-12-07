@@ -482,7 +482,7 @@ const JapanRailPass = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Budget traveler strategy:</strong> the most cost-effective setup for most Tokyo-focused trips is a loaded Suica card for local transit, one or two individually purchased Shinkansen tickets booked through SmartEX for any long-distance hops, and overnight highway buses if you are flexible on timing. This combination will almost always beat the ¥50,000 pass cost unless you are traveling a classic multi-city Golden Route. A{" "}
               <Link to="/tours" className="text-accent hover:underline">private guided tour</Link>{" "}
-              is another smart way to get expert local access without the overhead of pass logistics — all transportation is handled for you.
+              is another way to see the city with expert local context: we plan the day's route between the sights you want to see, while your long-distance tickets stay your own booking.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -521,7 +521,8 @@ const JapanRailPass = () => {
                 Need help planning your Japan logistics?
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                On my private tours, I handle all the transportation planning so you don't have to worry about train passes, transfers, or schedules. Browse my tours or get in touch for custom planning advice.
+                On a private tour day, we plan the route between sights so you're not working out lines and transfers on the spot. For the rest of the trip — passes, Shinkansen and airport transfers — see the{" "}
+                <Link to="/logistics" className="text-accent hover:underline">trip logistics checklist</Link>, or get in touch with questions about your itinerary.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/tours" className="btn-accent">View All Tours</Link>
@@ -573,7 +574,7 @@ const JapanRailPass = () => {
                   <p className="text-muted-foreground leading-relaxed">
                     For budget travelers, the best alternatives are: (1) a Suica IC card for all local and metro travel, (2) individual Shinkansen tickets booked via SmartEX for long-distance trips — early bookings can include discounts, (3) overnight highway buses between Tokyo and Osaka/Kyoto for ¥3,000–6,000, and (4) regional JR passes (like the JR Kansai Area Pass from ¥2,800) if your trip is concentrated in one region. A{" "}
                     <Link to="/tours" className="text-accent hover:underline">private guided tour</Link>{" "}
-                    removes the logistics entirely — transportation planning is handled as part of the experience.
+                    takes care of the route between sights on the day itself; passes and long-distance tickets are still booked by you.
                   </p>
                 </div>
               </div>
