@@ -1,10 +1,14 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
-import { useState } from "react";
-import { ChevronDown } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { Link } from "react-router-dom";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
+import { AnchorNav } from "@/components/jh/AnchorNav";
+import { FaqAccordion } from "@/components/jh/FaqAccordion";
+import { CtaBand } from "@/components/jh/CtaBand";
+import "@/styles/jh-policy.css";
 
 interface FAQItem {
   question: string;
@@ -13,13 +17,15 @@ interface FAQItem {
 }
 
 interface FAQCategory {
+  id: string;
   title: string;
   items: FAQItem[];
 }
 
 const faqCategories: FAQCategory[] = [
   {
-    title: "Reservas y Precios",
+    id: "reservas",
+    title: "Reservas y precios",
     items: [
       {
         question: "¿Cuánto cuesta un tour privado?",
@@ -40,7 +46,8 @@ const faqCategories: FAQCategory[] = [
     ],
   },
   {
-    title: "Sobre los Tours",
+    id: "tours",
+    title: "Sobre los tours",
     items: [
       {
         question: '¿Qué es un "Guía con Licencia del Gobierno"?',
@@ -70,7 +77,8 @@ const faqCategories: FAQCategory[] = [
     ],
   },
   {
-    title: "Excursiones de un Día",
+    id: "excursiones",
+    title: "Excursiones de un día",
     items: [
       {
         question: "¿Cómo llegamos a Kamakura / Hakone / Nikko?",
@@ -87,7 +95,8 @@ const faqCategories: FAQCategory[] = [
     ],
   },
   {
-    title: "Información Práctica",
+    id: "informacion-practica",
+    title: "Información práctica",
     items: [
       {
         question: "¿Dónde nos encontramos?",
@@ -107,13 +116,9 @@ const faqCategories: FAQCategory[] = [
 
 const allFaqs = faqCategories.flatMap((cat) => cat.items);
 
+const crumbs = [{ name: "Inicio", path: "/es" }, { name: "Preguntas frecuentes" }];
+
 const EsFaq = () => {
-  const [openIndex, setOpenIndex] = useState<string | null>(null);
-
-  const toggleFAQ = (key: string) => {
-    setOpenIndex(openIndex === key ? null : key);
-  };
-
   return (
     <Layout>
       <SEO
@@ -125,109 +130,80 @@ const EsFaq = () => {
           { lang: "es", path: "/es/faq" },
           { lang: "x-default", path: "/faq" },
         ]}
+        breadcrumbs={crumbs}
       />
-
-      {/* Header */}
-      <section className="pt-16 pb-12 bg-secondary/30">
-        <div className="container-section">
-          <div className="max-w-2xl">
-            <p className="text-label text-accent mb-3">Preguntas</p>
-            <h1 className="heading-display text-foreground">
-              Preguntas Frecuentes
-            </h1>
-            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Encuentra respuestas a las preguntas más comunes sobre nuestros tours.
-              ¿No encuentras lo que buscas?{" "}
-              <Link to="/es/contact" className="text-accent hover:underline">
+      <JhPage>
+        <PageHero
+          crumbs={crumbs}
+          eyebrow="Preguntas"
+          title="Preguntas frecuentes"
+          sub={
+            <>
+              Encuentra respuestas a las preguntas más comunes sobre nuestros tours. ¿No encuentras lo que buscas?{" "}
+              <Link to="/es/contact" className="jh-gold-link">
                 Contáctanos directamente
               </Link>
               .
-            </p>
-          </div>
-        </div>
-      </section>
+            </>
+          }
+        />
+        <AnchorNav
+          label="Categorías de preguntas"
+          items={faqCategories.map((cat) => ({ id: cat.id, label: cat.title, count: cat.items.length }))}
+        />
 
-      {/* FAQ Categories */}
-      <section className="py-16">
-        <div className="container-section">
-          <div className="max-w-3xl mx-auto space-y-12">
-            {faqCategories.map((category) => (
-              <div key={category.title}>
-                <h2 className="heading-card text-foreground mb-6">{category.title}</h2>
-                <div className="space-y-4">
-                  {category.items.map((faq, index) => {
-                    const key = `${category.title}-${index}`;
-                    return (
-                      <div
-                        key={key}
-                        className="bg-card border border-border rounded-lg overflow-hidden"
-                      >
-                        <button
-                          onClick={() => toggleFAQ(key)}
-                          className="w-full flex items-center justify-between p-6 text-left hover:bg-secondary/50 transition-colors"
-                        >
-                          <span className="text-lg font-medium text-foreground pr-4">
-                            {faq.question}
-                          </span>
-                          <ChevronDown
-                            className={`w-5 h-5 text-muted-foreground shrink-0 transition-transform duration-200 ${
-                              openIndex === key ? "rotate-180" : ""
-                            }`}
-                          />
-                        </button>
-                        {openIndex === key && (
-                          <div className="px-6 pb-6 animate-fade-in">
-                            <p className="text-muted-foreground leading-relaxed">
-                              {faq.answer}
-                            </p>
-                            {faq.link && (
-                              <Link to={faq.link.to} className="inline-block mt-2 text-sm text-accent hover:underline">
-                                {faq.link.text}
-                              </Link>
-                            )}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
+        <div className="jh-container jh-policy-cats">
+          {faqCategories.map((category) => (
+            <section key={category.id} id={category.id} className="jh-policy-cat jh-anchor-target">
+              <div>
+                <h2 className="jh-h2">{category.title}</h2>
               </div>
-            ))}
-          </div>
+              <FaqAccordion
+                items={category.items.map((faq) => ({
+                  question: faq.question,
+                  answer: (
+                    <div className="jh-policy-answer">
+                      <p>{faq.answer}</p>
+                      {faq.link && (
+                        <p>
+                          <Link to={faq.link.to}>{faq.link.text}</Link>
+                        </p>
+                      )}
+                    </div>
+                  ),
+                }))}
+              />
+            </section>
+          ))}
         </div>
-      </section>
 
-      {/* CTA */}
-      <section className="py-16 bg-card border-y border-border">
-        <div className="container-section text-center">
-          <h2 className="heading-card text-foreground">¿Aún Tienes Preguntas?</h2>
-          <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
-            Estaré encantado de responder cualquier otra pregunta que tengas sobre los tours o tu visita a Tokio.
-          </p>
-          <Link to="/es/contact" className="btn-accent mt-8 inline-flex">
-            Contáctame
-          </Link>
-        </div>
-      </section>
+        <CtaBand
+          heading="¿Te quedan dudas?"
+          text="Cuéntanos tu viaje y Manabu buscará personalmente el guía adecuado para ti. Solemos responder en menos de 24 horas."
+          ctaLabel="Enviar una consulta"
+          to="/es/contact"
+          imageAlt="Luz del sol sobre un tranquilo jardín de musgo en Kioto"
+        />
 
-      {/* FAQPage Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": allFaqs.map((faq) => ({
-              "@type": "Question",
-              "name": faq.question,
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": faq.answer,
-              },
-            })),
-          }),
-        }}
-      />
+        {/* FAQPage Schema: construido con los mismos datos que las preguntas visibles */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": allFaqs.map((faq) => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.answer,
+                },
+              })),
+            }),
+          }}
+        />
+      </JhPage>
     </Layout>
   );
 };

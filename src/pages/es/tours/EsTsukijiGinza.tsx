@@ -1,18 +1,15 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { useEffect } from "react";
-import { Link } from "react-router-dom";
-import { Clock, Users, MapPin, Check, ArrowLeft, ArrowRight, Calendar } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
 import { getTourContactHref } from "@/components/tours/stickyCta";
-import { TourInclusions } from "@/components/tours/TourInclusions";
-import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
 import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
-import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
+import { trackTourPageView } from "@/lib/ga4";
+import { EsTourLayout, esTourCrumbs } from "./EsTourLayout";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
 
 const extraFaqs: TourFaqItem[] = [
@@ -38,8 +35,11 @@ const extraFaqs: TourFaqItem[] = [
   },
 ];
 
+const crumbs = esTourCrumbs("Tour por Tsukiji y Ginza", "tsukiji-ginza");
+
 const EsTsukijiGinza = () => {
   useEffect(() => { trackTourPageView("Tour Privado por Tsukiji y Ginza"); }, []);
+  const bookHref = getTourContactHref("es", "tsukiji-ginza");
 
   return (
     <Layout>
@@ -52,211 +52,65 @@ const EsTsukijiGinza = () => {
           { lang: "es", path: "/es/tours/tsukiji-ginza" },
           { lang: "x-default", path: "/tours/tsukiji-ginza" },
         ]}
+        breadcrumbs={crumbs}
       />
 
-      <section className="pt-8 pb-4">
-        <div className="container-section">
-          <Link to="/es" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
-            <ArrowLeft className="w-4 h-4" />
-            Volver a Tours
-          </Link>
-        </div>
-      </section>
+      <EsTourLayout
+        slug="tsukiji-ginza"
+        crumbs={crumbs}
+        category="Gastronomía"
+        duration="3 horas"
+        h1="Tour privado por Tsukiji y Ginza con guía en español"
+        sub="Experimenta dos caras de Tokio en un solo tour. Empieza en el bullicioso Mercado Exterior de Tsukiji con mariscos frescos y delicias locales, y luego pasea por el sofisticado Ginza con sus tiendas de lujo, galerías de arte y joyas arquitectónicas."
+        images={[
+          { src: "/images/tours/tsukiji-outer-market.webp", alt: "Mercado Exterior de Tsukiji - tour gastronómico privado en Tokio" },
+          { src: "/images/tours/tsukiji-street-food.webp", alt: "Brochetas de mariscos frescos en el Mercado de Tsukiji" },
+          { src: "/images/tours/ginza-shopping-district.webp", alt: "Distrito de compras de lujo de Ginza" },
+        ]}
+        price={siteDisplayPrice("tsukiji-ginza", "es")}
+        peakLine={peakSeasonLine("tsukiji-ginza", "es")}
+        facts={[
+          { label: "Duración", value: "3 horas" },
+          { label: "Tamaño del grupo", value: "1-6 personas" },
+          { label: "Hora de inicio", value: "9:00 AM o 1:00 PM" },
+          { label: "Punto de encuentro", value: "Estación de Tsukiji, Salida A1" },
+        ]}
+        highlights={[
+          "Mercado Exterior de Tsukiji: mariscos frescos y comida callejera",
+          "Degustaciones locales: delicias japonesas de temporada",
+          "Distrito de compras de Ginza: desde marcas de lujo hasta tiendas tradicionales",
+          "Teatro histórico Kabuki-za",
+          "Callejones escondidos e izakayas locales",
+        ]}
+        itinerary={[
+          { time: "9:00", activity: "Encuentro en la estación de Tsukiji" },
+          { time: "9:15", activity: "Exploración del Mercado Exterior de Tsukiji y degustaciones" },
+          { time: "10:15", activity: "Paseo por el Templo Tsukiji Honganji" },
+          { time: "10:45", activity: "Recorrido arquitectónico por la calle principal de Ginza" },
+          { time: "11:15", activity: "Tiendas tradicionales y grandes almacenes" },
+          { time: "11:45", activity: "Callejones escondidos y joyas locales" },
+          { time: "12:00", activity: "Fin del tour en la estación de Ginza" },
+        ]}
+        included={[
+          "Guía con licencia oficial que habla español",
+          "Degustaciones en el mercado (valor ¥500-800)",
+          "Recomendaciones de compras y restaurantes",
+          "Información cultural sobre la gastronomía japonesa",
+          "Asistencia fotográfica en lugares clave",
+        ]}
+        suitableFor={[
+          "Amantes de la gastronomía",
+          "Entusiastas de las compras",
+          "Interesados en la cocina japonesa",
+          "Entusiastas de la fotografía",
+          "Amantes de la cultura y la historia",
+        ]}
+        ctaHeading="¿Listo para conocer Tsukiji y Ginza?"
+        valueComparison={<ValueComparisonEs tourPrice={fixedTourAmount("tsukiji-ginza", "es")} tourName="Tour Privado por Tsukiji y Ginza" />}
+        faq={<TourCommonFaq lang="es" extraFaqs={extraFaqs} />}
+        bookHref={bookHref}
+      />
 
-      <section className="pb-12">
-        <div className="container-section">
-          <div className="max-w-4xl">
-            <h1 className="heading-display text-foreground">
-              Tour Privado por Tsukiji y Ginza con Guía en Español
-            </h1>
-            <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Experimenta dos caras de Tokio en un solo tour. Empieza en el bullicioso Mercado Exterior de Tsukiji con mariscos frescos y delicias locales, y luego pasea por el sofisticado Ginza con sus tiendas de lujo, galerías de arte y joyas arquitectónicas.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="pb-12">
-        <div className="container-section">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {[
-              { src: "/images/tours/tsukiji-outer-market.webp", alt: "Mercado Exterior de Tsukiji - tour gastronómico privado en Tokio" },
-              { src: "/images/tours/tsukiji-street-food.webp", alt: "Brochetas de mariscos frescos en el Mercado de Tsukiji" },
-              { src: "/images/tours/ginza-shopping-district.webp", alt: "Distrito de compras de lujo de Ginza" },
-            ].map((img) => (
-              <div key={img.src} className="aspect-[4/3] rounded-lg overflow-hidden">
-                <img src={img.src} alt={img.alt} className="w-full h-full object-cover" loading="lazy" width={600} height={450} />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-12">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-3 gap-12">
-            <div className="lg:col-span-2 space-y-12">
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Puntos Destacados</h2>
-                <ul className="space-y-3">
-                  {[
-                    "Mercado Exterior de Tsukiji: mariscos frescos y comida callejera",
-                    "Degustaciones locales: delicias japonesas de temporada",
-                    "Distrito de compras de Ginza: desde marcas de lujo hasta tiendas tradicionales",
-                    "Teatro histórico Kabuki-za",
-                    "Callejones escondidos e izakayas locales",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Itinerario</h2>
-                <div className="space-y-4">
-                  {[
-                    { time: "9:00", activity: "Encuentro en la estación de Tsukiji" },
-                    { time: "9:15", activity: "Exploración del Mercado Exterior de Tsukiji y degustaciones" },
-                    { time: "10:15", activity: "Paseo por el Templo Tsukiji Honganji" },
-                    { time: "10:45", activity: "Recorrido arquitectónico por la calle principal de Ginza" },
-                    { time: "11:15", activity: "Tiendas tradicionales y grandes almacenes" },
-                    { time: "11:45", activity: "Callejones escondidos y joyas locales" },
-                    { time: "12:00", activity: "Fin del tour en la estación de Ginza" },
-                  ].map((item) => (
-                    <div key={item.time} className="flex gap-4 items-start">
-                      <span className="text-sm font-medium text-accent min-w-[60px]">{item.time}</span>
-                      <span className="text-muted-foreground">{item.activity}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Incluido</h2>
-                <ul className="space-y-3">
-                  {[
-                    "Guía con licencia oficial que habla español",
-                    "Degustaciones en el mercado (valor ¥500-800)",
-                    "Recomendaciones de compras y restaurantes",
-                    "Información cultural sobre la gastronomía japonesa",
-                    "Asistencia fotográfica en lugares clave",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-highlight mt-0.5 shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <TourInclusions lang="es" />
-              <TourTrustBlock lang="es" />
-
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Ideal Para</h2>
-                <ul className="space-y-3">
-                  {[
-                    "Amantes de la gastronomía",
-                    "Entusiastas de las compras",
-                    "Interesados en la cocina japonesa",
-                    "Entusiastas de la fotografía",
-                    "Amantes de la cultura y la historia",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <Users className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div className="lg:col-span-1">
-              <div className="sticky top-24 bg-card border border-border rounded-lg p-6 space-y-6">
-                <div>
-                  <span className="text-xs text-muted-foreground">Desde</span>
-                  <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("tsukiji-ginza", "es")}</p>
-                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("tsukiji-ginza", "es")}</p>
-                </div>
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3">
-                    <Clock className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Duración</p>
-                      <p className="text-sm text-muted-foreground">3 horas</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Users className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Tamaño del grupo</p>
-                      <p className="text-sm text-muted-foreground">1-6 personas</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Calendar className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Horario</p>
-                      <p className="text-sm text-muted-foreground">9:00 AM o 1:00 PM</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <MapPin className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Punto de encuentro</p>
-                      <p className="text-sm text-muted-foreground">Estación de Tsukiji, Salida A1</p>
-                    </div>
-                  </div>
-                </div>
-                <Link to={getTourContactHref("es", "tsukiji-ginza")} className="btn-accent w-full text-center" data-cta="book-now-tour-sidebar" onClick={() => trackBookNowClick("Reservar Este Tour", "tour-sidebar")}>
-                  Reservar Este Tour
-                  <ArrowRight className="btn-arrow" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <TourCommonFaq lang="es" extraFaqs={extraFaqs} />
-
-      <section className="py-12 bg-accent/5 border-y border-accent/10">
-        <div className="container-section text-center">
-          <p className="text-lg sm:text-xl font-semibold text-foreground">
-            ¿Listo para reservar? Asegura tu tour privado →
-          </p>
-          <Link
-            to={getTourContactHref("es", "tsukiji-ginza")}
-            className="btn-accent-lg mt-6"
-            data-cta="book-now-tour-inline"
-            onClick={() => trackBookNowClick("Reservar Ahora", "tour-inline")}
-          >
-            Reservar Ahora
-          </Link>
-          <p className="mt-3 text-sm text-muted-foreground">
-            Guía con licencia · Tour privado
-          </p>
-        </div>
-      </section>
-
-      {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={fixedTourAmount("tsukiji-ginza", "es")} tourName="Tour Privado por Tsukiji y Ginza" />
-
-      <section className="py-20 bg-primary text-primary-foreground">
-        <div className="container-section text-center">
-          <h2 className="heading-section">¿Listo para Explorar Tsukiji y Ginza?</h2>
-          <p className="mt-4 text-primary-foreground/70 max-w-xl mx-auto">
-            Reserva tu tour privado con un guía japonés nativo que habla español.
-          </p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to={getTourContactHref("es", "tsukiji-ginza")} className="btn-accent-on-dark" data-cta="book-now-tour-footer" onClick={() => trackBookNowClick("Reservar Mi Tour", "tour-footer")}>Reservar Mi Tour</Link>
-            <Link to="/es" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">Ver Todos los Tours</Link>
-          </div>
-        </div>
-      </section>
       <TourJsonLd
         lang="es"
         name="Tour Privado por Tsukiji y Ginza"

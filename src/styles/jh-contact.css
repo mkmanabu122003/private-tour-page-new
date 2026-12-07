@@ -1,0 +1,92 @@
+/* Contact, Thank you and 404 pages ("Juice" design). Builds on jh-pages.css. */
+
+/* Contact: form left, "what happens next" right */
+.jh-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 80px;
+  align-items: start;
+}
+.jh-contact-aside > * + * {
+  margin-top: 48px;
+}
+.jh-contact-aside .jh-h3 {
+  margin: 10px 0 18px;
+}
+
+/* Manabu's one-line note above the form */
+.jh-contact-note {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--jh-rule);
+}
+.jh-contact-note__img {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.jh-contact-note p {
+  font-size: 15px;
+  line-height: 23px;
+  font-style: italic;
+  color: var(--jh-muted);
+}
+.jh-contact-note b {
+  font-style: normal;
+  font-weight: 500;
+  color: var(--jh-ink);
+}
+
+/* Thank you: buttons row */
+.jh-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+/* Thank you / 404: single readable column */
+.jh-contact-narrow {
+  max-width: 740px;
+}
+.jh-contact-narrow > * + * {
+  margin-top: 56px;
+}
+.jh-contact-narrow .jh-h2 {
+  margin: 14px 0 22px;
+}
+.jh-text + .jh-contact-actions {
+  margin-top: 28px;
+}
+
+/* 404: large number */
+.jh .jh-contact-404 {
+  font-size: 140px;
+  line-height: 130px;
+  letter-spacing: -6px;
+}
+.jh-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+}
+
+@media (max-width: 900px) {
+  .jh-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+}
+@media (max-width: 800px) {
+  .jh .jh-contact-404 {
+    font-size: 96px;
+    line-height: 92px;
+    letter-spacing: -4px;
+  }
+}

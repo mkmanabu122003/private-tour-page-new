@@ -155,6 +155,58 @@
   line-height: 20px;
 }
 
+/* Review card */
+.jh-review {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 230px;
+  padding: 20px 20px 35px;
+  background: var(--jh-card);
+  border: 1px solid var(--jh-rule);
+  border-radius: 5px;
+}
+.jh-review__stars {
+  display: inline-flex;
+  gap: 3px;
+  color: var(--jh-gold-soft);
+}
+.jh-review__stars svg {
+  width: 13px;
+  height: 13px;
+}
+.jh-review__source {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 13px;
+  font-size: 11px;
+  line-height: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jh-gold-soft);
+}
+.jh-review__source::before {
+  content: "\201C";
+  font-family: var(--jh-serif);
+  font-size: 30px;
+  line-height: 1;
+  transform: translateY(5px);
+}
+.jh-review__quote {
+  margin-top: 20px;
+  font-family: var(--jh-serif);
+  font-size: 22px;
+  line-height: 29px;
+  letter-spacing: -0.5px;
+}
+.jh-review__author {
+  margin-top: 28px;
+  font-size: 12px;
+  line-height: 17px;
+  font-style: normal;
+}
+
 /* Inquiry banner */
 .jh-inquiry {
   position: relative;

@@ -1,11 +1,23 @@
 import { useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { Mail, MapPin, Check } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
 import { InquiryForm } from "@/components/contact/InquiryForm";
 import { trackContactPageView } from "@/lib/ga4";
 import guidePortrait from "@/assets/About_page_Manabu_team_photo.webp";
+import "@/styles/jh-contact.css";
+
+const crumbs = [{ name: "Home", path: "/" }, { name: "Contact" }];
+
+// Same four steps as the home page process section (JuiceHome.tsx).
+const steps: [string, string][] = [
+  ["Inquiry", "Tell us your travel dates, region, and interests."],
+  ["Matching", "Manabu reviews your request and selects the guide best suited to your trip."],
+  ["Quote & Payment", "You receive a quote within 24 hours. Your booking is confirmed with full payment by PayPal or Wise."],
+  ["Tour Day", "Your guide meets you at the arranged spot. Just enjoy the tour."],
+];
 
 const Contact = () => {
   const [searchParams] = useSearchParams();
@@ -26,97 +38,83 @@ const Contact = () => {
           { lang: "es", path: "/es/contact" },
           { lang: "x-default", path: "/contact" },
         ]}
+        breadcrumbs={crumbs}
       />
+      <JhPage>
+        <PageHero
+          crumbs={crumbs}
+          eyebrow="Get in touch"
+          title="Contact Us / Book a Tour"
+          sub="Ready to explore Tokyo? Fill out the form below and I'll get back to you within 24 hours to confirm your booking or answer any questions."
+        />
 
-      {/* Header */}
-      <section className="pt-16 pb-12 bg-secondary/30">
-        <div className="container-section">
-          <div className="max-w-2xl">
-            <p className="text-label text-accent mb-3">Get in Touch</p>
-            <h1 className="heading-display text-foreground">Contact Us / Book a Tour</h1>
-            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Ready to explore Tokyo? Fill out the form below and I'll get back 
-              to you within 24 hours to confirm your booking or answer any questions.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Personal Touch */}
-      <section className="py-8 bg-secondary/30 border-b border-border">
-        <div className="container-section">
-          <div className="flex items-center gap-4 max-w-2xl">
-            <img
-              src={guidePortrait}
-              alt="Manabu, your licensed Tokyo tour guide"
-              className="w-14 h-14 rounded-full object-cover border-2 border-accent shrink-0"
-            />
-            <p className="text-muted-foreground text-sm leading-relaxed italic">
-              "I personally read every message and reply within 24 hours." — <span className="text-foreground font-medium not-italic">Manabu</span>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Form */}
-      <section id="inquiry-form" className="py-16 scroll-mt-24">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-3 gap-12">
-            <div className="lg:col-span-2">
+        <section id="inquiry-form" className="jh-sec scroll-mt-24">
+          <div className="jh-container jh-contact-grid">
+            <div>
+              <div className="jh-contact-note">
+                <div className="jh-contact-note__img">
+                  <img
+                    src={guidePortrait}
+                    alt="Manabu, your licensed Tokyo tour guide"
+                    width={56}
+                    height={56}
+                  />
+                </div>
+                <p>
+                  "I personally read every message and reply within 24 hours." — <b>Manabu</b>
+                </p>
+              </div>
               <InquiryForm lang="en" initialTour={initialTour} />
             </div>
 
-            {/* Sidebar */}
-            <div className="lg:col-span-1">
-              <div className="bg-card border border-border rounded-lg p-6 space-y-6">
-                <div>
-                  <h3 className="text-lg font-semibold text-foreground mb-4">
-                    Contact Information
-                  </h3>
-                  <div className="space-y-4">
-                    <div className="flex items-start gap-3">
-                      <Mail className="w-5 h-5 text-accent mt-0.5" />
+            <aside className="jh-contact-aside">
+              <div>
+                <span className="jh-eyebrow">How it works</span>
+                <h2 className="jh-h3">What happens next</h2>
+                <ol className="jh-steps">
+                  {steps.map(([title, desc]) => (
+                    <li key={title}>
                       <div>
-                        <p className="text-sm font-medium text-foreground">Email</p>
-                        <a href="mailto:info@tanuki-tabi-travel.com" className="text-sm text-muted-foreground hover:text-accent transition-colors">
-                          info@tanuki-tabi-travel.com
-                        </a>
+                        <b>{title}</b>
+                        <span>{desc}</span>
                       </div>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <MapPin className="w-5 h-5 text-accent mt-0.5" />
-                      <div>
-                        <p className="text-sm font-medium text-foreground">Location</p>
-                        <p className="text-sm text-muted-foreground">Tokyo, Japan</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-6 border-t border-border">
-                  <h3 className="text-lg font-semibold text-foreground mb-4">
-                    Quick Info
-                  </h3>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <Check className="w-4 h-4 text-highlight mt-0.5 shrink-0" />
-                      Response within 24 hours
                     </li>
-                    <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <Check className="w-4 h-4 text-highlight mt-0.5 shrink-0" />
-                      Book at least 48 hours ahead
-                    </li>
-                    <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <Check className="w-4 h-4 text-highlight mt-0.5 shrink-0" />
-                      Custom tours available
-                    </li>
-                  </ul>
-                </div>
+                  ))}
+                </ol>
               </div>
-            </div>
+
+              <div>
+                <span className="jh-eyebrow">Contact</span>
+                <h2 className="jh-h3">Contact information</h2>
+                <dl className="jh-facts-list">
+                  <div>
+                    <dt>Email</dt>
+                    <dd>
+                      <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
+                        info@tanuki-tabi-travel.com
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Location</dt>
+                    <dd>Tokyo, Japan</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div>
+                <span className="jh-eyebrow">Good to know</span>
+                <h2 className="jh-h3">Quick info</h2>
+                <ul className="jh-list jh-list--muted">
+                  <li>Response within 24 hours</li>
+                  <li>Book at least 48 hours ahead</li>
+                  <li>Custom tours available</li>
+                </ul>
+              </div>
+            </aside>
           </div>
-        </div>
-      </section>
+        </section>
+      </JhPage>
     </Layout>
   );
 };

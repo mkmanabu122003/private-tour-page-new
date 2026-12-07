@@ -8,7 +8,7 @@ import { AnchorNav } from "@/components/jh/AnchorNav";
 import { TourSection } from "@/components/jh/TourSection";
 import { InfoBand } from "@/components/jh/InfoBand";
 import { CtaBand } from "@/components/jh/CtaBand";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
 import tourUeno from "@/assets/tour-ueno.webp";
 import tourYanaka from "@/assets/tour-yanaka.webp";
 import shibuyaCrossing from "@/assets/shibuya-crossing.webp";
@@ -124,8 +124,8 @@ const toCard = (tour: ListingTour) => ({
   category: tour.category,
   title: tour.title,
   meta: `${tour.duration} · Español · Inglés`,
-  price: tour.price,
-  priceNote: tour.id === "custom" ? undefined : "por grupo",
+  price: withFrom(tour.price, "es"),
+  priceNote: perGroupNote(tour.price, "es"),
 });
 
 const EsTours = () => {

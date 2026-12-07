@@ -196,6 +196,15 @@
     @apply btn-accent px-5 py-2.5 text-sm;
   }
 
+  /* Header CTA: flat dark pill, matching the Juice `.jh-pill--dark` (no shadow, no lift). */
+  .btn-header {
+    @apply inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white rounded-full transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#866b2e];
+    background: #111;
+  }
+  .btn-header:hover {
+    background: #333;
+  }
+
   /* Cream-on-dark CTA — for primary buttons inside `bg-primary` dark sections
      where the ink-black `.btn-accent` would disappear into the background. */
   .btn-accent-on-dark {

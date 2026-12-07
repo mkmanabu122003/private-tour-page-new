@@ -1,14 +1,16 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { Send } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { trackFormSubmit, trackFormEngage } from "@/lib/ga4";
 import { composeGroupSize, isValidTourValue } from "@/lib/inquiryForm";
 import { getRecaptchaSiteKey, RECAPTCHA_RESPONSE_FIELD } from "@/lib/recaptcha";
 import { RecaptchaBox } from "./RecaptchaBox";
+import { Arrow } from "@/components/jh/Arrow";
 
-const inputClass =
-  "w-full px-4 py-3 rounded-md border border-border bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-colors";
+// Visual styling comes from `.jh-form` in src/styles/jh-pages.css (white
+// inputs, 1px rule, 5px radius, 12px labels). Only the placeholder colour is
+// set here (muted token).
+const inputClass = "placeholder:text-[#6b6b6b]";
 
 interface InquiryFormProps {
   lang: "en" | "es";
@@ -151,7 +153,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
         policy: (
           <>
             Al enviar este formulario, aceptan nuestra{" "}
-            <Link to="/es/cancellation-policy" className="text-accent hover:underline">
+            <Link to="/es/cancellation-policy" className="jh-gold-link">
               política de cancelación
             </Link>
             .
@@ -198,7 +200,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
         policy: (
           <>
             By submitting this form, you agree to our{" "}
-            <Link to="/cancellation-policy" className="text-accent hover:underline">
+            <Link to="/cancellation-policy" className="jh-gold-link">
               cancellation policy
             </Link>
             .
@@ -230,7 +232,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
       data-netlify-honeypot="bot-field"
       data-netlify-recaptcha={recaptchaSiteKey ? "true" : undefined}
       onSubmit={handleSubmit}
-      className="space-y-6"
+      className="jh-form space-y-6"
     >
       <input type="hidden" name="form-name" value={formName} />
       <input type="hidden" name="groupSize" value={composeGroupSize(formData.adults, formData.children)} />
@@ -243,7 +245,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="name">
             {copy.name}
           </label>
           <input
@@ -258,7 +260,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
           />
         </div>
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="email">
             {copy.email}
           </label>
           <input
@@ -276,7 +278,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="country" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="country">
             {copy.country}
           </label>
           <input
@@ -290,7 +292,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
           />
         </div>
         <div>
-          <label htmlFor="date" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="date">
             {copy.date}
           </label>
           <input
@@ -308,7 +310,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="adults" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="adults">
             {copy.adults}
           </label>
           <input
@@ -324,7 +326,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
           />
         </div>
         <div>
-          <label htmlFor="children" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="children">
             {copy.children}
           </label>
           <input
@@ -342,7 +344,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="city" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="city">
             {copy.city}
           </label>
           <input
@@ -356,7 +358,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
           />
         </div>
         <div>
-          <label htmlFor="language" className="block text-sm font-medium text-foreground mb-2">
+          <label htmlFor="language">
             {copy.language}
           </label>
           <select
@@ -373,7 +375,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
       </div>
 
       <div>
-        <label htmlFor="tourType" className="block text-sm font-medium text-foreground mb-2">
+        <label htmlFor="tourType">
           {copy.tourType}
         </label>
         <select
@@ -407,7 +409,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
+        <label htmlFor="message">
           {copy.message}
         </label>
         <textarea
@@ -430,19 +432,19 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
         />
       )}
 
-      <p className="text-xs text-muted-foreground">{copy.policy}</p>
+      <p className="text-xs jh-muted">{copy.policy}</p>
 
       <button
         type="submit"
         disabled={isSubmitting}
-        className="btn-accent w-full sm:w-auto disabled:opacity-50 disabled:cursor-not-allowed"
+        className="jh-pill jh-pill--dark justify-center w-full sm:w-auto disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {isSubmitting ? (
           copy.sending
         ) : (
           <>
             {copy.submit}
-            <Send className="ml-2 w-4 h-4" />
+            <Arrow />
           </>
         )}
       </button>

@@ -1,6 +1,5 @@
 import { useParams, Link } from "react-router-dom";
-import { useState, useCallback, useEffect } from "react";
-import { Clock, Users, MapPin, Check, X, ArrowLeft, ChevronLeft, ChevronRight, ArrowRight, Calendar, Mountain, Footprints, Info } from "lucide-react";
+import { useEffect } from "react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { ValueComparison } from "@/components/tours/ValueComparison";
@@ -9,9 +8,16 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
-import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
+import { siteDisplayPrice, fixedTourAmount, peakSeasonLine, withFrom, perGroupNote } from "@/data/tourPrices";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
+import { TourHero } from "@/components/jh/TourHero";
+import { BookingCard } from "@/components/jh/BookingCard";
+import { Gallery } from "@/components/jh/Gallery";
+import { RelatedTours } from "@/components/jh/RelatedTours";
+import { CtaBand } from "@/components/jh/CtaBand";
+import { Arrow } from "@/components/jh/Arrow";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
-import useEmblaCarousel from "embla-carousel-react";
 import tourYanaka from "@/assets/tour-yanaka.webp";
 import tourUeno from "@/assets/tour-ueno.webp";
 import uenoNight from "@/assets/ueno-night.webp";
@@ -617,63 +623,64 @@ const tourNames: Record<string, string> = {
   "nikko-day-trip": "Nikko Day Trip",
 };
 
+const tourCategory: Record<string, string> = {
+  asakusa: "Culture",
+  yanaka: "Old Tokyo",
+  "shibuya-harajuku": "Pop culture",
+  "tsukiji-ginza": "Food",
+  "imperial-palace": "History",
+  custom: "Your plan",
+  "kamakura-day-trip": "Day trip",
+  "hakone-day-trip": "Day trip",
+  "nikko-day-trip": "Day trip",
+};
+
+type TourEntry = (typeof tourData)[keyof typeof tourData] & {
+  notIncluded?: string[];
+  whyGuide?: string;
+  practicalInfo?: { duration: string; bestSeason: string; difficulty: string; goodFor: string };
+};
+
 const TourDetail = () => {
-  const { id } = useParams<{ id: string }>();
-  const tour = tourData[id as keyof typeof tourData];
+  const { id = "" } = useParams<{ id: string }>();
+  const tour = tourData[id as keyof typeof tourData] as TourEntry | undefined;
   const seo = tourSEO[id as keyof typeof tourSEO];
   const schema = tourSchemaData[id as keyof typeof tourSchemaData];
-
-  if (!tour) {
-    return (
-      <Layout>
-        <div className="container-section py-20 text-center">
-          <h1 className="heading-section">Tour not found</h1>
-          <Link to="/tours" className="btn-primary mt-8">
-            View All Tours
-          </Link>
-        </div>
-      </Layout>
-    );
-  }
-
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
-  const [selectedIndex, setSelectedIndex] = useState(0);
-
-  const scrollTo = useCallback(
-    (index: number) => emblaApi && emblaApi.scrollTo(index),
-    [emblaApi]
-  );
-
-  const scrollPrev = useCallback(() => {
-    if (emblaApi) emblaApi.scrollPrev();
-  }, [emblaApi]);
-
-  const scrollNext = useCallback(() => {
-    if (emblaApi) emblaApi.scrollNext();
-  }, [emblaApi]);
-
-  const onSelect = useCallback(() => {
-    if (!emblaApi) return;
-    setSelectedIndex(emblaApi.selectedScrollSnap());
-  }, [emblaApi]);
-
-  useEffect(() => {
-    if (!emblaApi) return;
-    onSelect();
-    emblaApi.on("select", onSelect);
-    return () => {
-      emblaApi.off("select", onSelect);
-    };
-  }, [emblaApi, onSelect]);
-
-  const related = relatedTours[id as string] || [];
-  const faqs = tourFAQs[id as string] || [];
 
   useEffect(() => {
     if (seo) {
       trackTourPageView(seo.h1);
     }
   }, [id, seo]);
+
+  if (!tour || !seo) {
+    return (
+      <Layout>
+        <JhPage>
+          <PageHero crumbs={[{ name: "Home", path: "/" }, { name: "Tours", path: "/tours" }]} eyebrow="Tours" title="Tour not found" />
+          <div className="jh-container jh-sec">
+            <Link to="/tours" className="jh-pill jh-pill--dark">View all tours <Arrow /></Link>
+          </div>
+        </JhPage>
+      </Layout>
+    );
+  }
+
+  const related = relatedTours[id] || [];
+  const faqs = tourFAQs[id] || [];
+  const bookHref = getTourContactHref("en", id);
+  const areaName = tour.title.replace(/ (Day Trip|Walking Tour|Tour|Discovery)$/, "");
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: "Tours", path: "/tours" },
+    { name: tour.title, path: `/tours/${id}` },
+  ];
+  const facts = [
+    { label: "Duration", value: tour.duration },
+    { label: "Group size", value: tour.groupSize },
+    { label: "Start time", value: tour.startTime },
+    { label: "Meeting point", value: tour.meetingPoint },
+  ];
 
   return (
     <Layout>
@@ -690,398 +697,150 @@ const TourDetail = () => {
               ]
             : undefined
         }
+        breadcrumbs={crumbs}
       />
 
-      {/* Hero — image carousel with overlaid title (BlogArticleHero pattern) */}
-      <section className="relative w-full h-[540px] md:h-[620px] lg:h-[660px] overflow-hidden">
-        {/* Carousel — clicking scrolls to the inline booking CTA */}
-        <div className="overflow-hidden h-full" ref={emblaRef}>
-          <div className="flex h-full">
-            {tour.images.map((image, index) => (
-              <button
-                key={index}
-                type="button"
-                onClick={() => {
-                  document
-                    .getElementById("booking-cta")
-                    ?.scrollIntoView({ behavior: "smooth", block: "center" });
-                }}
-                className="flex-[0_0_100%] min-w-0 h-full block cursor-pointer text-left"
-                aria-label={`${image.alt} — click for pricing and to book`}
-              >
-                <img
-                  src={image.src}
-                  alt={image.alt}
-                  className="w-full h-full object-cover"
-                  style={{ objectPosition: image.position }}
-                  fetchpriority={index === 0 ? "high" : undefined}
-                  loading={index === 0 ? undefined : "lazy"}
-                  width={1600}
-                  height={900}
-                />
-              </button>
-            ))}
-          </div>
-        </div>
-
-        {/* Gradient overlay for text readability */}
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 to-black/15 pointer-events-none"
-          aria-hidden="true"
+      <JhPage>
+        <TourHero
+          crumbs={crumbs}
+          eyebrow={`${tourCategory[id] ?? "Private tour"} · ${tour.duration}`}
+          title={seo.h1}
+          sub={tour.subtitle}
+          image={tour.images[0]}
+          facts={[
+            { label: "Price", value: `${withFrom(tour.price, "en")}${perGroupNote(tour.price, "en") ? " per group" : ""}` },
+            facts[0],
+            facts[1],
+            facts[2],
+          ]}
         />
 
-        {/* Floating back link (top) */}
-        <div className="absolute top-6 left-0 right-0 z-10">
-          <div className="container-section">
-            <Link
-              to="/tours"
-              className="inline-flex items-center gap-2 text-sm text-white/85 hover:text-white transition-colors backdrop-blur-sm bg-black/25 px-3 py-1.5 rounded-md"
-            >
-              <ArrowLeft className="w-4 h-4" />
-              Back to Tours
-            </Link>
-          </div>
-        </div>
+        <section className="jh-detail">
+          <div className="jh-container jh-detail__grid">
+            <div className="jh-detail__main">
+              <section>
+                <h2 className="jh-h2">About this tour</h2>
+                <p className="jh-text">{tour.description}</p>
+              </section>
 
-        {/* Bottom-aligned hero text overlay */}
-        <div className="absolute inset-x-0 bottom-0 pb-24 md:pb-28 z-10 pointer-events-none">
-          <div className="container-section">
-            <div className="max-w-3xl">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent mb-4">
-                {tour.difficulty} · {tour.duration}
-              </p>
-              <h1
-                className="text-white font-semibold leading-[1.05] tracking-tight text-4xl md:text-5xl lg:text-6xl"
-                style={{ textShadow: "0 2px 32px rgba(0,0,0,0.45)" }}
-              >
-                {seo.h1}
-              </h1>
-              {tour.subtitle && (
-                <p className="mt-6 text-lg md:text-xl text-white/85 leading-relaxed max-w-2xl">
-                  {tour.subtitle}
-                </p>
-              )}
-            </div>
-          </div>
-        </div>
-
-        {/* Thumbnail Navigation */}
-        <div className="absolute bottom-4 md:bottom-8 left-1/2 -translate-x-1/2 md:left-auto md:translate-x-0 md:right-8 flex items-center gap-1 md:gap-2 z-20">
-          <button
-            onClick={scrollPrev}
-            className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-black/50 hover:bg-black/70 flex items-center justify-center text-white transition-colors"
-          >
-            <ChevronLeft className="w-4 h-4 md:w-5 md:h-5" />
-          </button>
-
-          <div className="flex gap-1 md:gap-2">
-            {tour.images.map((image, index) => (
-              <button
-                key={index}
-                onClick={() => scrollTo(index)}
-                className={`w-12 h-9 md:w-16 md:h-12 rounded-md overflow-hidden border-2 transition-all ${
-                  index === selectedIndex
-                    ? "border-accent opacity-100"
-                    : "border-transparent opacity-60 hover:opacity-100"
-                }`}
-              >
-                <img
-                  src={image.src}
-                  alt={`Thumbnail ${index + 1}`}
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                  width={64}
-                  height={48}
-                />
-              </button>
-            ))}
-          </div>
-
-          <button
-            onClick={scrollNext}
-            className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-accent hover:bg-accent/90 flex items-center justify-center text-white transition-colors"
-          >
-            <ChevronRight className="w-4 h-4 md:w-5 md:h-5" />
-          </button>
-        </div>
-      </section>
-
-      {/* Content */}
-      <section className="py-16">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-3 gap-12">
-            {/* Main Content — blog-style typography */}
-            <div className="lg:col-span-2 space-y-12 prose-editorial">
-              {/* Overview */}
-              <div>
-                <h2 className="heading-card text-foreground mb-4">About This Tour</h2>
-                <p className="text-body">{tour.description}</p>
-              </div>
-
-              {/* Highlights */}
-              <div>
-                <h2 className="heading-card text-foreground mb-4">Highlights</h2>
-                <ul className="space-y-3">
+              <section>
+                <h2 className="jh-h2">Highlights</h2>
+                <ol className="jh-numlist">
                   {tour.highlights.map((highlight, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                      <span className="text-muted-foreground">{highlight}</span>
-                    </li>
+                    <li key={index}>{highlight}</li>
                   ))}
-                </ul>
-              </div>
+                </ol>
+              </section>
 
-              {/* Itinerary */}
-              <div>
-                <h2 className="heading-card text-foreground mb-4">Itinerary</h2>
-                <div className="space-y-4">
+              <section>
+                <h2 className="jh-h2">Itinerary</h2>
+                <ol className={tour.itinerary.some((i) => i.time) ? "jh-timeline" : "jh-timeline jh-timeline--untimed"}>
                   {tour.itinerary.map((item, index) => (
-                    <div key={index} className="flex gap-4 items-start">
-                      {item.time && (
-                        <span className="text-sm font-medium text-accent w-16 shrink-0">
-                          {item.time}
-                        </span>
-                      )}
-                      <span className="text-muted-foreground">{item.activity}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* What's Included */}
-              <div>
-                <h2 className="heading-card text-foreground mb-4">What's Included</h2>
-                <ul className="grid sm:grid-cols-2 gap-3">
-                  {tour.includes.map((item, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-highlight shrink-0 mt-0.5" />
-                      <span className="text-muted-foreground">{item}</span>
+                    <li key={index}>
+                      {item.time && <span className="jh-timeline__time">{item.time}</span>}
+                      <span>{item.activity}</span>
                     </li>
                   ))}
-                </ul>
-              </div>
+                </ol>
+              </section>
 
-              {/* Not Included (day trips only) */}
-              {"notIncluded" in tour && (tour as any).notIncluded && (
-                <div>
-                  <h2 className="heading-card text-foreground mb-4">Not Included</h2>
-                  <ul className="space-y-3">
-                    {((tour as any).notIncluded as string[]).map((item: string, index: number) => (
-                      <li key={index} className="flex items-start gap-3">
-                        <X className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" />
-                        <span className="text-muted-foreground">{item}</span>
-                      </li>
-                    ))}
-                  </ul>
+              <section>
+                <TourInclusions lang="en" tourIncluded={tour.includes} tourExcluded={tour.notIncluded} />
+                <div className="jh-detail__trust">
+                  <TourTrustBlock lang="en" />
                 </div>
+              </section>
+
+              {tour.whyGuide && (
+                <section>
+                  <h2 className="jh-h2">Why go with a private guide?</h2>
+                  <p className="jh-text">{tour.whyGuide}</p>
+                </section>
               )}
 
-              <TourInclusions lang="en" />
-              <TourTrustBlock lang="en" />
-
-              {/* Why Go With a Private Guide (day trips only) */}
-              {"whyGuide" in tour && (tour as any).whyGuide && (
-                <div className="bg-secondary/50 rounded-lg p-6">
-                  <h2 className="heading-card text-foreground mb-4">Why Go With a Private Guide?</h2>
-                  <p className="text-muted-foreground leading-relaxed">{(tour as any).whyGuide}</p>
-                </div>
+              {tour.practicalInfo && (
+                <section>
+                  <h2 className="jh-h2">Practical information</h2>
+                  <dl className="jh-facts-list">
+                    <div><dt>Duration</dt><dd>{tour.practicalInfo.duration}</dd></div>
+                    <div><dt>Best season</dt><dd>{tour.practicalInfo.bestSeason}</dd></div>
+                    <div><dt>Difficulty</dt><dd>{tour.practicalInfo.difficulty}</dd></div>
+                    <div><dt>Good for</dt><dd>{tour.practicalInfo.goodFor}</dd></div>
+                  </dl>
+                </section>
               )}
 
-              {/* Practical Information (day trips only) */}
-              {"practicalInfo" in tour && (tour as any).practicalInfo && (
-                <div>
-                  <h2 className="heading-card text-foreground mb-4">Practical Information</h2>
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div className="flex items-start gap-3 p-4 bg-card border border-border rounded-lg">
-                      <Clock className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                      <div>
-                        <p className="font-medium text-foreground text-sm">Duration</p>
-                        <p className="text-muted-foreground text-sm">{(tour as any).practicalInfo.duration}</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start gap-3 p-4 bg-card border border-border rounded-lg">
-                      <Calendar className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                      <div>
-                        <p className="font-medium text-foreground text-sm">Best Season</p>
-                        <p className="text-muted-foreground text-sm">{(tour as any).practicalInfo.bestSeason}</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start gap-3 p-4 bg-card border border-border rounded-lg">
-                      <Footprints className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                      <div>
-                        <p className="font-medium text-foreground text-sm">Difficulty</p>
-                        <p className="text-muted-foreground text-sm">{(tour as any).practicalInfo.difficulty}</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start gap-3 p-4 bg-card border border-border rounded-lg">
-                      <Users className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                      <div>
-                        <p className="font-medium text-foreground text-sm">Good For</p>
-                        <p className="text-muted-foreground text-sm">{(tour as any).practicalInfo.goodFor}</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              )}
-
-              {/* Suitable For */}
-              <div>
-                <h2 className="heading-card text-foreground mb-4">This Tour is Perfect For</h2>
-                <ul className="grid sm:grid-cols-2 gap-3">
+              <section>
+                <h2 className="jh-h2">This tour is perfect for</h2>
+                <ul className="jh-tags">
                   {tour.suitableFor.map((item, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-gold shrink-0 mt-0.5" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
+                    <li key={index}>{item}</li>
                   ))}
                 </ul>
-              </div>
+              </section>
             </div>
 
-            {/* Sidebar */}
-            <div className="lg:col-span-1">
-              <div className="sticky top-24 bg-card border border-border rounded-lg p-6 shadow-[var(--shadow-card)]">
-                <div className="text-center pb-6 border-b border-border">
-                  <p className="text-sm text-muted-foreground">From</p>
-                  <p className="text-3xl font-serif font-semibold text-foreground">{tour.price}</p>
-                  <p className="text-sm text-muted-foreground">per group</p>
-                  {peakSeasonLine(id, "en") && (
-                    <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine(id, "en")}</p>
-                  )}
-                </div>
-
-                <div className="py-6 space-y-4">
-                  <div className="flex items-center gap-3 text-sm">
-                    <Clock className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="font-medium text-foreground">Duration</p>
-                      <p className="text-muted-foreground">{tour.duration}</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3 text-sm">
-                    <Users className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="font-medium text-foreground">Group Size</p>
-                      <p className="text-muted-foreground">{tour.groupSize}</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3 text-sm">
-                    <MapPin className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="font-medium text-foreground">Meeting Point</p>
-                      <p className="text-muted-foreground">{tour.meetingPoint}</p>
-                    </div>
-                  </div>
-                </div>
-
-                <Link to={getTourContactHref("en", id)} data-cta="book-now-tour-sidebar" className="btn-accent w-full justify-center" onClick={() => trackBookNowClick("Book This Tour", "tour-sidebar")}>
-                  Book This Tour
-                </Link>
-
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Inline Booking CTA */}
-      <section id="booking-cta" className="py-12 bg-accent/5 border-y border-accent/10 scroll-mt-20">
-        <div className="container-section text-center">
-          <p className="text-lg sm:text-xl font-semibold text-foreground">
-            Ready to book? Secure your private tour →
-          </p>
-          <Link
-            to={getTourContactHref("en", id)}
-            data-cta="book-now-tour-inline"
-            className="btn-accent-lg mt-6"
-            onClick={() => trackBookNowClick("Book Now", "tour-inline")}
-          >
-            Book Now
-            <ArrowRight className="btn-arrow" />
-          </Link>
-          <p className="mt-3 text-sm text-muted-foreground">
-            Licensed guide · Private tour
-          </p>
-        </div>
-      </section>
-
-      <TourCommonFaq lang="en" extraFaqs={faqs} />
-
-      {/* Day Trip CTA */}
-      {"whyGuide" in tour && (
-        <section className="py-16 bg-primary text-primary-foreground">
-          <div className="container-section text-center">
-            <h2 className="heading-section">Ready to explore {tour.title.replace(" Day Trip", "")}?</h2>
-            <p className="mt-4 text-primary-foreground/70 max-w-xl mx-auto">
-              Let's create an unforgettable day trip experience. Contact us to book your private guided tour or customize the itinerary.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to={getTourContactHref("en", id)} data-cta="book-now-tour-footer" className="btn-accent-on-dark" onClick={() => trackBookNowClick("Book This Tour", "tour-footer")}>
-                Book This Tour
-              </Link>
-              <Link to="/tours/custom" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">
-                Customize This Trip
-              </Link>
-            </div>
+            <aside className="jh-detail__aside">
+              <BookingCard
+                price={tour.price}
+                lang="en"
+                peakLine={peakSeasonLine(id, "en")}
+                facts={facts}
+                ctaHref={bookHref}
+                ctaLabel="Check availability"
+                dataCta="book-now-tour-sidebar"
+                onCtaClick={() => trackBookNowClick("Check availability", "tour-sidebar")}
+                note="Private tour · Licensed guide · English or Spanish"
+              />
+            </aside>
           </div>
         </section>
-      )}
 
-      {/* You Might Also Like */}
-      {related.length > 0 && (
-        <section className="py-16 bg-secondary/30 border-t border-border">
-          <div className="container-section">
-            <h2 className="heading-section text-foreground mb-8 text-center">You Might Also Like</h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              {related.map((tourId) => {
-                const relatedTour = tourData[tourId as keyof typeof tourData];
-                if (!relatedTour) return null;
-                const thumb = relatedTour.images?.[0];
-                return (
-                  <Link
-                    key={tourId}
-                    to={`/tours/${tourId}`}
-                    className="group bg-card border border-border rounded-lg overflow-hidden hover:border-accent/50 hover:shadow-[var(--shadow-card)] hover:-translate-y-0.5 transition-all duration-300 ease-out flex flex-col"
-                  >
-                    {thumb && (
-                      <div className="aspect-[4/3] overflow-hidden bg-muted">
-                        <img
-                          src={thumb.src}
-                          alt={thumb.alt}
-                          loading="lazy"
-                          width={600}
-                          height={450}
-                          className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                        />
-                      </div>
-                    )}
-                    <div className="p-6 flex flex-col flex-1">
-                      <h3 className="text-lg font-semibold text-foreground group-hover:text-accent transition-colors">
-                        {tourNames[tourId]}
-                      </h3>
-                      <p className="mt-2 text-sm text-muted-foreground line-clamp-2">
-                        {relatedTour.description}
-                      </p>
-                      <div className="mt-4 flex items-center gap-2 text-accent font-medium text-sm">
-                        <span>View Tour</span>
-                        <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                      </div>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-      )}
+        {tour.images.length > 1 && <Gallery images={tour.images.slice(1, 4)} />}
 
-      {/* Value Comparison */}
-      {schema?.price && (
-        <ValueComparison
-          tourPrice={parseInt(schema.price, 10)}
-          tourName={schema.name}
+        {schema?.price && (
+          <ValueComparison
+            tourPrice={parseInt(schema.price, 10)}
+            tourName={schema.name}
+          />
+        )}
+
+        <TourCommonFaq lang="en" extraFaqs={faqs} />
+
+        {related.length > 0 && (
+          <RelatedTours
+            eyebrow="Keep exploring"
+            heading="You might also like"
+            allLabel="View all tours"
+            allHref="/tours"
+            tours={related.flatMap((tourId) => {
+              const relatedTour = tourData[tourId as keyof typeof tourData];
+              if (!relatedTour) return [];
+              const thumb = relatedTour.images[0];
+              return [{
+                key: tourId,
+                to: `/tours/${tourId}`,
+                image: thumb.src,
+                imageAlt: thumb.alt,
+                category: tourCategory[tourId] ?? "Private tour",
+                title: tourNames[tourId],
+                meta: `${relatedTour.duration} · English · Spanish`,
+                price: withFrom(relatedTour.price, "en"),
+                priceNote: perGroupNote(relatedTour.price, "en"),
+              }];
+            })}
+          />
+        )}
+
+        <CtaBand
+          heading={id === "custom" ? "Ready to plan your day in Tokyo?" : `Ready to see ${areaName}?`}
+          text="Tell us your dates and group size. We typically reply within 24 hours."
+          ctaLabel="Check availability"
+          to={bookHref}
+          imageAlt="Sunlight on a quiet moss garden in Kyoto"
         />
-      )}
+      </JhPage>
+
 
       {/* JSON-LD Structured Data */}
       {schema && tour && (

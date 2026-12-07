@@ -1,9 +1,13 @@
-import { useState } from "react";
-import { ChevronDown } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { Link } from "react-router-dom";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
+import { AnchorNav } from "@/components/jh/AnchorNav";
+import { FaqAccordion } from "@/components/jh/FaqAccordion";
+import { CtaBand } from "@/components/jh/CtaBand";
+import "@/styles/jh-policy.css";
 
 interface FAQItem {
   question: string;
@@ -12,13 +16,15 @@ interface FAQItem {
 }
 
 interface FAQCategory {
+  id: string;
   title: string;
   items: FAQItem[];
 }
 
 const faqCategories: FAQCategory[] = [
   {
-    title: "Booking & Pricing",
+    id: "booking",
+    title: "Booking & pricing",
     items: [
       {
         question: "How much does a private tour cost?",
@@ -39,7 +45,8 @@ const faqCategories: FAQCategory[] = [
     ],
   },
   {
-    title: "About the Tours",
+    id: "tours",
+    title: "About the tours",
     items: [
       {
         question: 'What is a "Government-Licensed Guide"?',
@@ -69,7 +76,8 @@ const faqCategories: FAQCategory[] = [
     ],
   },
   {
-    title: "Day Trips",
+    id: "day-trips",
+    title: "Day trips",
     items: [
       {
         question: "How do we get to Kamakura / Hakone / Nikko?",
@@ -86,6 +94,7 @@ const faqCategories: FAQCategory[] = [
     ],
   },
   {
+    id: "practical",
     title: "Practical",
     items: [
       {
@@ -106,13 +115,9 @@ const faqCategories: FAQCategory[] = [
 
 const allFaqs = faqCategories.flatMap((cat) => cat.items);
 
+const crumbs = [{ name: "Home", path: "/" }, { name: "FAQ" }];
+
 const FAQ = () => {
-  const [openIndex, setOpenIndex] = useState<string | null>(null);
-
-  const toggleFAQ = (key: string) => {
-    setOpenIndex(openIndex === key ? null : key);
-  };
-
   return (
     <Layout>
       <SEO
@@ -124,110 +129,80 @@ const FAQ = () => {
           { lang: "es", path: "/es/faq" },
           { lang: "x-default", path: "/faq" },
         ]}
+        breadcrumbs={crumbs}
       />
-
-      {/* Header */}
-      <section className="pt-16 pb-12 bg-secondary/30">
-        <div className="container-section">
-          <div className="max-w-2xl">
-            <p className="text-label text-accent mb-3">Questions</p>
-            <h1 className="heading-display text-foreground">
-              Frequently Asked Questions
-            </h1>
-            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Find answers to common questions about our tours. Can't find what
-              you're looking for?{" "}
-              <Link to="/contact" className="text-accent hover:underline">
+      <JhPage>
+        <PageHero
+          crumbs={crumbs}
+          eyebrow="Questions"
+          title="Frequently Asked Questions"
+          sub={
+            <>
+              Find answers to common questions about our tours. Can't find what you're looking for?{" "}
+              <Link to="/contact" className="jh-gold-link">
                 Contact us directly
               </Link>
               .
-            </p>
-          </div>
-        </div>
-      </section>
+            </>
+          }
+        />
+        <AnchorNav
+          label="FAQ categories"
+          items={faqCategories.map((cat) => ({ id: cat.id, label: cat.title, count: cat.items.length }))}
+        />
 
-      {/* FAQ Categories */}
-      <section className="py-16">
-        <div className="container-section">
-          <div className="max-w-3xl mx-auto space-y-12">
-            {faqCategories.map((category) => (
-              <div key={category.title}>
-                <h2 className="heading-card text-foreground mb-6">{category.title}</h2>
-                <div className="space-y-4">
-                  {category.items.map((faq, index) => {
-                    const key = `${category.title}-${index}`;
-                    return (
-                      <div
-                        key={key}
-                        className="bg-card border border-border rounded-lg overflow-hidden"
-                      >
-                        <button
-                          onClick={() => toggleFAQ(key)}
-                          className="w-full flex items-center justify-between p-6 text-left hover:bg-secondary/50 transition-colors"
-                        >
-                          <span className="text-lg font-medium text-foreground pr-4">
-                            {faq.question}
-                          </span>
-                          <ChevronDown
-                            className={`w-5 h-5 text-muted-foreground shrink-0 transition-transform duration-200 ${
-                              openIndex === key ? "rotate-180" : ""
-                            }`}
-                          />
-                        </button>
-                        {openIndex === key && (
-                          <div className="px-6 pb-6 animate-fade-in">
-                            <p className="text-muted-foreground leading-relaxed">
-                              {faq.answer}
-                            </p>
-                            {faq.link && (
-                              <Link to={faq.link.to} className="inline-block mt-2 text-sm text-accent hover:underline">
-                                {faq.link.text}
-                              </Link>
-                            )}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
+        <div className="jh-container jh-policy-cats">
+          {faqCategories.map((category) => (
+            <section key={category.id} id={category.id} className="jh-policy-cat jh-anchor-target">
+              <div>
+                <h2 className="jh-h2">{category.title}</h2>
               </div>
-            ))}
-          </div>
+              <FaqAccordion
+                items={category.items.map((faq) => ({
+                  question: faq.question,
+                  answer: (
+                    <div className="jh-policy-answer">
+                      <p>{faq.answer}</p>
+                      {faq.link && (
+                        <p>
+                          <Link to={faq.link.to}>{faq.link.text}</Link>
+                        </p>
+                      )}
+                    </div>
+                  ),
+                }))}
+              />
+            </section>
+          ))}
         </div>
-      </section>
 
-      {/* CTA */}
-      <section className="py-16 bg-card border-y border-border">
-        <div className="container-section text-center">
-          <h2 className="heading-card text-foreground">Still Have Questions?</h2>
-          <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
-            I'm happy to answer any other questions you may have about the tours
-            or your visit to Tokyo.
-          </p>
-          <Link to="/contact" className="btn-accent mt-8 inline-flex">
-            Contact Me
-          </Link>
-        </div>
-      </section>
+        <CtaBand
+          heading="Still have questions?"
+          text="Tell us about your trip and Manabu will personally find the right guide for you. We typically respond within 24 hours."
+          ctaLabel="Send an inquiry"
+          to="/contact"
+          imageAlt="Sunlight on a quiet moss garden in Kyoto"
+        />
 
-      {/* FAQPage Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": allFaqs.map((faq) => ({
-              "@type": "Question",
-              "name": faq.question,
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": faq.answer,
-              },
-            })),
-          }),
-        }}
-      />
+        {/* FAQPage Schema: built from the same data as the visible FAQ */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": allFaqs.map((faq) => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.answer,
+                },
+              })),
+            }),
+          }}
+        />
+      </JhPage>
     </Layout>
   );
 };
