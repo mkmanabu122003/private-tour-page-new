@@ -206,29 +206,69 @@
   overflow: hidden;
 }
 
-/* Figures */
+/* Figures — dark trust band */
 .jh-figures {
-  border-top: 1px solid var(--jh-rule);
-  padding: 35px 0;
+  background: #292826;
+  color: #e9e7e3;
+  padding: 90px 0;
+}
+.jh-figures__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 75px;
+  align-items: center;
+}
+.jh .jh-figures__heading {
+  font-size: 44px;
+  line-height: 48px;
+  letter-spacing: -1px;
+  color: #fff;
+}
+.jh-figures__quote {
+  margin: 28px 0 0;
+}
+.jh-figures__quote blockquote {
+  margin: 0;
+  font-family: var(--jh-serif);
+  font-style: italic;
+  font-size: 19px;
+  line-height: 28px;
+  color: #d4d2ce;
+}
+.jh-figures__quote blockquote::before { content: "\201C"; }
+.jh-figures__quote blockquote::after { content: "\201D"; }
+.jh-figures__quote figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #aaa8a4;
 }
 .jh-figures__grid {
   list-style: none;
+  margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  text-align: center;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 56px;
 }
 .jh-figures__num {
   font-family: var(--jh-serif);
-  font-size: 58px;
-  line-height: 64px;
+  font-size: 76px;
+  line-height: 1;
   letter-spacing: -2px;
+  color: #fff;
+}
+.jh-figures__unit {
+  margin-left: 4px;
+  font-size: 40px;
+  letter-spacing: 0;
+  color: #c9ad6a;
 }
 .jh-figures__label {
-  margin-top: 10px;
-  font-size: 12px;
-  line-height: 17px;
+  margin-top: 12px;
+  max-width: 260px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #bbbbbb;
 }
 
 /* Process */
@@ -636,13 +676,25 @@
   .jh-founder__media {
     height: 500px;
   }
+  .jh-figures {
+    padding: 60px 0;
+  }
+  .jh-figures__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .jh .jh-figures__heading {
+    font-size: 32px;
+    line-height: 36px;
+  }
   .jh-figures__grid {
-    grid-template-columns: repeat(2, 1fr);
-    row-gap: 30px;
+    gap: 32px 24px;
   }
   .jh-figures__num {
-    font-size: 45px;
-    line-height: 50px;
+    font-size: 52px;
+  }
+  .jh-figures__unit {
+    font-size: 28px;
   }
   .jh-process {
     padding: 70px 0;

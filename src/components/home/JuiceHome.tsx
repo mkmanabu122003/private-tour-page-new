@@ -68,11 +68,14 @@ const COPY = {
     ],
     introCta: "About us",
     introAlt: "Manabu talking with a group of guests at a shrine during a tour",
+    figH2: "Trusted by travelers from around the world",
+    figQuote: "Manabu's tour was one of the best I've been on.",
+    figQuoteBy: "Solo traveler, walking tour with Manabu",
     figures: [
-      ["20+", "Guides"],
-      ["2", "Languages"],
-      ["All", "Regions"],
-      ["24h", "Response"],
+      ["500", "+", "walking tours guided by Manabu"],
+      ["4.86", "★", "average rating from guests on Manabu's walking tours"],
+      ["20", "+", "local guides across Japan in our network"],
+      ["24", "h", "to hear back from a real person"],
     ],
     procEyebrow: "How it works",
     procH2: "From inquiry to tour day",
@@ -140,11 +143,14 @@ const COPY = {
     ],
     introCta: "Sobre nosotros",
     introAlt: "Manabu conversando con un grupo de clientes en un santuario durante un tour",
+    figH2: "La confianza de viajeros de todo el mundo",
+    figQuote: "Manabu's tour was one of the best I've been on.",
+    figQuoteBy: "Viajero en solitario, tour a pie con Manabu",
     figures: [
-      ["20+", "Guías"],
-      ["2", "Idiomas"],
-      ["Todo", "Japón"],
-      ["24 h", "Respuesta"],
+      ["500", "+", "tours a pie guiados por Manabu"],
+      ["4,86", "★", "valoración media de los clientes de los tours a pie de Manabu"],
+      ["20", "+", "guías locales en todo Japón en nuestra red"],
+      ["24", "h", "para recibir respuesta de una persona real"],
     ],
     procEyebrow: "Cómo funciona",
     procH2: "De la consulta al día del tour",
@@ -285,12 +291,23 @@ export const JuiceHome = ({ lang, testimonials }: { lang: HomeLang; testimonials
       </section>
 
       {/* Figures */}
-      <section className="jh-figures" aria-label={lang === "es" ? "Cifras clave" : "Key figures"}>
-        <div className="jh-container">
+      <section className="jh-figures" aria-labelledby="jh-figures-title">
+        <div className="jh-container jh-figures__inner">
+          <div className="jh-figures__intro">
+            <h2 id="jh-figures-title" className="jh-figures__heading">{t.figH2}</h2>
+            <figure className="jh-figures__quote">
+              <blockquote lang="en">{t.figQuote}</blockquote>
+              <figcaption>{t.figQuoteBy}</figcaption>
+            </figure>
+          </div>
           <ul className="jh-figures__grid">
-            {t.figures.map(([num, label]) => (
+            {t.figures.map(([num, unit, label]) => (
               <li key={label}>
-                <div className="jh-figures__num">{num}</div>
+                <div className="jh-figures__num">
+                  {num}
+                  <span className="jh-figures__unit" aria-hidden={unit === "★" ? true : undefined}>{unit}</span>
+                  {unit === "★" && <span className="sr-only">{lang === "es" ? " de 5 estrellas" : " out of 5 stars"}</span>}
+                </div>
                 <div className="jh-figures__label">{label}</div>
               </li>
             ))}
