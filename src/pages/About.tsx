@@ -180,7 +180,7 @@ const About = () => {
         </section>
 
         {/* Figures */}
-        <section className="jh-band" aria-label="Manabu at a glance">
+        <section className="jh-band jh-about-band" aria-label="Manabu at a glance">
           <div className="jh-container">
             <dl className="jh-about-figures">
               {stats.map((stat) => (

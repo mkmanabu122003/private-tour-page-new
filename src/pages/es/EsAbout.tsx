@@ -172,7 +172,7 @@ const EsAbout = () => {
         </section>
 
         {/* Cifras */}
-        <section className="jh-band" aria-label="Manabu en cifras">
+        <section className="jh-band jh-about-band" aria-label="Manabu en cifras">
           <div className="jh-container">
             <dl className="jh-about-figures">
               {stats.map((stat) => (

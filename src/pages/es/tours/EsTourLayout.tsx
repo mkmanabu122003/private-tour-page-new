@@ -7,7 +7,6 @@ import { RelatedTours } from "@/components/jh/RelatedTours";
 import { CtaBand } from "@/components/jh/CtaBand";
 import type { Crumb } from "@/components/jh/Breadcrumbs";
 import { TourInclusions } from "@/components/tours/TourInclusions";
-import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { withFrom, perGroupNote } from "@/data/tourPrices";
 import { trackBookNowClick } from "@/lib/ga4";
 import { tokyoTours, dayTrips } from "@/pages/es/EsTours";
@@ -149,6 +148,12 @@ export const EsTourLayout = ({
               </ol>
             </section>
 
+            {images.length > 2 && (
+              <section>
+                <Gallery images={images.slice(1, 4)} />
+              </section>
+            )}
+
             <section>
               <h2 className="jh-h2">{itineraryHeading}</h2>
               <ol className={timed ? "jh-timeline" : "jh-timeline jh-timeline--untimed"}>
@@ -163,9 +168,6 @@ export const EsTourLayout = ({
 
             <section>
               <TourInclusions lang="es" tourIncluded={included} tourExcluded={excluded} />
-              <div className="jh-detail__trust">
-                <TourTrustBlock lang="es" />
-              </div>
             </section>
 
             {whyGuide && (
@@ -216,8 +218,6 @@ export const EsTourLayout = ({
           </aside>
         </div>
       </section>
-
-      {images.length > 2 && <Gallery images={images.slice(1, 4)} />}
 
       {valueComparison}
 

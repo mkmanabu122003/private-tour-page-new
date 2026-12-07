@@ -83,34 +83,13 @@ const Contact = () => {
                 </ol>
               </div>
 
-              <div>
-                <span className="jh-eyebrow">Contact</span>
-                <h2 className="jh-h3">Contact information</h2>
-                <dl className="jh-facts-list">
-                  <div>
-                    <dt>Email</dt>
-                    <dd>
-                      <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
-                        info@tanuki-tabi-travel.com
-                      </a>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Location</dt>
-                    <dd>Tokyo, Japan</dd>
-                  </div>
-                </dl>
-              </div>
-
-              <div>
-                <span className="jh-eyebrow">Good to know</span>
-                <h2 className="jh-h3">Quick info</h2>
-                <ul className="jh-list jh-list--muted">
-                  <li>Response within 24 hours</li>
-                  <li>Book at least 48 hours ahead</li>
-                  <li>Custom tours available</li>
-                </ul>
-              </div>
+              <p className="jh-muted jh-contact-mailnote">
+                Prefer email? Write to{" "}
+                <a href="mailto:info@tanuki-tabi-travel.com" className="jh-gold-link">
+                  info@tanuki-tabi-travel.com
+                </a>
+                . Please book at least 48 hours ahead.
+              </p>
             </aside>
           </div>
         </section>
