@@ -1,8 +1,13 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { Link } from "react-router-dom";
-import { Clock, Users, ArrowRight } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
+import { JhPage } from "@/components/jh/JhPage";
+import { PageHero } from "@/components/jh/PageHero";
+import { AnchorNav } from "@/components/jh/AnchorNav";
+import { TourSection } from "@/components/jh/TourSection";
+import { InfoBand } from "@/components/jh/InfoBand";
+import { CtaBand } from "@/components/jh/CtaBand";
 import { siteDisplayPrice } from "@/data/tourPrices";
 import tourUeno from "@/assets/tour-ueno.webp";
 import tourYanaka from "@/assets/tour-yanaka.webp";
@@ -11,65 +16,10 @@ import tsukijiMarket from "@/assets/tsukiji-market.webp";
 import imperialPalace from "@/assets/imperial-palace.webp";
 import hamarikyu from "@/assets/hamarikyu.webp";
 
-interface EsTourCardProps {
-  id: string;
-  title: string;
-  description: string;
-  duration: string;
-  price: string;
-  difficulty: string;
-  image: string;
-}
-
-const EsTourCard = ({ id, title, description, duration, price, difficulty, image }: EsTourCardProps) => (
-  <Link to={`/es/tours/${id}`} className="group card-elevated">
-    <div className="relative aspect-[4/3] overflow-hidden">
-      <img
-        src={image}
-        alt={title}
-        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-        loading="lazy"
-        width={600}
-        height={450}
-      />
-      <div className="absolute top-4 left-4">
-        <span className="text-label px-3 py-1.5 bg-background/90 backdrop-blur-sm rounded-full">
-          {difficulty}
-        </span>
-      </div>
-    </div>
-    <div className="p-6">
-      <h3 className="heading-card text-foreground group-hover:text-accent transition-colors">
-        {title}
-      </h3>
-      <p className="mt-2 text-body line-clamp-2">{description}</p>
-      <div className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
-        <div className="flex items-center gap-1.5">
-          <Clock className="w-4 h-4" />
-          <span>{duration}</span>
-        </div>
-        <div className="flex items-center gap-1.5">
-          <Users className="w-4 h-4" />
-          <span>Privado</span>
-        </div>
-      </div>
-      <div className="mt-4 pt-4 border-t border-border flex items-center justify-between">
-        <div>
-          <span className="text-xs text-muted-foreground">Desde</span>
-          <p className="text-lg font-semibold text-foreground">{price}</p>
-        </div>
-        <div className="flex items-center gap-2 text-accent font-medium text-sm group-hover:gap-3 transition-all">
-          <span>Ver Detalles</span>
-          <ArrowRight className="w-4 h-4" />
-        </div>
-      </div>
-    </div>
-  </Link>
-);
-
 export const tokyoTours = [
   {
     id: "asakusa",
+    category: "Cultura",
     title: "Tour por Asakusa",
     description: "Descubre el corazón del viejo Tokio. Visita el Templo Senso-ji, explora tiendas tradicionales y prueba la comida callejera auténtica.",
     duration: "3 horas",
@@ -79,6 +29,7 @@ export const tokyoTours = [
   },
   {
     id: "yanaka",
+    category: "Tokio antiguo",
     title: "Descubrimiento de Ueno y Yanaka",
     description: "Experimenta el encanto nostálgico de los barrios antiguos de Tokio. Pasea por templos tradicionales, senderos de cementerios y cafés locales escondidos.",
     duration: "4 horas",
@@ -88,6 +39,7 @@ export const tokyoTours = [
   },
   {
     id: "shibuya-harajuku",
+    category: "Cultura pop",
     title: "Tour por Shibuya y Harajuku",
     description: "Explora el centro de la cultura juvenil de Tokio. Desde el famoso cruce de Shibuya hasta las calles de moda de Harajuku y el Santuario Meiji.",
     duration: "3.5 horas",
@@ -97,6 +49,7 @@ export const tokyoTours = [
   },
   {
     id: "tsukiji-ginza",
+    category: "Gastronomía",
     title: "Tour por Tsukiji y Ginza",
     description: "Experimenta las delicias culinarias de Tokio en el Mercado Exterior de Tsukiji y pasea por el elegante distrito comercial de Ginza.",
     duration: "3 horas",
@@ -106,6 +59,7 @@ export const tokyoTours = [
   },
   {
     id: "imperial-palace",
+    category: "Historia",
     title: "Palacio Imperial y Marunouchi",
     description: "Descubre el corazón histórico y el distrito empresarial moderno de Tokio. Pasea por los Jardines del Este y contempla el Palacio Imperial.",
     duration: "2.5 horas",
@@ -115,6 +69,7 @@ export const tokyoTours = [
   },
   {
     id: "custom",
+    category: "Tu plan",
     title: "Tour Privado Personalizado",
     description: "Crea tu experiencia perfecta en Tokio. Cuéntame tus intereses y diseñaré un itinerario personalizado solo para ti.",
     duration: "Flexible",
@@ -127,6 +82,7 @@ export const tokyoTours = [
 export const dayTrips = [
   {
     id: "kamakura-day-trip",
+    category: "Excursión",
     title: "Excursión a Kamakura",
     description: "Explora el Gran Buda de Kamakura, templos ancestrales y el encanto costero en una excursión privada de un día desde Tokio.",
     duration: "7-8 horas",
@@ -136,6 +92,7 @@ export const dayTrips = [
   },
   {
     id: "hakone-day-trip",
+    category: "Excursión",
     title: "Excursión a Hakone",
     description: "Contempla el Monte Fuji, navega por el Lago Ashi, sube en teleférico sobre valles volcánicos y vive la cultura de aguas termales.",
     duration: "8-10 horas",
@@ -145,6 +102,7 @@ export const dayTrips = [
   },
   {
     id: "nikko-day-trip",
+    category: "Excursión",
     title: "Excursión a Nikko",
     description: "Visita el Santuario Toshogu, Patrimonio de la Humanidad, impresionantes cascadas y paisajes de montaña en una excursión desde Tokio.",
     duration: "9-10 horas",
@@ -153,6 +111,22 @@ export const dayTrips = [
     image: "/images/blog/nikko-toshogu-hero.webp",
   },
 ];
+
+const crumbs = [{ name: "Inicio", path: "/es" }, { name: "Tours" }];
+
+type ListingTour = (typeof tokyoTours)[number];
+
+const toCard = (tour: ListingTour) => ({
+  key: tour.id,
+  to: `/es/tours/${tour.id}`,
+  image: tour.image,
+  imageAlt: tour.title,
+  category: tour.category,
+  title: tour.title,
+  meta: `${tour.duration} · Español · Inglés`,
+  price: tour.price,
+  priceNote: tour.id === "custom" ? undefined : "por grupo",
+});
 
 const EsTours = () => {
   return (
@@ -166,90 +140,88 @@ const EsTours = () => {
           { lang: "es", path: "/es/tours" },
           { lang: "x-default", path: "/tours" },
         ]}
+        breadcrumbs={crumbs}
       />
-
-      {/* Header */}
-      <section className="pt-16 pb-12 bg-secondary/30">
-        <div className="container-section">
-          <div className="max-w-2xl">
-            <p className="text-label text-accent mb-3">Explora Tokio</p>
-            <h1 className="heading-display text-foreground">Tours Privados y Excursiones</h1>
-            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Descubre la rica cultura de Tokio a través de tours a pie inmersivos, o explora más allá de la ciudad con excursiones privadas a Kamakura, Hakone y Nikko.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Tokyo Walking Tours */}
-      <section className="py-16">
-        <div className="container-section">
-          <h2 className="heading-section text-foreground mb-8">Tours a Pie por Tokio</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {tokyoTours.map((tour) => (
-              <EsTourCard key={tour.id} {...tour} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Day Trips from Tokyo */}
-      <section className="py-16 bg-secondary/30">
-        <div className="container-section">
-          <div className="mb-8">
-            <p className="text-label text-accent mb-3">Excursiones</p>
-            <h2 className="heading-section text-foreground">Excursiones de un Día desde Tokio</h2>
-            <p className="mt-4 text-body max-w-2xl">
-              Explora fuera de Tokio con un guía privado. Cada excursión incluye servicio de guía durante todo el día, navegación de transporte y comentarios culturales.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {dayTrips.map((tour) => (
-              <EsTourCard key={tour.id} {...tour} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Info Section */}
-      <section className="py-16 bg-card border-y border-border">
-        <div className="container-section">
-          <div className="grid md:grid-cols-3 gap-12">
-            <div>
-              <h3 className="text-xl font-medium text-foreground mb-3">
-                Qué Incluye
-              </h3>
-              <ul className="space-y-2 text-muted-foreground">
-                <li>• Guía local profesional con licencia</li>
-                <li>• Información cultural e historias locales</li>
-                <li>• Oportunidades fotográficas</li>
-                <li>• Ritmo y paradas flexibles</li>
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-xl font-medium text-foreground mb-3">
-                Detalles del Tour
-              </h3>
-              <ul className="space-y-2 text-muted-foreground">
-                <li>• Solo tours privados</li>
-                <li>• Guía en español o inglés</li>
-                <li>• Horarios de mañana o tarde</li>
-                <li>• Con lluvia o sol (con ajustes)</li>
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-xl font-medium text-foreground mb-3">
-                Información de Reserva
-              </h3>
-              <ul className="space-y-2 text-muted-foreground">
-                <li>• Reserva con al menos 48 horas de antelación</li>
-                <li>• Pago completo al reservar (PayPal o Wise)</li>
-                <li>• Tours personalizados disponibles</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+      <JhPage>
+        <PageHero
+          crumbs={crumbs}
+          crumbsLabel="Ruta de navegación"
+          eyebrow="Explora Tokio"
+          title="Tours Privados y Excursiones"
+          sub="Descubre la rica cultura de Tokio a través de tours a pie inmersivos, o explora más allá de la ciudad con excursiones privadas a Kamakura, Hakone y Nikko."
+          image={{
+            src: "/images/pages/tours-hero-nakamise-1200.webp",
+            srcSet: "/images/pages/tours-hero-nakamise-800.webp 800w, /images/pages/tours-hero-nakamise-1200.webp 1200w",
+            alt: "Viajeros en un tour a pie por la mañana en una galería comercial de Asakusa",
+            width: 1200,
+            height: 640,
+          }}
+        />
+        <AnchorNav
+          label="Categorías de tours"
+          items={[
+            { id: "a-pie", label: "Tours a pie por Tokio", count: tokyoTours.length },
+            { id: "excursiones", label: "Excursiones", count: dayTrips.length },
+            { id: "reservas", label: "Cómo reservar" },
+          ]}
+        />
+        <TourSection
+          id="a-pie"
+          eyebrow="Con guía con licencia"
+          heading="Tours a Pie por Tokio"
+          intro="Paseos por barrios de 2,5 a 4 horas. Todos los tours son privados: solo tu grupo, a tu ritmo."
+          tours={tokyoTours.map(toCard)}
+        />
+        <TourSection
+          id="excursiones"
+          eyebrow="Más allá de la ciudad"
+          heading="Excursiones de un Día desde Tokio"
+          intro="Explora fuera de Tokio con un guía privado. Cada excursión incluye servicio de guía durante todo el día, navegación de transporte y comentarios culturales."
+          tours={dayTrips.map(toCard)}
+        />
+        <InfoBand
+          id="reservas"
+          columns={[
+            {
+              eyebrow: "En cada tour",
+              title: "Qué Incluye",
+              items: [
+                "Guía local profesional con licencia",
+                "Información cultural e historias locales",
+                "Oportunidades fotográficas",
+                "Ritmo y paradas flexibles",
+              ],
+            },
+            {
+              eyebrow: "Cómo funcionan",
+              title: "Detalles del Tour",
+              items: [
+                "Solo tours privados",
+                "Guía en español o inglés",
+                "Horarios de mañana o tarde",
+                "Con lluvia o sol (con ajustes)",
+              ],
+            },
+            {
+              eyebrow: "Antes de reservar",
+              title: "Información de Reserva",
+              items: [
+                "Reserva con al menos 48 horas de antelación",
+                "Pago completo al reservar (PayPal o Wise)",
+                "Tours personalizados disponibles",
+                <Link key="cancel" to="/es/cancellation-policy">Política de cancelación</Link>,
+              ],
+            },
+          ]}
+        />
+        <CtaBand
+          heading="¿No sabes qué tour elegir?"
+          text="Cuéntanos tus fechas e intereses. Manabu te sugerirá una ruta y el guía adecuado, normalmente en menos de 24 horas."
+          ctaLabel="Planear un tour a medida"
+          to="/es/contact"
+          imageAlt="Luz del sol sobre un tranquilo jardín de musgo en Kioto"
+        />
+      </JhPage>
     </Layout>
   );
 };

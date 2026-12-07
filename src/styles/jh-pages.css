@@ -1,0 +1,365 @@
+/*
+ * Sub-page components for the "Juice" design (2026-12).
+ * Builds on jh-base.css (tokens, type, pills, tour card, inquiry banner).
+ * React wrappers live in src/components/jh/.
+ */
+
+/* Breadcrumbs */
+.jh-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+  line-height: 17px;
+  color: var(--jh-muted);
+}
+.jh-crumbs li {
+  display: flex;
+  gap: 8px;
+}
+.jh-crumbs li + li::before {
+  content: "/";
+  opacity: 0.5;
+}
+.jh-crumbs a {
+  color: inherit;
+  text-decoration: none;
+}
+.jh-crumbs a:hover {
+  color: var(--jh-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Page hero: photo variant */
+.jh-phero {
+  position: relative;
+  height: 460px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+}
+.jh-phero > img {
+  position: absolute;
+  inset: 0;
+}
+.jh-phero__wash {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.15) 0%,
+    rgba(0, 0, 0, 0.25) 40%,
+    rgba(0, 0, 0, 0.68) 100%
+  );
+}
+.jh-phero__content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 48px;
+}
+.jh-phero .jh-crumbs {
+  margin-bottom: 22px;
+  color: rgba(255, 255, 255, 0.82);
+}
+.jh-phero .jh-crumbs a:hover {
+  color: #fff;
+}
+.jh-phero .jh-eyebrow {
+  color: #e2cf9f;
+}
+.jh .jh-phero__title {
+  margin-top: 14px;
+  max-width: 900px;
+  font-size: 64px;
+  line-height: 66px;
+  letter-spacing: -2.4px;
+}
+.jh-phero:not(.jh-phero--plain) .jh-phero__title {
+  color: #fff;
+}
+.jh-phero__sub {
+  margin-top: 16px;
+  max-width: 560px;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Page hero: plain variant (no photo) */
+.jh-phero--plain {
+  height: auto;
+  color: var(--jh-ink);
+  border-bottom: 1px solid var(--jh-rule);
+}
+.jh-phero--plain .jh-phero__content {
+  padding-top: 70px;
+  padding-bottom: 56px;
+}
+.jh-phero--plain .jh-crumbs {
+  color: var(--jh-muted);
+}
+.jh-phero--plain .jh-crumbs a:hover {
+  color: var(--jh-ink);
+}
+.jh-phero--plain .jh-eyebrow {
+  color: var(--jh-gold);
+}
+.jh-phero--plain .jh-phero__sub {
+  color: var(--jh-muted);
+}
+
+/* Sticky section links */
+.jh-anchors {
+  position: sticky;
+  top: 80px;
+  z-index: 20;
+  background: rgba(252, 251, 249, 0.94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--jh-rule);
+}
+.jh-anchors ul {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.jh-anchors a {
+  display: block;
+  padding: 18px 0;
+  font-size: 13px;
+  line-height: 19px;
+  white-space: nowrap;
+  color: var(--jh-muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.jh-anchors a:hover,
+.jh-anchors a[aria-current="true"] {
+  color: var(--jh-ink);
+}
+.jh-anchors a[aria-current="true"] {
+  border-bottom-color: var(--jh-ink);
+}
+.jh-anchors__count {
+  margin-left: 4px;
+  color: var(--jh-gold);
+}
+.jh-anchor-target {
+  scroll-margin-top: 140px;
+}
+
+/* Listing sections */
+.jh-tsec {
+  padding: 80px 0 30px;
+}
+.jh-tsec + .jh-tsec {
+  border-top: 1px solid var(--jh-rule);
+}
+.jh-tsec__head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: end;
+}
+.jh-tsec__head .jh-heading {
+  margin-top: 14px;
+}
+.jh-tsec__head p {
+  justify-self: end;
+  max-width: 460px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--jh-muted);
+}
+.jh-tgrid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 18px;
+}
+.jh-tgrid .jh-tour__media {
+  height: 270px;
+}
+.jh-tgrid .jh-tour__body {
+  padding: 20px 0 0;
+}
+.jh-tgrid .jh-tour__meta {
+  margin-top: 12px;
+  color: var(--jh-muted);
+}
+.jh-tour__price {
+  margin-top: 14px;
+  padding-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  border-top: 1px solid var(--jh-rule);
+}
+.jh-tour__price b {
+  font-family: var(--jh-serif);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: -0.5px;
+}
+.jh-tour__price--text b {
+  font-size: 17px;
+}
+.jh-tour__price span {
+  font-size: 12px;
+  color: var(--jh-muted);
+}
+
+/* Dark information band */
+.jh-band {
+  padding: 70px 0;
+  background: #292826;
+  color: #e9e7e3;
+}
+.jh-band__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+.jh-band .jh-eyebrow {
+  color: #c9ad6a;
+}
+.jh .jh-band h3 {
+  margin-top: 12px;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.6px;
+  color: #fff;
+}
+.jh-band ul {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.jh-band li {
+  padding: 9px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 14px;
+  color: #cfcdc8;
+}
+.jh-band a {
+  color: #d9c08a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.jh-band a:hover {
+  color: #fff;
+}
+
+/* FAQ accordion */
+.jh-faq {
+  max-width: 860px;
+}
+.jh-faq details {
+  border-top: 1px solid var(--jh-rule);
+}
+.jh-faq details:last-child {
+  border-bottom: 1px solid var(--jh-rule);
+}
+.jh-faq summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--jh-serif);
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: -0.4px;
+}
+.jh-faq summary::-webkit-details-marker {
+  display: none;
+}
+.jh-faq summary::after {
+  content: "+";
+  flex-shrink: 0;
+  font-family: var(--jh-sans);
+  font-size: 22px;
+  color: var(--jh-gold);
+}
+.jh-faq details[open] summary::after {
+  content: "\2013";
+}
+.jh-faq summary:focus-visible {
+  outline: 2px solid var(--jh-gold-soft);
+  outline-offset: 2px;
+}
+.jh-faq__answer {
+  max-width: 680px;
+  padding: 0 0 22px;
+  font-size: 15px;
+  line-height: 24px;
+  color: #333;
+}
+
+@media (max-width: 800px) {
+  .jh-phero {
+    height: 420px;
+  }
+  .jh .jh-phero__title {
+    font-size: 38px;
+    line-height: 42px;
+    letter-spacing: -1.2px;
+  }
+  .jh-phero--plain {
+    height: auto;
+  }
+  .jh-phero--plain .jh-phero__content {
+    padding-top: 44px;
+    padding-bottom: 40px;
+  }
+  .jh-tsec {
+    padding: 56px 0 20px;
+  }
+  .jh-tsec__head {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .jh-tsec__head p {
+    justify-self: start;
+  }
+  .jh-tgrid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .jh-band__grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .jh-faq summary {
+    font-size: 19px;
+    line-height: 25px;
+  }
+}
+
+@media (max-width: 767px) {
+  .jh-anchors {
+    top: 64px;
+  }
+  .jh-anchor-target {
+    scroll-margin-top: 124px;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1100px) {
+  .jh-tgrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

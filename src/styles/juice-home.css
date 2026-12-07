@@ -1,118 +1,8 @@
 /*
- * Home page design ("Juice" layout, 2026-12).
- * Scoped to `.jh` so blog articles keep the Editorial Trust typography
- * (see CLAUDE.md). Colours follow the Juice tokens, with the small gold and
- * grey text darkened to pass WCAG AA (4.5:1) on the page background.
+ * Home page sections ("Juice" layout, 2026-12).
+ * Tokens, type, pill buttons, the tour card and the inquiry banner live in
+ * jh-base.css and are shared with the sub-pages.
  */
-.jh {
-  --jh-bg: #fcfbf9;
-  --jh-card: #ffffff;
-  --jh-placeholder: #efeeea;
-  --jh-ink: #111111;
-  --jh-muted: #6b6b6b;
-  --jh-rule: #dddddd;
-  --jh-gold: #866b2e; /* Juice #a98f4d is 3.0:1 — darkened for small text */
-  --jh-gold-soft: #bfa266; /* decorative only (stars, rules) */
-  --jh-serif: "Tinos", Georgia, "Times New Roman", serif;
-  --jh-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
-  --jh-gutter: 30px;
-
-  background: var(--jh-bg);
-  color: var(--jh-ink);
-  font-family: var(--jh-sans);
-  font-size: 14px;
-  line-height: 21px;
-}
-.jh h1,
-.jh h2,
-.jh h3 {
-  font-family: var(--jh-serif);
-  font-weight: 400;
-  letter-spacing: normal;
-}
-.jh img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  background-color: var(--jh-placeholder);
-}
-.jh-container {
-  width: 100%;
-  max-width: 1440px;
-  margin: 0 auto;
-  padding: 0 var(--jh-gutter);
-}
-
-/* Shared type */
-.jh-eyebrow {
-  display: block;
-  font-size: 12px;
-  line-height: 17px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--jh-gold);
-}
-.jh .jh-heading {
-  font-size: 48px;
-  line-height: 53px;
-  letter-spacing: -2px;
-  color: var(--jh-ink);
-}
-.jh-lead {
-  font-size: 16px;
-  line-height: 24px;
-}
-.jh-gold-link {
-  color: var(--jh-gold);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
-}
-
-/* Pill buttons */
-.jh-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 10px 20px;
-  border-radius: 999px;
-  font-size: 13px;
-  line-height: 18px;
-  transition: transform 180ms ease-out, background-color 180ms ease-out;
-}
-.jh-pill svg {
-  width: 14px;
-  height: 14px;
-  flex-shrink: 0;
-  transition: transform 180ms ease-out;
-}
-.jh-pill:hover svg {
-  transform: translateX(4px);
-}
-.jh-pill:active {
-  transform: scale(0.97);
-}
-.jh-pill:focus-visible {
-  outline: 2px solid var(--jh-gold-soft);
-  outline-offset: 3px;
-}
-.jh-pill--light {
-  background: #fff;
-  color: var(--jh-ink);
-}
-.jh-pill--light:hover {
-  background: #f3f1ec;
-}
-.jh-pill--dark {
-  background: var(--jh-ink);
-  color: #fff;
-}
-.jh-pill--dark:hover {
-  background: #2b2a27;
-}
-
 /* Hero */
 .jh-hero {
   position: relative;
@@ -513,92 +403,11 @@
   column-gap: 18px;
   row-gap: 55px;
 }
-.jh-tour {
-  display: block;
-}
-.jh-tour:nth-child(3n + 2) {
+.jh-tours__grid .jh-tour:nth-child(3n + 2) {
   transform: translateY(55px);
 }
-.jh-tour__media {
-  height: 290px;
-  overflow: hidden;
-}
-.jh-tour__media img {
-  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-.jh-tour:hover .jh-tour__media img {
-  transform: scale(1.03);
-}
-.jh-tour__body {
-  padding: 24px;
-}
-.jh-tour__cat {
-  font-size: 12px;
-  line-height: 17px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--jh-muted);
-}
-.jh .jh-tour__title {
-  display: inline-block;
-  margin-top: 8px;
-  font-size: 22px;
-  line-height: 26px;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 4px;
-  transition: text-decoration-color 200ms ease;
-}
-.jh-tour:hover .jh-tour__title,
 .jh-blog-card:hover .jh-blog-card__title {
   text-decoration-color: var(--jh-ink);
-}
-.jh-tour__meta {
-  margin-top: 18px;
-  line-height: 20px;
-}
-
-/* Inquiry banner */
-.jh-inquiry {
-  position: relative;
-  height: 500px;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-.jh-inquiry > img {
-  position: absolute;
-  inset: 0;
-}
-.jh-inquiry__wash {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.55);
-}
-.jh-inquiry__content {
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
-  position: relative;
-  z-index: 2;
-  padding: 0 24px;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.jh .jh-inquiry__heading {
-  font-size: 64px;
-  line-height: 67px;
-  letter-spacing: -2px;
-  color: #fff;
-}
-.jh-inquiry__text {
-  margin-top: 20px;
-  max-width: 380px;
-}
-.jh-inquiry__cta {
-  margin-top: 25px;
 }
 
 /* Blog */
@@ -658,15 +467,6 @@
   from { opacity: 0; }
   to { opacity: 1; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .jh *,
-  .jh *::before,
-  .jh *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
 @media (max-width: 1100px) {
   .jh-founder__quote {
     font-size: 32px;
@@ -678,14 +478,6 @@
   .jh-reviews__photos {
     grid-template-columns: repeat(2, 1fr);
     gap: 8px;
-  }
-  .jh {
-    --jh-gutter: 20px;
-  }
-  .jh .jh-heading {
-    font-size: 36px;
-    line-height: 41px;
-    letter-spacing: -1.4px;
   }
   .jh-hero {
     height: 640px;
@@ -781,16 +573,8 @@
     row-gap: 30px;
     padding-bottom: 0;
   }
-  .jh-tour:nth-child(3n + 2) {
+  .jh-tours__grid .jh-tour:nth-child(3n + 2) {
     transform: none;
-  }
-  .jh-inquiry {
-    height: 420px;
-  }
-  .jh .jh-inquiry__heading {
-    font-size: 42px;
-    line-height: 46px;
-    letter-spacing: -1.4px;
   }
   .jh-blog {
     padding: 60px 0;

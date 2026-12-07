@@ -4,6 +4,7 @@ import { trackBookNowClick } from "@/lib/ga4";
 import { siteDisplayPrice } from "@/data/tourPrices";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
 import imperialPalace from "@/assets/imperial-palace.webp";
+import "@/styles/jh-base.css";
 import "@/styles/juice-home.css";
 
 /**

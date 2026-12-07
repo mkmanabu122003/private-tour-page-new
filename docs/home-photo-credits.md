@@ -39,3 +39,9 @@
 | guests-sumida-family-{400,800}.webp | tour-photos/sumida-river-group-selfie.webp |
 | guests-nakamise-walk-{400,800}.webp | tour-photos/asakusa-nakamise-morning-walk.webp |
 | guests-old-house-{400,800}.webp | tour-photos/guests-old-wooden-house.webp（オーナー提供・2026-12） |
+
+## 下層ページ（2026-12〜）
+| ファイル | 使用箇所 | 元画像 |
+|---|---|---|
+| pages/tours-hero-nakamise-{800,1200}.webp | ツアー一覧（英・西）のヒーロー | tour-photos/asakusa-nakamise-morning-walk.webp（オーナー撮影・横長に切り出し） |
+| home/inquiry-moss-sunlit-{1000,2000}.webp | 下層ページの締めの CTA 帯 | トップと同じ |
