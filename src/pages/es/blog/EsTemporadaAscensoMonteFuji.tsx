@@ -33,7 +33,7 @@ const EsTemporadaAscensoMonteFuji = () => {
           eyebrow="Temporada · Monte Fuji"
           title="Ascenso al Monte Fuji 2026: ¿Necesitas de Verdad un Guía?"
           subtitle="Las fechas de 2026, las nuevas reglas de reserva y tarifa, y una opinión honesta sobre quién debería subir solo y quién no."
-          date="Julio 2026"
+          date="julio de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

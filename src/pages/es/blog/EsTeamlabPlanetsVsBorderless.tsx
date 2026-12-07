@@ -35,7 +35,7 @@ const EsTeamlabPlanetsVsBorderless = () => {
           eyebrow="Guías de Decisión"
           title="teamLab Planets vs Borderless: ¿Cuál Deberías Elegir?"
           subtitle="Dos museos de arte digital muy distintos en Tokio. Un guía licenciado te dice cuál encaja con tu viaje en 2026."
-          date="Julio 2026"
+          date="julio de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

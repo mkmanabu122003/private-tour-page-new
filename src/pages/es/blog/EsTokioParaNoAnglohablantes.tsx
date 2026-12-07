@@ -33,7 +33,7 @@ const EsTokioParaNoAnglohablantes = () => {
           eyebrow="Planifica Tu Viaje"
           title="Tokio para No Anglohablantes: 12 Consejos para Cruzar la Brecha del Idioma"
           subtitle="Apps que sí funcionan, estrategias para restaurantes, navegación de estaciones y las frases que hacen que Tokio se sienta manejable sin saber japonés."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

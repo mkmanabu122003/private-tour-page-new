@@ -33,7 +33,7 @@ const EsTokioConPadresMayores = () => {
           eyebrow="Planifica Tu Viaje"
           title="Tokio con Padres Mayores: Rutas Accesibles para Viajes de 3 Generaciones"
           subtitle="Un guía oficial de Tokio sobre ritmo, estaciones aptas para sillas de ruedas, planes de medio día y los pequeños ajustes que hacen que Tokio funcione para padres de 70 o 80 años."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

@@ -33,7 +33,7 @@ const EsTourGrupoVsPrivadoTokio = () => {
           eyebrow="Ayuda en la Decisión"
           title="Tour en Grupo vs Privado en Tokio: La Comparación Honesta"
           subtitle="Un guía oficial de Tokio que opera ambos formatos explica dónde gana cada uno y los 4 viajes donde el privado es la única opción real."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
