@@ -1,5 +1,7 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
@@ -52,6 +54,9 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
               ]} />
 
               <article>
+
+                <AffiliateDisclosure lang="es" />
+
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Veredicto rápido</p>
                   <h2>Elige Kawaguchiko si quieres la foto. Elige Hakone si quieres el día.</h2>
@@ -181,6 +186,9 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
                     </tbody>
                   </table>
                 </div>
+                <p className="text-muted-foreground leading-relaxed mb-8">
+                  Para ir por cuenta propia, el <AffiliateLink slug="hakone-freepass-kvh-es" className="text-accent hover:underline">Hakone Freepass</AffiliateLink> incluye viajes ilimitados en ocho medios de transporte de Hakone, más ida y vuelta en la línea Odakyu desde Shinjuku (el expreso Romancecar se paga aparte). Para Kawaguchiko, los <AffiliateLink slug="kawaguchiko-bus-es" className="text-accent hover:underline">boletos de autobús Shinjuku–Kawaguchiko</AffiliateLink> se pueden reservar con antelación; el autobús directo tarda unos 1 h 45 min.
+                </p>
 
                 {/* Sección 05 */}
                 <div className="section-eyebrow"><span>Sección 05 · Mejor Época</span></div>

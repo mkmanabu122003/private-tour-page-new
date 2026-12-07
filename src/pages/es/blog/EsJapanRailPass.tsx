@@ -1,5 +1,7 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -53,6 +55,9 @@ const EsJapanRailPass = () => {
             ]} />
 
             <article>
+
+              <AffiliateDisclosure lang="es" />
+
 
             <QuickAnswerEs
               answer="Desde el 1 de octubre de 2026, el precio depende de dónde lo compres: en la web oficial el pase Ordinario de 7 días sigue costando ¥50.000 (por tiempo limitado), y en las agencias en el extranjero cuesta ¥53.000. La gran subida fue la de octubre de 2023 (+70%)."
@@ -469,12 +474,16 @@ const EsJapanRailPass = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               Esta es la alternativa que más recomiendo. JR ofrece pases regionales mucho más económicos que cubren zonas específicas. Algunos ejemplos: el <strong className="text-foreground"><a href="https://www.westjr.co.jp/global/en/ticket/pass/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR Kansai Area Pass</a></strong> (1-4 días, desde 2.800 yenes) cubre trenes entre Osaka, Kioto, Nara y Kobe. El <strong className="text-foreground">JR Hokkaido Rail Pass</strong> es perfecto si exploras el norte. El <strong className="text-foreground">JR Kyushu Rail Pass</strong> cubre toda la isla de Kyushu. Estos pases regionales no sufrieron la misma subida de precios que el pase nacional y ofrecen una relación calidad-precio excelente si tu viaje se concentra en una región.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Alrededor de Tokio, el <AffiliateLink slug="jr-tokyo-wide-pass-es" className="text-accent hover:underline">JR Tokyo Wide Pass</AffiliateLink> (solo para pasaportes no japoneses) da tres días seguidos en las líneas de JR East, más el ferrocarril Fujikyu hasta Kawaguchiko y la línea Izu Kyuko: útil para Nikko, Karuizawa o una excursión al Fuji. No cubre el shinkansen Tokaido.
+            </p>
 
             <h3>
               Billetes de shinkansen individuales con descuento
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Pocos turistas saben que existen descuentos para billetes de shinkansen si compras con antelación. El servicio <strong className="text-foreground"><a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">SmartEX</a></strong> permite a los extranjeros reservar billetes de shinkansen Tokaido-Sanyo (Tokio-Osaka-Hiroshima-Fukuoka) con descuentos de hasta un 30% si compras con semanas de antelación. La app funciona en inglés y puedes usar tu tarjeta de crédito internacional. Para trayectos puntuales, esta opción puede ser significativamente más barata que el JR Pass.
+              Pocos turistas saben que existen descuentos para billetes de shinkansen si compras con antelación. El servicio <strong className="text-foreground"><a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">SmartEX</a></strong> permite a los extranjeros reservar billetes de shinkansen Tokaido-Sanyo (Tokio-Osaka-Hiroshima-Fukuoka) con descuentos de hasta un 30% si compras con semanas de antelación. La app funciona en inglés y puedes usar tu tarjeta de crédito internacional. Para trayectos puntuales, esta opción puede ser significativamente más barata que el JR Pass. Los <AffiliateLink slug="shinkansen-jrp-es" className="text-accent hover:underline">boletos de shinkansen</AffiliateLink> también se venden en el sitio de reservas que enlazamos, útil para tener todas las reservas en una sola app; en la mayoría de las rutas se embarca escaneando un código QR. Conviene comparar el precio con SmartEX antes de pagar. Para la eSIM, el traslado desde el aeropuerto y las demás reservas previas al viaje, está la{" "}
+              <Link to="/es/logistics" className="text-accent hover:underline">lista de logística del viaje</Link>.
             </p>
 
             {/* FAQ */}

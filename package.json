@@ -14,7 +14,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:e2e:install": "playwright install chromium",
-    "test:logistics": "node scripts/check-logistics-hub.mjs"
+    "test:logistics": "node scripts/check-logistics-hub.mjs",
+    "test:article-offers": "node scripts/check-article-offers.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

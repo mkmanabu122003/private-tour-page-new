@@ -383,7 +383,8 @@ const NaritaVsHaneda = () => {
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              For most travelers, the round-trip difference is <strong className="text-foreground">¥5,000-8,000 per couple</strong>. If your Narita flight saves you more than that, book it without second-guessing. If it saves less, Haneda is the better choice once you factor in the time cost.
+              For most travelers, the round-trip difference is <strong className="text-foreground">¥5,000-8,000 per couple</strong>. If your Narita flight saves you more than that, book it without second-guessing. If it saves less, Haneda is the better choice once you factor in the time cost. For transfers, data and the other bookings worth sorting before you land, see the{" "}
+              <Link to="/logistics" className="text-accent hover:underline">trip logistics checklist</Link>.
             </p>
 
             <InlineCTA

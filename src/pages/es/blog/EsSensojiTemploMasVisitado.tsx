@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -291,7 +292,7 @@ const EsSensojiTemploMasVisitado = () => {
             </section>
 
             <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
-              Si quieres vestirte para la ocasión, puedes reservar online un <GygLink query="alquiler kimono Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">alquiler de kimono en Asakusa</GygLink> o un <GygLink query="rickshaw Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">paseo en rickshaw</GygLink>.
+              Si quieres vestirte para la ocasión, puedes reservar online un <AffiliateLink slug="asakusa-kimono-es" className="text-accent hover:underline">alquiler de kimono en Asakusa</AffiliateLink> o un <GygLink query="rickshaw Asakusa" campaign="es-sensoji-templo-mas-visitado" lang="es">paseo en rickshaw</GygLink>. La Tokyo Skytree queda a unos 15–20 minutos a pie cruzando el río Sumida, o a tres minutos en la línea Tobu Skytree desde Asakusa, y las <AffiliateLink slug="tokyo-skytree-es" className="text-accent hover:underline">entradas para la Tokyo Skytree</AffiliateLink> se pueden reservar online con antelación.
             </p>
             {/* Preguntas Frecuentes */}
             <div className="mt-16">

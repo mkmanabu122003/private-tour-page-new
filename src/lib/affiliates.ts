@@ -1,5 +1,6 @@
 /**
- * Affiliate offer registry for /go/{slug} redirects (Logistics Hub).
+ * Affiliate offer registry for /go/{slug} redirects (Logistics Hub and
+ * booking links inside blog articles).
  *
  * Every destination is a Klook affiliate link made with the Klook link
  * converter (website: Tanuki Tabi Travel, aid 146850). Each link has its own
@@ -109,7 +110,152 @@ export const AFFILIATE_OFFERS: readonly AffiliateOffer[] = [
   },
 ];
 
-const bySlug = new Map(AFFILIATE_OFFERS.map((offer) => [offer.slug, offer]));
+
+/**
+ * Booking links placed inside blog articles (affiliate Phase 2).
+ *
+ * Same rules as the hub offers: Klook links come from the Klook link
+ * converter (website: Tanuki Tabi Travel, aid 146850), one aff_adid per
+ * article and language, label1 = article slug. "-es" slugs land on the
+ * Spanish product page. Only tickets, passes and rentals: never another
+ * company's guided tour.
+ */
+export const GYG = "getyourguide";
+
+export const ARTICLE_OFFERS: readonly AffiliateOffer[] = [
+  {
+    slug: "hakone-freepass-kvh",
+    partner: KLOOK,
+    label: "Hakone Freepass",
+    // Klook link converter, Tanuki Tabi Travel, label1="kawaguchiko-vs-hakone-for-mt-fuji", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626787&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F821-hakone-transport-day-pass-tokyo%2F",
+  },
+  {
+    slug: "kawaguchiko-bus",
+    partner: KLOOK,
+    label: "Shinjuku–Kawaguchiko highway bus",
+    // Klook link converter, Tanuki Tabi Travel, label1="kawaguchiko-vs-hakone-for-mt-fuji", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626793&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F240429-japan-bus%2F",
+  },
+  {
+    slug: "jr-tokyo-wide-pass",
+    partner: KLOOK,
+    label: "JR Tokyo Wide Pass",
+    // Klook link converter, Tanuki Tabi Travel, label1="japan-rail-pass-worth-it", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626811&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F49927-jr-east-tokyo-tokyowidepass%2F",
+  },
+  {
+    slug: "shinkansen-jrp",
+    partner: KLOOK,
+    label: "Shinkansen tickets",
+    // Klook link converter, Tanuki Tabi Travel, label1="japan-rail-pass-worth-it", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626810&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F81022-shinkansen%2F",
+  },
+  {
+    slug: "asakusa-kimono",
+    partner: KLOOK,
+    label: "Kimono rental in Asakusa",
+    // Klook link converter, Tanuki Tabi Travel, label1="senso-ji-most-visited-temple", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626803&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F8318-miyabi-kimono-yukata-rental-tokyo%2F",
+  },
+  {
+    slug: "tokyo-skytree",
+    partner: KLOOK,
+    label: "Tokyo Skytree tickets",
+    // Klook link converter, Tanuki Tabi Travel, label1="senso-ji-most-visited-temple", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626804&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F41352-tokyo-skytree%2F",
+  },
+  {
+    slug: "hakone-freepass-dtc",
+    partner: KLOOK,
+    label: "Hakone Freepass",
+    // Klook link converter, Tanuki Tabi Travel, label1="kamakura-vs-hakone-vs-nikko-day-trip", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626805&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F821-hakone-transport-day-pass-tokyo%2F",
+  },
+  {
+    slug: "teamlab-planets",
+    partner: KLOOK,
+    label: "teamLab Planets tickets",
+    // Klook link converter, Tanuki Tabi Travel, label1="tsukiji-market-guide", label2="en"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626799&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F25300-teamlab-planets-toyosu-tokyo-ticket%2F",
+  },
+  {
+    slug: "hakone-freepass-kvh-es",
+    partner: KLOOK,
+    label: "Hakone Freepass",
+    // Klook link converter, Tanuki Tabi Travel, label1="kawaguchiko-vs-hakone-monte-fuji", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626868&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F821-hakone-transport-day-pass-tokyo%2F",
+  },
+  {
+    slug: "kawaguchiko-bus-es",
+    partner: KLOOK,
+    label: "Shinjuku–Kawaguchiko highway bus",
+    // Klook link converter, Tanuki Tabi Travel, label1="kawaguchiko-vs-hakone-monte-fuji", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1628142&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F240429-japan-bus%2F",
+  },
+  {
+    slug: "jr-tokyo-wide-pass-es",
+    partner: KLOOK,
+    label: "JR Tokyo Wide Pass",
+    // Klook link converter, Tanuki Tabi Travel, label1="japan-rail-pass-vale-la-pena", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1628143&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F49927-jr-east-tokyo-tokyowidepass%2F",
+  },
+  {
+    slug: "shinkansen-jrp-es",
+    partner: KLOOK,
+    label: "Shinkansen tickets",
+    // Klook link converter, Tanuki Tabi Travel, label1="japan-rail-pass-vale-la-pena", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1628144&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F81022-shinkansen%2F",
+  },
+  {
+    slug: "asakusa-kimono-es",
+    partner: KLOOK,
+    label: "Kimono rental in Asakusa",
+    // Klook link converter, Tanuki Tabi Travel, label1="sensoji-templo-mas-visitado", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1628145&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F8318-miyabi-kimono-yukata-rental-tokyo%2F",
+  },
+  {
+    slug: "tokyo-skytree-es",
+    partner: KLOOK,
+    label: "Tokyo Skytree tickets",
+    // Klook link converter, Tanuki Tabi Travel, label1="sensoji-templo-mas-visitado", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1628146&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F41352-tokyo-skytree%2F",
+  },
+  {
+    slug: "hakone-freepass-dtc-es",
+    partner: KLOOK,
+    label: "Hakone Freepass",
+    // Klook link converter, Tanuki Tabi Travel, label1="comparativa-excursiones", label2="es"
+    destination:
+      "https://affiliate.klook.com/redirect?aid=146850&aff_adid=1626858&k_site=https%3A%2F%2Fwww.klook.com%2Fes%2Factivity%2F821-hakone-transport-day-pass-tokyo%2F",
+  },
+  {
+    slug: "teamlab-planets-es",
+    partner: GYG,
+    label: "teamLab Planets tickets",
+    // GetYourGuide link builder, product t260407, cmp=es-guia-tsukiji
+    destination:
+      "https://www.getyourguide.com/tokyo-l193/tokyo-teamlab-planets-tokyo-digital-art-museum-entry-ticket-t260407/?partner_id=CFU5FYK&utm_medium=online_publisher&cmp=es-guia-tsukiji",
+  },
+];
+
+const bySlug = new Map(
+  [...AFFILIATE_OFFERS, ...ARTICLE_OFFERS].map((offer) => [offer.slug, offer]),
+);
 
 export function getAffiliateOffer(slug: string): AffiliateOffer | undefined {
   return bySlug.get(slug);

@@ -1,5 +1,7 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -53,6 +55,9 @@ const EsComparativaExcursiones = () => {
             ]} />
 
             <article>
+
+              <AffiliateDisclosure lang="es" />
+
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -272,6 +277,9 @@ const EsComparativaExcursiones = () => {
               <Link to="/es/tours/hakone-day-trip" className="text-accent hover:underline font-medium">
                 Ver detalles de nuestra Excursión a Hakone →
               </Link>
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Para ir a Hakone por cuenta propia, el <AffiliateLink slug="hakone-freepass-dtc-es" className="text-accent hover:underline">Hakone Freepass</AffiliateLink> incluye viajes ilimitados en ocho medios de transporte de Hakone, más ida y vuelta en la línea Odakyu desde Shinjuku (el expreso Romancecar se paga aparte).
             </p>
 
             {/* Nikko */}

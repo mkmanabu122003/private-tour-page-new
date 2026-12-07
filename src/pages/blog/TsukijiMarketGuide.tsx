@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -549,7 +550,7 @@ const TsukijiMarketGuide = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
-              Prefer to explore with a group? You can book <GygLink query="Tsukiji food tour" campaign="tsukiji-market-guide">Tsukiji food tours</GygLink> or a <GygLink query="sushi making class Tokyo" campaign="tsukiji-market-guide">sushi-making class in Tokyo</GygLink> online.
+              Heading on to Toyosu? teamLab Planets, the digital art museum where you walk through water, is about five minutes on foot from Toyosu Market. Entry is by timed ticket, so book <AffiliateLink slug="teamlab-planets" className="text-accent hover:underline">teamLab Planets tickets</AffiliateLink> ahead. You can also book a <GygLink query="sushi making class Tokyo" campaign="tsukiji-market-guide">sushi-making class in Tokyo</GygLink> online.
             </p>
             {/* FAQ */}
             <div className="mt-16">

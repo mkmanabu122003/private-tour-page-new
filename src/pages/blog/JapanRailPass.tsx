@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 import {
   AlertTriangle,
   ArrowLeft,
@@ -146,6 +148,8 @@ const JapanRailPass = () => {
               { num: "07", label: "FAQ", href: "#faq" },
             ]} />
           <article>
+            <AffiliateDisclosure />
+
             <div id="quick-answer" className="mb-8 scroll-mt-24 rounded-lg border border-accent/25 bg-accent/10 p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
                 The short answer
@@ -461,7 +465,7 @@ const JapanRailPass = () => {
                 <a href="https://www.jreast.co.jp/multi/en/pass/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR East passes</a>{" "}
                 (Nagano/Niigata, Tohoku), the{" "}
                 <a href="https://www.westjr.co.jp/global/en/ticket/pass/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR West passes</a>{" "}
-                (Kansai Area, Kansai-Hiroshima), and JR Central passes are all significantly less than the nationwide pass and perfect for focused regional travel.
+                (Kansai Area, Kansai-Hiroshima), and JR Central passes are all significantly less than the nationwide pass and perfect for focused regional travel. Around Tokyo, the <AffiliateLink slug="jr-tokyo-wide-pass" className="text-accent hover:underline">JR Tokyo Wide Pass</AffiliateLink> (non-Japanese passport holders only) gives three consecutive days on JR East lines plus the Fujikyu Railway to Kawaguchiko and the Izu Kyuko Line — handy for Nikko, Karuizawa or a Fuji day trip. It does not cover the Tokaido Shinkansen.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">IC Cards (Suica/Pasmo):</strong> For travel within Tokyo and short trips to places like Kamakura or Yokohama, an IC card is all you need. Tap on, tap off, pay only for what you ride. No commitment, no calculation needed. I tell all my clients to get one regardless of whether they also buy a JR Pass.
@@ -469,7 +473,7 @@ const JapanRailPass = () => {
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Individual Shinkansen tickets:</strong> If you're making one or two long-distance trips, buying individual tickets is often cheaper than the pass.{" "}
                 <a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">SmartEX</a>{" "}
-                (an app for booking Shinkansen tickets) sometimes offers early-bird discounts.
+                (an app for booking Shinkansen tickets) sometimes offers early-bird discounts. <AffiliateLink slug="shinkansen-jrp" className="text-accent hover:underline">Shinkansen tickets</AffiliateLink> are also sold on the booking site we link to, which is handy if you want all your bookings in one app; on most routes you board by scanning a QR code. Compare the price with SmartEX before you pay.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Highway buses:</strong> For budget travelers, overnight highway buses between Tokyo and Kyoto/Osaka cost ¥3,000–6,000, a fraction of the Shinkansen price. They're comfortable, safe, and save you a night of hotel costs. Not glamorous, but extremely practical.
@@ -486,7 +490,8 @@ const JapanRailPass = () => {
               <Link to="/blog/tokyo-itinerary-5-days" className="text-accent hover:underline">5-day Tokyo itinerary</Link>{" "}
               and{" "}
               <Link to="/blog/best-time-to-visit-tokyo" className="text-accent hover:underline">best time to visit Tokyo</Link>{" "}
-              guides, which cover transportation logistics in detail.
+              guides, which cover transportation logistics in detail. For the eSIM, airport transfer and other bookings to sort out before you fly, see the{" "}
+              <Link to="/logistics" className="text-accent hover:underline">trip logistics checklist</Link>.
             </p>
 
             {/* Related Tours */}

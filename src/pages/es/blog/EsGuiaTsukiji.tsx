@@ -1,5 +1,6 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -393,7 +394,7 @@ const EsGuiaTsukiji = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-8 mt-8">
-              ¿Prefieres recorrerlo en grupo? Puedes reservar online <GygLink query="tour gastronómico Tsukiji" campaign="es-guia-tsukiji" lang="es">tours gastronómicos por Tsukiji</GygLink> o una <GygLink query="clase de sushi Tokio" campaign="es-guia-tsukiji" lang="es">clase de sushi en Tokio</GygLink>.
+              ¿Y después, Toyosu? teamLab Planets, el museo de arte digital que se recorre caminando por el agua, está a unos cinco minutos a pie del mercado de Toyosu. La entrada es con horario asignado, así que conviene reservar las <AffiliateLink slug="teamlab-planets-es" className="text-accent hover:underline">entradas para teamLab Planets</AffiliateLink> con antelación. También se puede reservar online una <GygLink query="clase de sushi Tokio" campaign="es-guia-tsukiji" lang="es">clase de sushi en Tokio</GygLink>.
             </p>
             {/* FAQ */}
             <div className="mt-16">
