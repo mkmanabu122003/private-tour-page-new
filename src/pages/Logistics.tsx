@@ -81,7 +81,7 @@ const Logistics = () => {
                 <h2 id="section-02" className="scroll-mt-20">Affiliate disclosure</h2>
                 <div className="affiliate-disclosure">
                   <p>
-                    Some links below are affiliate links to Klook. If you book through them, Tanuki Tabi Travel may earn a commission at no extra cost to you.
+                    Some links below are affiliate links. If you book through them, Tanuki Tabi Travel may earn a commission at no extra cost to you.
                   </p>
                 </div>
 
@@ -171,14 +171,14 @@ const Logistics = () => {
                   Two checks before you decide: (1) confirm your phone model supports eSIM, and (2) confirm it's unlocked.
                 </p>
 
-                <h3 id="esim" className="scroll-mt-20">eSIM on Klook</h3>
+                <h3 id="esim" className="scroll-mt-20">eSIM</h3>
                 <p>
-                  An eSIM is a digital SIM profile you install by scanning a QR code. No physical card, no shop visit. The Japan eSIM we link to on Klook runs on SoftBank (5G) or IIJ (docomo 4G), depending on the plan you choose. The listing says hotspot and tethering are supported, and you can add more data if you run out.
+                  An eSIM is a digital SIM profile you install by scanning a QR code. No physical card, no shop visit. The Japan eSIM we link to runs on SoftBank (5G) or IIJ (docomo 4G), depending on the plan you choose. The listing says hotspot and tethering are supported, and you can add more data if you run out.
                 </p>
                 <p><strong>How it works, step by step</strong></p>
                 <ol>
                   <li>Check that your phone supports eSIM and is unlocked, then buy a plan that covers your dates.</li>
-                  <li>Install it through the Klook app or by scanning the QR code while you're still on home WiFi — don't leave this for the airport.</li>
+                  <li>Install it through the booking app or by scanning the QR code while you're still on home WiFi — don't leave this for the airport.</li>
                   <li>On landing, select the Japan eSIM as your data line and turn on data roaming for that line.</li>
                   <li>Keep your home SIM active only for calls/SMS if you need them, with its data roaming off.</li>
                 </ol>
@@ -187,13 +187,13 @@ const Logistics = () => {
                 </p>
                 <p className="my-8">
                   <AffiliateLink slug="esim" className="btn-outline">
-                    Check the Japan eSIM on Klook →
+                    Check the Japan eSIM →
                   </AffiliateLink>
                 </p>
 
-                <h3 id="pocket-wifi" className="scroll-mt-20">Pocket WiFi on Klook</h3>
+                <h3 id="pocket-wifi" className="scroll-mt-20">Pocket WiFi</h3>
                 <p>
-                  One small router, one shared connection. The Ninja WiFi router we link to on Klook runs on SoftBank's network, connects up to <strong>5 devices</strong>, and is listed at about 9 hours of battery, with a free power bank. Data is unlimited, but speed drops to 128 kbps after heavy use and resets the next day — fine for maps and messages, slow for video calls. You collect it at an airport counter (Narita, Haneda, Kansai, New Chitose, Naha and more) and can drop it in the return box at any of those airports.
+                  One small router, one shared connection. The Ninja WiFi router we link to runs on SoftBank's network, connects up to <strong>5 devices</strong>, and is listed at about 9 hours of battery, with a free power bank. Data is unlimited, but speed drops to 128 kbps after heavy use and resets the next day — fine for maps and messages, slow for video calls. You collect it at an airport counter (Narita, Haneda, Kansai, New Chitose, Naha and more) and can drop it in the return box at any of those airports.
                 </p>
                 <p><strong>How it works, step by step</strong></p>
                 <ol>
@@ -208,7 +208,7 @@ const Logistics = () => {
                 </p>
                 <p className="my-8">
                   <AffiliateLink slug="pocket-wifi" className="btn-outline">
-                    Check Pocket WiFi on Klook →
+                    Check Pocket WiFi →
                   </AffiliateLink>
                 </p>
 
@@ -228,7 +228,7 @@ const Logistics = () => {
                   At peak times, JR ticket windows can have long queues. On busy weekends, cherry-blossom season, Golden Week, and year-end, reserved seats on popular departures can sell out, and adjacent seats for a family go first.
                 </p>
                 <p>
-                  Klook sells Shinkansen tickets in English for the Tokaido, Sanyo, Tohoku, Hokuriku, Kyushu and other lines, same-day tickets included. On most routes the QR code you receive is your ticket at the gate; on some, you scan it at a JR ticket machine to print paper tickets, and the booking tells you which. You can change the booking in the Klook app up to an hour before departure (as long as the QR code hasn't been used), but once a ticket is issued it can't be cancelled.
+                  The booking site we link to sells Shinkansen tickets in English for the Tokaido, Sanyo, Tohoku, Hokuriku, Kyushu and other lines, same-day tickets included. On most routes the QR code you receive is your ticket at the gate; on some, you scan it at a JR ticket machine to print paper tickets, and the booking tells you which. You can change the booking in its app up to an hour before departure (as long as the QR code hasn't been used), but once a ticket is issued it can't be cancelled.
                 </p>
 
                 <h3 id="train-vs-bus" className="scroll-mt-20">Train vs bus for the same hop</h3>
@@ -269,7 +269,7 @@ const Logistics = () => {
                 <p><strong>How it works, step by step</strong></p>
                 <ol>
                   <li>Book the route, date, and time online; choose reserved seats and how many travelers. If a bag is over 160 cm in total, add the oversized-baggage space at checkout (Tokaido, Sanyo and Kyushu lines).</li>
-                  <li>Receive your QR code in the Klook app.</li>
+                  <li>Receive your QR code in the booking app.</li>
                   <li>On most routes, scan the QR code at the Shinkansen gate. If your booking says pickup is required, scan it at a JR ticket machine first to print your tickets.</li>
                   <li>Board your reserved car.</li>
                   <li>Keep the QR code or tickets until you exit at your destination.</li>
@@ -285,7 +285,7 @@ const Logistics = () => {
                 </ul>
                 <p className="my-8">
                   <AffiliateLink slug="shinkansen" className="btn-outline">
-                    Check Shinkansen tickets on Klook →
+                    Check Shinkansen tickets →
                   </AffiliateLink>
                 </p>
 
@@ -295,7 +295,7 @@ const Logistics = () => {
                   If the Shinkansen is the "fast and settled" option, the highway bus is the "slow and cheap" one.
                 </p>
                 <p>
-                  For a Fuji-area day, Klook sells Tokyo–Kawaguchiko highway bus tickets: from Shinjuku the ride takes about 1 hour 45 minutes, there are many departures a day, and the e-ticket is all you need, even when you book on the day. For the long Tokyo–Osaka/Kyoto run, overnight buses take roughly 8–9 hours.
+                  For a Fuji-area day, the Tokyo–Kawaguchiko highway bus tickets we link to are simple: from Shinjuku the ride takes about 1 hour 45 minutes, there are many departures a day, and the e-ticket is all you need, even when you book on the day. For the long Tokyo–Osaka/Kyoto run, overnight buses take roughly 8–9 hours.
                 </p>
 
                 <h3 id="bus-who" className="scroll-mt-20">Who it suits</h3>
@@ -312,14 +312,14 @@ const Logistics = () => {
                 <p><strong>How it works, step by step</strong></p>
                 <ol>
                   <li>Search the route and date; compare departure times and seat types.</li>
-                  <li>Book online. For Klook's Tokyo–Kawaguchiko tickets, the e-ticket on your phone is all you need.</li>
+                  <li>Book online. For the Tokyo–Kawaguchiko tickets we link to, the e-ticket on your phone is all you need.</li>
                   <li>Find the boarding point — highway bus stops are sometimes a walk from the main station.</li>
                   <li>Show your ticket to the driver, stow large bags in the trunk if there's space, keep valuables with you.</li>
                   <li>Ride, rest-stop, arrive.</li>
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="highway-bus" className="btn-outline">
-                    Check Tokyo–Kawaguchiko buses on Klook →
+                    Check Tokyo–Kawaguchiko buses →
                   </AffiliateLink>
                 </p>
 
@@ -366,9 +366,9 @@ const Logistics = () => {
                   </table>
                 </HubTable>
 
-                <h3 id="airport-transfers" className="scroll-mt-20">Private transfers on Klook</h3>
+                <h3 id="airport-transfers" className="scroll-mt-20">Booking a private transfer</h3>
                 <p>
-                  Klook lists private airport transfers from Narita, Haneda and other airports, run by several operators. You search by flight number or arrival time, compare vehicle sizes and prices, and book at the fare shown. Waiting time, extra luggage and cancellation rules differ by operator, so read them on the listing before you pay.
+                  The booking site we link to lists private airport transfers from Narita, Haneda and other airports, run by several operators. You search by flight number or arrival time, compare vehicle sizes and prices, and book at the fare shown. Waiting time, extra luggage and cancellation rules differ by operator, so read them on the listing before you pay.
                 </p>
 
                 <h3 id="immigration-buffer" className="scroll-mt-20">The immigration buffer</h3>
@@ -385,7 +385,7 @@ const Logistics = () => {
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="airport-transfer" className="btn-outline">
-                    Compare airport transfers on Klook →
+                    Compare airport transfers →
                   </AffiliateLink>
                 </p>
 
@@ -401,7 +401,7 @@ const Logistics = () => {
                   <div>
                     <h3>What if my eSIM doesn't connect when I land?</h3>
                     <p>
-                      Check that the Japan eSIM is selected for mobile data and that data roaming is on for that line. If it still won't connect, contact Klook support from your booking. Before you fly, the best prevention is installing the profile on home WiFi and confirming your phone is unlocked.
+                      Check that the Japan eSIM is selected for mobile data and that data roaming is on for that line. If it still won't connect, contact the support team of the site you booked through. Before you fly, the best prevention is installing the profile on home WiFi and confirming your phone is unlocked.
                     </p>
                   </div>
                   <div>

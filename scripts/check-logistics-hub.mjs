@@ -86,7 +86,7 @@ for (const key of orderKeysEn) {
   last = idx;
 }
 
-const firstAffiliateCta = en.indexOf("Check the Japan eSIM on Klook");
+const firstAffiliateCta = en.indexOf("Check the Japan eSIM");
 const ownCta = en.indexOf("Inquire about a private tour");
 const disclosure = en.indexOf("Some links below are affiliate links");
 record(ownCta > -1 && firstAffiliateCta > ownCta, "EN own-tour CTA before first affiliate CTA");
@@ -94,7 +94,7 @@ record(disclosure > ownCta && disclosure < firstAffiliateCta, "EN disclosure bet
 record(!en.includes("<details") && !es.includes("<details"), "disclosure is not a collapsed details element");
 
 const esOwn = es.indexOf("Consultar un tour privado");
-const esAff = es.indexOf("Ver la eSIM para Japón en Klook");
+const esAff = es.indexOf("Ver la eSIM para Japón");
 const esDisc = es.indexOf("Algunos enlaces de abajo son enlaces de afiliados");
 record(esOwn > -1 && esAff > esOwn, "ES own-tour CTA before first affiliate CTA");
 record(esDisc > esOwn && esDisc < esAff, "ES disclosure between own CTA and affiliate CTAs");
@@ -119,8 +119,8 @@ for (const needle of forbidden) {
   record(!re.test(pages), `forbidden string absent: ${needle}`);
 }
 
-// Klook is the hub's booking partner and is named in the disclosure.
-const bannedHosts = ["airalo", "holafly", "viator", "getyourguide"];
+// The booking partner (Klook) is not named on the hub pages; only the /go registry knows it.
+const bannedHosts = ["airalo", "holafly", "klook", "viator", "getyourguide"];
 for (const host of bannedHosts) {
   record(!new RegExp(host, "i").test(pages), `no ${host} mention on hub pages`);
 }

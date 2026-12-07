@@ -81,7 +81,7 @@ const EsLogistics = () => {
                 <h2 id="section-02" className="scroll-mt-20">Divulgación de afiliados</h2>
                 <div className="affiliate-disclosure">
                   <p>
-                    Algunos enlaces de abajo son enlaces de afiliados de Klook. Si reservan a través de ellos, Tanuki Tabi Travel puede recibir una comisión sin costo adicional para ustedes.
+                    Algunos enlaces de abajo son enlaces de afiliados. Si reservan a través de ellos, Tanuki Tabi Travel puede recibir una comisión sin costo adicional para ustedes.
                   </p>
                 </div>
 
@@ -167,26 +167,26 @@ const EsLogistics = () => {
                   </table>
                 </HubTable>
 
-                <h3 id="esim" className="scroll-mt-20">eSIM en Klook</h3>
+                <h3 id="esim" className="scroll-mt-20">eSIM</h3>
                 <p>
-                  Una eSIM es un perfil SIM digital que se instala escaneando un código QR. Sin tarjeta física y sin pasar por una tienda. La eSIM para Japón que enlazamos en Klook funciona con SoftBank (5G) o con IIJ (docomo 4G), según el plan que elijan. El anuncio indica que admite hotspot y tethering, y que pueden agregar más datos si se les acaban.
+                  Una eSIM es un perfil SIM digital que se instala escaneando un código QR. Sin tarjeta física y sin pasar por una tienda. La eSIM para Japón que enlazamos funciona con SoftBank (5G) o con IIJ (docomo 4G), según el plan que elijan. El anuncio indica que admite hotspot y tethering, y que pueden agregar más datos si se les acaban.
                 </p>
                 <p><strong>Cómo funciona, paso a paso</strong></p>
                 <ol>
                   <li>Confirmen que su celular es compatible con eSIM y está liberado, y compren un plan que cubra sus fechas.</li>
-                  <li>Instálenla desde la app de Klook o escaneando el código QR mientras todavía están en el WiFi de casa — no lo dejen para el aeropuerto.</li>
+                  <li>Instálenla desde la app de reservas o escaneando el código QR mientras todavía están en el WiFi de casa — no lo dejen para el aeropuerto.</li>
                   <li>Al aterrizar, seleccionen la eSIM de Japón como línea de datos y activen el roaming de datos en esa línea.</li>
                   <li>Mantengan la SIM de casa activa solo para llamadas/SMS si la necesitan, con su roaming de datos apagado.</li>
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="esim-es" className="btn-outline">
-                    Ver la eSIM para Japón en Klook →
+                    Ver la eSIM para Japón →
                   </AffiliateLink>
                 </p>
 
-                <h3 id="pocket-wifi" className="scroll-mt-20">Pocket WiFi en Klook</h3>
+                <h3 id="pocket-wifi" className="scroll-mt-20">Pocket WiFi</h3>
                 <p>
-                  Un router pequeño, una conexión compartida. El router de Ninja WiFi que enlazamos en Klook usa la red de SoftBank, conecta hasta <strong>5 dispositivos</strong> y anuncia unas 9 horas de batería, con power bank gratis. Los datos son ilimitados, pero la velocidad baja a 128 kbps tras un uso intenso y se restablece al día siguiente: suficiente para mapas y mensajes, lento para videollamadas. Se recoge en un mostrador del aeropuerto (Narita, Haneda, Kansai, New Chitose, Naha y otros) y se puede devolver en el buzón de devolución de cualquiera de esos aeropuertos.
+                  Un router pequeño, una conexión compartida. El router de Ninja WiFi que enlazamos usa la red de SoftBank, conecta hasta <strong>5 dispositivos</strong> y anuncia unas 9 horas de batería, con power bank gratis. Los datos son ilimitados, pero la velocidad baja a 128 kbps tras un uso intenso y se restablece al día siguiente: suficiente para mapas y mensajes, lento para videollamadas. Se recoge en un mostrador del aeropuerto (Narita, Haneda, Kansai, New Chitose, Naha y otros) y se puede devolver en el buzón de devolución de cualquiera de esos aeropuertos.
                 </p>
                 <p><strong>Cómo funciona, paso a paso</strong></p>
                 <ol>
@@ -198,7 +198,7 @@ const EsLogistics = () => {
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="pocket-wifi-es" className="btn-outline">
-                    Ver Pocket WiFi en Klook →
+                    Ver Pocket WiFi →
                   </AffiliateLink>
                 </p>
 
@@ -215,7 +215,7 @@ const EsLogistics = () => {
                   En horas pico, las ventanillas JR pueden tener filas largas. En fines de semana concurridos, temporada de cerezos, Golden Week y fin de año, los asientos reservados pueden agotarse.
                 </p>
                 <p>
-                  Klook vende boletos de shinkansen para las líneas Tokaido, Sanyo, Tohoku, Hokuriku, Kyushu y otras, incluidos boletos para el mismo día. En la mayoría de las rutas, el código QR que reciben es el boleto en el torniquete; en algunas, hay que escanearlo en una máquina de boletos de JR para imprimir boletos en papel, y la reserva indica cuál es su caso. Pueden cambiar la reserva en la app de Klook hasta una hora antes de la salida (si el QR no se ha usado), pero una vez emitido el boleto no se puede cancelar.
+                  El sitio de reservas que enlazamos vende boletos de shinkansen para las líneas Tokaido, Sanyo, Tohoku, Hokuriku, Kyushu y otras, incluidos boletos para el mismo día. En la mayoría de las rutas, el código QR que reciben es el boleto en el torniquete; en algunas, hay que escanearlo en una máquina de boletos de JR para imprimir boletos en papel, y la reserva indica cuál es su caso. Pueden cambiar la reserva en su app hasta una hora antes de la salida (si el QR no se ha usado), pero una vez emitido el boleto no se puede cancelar.
                 </p>
 
                 <h3 id="train-vs-bus" className="scroll-mt-20">Tren vs autobús</h3>
@@ -256,21 +256,21 @@ const EsLogistics = () => {
                 <p><strong>Cómo funciona, paso a paso</strong></p>
                 <ol>
                   <li>Reserven ruta, fecha y hora en línea; elijan asientos reservados y cantidad de viajeros. Si una maleta supera los 160 cm en total, agreguen el espacio para equipaje grande al pagar (líneas Tokaido, Sanyo y Kyushu).</li>
-                  <li>Reciban su código QR en la app de Klook.</li>
+                  <li>Reciban su código QR en la app de reservas.</li>
                   <li>En la mayoría de las rutas, escaneen el QR en el torniquete del shinkansen. Si la reserva indica que hay que recoger boletos, escanéenlo primero en una máquina de boletos de JR para imprimirlos.</li>
                   <li>Aborden su vagón reservado.</li>
                   <li>Guarden el QR o los boletos hasta salir en destino.</li>
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="shinkansen-es" className="btn-outline">
-                    Ver boletos de shinkansen en Klook →
+                    Ver boletos de shinkansen →
                   </AffiliateLink>
                 </p>
 
                 <div className="section-eyebrow"><span>Sección 06 · Autobús</span></div>
                 <h2 id="section-06" className="scroll-mt-20">3) Trayectos largos con presupuesto: autobús</h2>
                 <p>
-                  Para un día en la zona del Fuji, Klook vende boletos de autobús Tokio–Kawaguchiko: desde Shinjuku el viaje dura alrededor de 1 hora 45 minutos, hay muchas salidas al día y basta con el boleto electrónico, incluso si reservan el mismo día. Para el trayecto largo Tokio–Osaka/Kioto, los autobuses nocturnos tardan unas 8–9 horas.
+                  Para un día en la zona del Fuji, los boletos de autobús Tokio–Kawaguchiko que enlazamos son sencillos: desde Shinjuku el viaje dura alrededor de 1 hora 45 minutos, hay muchas salidas al día y basta con el boleto electrónico, incluso si reservan el mismo día. Para el trayecto largo Tokio–Osaka/Kioto, los autobuses nocturnos tardan unas 8–9 horas.
                 </p>
 
                 <h3 id="bus-who" className="scroll-mt-20">A quién le conviene</h3>
@@ -287,14 +287,14 @@ const EsLogistics = () => {
                 <p><strong>Cómo funciona, paso a paso</strong></p>
                 <ol>
                   <li>Busquen ruta y fecha; comparen horarios y tipos de asiento.</li>
-                  <li>Reserven en línea. Para los boletos Tokio–Kawaguchiko de Klook, basta con el boleto electrónico en el celular.</li>
+                  <li>Reserven en línea. Para los boletos Tokio–Kawaguchiko que enlazamos, basta con el boleto electrónico en el celular.</li>
                   <li>Ubiquen el punto de abordaje.</li>
                   <li>Muestren el boleto al conductor, guarden el equipaje grande en el maletero si hay espacio y lleven los objetos de valor con ustedes.</li>
                   <li>Viaje, parada de descanso, llegada.</li>
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="highway-bus-es" className="btn-outline">
-                    Ver autobuses Tokio–Kawaguchiko en Klook →
+                    Ver autobuses Tokio–Kawaguchiko →
                   </AffiliateLink>
                 </p>
 
@@ -341,9 +341,9 @@ const EsLogistics = () => {
                   </table>
                 </HubTable>
 
-                <h3 id="airport-transfers" className="scroll-mt-20">Traslados privados en Klook</h3>
+                <h3 id="airport-transfers" className="scroll-mt-20">Cómo reservar un traslado privado</h3>
                 <p>
-                  Klook ofrece traslados privados desde Narita, Haneda y otros aeropuertos, operados por varias empresas. Se busca por número de vuelo u hora de llegada, se comparan tamaños de vehículo y precios, y se reserva con la tarifa que aparece. El tiempo de espera, el equipaje extra y las condiciones de cancelación cambian según el operador, así que revísenlos en el anuncio antes de pagar.
+                  El sitio de reservas que enlazamos ofrece traslados privados desde Narita, Haneda y otros aeropuertos, operados por varias empresas. Se busca por número de vuelo u hora de llegada, se comparan tamaños de vehículo y precios, y se reserva con la tarifa que aparece. El tiempo de espera, el equipaje extra y las condiciones de cancelación cambian según el operador, así que revísenlos en el anuncio antes de pagar.
                 </p>
 
                 <h3 id="immigration-buffer" className="scroll-mt-20">El margen de inmigración</h3>
@@ -360,7 +360,7 @@ const EsLogistics = () => {
                 </ol>
                 <p className="my-8">
                   <AffiliateLink slug="airport-transfer-es" className="btn-outline">
-                    Comparar traslados al aeropuerto en Klook →
+                    Comparar traslados al aeropuerto →
                   </AffiliateLink>
                 </p>
 
@@ -376,7 +376,7 @@ const EsLogistics = () => {
                   <div>
                     <h3>¿Y si la eSIM no conecta al aterrizar?</h3>
                     <p>
-                      Revisen que la eSIM de Japón esté elegida para datos móviles y que el roaming de datos esté activado en esa línea. Si sigue sin conectar, contacten al soporte de Klook desde su reserva. La mejor prevención es instalar el perfil en el WiFi de casa y confirmar antes que el celular esté liberado.
+                      Revisen que la eSIM de Japón esté elegida para datos móviles y que el roaming de datos esté activado en esa línea. Si sigue sin conectar, contacten al soporte del sitio donde reservaron. La mejor prevención es instalar el perfil en el WiFi de casa y confirmar antes que el celular esté liberado.
                     </p>
                   </div>
                   <div>
