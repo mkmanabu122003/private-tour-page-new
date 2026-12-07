@@ -35,7 +35,7 @@
 ### ゲスト写真（オーナー撮影・Reviews セクション）
 | ファイル | 元画像 |
 |---|---|
-| guests-sumida-couple-{400,800}.webp | tour-photos/photo1.webp |
+| guests-asakusa-omikuji-{400,800}.webp | tour-photos/asakusa-omikuji-fortune-drawing.webp |
 | guests-sumida-family-{400,800}.webp | tour-photos/sumida-river-group-selfie.webp |
-| guests-sumida-friends-{400,800}.webp | tour-photos/photo2.webp |
-| guests-asakusa-couple-{400,800}.webp | tour-photos/asakusa-guest-selfie.webp |
+| guests-asakusa-matcha-{400,800}.webp | tour-photos/asakusa-matcha-shop-guiding.webp |
+| guests-sumida-skytree-{400,800}.webp | tour-photos/asakusa-skytree-guests-manabu.webp |
