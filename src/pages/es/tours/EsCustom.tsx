@@ -10,8 +10,7 @@ import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice, fixedTourAmount } from "@/data/tourPrices";
-import { ValueComparisonEs } from "@/components/tours/ValueComparison";
+import { siteDisplayPrice } from "@/data/tourPrices";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
 import hamarikyu from "@/assets/hamarikyu.webp";
@@ -219,9 +218,6 @@ const EsCustom = () => {
           </p>
         </div>
       </section>
-
-      {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={fixedTourAmount("asakusa", "es")} tourName="Tour Privado Personalizado" />
 
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container-section text-center">

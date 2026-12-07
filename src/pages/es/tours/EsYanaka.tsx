@@ -183,7 +183,7 @@ const EsYanaka = () => {
                     <Users className="w-5 h-5 text-accent" />
                     <div>
                       <p className="text-sm font-medium text-foreground">Tamaño del grupo</p>
-                      <p className="text-sm text-muted-foreground">1-4 personas</p>
+                      <p className="text-sm text-muted-foreground">1-6 personas</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3">
@@ -257,7 +257,7 @@ const EsYanaka = () => {
       <TourJsonLd
         lang="es"
         name="Descubrimiento de Ueno y Yanaka"
-        description={`Tour privado por Yanaka y Ueno con guía nativo en español. El Tokio nostálgico: templos, tiendas vintage y vida local. Grupos 1-4 desde ${siteDisplayPrice("yanaka", "es")}.`}
+        description={`Tour privado por Yanaka y Ueno con guía nativo en español. El Tokio nostálgico: templos, tiendas vintage y vida local. Grupos 1-6 desde ${siteDisplayPrice("yanaka", "es")}.`}
         path="/es/tours/yanaka"
         fromPriceYen={String(fixedTourAmount("yanaka", "es"))}
         area="Yanaka"
