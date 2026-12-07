@@ -573,6 +573,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/tours/senso-ji-temple-tokyo.webp",
   },
   {
+    slug: "ano-nuevo-en-tokio",
+    title: "Año Nuevo en Tokio 2027: Hatsumode y Qué Abre",
+    description:
+      "¿Pasas el Año Nuevo 2026–27 en Tokio? Hatsumode en Meiji Jingu y Senso-ji, el saludo del 2 de enero, trenes de Nochevieja y qué cierra.",
+    date: "7 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/tours/asakusa-kaminarimon-gate.webp",
+  },
+  {
     slug: "semana-santa-tokio-2027",
     title: "Semana Santa 2027 en Tokio: Cerezos y Tours en Español",
     description:
