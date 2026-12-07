@@ -753,6 +753,16 @@
 .jh-gallery--3 > :nth-child(4) {
   grid-column: auto;
 }
+.jh-gallery--2 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 440px;
+}
+.jh-gallery--2 > :first-child {
+  grid-row: auto;
+}
+.jh-cards > * {
+  min-width: 0;
+}
 
 /* Per-person cost bars */
 .jh-cost {
@@ -1016,6 +1026,18 @@
   .jh-gallery > :first-child {
     grid-column: span 2;
     grid-row: auto;
+  }
+  .jh-gallery--2 {
+    grid-template-rows: 200px 200px;
+  }
+  .jh-gallery--2 > * {
+    grid-column: span 2;
+  }
+  .jh-compare th,
+  .jh-compare td {
+    padding: 10px 10px 10px 0;
+    font-size: 13px;
+    line-height: 19px;
   }
   .jh-cost__row {
     grid-template-columns: 84px 1fr 96px;

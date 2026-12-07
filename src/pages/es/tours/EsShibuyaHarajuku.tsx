@@ -1,18 +1,15 @@
 // TRANSLATION REVIEW NEEDED: Please have a native Spanish speaker review this content before publishing
 import { useEffect } from "react";
-import { Link } from "react-router-dom";
-import { Clock, Users, MapPin, Check, ArrowLeft, ArrowRight, Calendar } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { StickyBookingBar } from "@/components/tours/StickyBookingBar";
 import { getTourContactHref } from "@/components/tours/stickyCta";
-import { TourInclusions } from "@/components/tours/TourInclusions";
-import { TourTrustBlock } from "@/components/tours/TourTrustBlock";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
 import { siteDisplayPrice, fixedTourAmount, peakSeasonLine } from "@/data/tourPrices";
 import { ValueComparisonEs } from "@/components/tours/ValueComparison";
-import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
+import { trackTourPageView } from "@/lib/ga4";
+import { EsTourLayout, esTourCrumbs } from "./EsTourLayout";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
 
 const extraFaqs: TourFaqItem[] = [
@@ -33,8 +30,11 @@ const extraFaqs: TourFaqItem[] = [
   },
 ];
 
+const crumbs = esTourCrumbs("Tour por Shibuya y Harajuku", "shibuya-harajuku");
+
 const EsShibuyaHarajuku = () => {
   useEffect(() => { trackTourPageView("Tour Privado por Shibuya y Harajuku"); }, []);
+  const bookHref = getTourContactHref("es", "shibuya-harajuku");
 
   return (
     <Layout>
@@ -47,211 +47,65 @@ const EsShibuyaHarajuku = () => {
           { lang: "es", path: "/es/tours/shibuya-harajuku" },
           { lang: "x-default", path: "/tours/shibuya-harajuku" },
         ]}
+        breadcrumbs={crumbs}
       />
 
-      <section className="pt-8 pb-4">
-        <div className="container-section">
-          <Link to="/es" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
-            <ArrowLeft className="w-4 h-4" />
-            Volver a Tours
-          </Link>
-        </div>
-      </section>
+      <EsTourLayout
+        slug="shibuya-harajuku"
+        crumbs={crumbs}
+        category="Cultura pop"
+        duration="3.5 horas"
+        h1="Tour privado por Shibuya y Harajuku con guía en español"
+        sub="Sumérgete en el corazón del Tokio moderno donde la moda, la tecnología y la tradición coexisten. Desde el cruce peatonal más transitado del mundo hasta los tranquilos jardines del santuario, este tour muestra la energía dinámica de Tokio y sus contrastes culturales."
+        images={[
+          { src: "/images/tours/shibuya-scramble-crossing.webp", alt: "Cruce de Shibuya - la intersección más famosa de Tokio" },
+          { src: "/images/tours/harajuku-takeshita-street.webp", alt: "Calle Takeshita en Harajuku - centro de la cultura juvenil de Tokio" },
+          { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Entrada al Santuario Meiji - contraste pacífico con el bullicioso Harajuku" },
+        ]}
+        price={siteDisplayPrice("shibuya-harajuku", "es")}
+        peakLine={peakSeasonLine("shibuya-harajuku", "es")}
+        facts={[
+          { label: "Duración", value: "3.5 horas" },
+          { label: "Tamaño del grupo", value: "1-6 personas" },
+          { label: "Hora de inicio", value: "10:30 AM o 2:30 PM" },
+          { label: "Punto de encuentro", value: "Estación de Shibuya, Salida Hachiko" },
+        ]}
+        highlights={[
+          "Cruce de Shibuya: el cruce peatonal más transitado del mundo",
+          "Estatua de Hachiko: el punto de encuentro más famoso de Tokio",
+          "Calle Takeshita en Harajuku: paraíso de la moda adolescente",
+          "Santuario Meiji: oasis de paz en la ciudad",
+          "Omotesando: los Campos Elíseos de Tokio",
+        ]}
+        itinerary={[
+          { time: "10:30", activity: "Encuentro en la estatua de Hachiko, estación de Shibuya" },
+          { time: "10:45", activity: "Experiencia del cruce de Shibuya y puntos de observación" },
+          { time: "11:15", activity: "Paseo a Harajuku por Omotesando" },
+          { time: "11:45", activity: "Exploración de la calle Takeshita y moda de Harajuku" },
+          { time: "12:30", activity: "Visita al Santuario Meiji y paseo por el bosque" },
+          { time: "13:45", activity: "Arquitectura y boutiques de Omotesando" },
+          { time: "14:00", activity: "Fin del tour en la estación de Harajuku/Omotesando" },
+        ]}
+        included={[
+          "Guía con licencia oficial que habla español",
+          "Información sobre cultura juvenil y moda",
+          "Guía de etiqueta en santuarios",
+          "Oportunidades fotográficas en lugares emblemáticos",
+          "Recomendaciones de cafés y restaurantes de moda",
+        ]}
+        suitableFor={[
+          "Visitantes primerizos en Tokio",
+          "Entusiastas de la moda y cultura pop",
+          "Familias con adolescentes",
+          "Amantes de la fotografía",
+          "Interesados en la cultura japonesa moderna",
+        ]}
+        ctaHeading="¿Listo para conocer Shibuya y Harajuku?"
+        valueComparison={<ValueComparisonEs tourPrice={fixedTourAmount("shibuya-harajuku", "es")} tourName="Tour Privado por Shibuya y Harajuku" />}
+        faq={<TourCommonFaq lang="es" extraFaqs={extraFaqs} />}
+        bookHref={bookHref}
+      />
 
-      <section className="pb-12">
-        <div className="container-section">
-          <div className="max-w-4xl">
-            <h1 className="heading-display text-foreground">
-              Tour Privado por Shibuya y Harajuku con Guía en Español
-            </h1>
-            <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Sumérgete en el corazón del Tokio moderno donde la moda, la tecnología y la tradición coexisten. Desde el cruce peatonal más transitado del mundo hasta los tranquilos jardines del santuario, este tour muestra la energía dinámica de Tokio y sus contrastes culturales.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="pb-12">
-        <div className="container-section">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {[
-              { src: "/images/tours/shibuya-scramble-crossing.webp", alt: "Cruce de Shibuya - la intersección más famosa de Tokio" },
-              { src: "/images/tours/harajuku-takeshita-street.webp", alt: "Calle Takeshita en Harajuku - centro de la cultura juvenil de Tokio" },
-              { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Entrada al Santuario Meiji - contraste pacífico con el bullicioso Harajuku" },
-            ].map((img) => (
-              <div key={img.src} className="aspect-[4/3] rounded-lg overflow-hidden">
-                <img src={img.src} alt={img.alt} className="w-full h-full object-cover" loading="lazy" width={600} height={450} />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-12">
-        <div className="container-section">
-          <div className="grid lg:grid-cols-3 gap-12">
-            <div className="lg:col-span-2 space-y-12">
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Puntos Destacados</h2>
-                <ul className="space-y-3">
-                  {[
-                    "Cruce de Shibuya: el cruce peatonal más transitado del mundo",
-                    "Estatua de Hachiko: el punto de encuentro más famoso de Tokio",
-                    "Calle Takeshita en Harajuku: paraíso de la moda adolescente",
-                    "Santuario Meiji: oasis de paz en la ciudad",
-                    "Omotesando: los Campos Elíseos de Tokio",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Itinerario</h2>
-                <div className="space-y-4">
-                  {[
-                    { time: "10:30", activity: "Encuentro en la estatua de Hachiko, estación de Shibuya" },
-                    { time: "10:45", activity: "Experiencia del cruce de Shibuya y puntos de observación" },
-                    { time: "11:15", activity: "Paseo a Harajuku por Omotesando" },
-                    { time: "11:45", activity: "Exploración de la calle Takeshita y moda de Harajuku" },
-                    { time: "12:30", activity: "Visita al Santuario Meiji y paseo por el bosque" },
-                    { time: "13:45", activity: "Arquitectura y boutiques de Omotesando" },
-                    { time: "14:00", activity: "Fin del tour en la estación de Harajuku/Omotesando" },
-                  ].map((item) => (
-                    <div key={item.time} className="flex gap-4 items-start">
-                      <span className="text-sm font-medium text-accent min-w-[60px]">{item.time}</span>
-                      <span className="text-muted-foreground">{item.activity}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Incluido</h2>
-                <ul className="space-y-3">
-                  {[
-                    "Guía con licencia oficial que habla español",
-                    "Información sobre cultura juvenil y moda",
-                    "Guía de etiqueta en santuarios",
-                    "Oportunidades fotográficas en lugares emblemáticos",
-                    "Recomendaciones de cafés y restaurantes de moda",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-highlight mt-0.5 shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <TourInclusions lang="es" />
-              <TourTrustBlock lang="es" />
-
-              <div>
-                <h2 className="heading-section text-foreground mb-6">Ideal Para</h2>
-                <ul className="space-y-3">
-                  {[
-                    "Visitantes primerizos en Tokio",
-                    "Entusiastas de la moda y cultura pop",
-                    "Familias con adolescentes",
-                    "Amantes de la fotografía",
-                    "Interesados en la cultura japonesa moderna",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <Users className="w-5 h-5 text-accent mt-0.5 shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div className="lg:col-span-1">
-              <div className="sticky top-24 bg-card border border-border rounded-lg p-6 space-y-6">
-                <div>
-                  <span className="text-xs text-muted-foreground">Desde</span>
-                  <p className="text-3xl font-serif font-semibold text-foreground">{siteDisplayPrice("shibuya-harajuku", "es")}</p>
-                  <p className="mt-2 text-xs text-muted-foreground">{peakSeasonLine("shibuya-harajuku", "es")}</p>
-                </div>
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3">
-                    <Clock className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Duración</p>
-                      <p className="text-sm text-muted-foreground">3.5 horas</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Users className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Tamaño del grupo</p>
-                      <p className="text-sm text-muted-foreground">1-6 personas</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Calendar className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Horario</p>
-                      <p className="text-sm text-muted-foreground">10:30 AM o 2:30 PM</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <MapPin className="w-5 h-5 text-accent" />
-                    <div>
-                      <p className="text-sm font-medium text-foreground">Punto de encuentro</p>
-                      <p className="text-sm text-muted-foreground">Estación de Shibuya, Salida Hachiko</p>
-                    </div>
-                  </div>
-                </div>
-                <Link to={getTourContactHref("es", "shibuya-harajuku")} className="btn-accent w-full text-center" data-cta="book-now-tour-sidebar" onClick={() => trackBookNowClick("Reservar Este Tour", "tour-sidebar")}>
-                  Reservar Este Tour
-                  <ArrowRight className="btn-arrow" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <TourCommonFaq lang="es" extraFaqs={extraFaqs} />
-
-      <section className="py-12 bg-accent/5 border-y border-accent/10">
-        <div className="container-section text-center">
-          <p className="text-lg sm:text-xl font-semibold text-foreground">
-            ¿Listo para reservar? Asegura tu tour privado →
-          </p>
-          <Link
-            to={getTourContactHref("es", "shibuya-harajuku")}
-            className="btn-accent-lg mt-6"
-            data-cta="book-now-tour-inline"
-            onClick={() => trackBookNowClick("Reservar Ahora", "tour-inline")}
-          >
-            Reservar Ahora
-          </Link>
-          <p className="mt-3 text-sm text-muted-foreground">
-            Guía con licencia · Tour privado
-          </p>
-        </div>
-      </section>
-
-      {/* Value Comparison */}
-      <ValueComparisonEs tourPrice={fixedTourAmount("shibuya-harajuku", "es")} tourName="Tour Privado por Shibuya y Harajuku" />
-
-      <section className="py-20 bg-primary text-primary-foreground">
-        <div className="container-section text-center">
-          <h2 className="heading-section">¿Listo para Explorar Shibuya y Harajuku?</h2>
-          <p className="mt-4 text-primary-foreground/70 max-w-xl mx-auto">
-            Reserva tu tour privado con un guía japonés nativo que habla español.
-          </p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to={getTourContactHref("es", "shibuya-harajuku")} className="btn-accent-on-dark" data-cta="book-now-tour-footer" onClick={() => trackBookNowClick("Reservar Mi Tour", "tour-footer")}>Reservar Mi Tour</Link>
-            <Link to="/es" className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary-foreground/30 text-primary-foreground font-medium rounded-full transition-all duration-300 ease-out hover:bg-primary-foreground/10 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-foreground/50">Ver Todos los Tours</Link>
-          </div>
-        </div>
-      </section>
       <TourJsonLd
         lang="es"
         name="Tour Privado por Shibuya y Harajuku"
