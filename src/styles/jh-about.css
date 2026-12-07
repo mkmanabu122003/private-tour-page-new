@@ -250,3 +250,11 @@
     gap: 15px;
   }
 }
+
+/* About figures band: softer warm charcoal than the shared #292826 */
+.jh-band.jh-about-band {
+  background: #4a4540;
+}
+.jh-band.jh-about-band .jh-eyebrow {
+  color: #d6bf8c;
+}
