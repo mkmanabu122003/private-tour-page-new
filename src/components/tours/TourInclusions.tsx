@@ -1,48 +1,60 @@
-import { Check, X } from "lucide-react";
 import { getTourInclusionsCopy, type TourLang } from "./tourPolicyCopy";
 
 interface TourInclusionsProps {
   lang?: TourLang;
   includeMeals?: boolean;
+  /** Tour-specific items shown before the fee items in "Included". */
+  tourIncluded?: string[];
+  /** Tour-specific items shown before the fee items in "Not included". */
+  tourExcluded?: string[];
 }
 
-export const TourInclusions = ({ lang = "en", includeMeals = false }: TourInclusionsProps) => {
+const merge = (first: string[], second: string[]) => {
+  const seen = new Set<string>();
+  return [...first, ...second].filter((item) => {
+    const key = item.trim().toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+};
+
+/** Included / not included in one block, with the payment and vehicle notes. */
+export const TourInclusions = ({ lang = "en", includeMeals = false, tourIncluded = [], tourExcluded = [] }: TourInclusionsProps) => {
   const copy = getTourInclusionsCopy(lang, { includeMeals });
+  const included = merge(tourIncluded, copy.included);
+  const excluded = merge(tourExcluded, copy.excluded).filter(
+    (item) => !included.some((inc) => inc.trim().toLowerCase() === item.trim().toLowerCase()),
+  );
 
   return (
-    <div className="space-y-6">
-      <h2 className="heading-card text-foreground">{copy.heading}</h2>
-      <div className="grid sm:grid-cols-2 gap-6">
-        <div className="bg-card border border-border rounded-lg p-5">
-          <p className="text-sm font-medium text-foreground mb-4">{copy.includedTitle}</p>
-          <ul className="space-y-3">
-            {copy.included.map((item) => (
-              <li key={item} className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-highlight shrink-0 mt-0.5" />
-                <span className="text-muted-foreground">{item}</span>
-              </li>
+    <div>
+      <h2 className="jh-h2">{copy.heading}</h2>
+      <div className="jh-cards">
+        <div className="jh-card">
+          <p className="jh-card__title" style={{ marginTop: 0, color: "#111" }}>{copy.includedTitle}</p>
+          <ul className="jh-list">
+            {included.map((item) => (
+              <li key={item}>{item}</li>
             ))}
           </ul>
         </div>
-        <div className="bg-card border border-border rounded-lg p-5">
-          <p className="text-sm font-medium text-foreground mb-4">{copy.excludedTitle}</p>
-          <ul className="space-y-3">
-            {copy.excluded.map((item) => (
-              <li key={item} className="flex items-start gap-3">
-                <X className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" />
-                <span className="text-muted-foreground">{item}</span>
-              </li>
+        <div className="jh-card">
+          <p className="jh-card__title" style={{ marginTop: 0, color: "#111" }}>{copy.excludedTitle}</p>
+          <ul className="jh-list jh-list--muted">
+            {excluded.map((item) => (
+              <li key={item}>{item}</li>
             ))}
           </ul>
         </div>
       </div>
-      <div className="space-y-3 text-muted-foreground leading-relaxed">
-        <p>
-          <span className="text-foreground font-medium">{copy.paymentTitle}. </span>
+      <div style={{ marginTop: 22 }}>
+        <p className="jh-text">
+          <b style={{ fontWeight: 600 }}>{copy.paymentTitle}. </b>
           {copy.payment}
         </p>
-        <p>
-          <span className="text-foreground font-medium">{copy.vehicleTitle}. </span>
+        <p className="jh-text jh-muted">
+          <b style={{ fontWeight: 600, color: "#111" }}>{copy.vehicleTitle}. </b>
           {copy.vehicle}
         </p>
       </div>

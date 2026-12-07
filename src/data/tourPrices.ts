@@ -70,3 +70,20 @@ export function formatAutoReplyPrice(id: string, lang: PriceLang): string {
   if (row.amount == null) return display;
   return lang === "es" ? `${display} para tu grupo` : `${display} for your group`;
 }
+
+/**
+ * Display price with the "From" / "Desde" prefix used across the site
+ * (peak dates cost more, so a fixed yen figure is a starting price).
+ * Text prices ("Tailored to your trip") and prices that already carry the
+ * prefix ("From ¥50,000") are returned unchanged.
+ */
+export function withFrom(display: string, lang: PriceLang): string {
+  if (!display.startsWith("¥")) return display;
+  return `${lang === "es" ? "Desde" : "From"} ${display}`;
+}
+
+/** Per-group note shown next to a yen price; empty for text prices. */
+export function perGroupNote(display: string, lang: PriceLang): string | undefined {
+  if (!/¥/.test(display)) return undefined;
+  return lang === "es" ? "por grupo" : "per group";
+}

@@ -7,7 +7,7 @@ import { AnchorNav } from "@/components/jh/AnchorNav";
 import { TourSection } from "@/components/jh/TourSection";
 import { InfoBand } from "@/components/jh/InfoBand";
 import { CtaBand } from "@/components/jh/CtaBand";
-import { siteDisplayPrice } from "@/data/tourPrices";
+import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
 import tourAsakusa from "@/assets/tour-asakusa.webp";
 import tourUeno from "@/assets/tour-ueno.webp";
 import tourYanaka from "@/assets/tour-yanaka.webp";
@@ -147,8 +147,8 @@ const toCard = (tour: ListingTour) => ({
   category: tour.category,
   title: tour.title,
   meta: `${tour.duration} · English · Spanish`,
-  price: tour.price,
-  priceNote: tour.id === "custom" ? undefined : "per group",
+  price: withFrom(tour.price, "en"),
+  priceNote: perGroupNote(tour.price, "en"),
 });
 
 const Tours = () => {
