@@ -39,6 +39,7 @@ const NewYearInTokyo = () => {
         canonicalPath="/blog/new-year-in-tokyo"
         hreflang={[
           { lang: "en", path: "/blog/new-year-in-tokyo" },
+          { lang: "es", path: "/es/blog/ano-nuevo-en-tokio" },
           { lang: "x-default", path: "/blog/new-year-in-tokyo" },
         ]}
         breadcrumbs={[
@@ -201,7 +202,7 @@ const NewYearInTokyo = () => {
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Entry:</strong> Through the Main Gate (Seimon, by Nijubashi Bridge) from 9:30 AM; the gate closes at 2:10 PM</li>
                   <li><strong>Appearances:</strong> About five times — around 10:10 AM, 11:00 AM, 11:50 AM, 1:30 PM and 2:20 PM. The agency asks visitors to leave after the appearance they've seen so others can enter</li>
-                  <li><strong>Security:</strong> Bag checks at the entrance, which end around 2:00 PM. Large luggage, tripods, selfie sticks, drones and sharp objects aren't allowed</li>
+                  <li><strong>Security:</strong> Bag checks at the entrance, which end around 2:00 PM. Put large luggage in a coin locker; tripods and selfie sticks can't be used, drones aren't allowed, and you're asked not to bring knives or scissors</li>
                   <li><strong>Weather:</strong> The greeting can be cancelled for snow or bad weather</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-6">
