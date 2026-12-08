@@ -64,7 +64,7 @@ const LABELS = {
     toc: "En esta página",
     guideNote: "Nota del guía",
     glance: "De un vistazo",
-    note: "Soy Manabu, Guía Intérprete con Licencia del Gobierno Nacional (全国通訳案内士). Ayudo a viajeros a planear y hacer tours privados por Tokio y sus alrededores, y con gusto respondo preguntas sobre tu viaje.",
+    note: "Soy Manabu, Guía Intérprete con Licencia Nacional. Ayudo a viajeros a planificar y realizar tours privados por Tokio y alrededores, y con gusto respondo tus preguntas sobre tu viaje.",
   },
 } as const;
 
