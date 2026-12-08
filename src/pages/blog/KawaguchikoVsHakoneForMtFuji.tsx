@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
@@ -51,6 +53,9 @@ const KawaguchikoVsHakoneForMtFuji = () => {
               ]} />
 
               <article>
+
+                <AffiliateDisclosure />
+
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Quick verdict</p>
                   <h2>Pick Kawaguchiko if you want the photo. Pick Hakone if you want the day.</h2>
@@ -204,6 +209,9 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   Hakone is more expensive on the day because of the multiple modes of transport and the museums — but the Hakone Free Pass bundles everything and is the right move if you do the full loop.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-8">
+                  Going on your own? The <AffiliateLink slug="hakone-freepass-kvh" className="text-accent hover:underline">Hakone Freepass</AffiliateLink> gives unlimited rides on eight kinds of transport around Hakone, plus a round trip on the Odakyu Line from Shinjuku (the Romancecar express needs its own ticket). For Kawaguchiko, you can book <AffiliateLink slug="kawaguchiko-bus" className="text-accent hover:underline">Shinjuku–Kawaguchiko highway bus tickets</AffiliateLink> ahead; the direct bus takes about 1 hour 45 minutes.
                 </p>
 
                 {/* Section 05 */}

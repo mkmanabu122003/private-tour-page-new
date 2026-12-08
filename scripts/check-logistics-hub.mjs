@@ -13,7 +13,9 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), "utf-8");
 const en = read("src/pages/Logistics.tsx");
 const es = read("src/pages/es/EsLogistics.tsx");
 const pages = en + "\n" + es;
-const affiliates = read("src/lib/affiliates.ts");
+const affiliatesAll = read("src/lib/affiliates.ts");
+// Hub offers only; article offers (ARTICLE_OFFERS) are checked by check-article-offers.mjs.
+const affiliates = affiliatesAll.slice(0, affiliatesAll.indexOf("export const ARTICLE_OFFERS"));
 const ga4 = read("src/lib/ga4.ts");
 const goPage = read("src/pages/AffiliateGo.tsx");
 const routes = read("src/AppRoutes.tsx");
@@ -126,7 +128,7 @@ for (const host of bannedHosts) {
 
 record(ga4.includes('event", "affiliate_click"') || ga4.includes('event", \'affiliate_click\''), "GA4 affiliate_click emitter exists");
 record(ga4.includes("shouldTrackAffiliateClick"), "GA4 defers to TODO_ production guard");
-record(affiliates.includes("import.meta.env.PROD"), "TODO_ clicks gated on production builds");
+record(affiliatesAll.includes("import.meta.env.PROD"), "TODO_ clicks gated on production builds");
 record(goPage.includes("isTodoSlug") && goPage.includes("placeholder"), "Go page keeps TODO_ on a placeholder");
 record(!/window\.location\.(assign|replace)\(.*https/.test(goPage), "Go page does not hard-code a partner URL redirect");
 record(

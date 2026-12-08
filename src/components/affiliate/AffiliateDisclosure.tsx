@@ -5,14 +5,14 @@ const COPY = {
   en: {
     label: "Disclosure:",
     body:
-      "This article contains affiliate links to GetYourGuide. If you book through them, we may earn a commission at no extra cost to you. Our recommendations are our own.",
+      "This article contains affiliate links. If you book through them, we may earn a commission at no extra cost to you. Our recommendations are our own.",
     link: "Read our affiliate disclosure",
     path: "/affiliate-disclosure",
   },
   es: {
     label: "Aviso:",
     body:
-      "Este artículo contiene enlaces de afiliado a GetYourGuide. Si reservas a través de ellos, podemos recibir una comisión sin coste adicional para ti. Nuestras recomendaciones son independientes.",
+      "Este artículo contiene enlaces de afiliado. Si se reserva a través de ellos, podemos recibir una comisión sin costo adicional. Nuestras recomendaciones son independientes.",
     link: "Lee nuestra política de afiliados",
     path: "/es/affiliate-disclosure",
   },

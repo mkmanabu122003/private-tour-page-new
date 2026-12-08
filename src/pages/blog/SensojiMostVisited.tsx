@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -233,7 +234,7 @@ const SensojiMostVisited = () => {
             </section>
 
             <p className="text-muted-foreground leading-relaxed mb-6 mt-8">
-              If you'd like to dress up for your visit, you can book a <GygLink query="Asakusa kimono rental" campaign="senso-ji-most-visited-temple">kimono rental in Asakusa</GygLink> or a <GygLink query="Asakusa rickshaw" campaign="senso-ji-most-visited-temple">rickshaw ride</GygLink> online before you go.
+              If you'd like to dress up for your visit, you can book a <AffiliateLink slug="asakusa-kimono" className="text-accent hover:underline">kimono rental in Asakusa</AffiliateLink> or a <GygLink query="Asakusa rickshaw" campaign="senso-ji-most-visited-temple">rickshaw ride</GygLink> online before you go. Tokyo Skytree is about a 15–20 minute walk across the Sumida River, or three minutes on the Tobu Skytree Line from Asakusa, and <AffiliateLink slug="tokyo-skytree" className="text-accent hover:underline">Tokyo Skytree tickets</AffiliateLink> can be booked ahead online.
             </p>
             {/* FAQ */}
             <div className="mt-16">

@@ -12,7 +12,7 @@ const AffiliateDisclosure = () => (
   <Layout>
     <SEO
       title="Affiliate Disclosure | Tanuki Tabi Travel"
-      description="How Tanuki Tabi Travel uses affiliate links to GetYourGuide, how we choose what to recommend, and how to tell an affiliate link from our own private tours."
+      description="How Tanuki Tabi Travel uses affiliate links to outside booking sites, how we choose what to recommend, and how to tell an affiliate link from our own private tours."
       canonicalPath="/affiliate-disclosure"
       hreflang={[
         { lang: "en", path: "/affiliate-disclosure" },
@@ -35,18 +35,18 @@ const AffiliateDisclosure = () => (
           <div className="jh-prose jh-policy-prose">
             <h2>What an affiliate link is</h2>
             <p>
-              Some of our articles link to tours, tickets and experiences on GetYourGuide. If you
-              click one of those links and book, GetYourGuide pays us a small commission.{" "}
-              <strong>You pay the same price</strong> as you would
-              going to GetYourGuide directly.
+              Some of our articles and our trip-logistics page link to tours, tickets, transport
+              passes, rentals and other services on outside booking sites. If you click one of
+              those links and book, the booking site pays us a small commission.{" "}
+              <strong>You pay the same price</strong> as you would going to that site directly.
             </p>
 
             <h2>How you can tell</h2>
             <ul>
-              <li>Articles that contain affiliate links say so near the top of the page.</li>
+              <li>Pages that contain affiliate links say so near the top of the page.</li>
               <li>
-                Affiliate links are ordinary text links inside the article. They always go to
-                GetYourGuide and open in a new tab.
+                Affiliate links take you to an outside booking site. Some go there directly, and
+                some pass through a short tanuki-tabi-travel.com/go/ address first.
               </li>
               <li>
                 Links to our own private tours and our inquiry form are not affiliate links. Those
@@ -57,22 +57,22 @@ const AffiliateDisclosure = () => (
             <h2>How we decide what to recommend</h2>
             <p>
               We arrange private tours with licensed guides, and we think that's the best way to
-              see Japan for many travelers — but not for everyone. Group tours, entry tickets and
-              short experiences are often the better choice for a tight budget, a solo trip, or a
-              single attraction. When that's the case, we point you to GetYourGuide, where you can
-              compare options, reviews and cancellation terms yourself.
+              see Japan for many travelers — but not for everyone. A data plan, a train pass, an
+              entry ticket or a short experience is often something you simply book yourself.
+              When that's the case, we point you to a booking site where you can compare options,
+              reviews and cancellation terms yourself.
             </p>
             <p>
               A commission never decides what we write. We don't accept payment for reviews, and
-              GetYourGuide has no say over our content.
+              no booking site has a say over our content.
             </p>
 
-            <h2>Bookings made on GetYourGuide</h2>
+            <h2>Bookings made on other sites</h2>
             <p>
-              A booking made through an affiliate link is a contract between you, GetYourGuide and
-              the tour provider. Prices, availability, refunds and customer service are handled by
-              GetYourGuide under its own terms. Our{" "}
-<Link to="/cancellation-policy">cancellation policy</Link>{" "}
+              A booking made through an affiliate link is a contract between you, the booking
+              site and the service provider. Prices, availability, refunds and customer service
+              are handled by the booking site under its own terms. Our{" "}
+              <Link to="/cancellation-policy">cancellation policy</Link>{" "}
               applies only to tours booked with us.
             </p>
 

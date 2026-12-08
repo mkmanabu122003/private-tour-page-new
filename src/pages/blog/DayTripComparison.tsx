@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import { AffiliateLink } from "@/components/AffiliateLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
@@ -49,6 +51,9 @@ const DayTripComparison = () => {
             ]} />
 
             <article>
+
+              <AffiliateDisclosure />
+
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               "Which day trip should I do?" I get this question on almost every tour. It's one of the most common dilemmas facing Tokyo visitors, and the answer is genuinely different for every traveler.
@@ -279,6 +284,9 @@ const DayTripComparison = () => {
               <Link to="/tours/hakone-day-trip" className="text-accent hover:underline font-medium">
                 view the Hakone Day Trip tour details
               </Link>.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              If you go to Hakone on your own, the <AffiliateLink slug="hakone-freepass-dtc" className="text-accent hover:underline">Hakone Freepass</AffiliateLink> gives unlimited rides on eight kinds of transport around Hakone, plus a round trip on the Odakyu Line from Shinjuku (the Romancecar express needs its own ticket).
             </p>
 
             {/* Nikko */}
