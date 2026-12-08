@@ -39,6 +39,7 @@ const TokyoWinterIlluminations = () => {
         canonicalPath="/blog/tokyo-winter-illuminations"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-winter-illuminations" },
+          { lang: "es", path: "/es/blog/iluminaciones-navidad-tokio" },
           { lang: "x-default", path: "/blog/tokyo-winter-illuminations" },
         ]}
         breadcrumbs={[
