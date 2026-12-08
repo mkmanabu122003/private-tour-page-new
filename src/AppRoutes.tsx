@@ -119,6 +119,7 @@ import EsTourGastronomicoTokio from "./pages/es/blog/EsTourGastronomicoTokio";
 import EsCerezosEnFlorTokio from "./pages/es/blog/EsCerezosEnFlorTokio";
 import EsSemanaSantaTokio2027 from "./pages/es/blog/EsSemanaSantaTokio2027";
 import EsAnoNuevoEnTokio from "./pages/es/blog/EsAnoNuevoEnTokio";
+import EsIluminacionesNavidadTokio from "./pages/es/blog/EsIluminacionesNavidadTokio";
 import EsTesorosOcultosTokio from "./pages/es/blog/EsTesorosOcultosTokio";
 import EsRutaGastronomicaTsukijiGinza from "./pages/es/blog/EsRutaGastronomicaTsukijiGinza";
 import EsDeGinzaATsukijiAPie from "./pages/es/blog/EsDeGinzaATsukijiAPie";
@@ -309,6 +310,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/cerezos-en-flor-tokio" element={<EsCerezosEnFlorTokio />} />
         <Route path="/es/blog/semana-santa-tokio-2027" element={<EsSemanaSantaTokio2027 />} />
         <Route path="/es/blog/ano-nuevo-en-tokio" element={<EsAnoNuevoEnTokio />} />
+        <Route path="/es/blog/iluminaciones-navidad-tokio" element={<EsIluminacionesNavidadTokio />} />
         <Route path="/es/blog/tesoros-ocultos-tokio" element={<EsTesorosOcultosTokio />} />
         <Route path="/es/blog/ruta-gastronomica-tsukiji-ginza" element={<EsRutaGastronomicaTsukijiGinza />} />
         <Route path="/es/blog/de-ginza-a-tsukiji-a-pie" element={<EsDeGinzaATsukijiAPie />} />
