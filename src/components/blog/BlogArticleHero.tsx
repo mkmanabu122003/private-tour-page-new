@@ -69,7 +69,7 @@ export const BlogArticleHero = ({
       alt={imageAlt}
       className="absolute inset-0 w-full h-full object-cover"
       loading="eager"
-      fetchPriority="high"
+      {...{ fetchpriority: "high" }} // lowercase: React 18 has no fetchPriority prop
       width={1600}
       height={900}
     />

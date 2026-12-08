@@ -1,4 +1,8 @@
-import { useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+
+// No layout effects during the prerender; useEffect is a silent no-op there.
+const useIsomorphicLayoutEffect =
+  typeof window === "undefined" ? useEffect : useLayoutEffect;
 import { Link, useNavigate } from "react-router-dom";
 import { useToast } from "@/hooks/use-toast";
 import { trackFormSubmit, trackFormEngage } from "@/lib/ga4";
@@ -45,7 +49,7 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
   const [recaptchaReset, setRecaptchaReset] = useState(0);
   const tourSelectRef = useRef<HTMLSelectElement>(null);
 
-  useLayoutEffect(() => {
+  useIsomorphicLayoutEffect(() => {
     const fromProp = isValidTourValue(initialTour) ? initialTour : "";
     const fromQuery =
       typeof window === "undefined"
