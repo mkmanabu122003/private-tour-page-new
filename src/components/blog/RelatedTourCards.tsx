@@ -3,6 +3,7 @@ import { Clock, ArrowRight } from "lucide-react";
 import { trackBookNowClick } from "@/lib/ga4";
 import { getTourContactHref } from "@/components/tours/stickyCta";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { useBlogLang } from "./useBlogLang";
 
 interface TourInfo {
   id: string;
@@ -215,6 +216,7 @@ interface RelatedTourCardsProps {
   tourIds: string[];
   showViewAll?: boolean;
   customSubtitles?: Record<string, string>;
+  /** Defaults to the language of the current route (/es/... = Spanish). */
   lang?: "en" | "es";
 }
 
@@ -222,8 +224,10 @@ export const RelatedTourCards = ({
   tourIds,
   showViewAll = false,
   customSubtitles,
-  lang = "en",
+  lang: langProp,
 }: RelatedTourCardsProps) => {
+  const routeLang = useBlogLang();
+  const lang = langProp ?? routeLang;
   const catalog = lang === "es" ? esTourCatalog : tourCatalog;
   const toursPath = lang === "es" ? "/es/tours" : "/tours";
 

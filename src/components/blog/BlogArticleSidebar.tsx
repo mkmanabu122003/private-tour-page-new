@@ -1,5 +1,6 @@
 import { ReactNode } from "react";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
+import { useBlogLang } from "./useBlogLang";
 
 export interface TocItem {
   /** 2-digit number string ("01", "02", …) */
@@ -36,30 +37,47 @@ export interface BlogArticleAsideProps {
 }
 
 /** Left-side sticky table of contents. Render inside the article grid. */
-export const BlogArticleToc = ({ items, label = "On this page" }: BlogArticleTocProps) => (
-  <aside className="article-toc hidden lg:block">
-    <p className="toc-label">{label}</p>
-    {items.map(item => (
-      <a key={item.href} href={item.href}>
-        <span className="toc-num">{item.num}</span>
-        <span>{item.label}</span>
-      </a>
-    ))}
-  </aside>
-);
+export const BlogArticleToc = ({ items, label }: BlogArticleTocProps) => {
+  const lang = useBlogLang();
+  return (
+    <aside className="article-toc hidden lg:block">
+      <p className="toc-label">{label ?? LABELS[lang].toc}</p>
+      {items.map(item => (
+        <a key={item.href} href={item.href}>
+          <span className="toc-num">{item.num}</span>
+          <span>{item.label}</span>
+        </a>
+      ))}
+    </aside>
+  );
+};
 
-const DEFAULT_GUIDE_NOTE =
-  "I'm Manabu, a National Government Licensed Guide Interpreter. I help travelers plan and run private tours across Tokyo and beyond — happy to answer questions about your specific trip.";
+// Defaults per page language (the route decides: /es/... = Spanish).
+const LABELS = {
+  en: {
+    toc: "On this page",
+    guideNote: "Guide Note",
+    glance: "At a Glance",
+    note: "I'm Manabu, a National Government Licensed Guide Interpreter. I help travelers plan and run private tours across Tokyo and beyond — happy to answer questions about your specific trip.",
+  },
+  es: {
+    toc: "En esta página",
+    guideNote: "Nota del guía",
+    glance: "De un vistazo",
+    note: "Soy Manabu, Guía Intérprete con Licencia del Gobierno Nacional (全国通訳案内士). Ayudo a viajeros a planear y hacer tours privados por Tokio y sus alrededores, y con gusto respondo preguntas sobre tu viaje.",
+  },
+} as const;
 
 /** Right-side sticky sidebar with Guide Note + At a Glance cards. */
 export const BlogArticleAside = ({
   guideNote,
   portrait = manabuPortrait,
   glance,
-  guideNoteLabel = "Guide Note",
-  glanceLabel = "At a Glance",
+  guideNoteLabel,
+  glanceLabel,
 }: BlogArticleAsideProps) => {
-  const noteContent = guideNote ?? DEFAULT_GUIDE_NOTE;
+  const t = LABELS[useBlogLang()];
+  const noteContent = guideNote ?? t.note;
   return (
     <aside className="article-sidebar hidden lg:flex">
       <div className="sidebar-card">
@@ -67,12 +85,12 @@ export const BlogArticleAside = ({
           className="sb-portrait"
           style={{ backgroundImage: `url(${portrait})` }}
         />
-        <p className="sb-label">{guideNoteLabel}</p>
+        <p className="sb-label">{guideNoteLabel ?? t.guideNote}</p>
         {typeof noteContent === "string" ? <p>{noteContent}</p> : noteContent}
       </div>
       {glance && glance.length > 0 && (
         <div className="sidebar-card">
-          <p className="sb-label">{glanceLabel}</p>
+          <p className="sb-label">{glanceLabel ?? t.glance}</p>
           <div className="fact-list">
             {glance.map((g, i) => (
               <div key={i}>
