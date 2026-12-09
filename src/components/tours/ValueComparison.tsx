@@ -126,7 +126,7 @@ const Comparison = ({ tourPrice, tourName, rows, copy }: ValueComparisonProps & 
                 </div>
               ))}
             </div>
-            <p className="jh-muted" style={{ fontSize: 13 }}>
+            <p className="jh-muted" style={{ fontSize: 14 }}>
               <span style={{ color: "#111" }}>{copy.tipLabel}</span> {copy.tip}
             </p>
           </div>

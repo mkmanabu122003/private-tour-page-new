@@ -45,6 +45,11 @@
     --gold: 44 54% 54%;
     --gold-foreground: 0 0% 5%;
 
+    /* Darkened gold for small text and links on light backgrounds.
+       #C9A84C is only 2.2:1 on the page background; this passes AA (4.9:1).
+       Same value as --jh-gold in the Juice design. */
+    --accent-ink: #866b2e;
+
     --destructive: 0 84% 60%;
     --destructive-foreground: 60 20% 97%;
 
@@ -326,7 +331,7 @@
     text-transform: uppercase;
     letter-spacing: 0.18em;
     font-weight: 700;
-    color: hsl(var(--accent));
+    color: var(--accent-ink);
   }
 
   /* Body sizing — overrides utility classes via element+class specificity */
@@ -335,6 +340,28 @@
   .prose-editorial ol > li {
     font-size: 1.125rem; /* 18px */
     line-height: 1.7;
+  }
+
+  /* Body copy: articles mark body paragraphs with text-muted-foreground
+     (#545454), which reads grey next to near-black bold text. Darken only
+     body paragraphs and list items; captions and small notes (text-sm) keep
+     the muted colour. */
+  .prose-editorial p.text-muted-foreground.leading-relaxed:not(.text-sm),
+  .prose-editorial li.text-muted-foreground.leading-relaxed:not(.text-sm) {
+    color: #2a2a2a;
+  }
+
+  /* In-text links: the bright gold fails contrast on the page background,
+     so use the darkened gold and a thin underline so links are findable. */
+  .prose-editorial a.text-accent {
+    color: var(--accent-ink);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-color: rgb(134 107 46 / 0.45);
+  }
+  .prose-editorial a.text-accent:hover {
+    text-decoration-color: currentColor;
   }
 
   /* Affiliate boxes (GygPicks, AffiliateDisclosure) keep a smaller,
@@ -374,7 +401,7 @@
     text-transform: uppercase;
     letter-spacing: 0.18em;
     font-weight: 700;
-    color: hsl(var(--accent));
+    color: var(--accent-ink);
     margin-bottom: 0.75rem;
   }
   .prose-editorial .quick-decision h2 {
@@ -471,7 +498,7 @@
     text-transform: uppercase;
     letter-spacing: 0.20em;
     font-weight: 700;
-    color: hsl(var(--accent));
+    color: var(--accent-ink);
   }
   .prose-editorial .cost-table thead th {
     text-align: left;
@@ -558,7 +585,7 @@
   }
   .prose-editorial .cost-table .savings {
     font-weight: 700;
-    color: hsl(var(--accent));
+    color: var(--accent-ink);
     font-size: 1rem;
   }
   .prose-editorial .cost-table .muted {
@@ -634,7 +661,7 @@
     color: hsl(var(--accent));
   }
   .prose-editorial .article-toc a .toc-num {
-    color: hsl(var(--accent));
+    color: var(--accent-ink);
     font-weight: 700;
     font-feature-settings: "tnum";
     flex: 0 0 auto;
@@ -728,7 +755,7 @@
     text-transform: uppercase;
     letter-spacing: 0.18em;
     font-weight: 700;
-    color: hsl(var(--accent));
+    color: var(--accent-ink);
     margin-bottom: 0.625rem;
   }
   .prose-editorial .choice-card .choice-title {

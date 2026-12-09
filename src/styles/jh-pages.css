@@ -304,8 +304,8 @@
 .jh-faq__answer {
   max-width: 680px;
   padding: 0 0 22px;
-  font-size: 15px;
-  line-height: 24px;
+  font-size: 16px;
+  line-height: 26px;
   color: #333;
 }
 
@@ -401,8 +401,8 @@
   letter-spacing: -0.4px;
 }
 .jh-text {
-  font-size: 16px;
-  line-height: 26px;
+  font-size: 17px;
+  line-height: 28px;
   max-width: 680px;
 }
 .jh-text + .jh-text {
@@ -428,8 +428,8 @@
 }
 .jh-card p {
   margin-top: 8px;
-  font-size: 14px;
-  line-height: 22px;
+  font-size: 16px;
+  line-height: 26px;
   color: #333;
 }
 .jh-cards {
@@ -450,8 +450,8 @@
 .jh-list li {
   position: relative;
   padding: 7px 0 7px 22px;
-  font-size: 15px;
-  line-height: 22px;
+  font-size: 16px;
+  line-height: 25px;
 }
 .jh-list li::before {
   content: "";
@@ -482,8 +482,8 @@
   grid-template-columns: 48px 1fr;
   padding: 16px 0;
   border-top: 1px solid var(--jh-rule);
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 17px;
+  line-height: 26px;
 }
 .jh-numlist li::before {
   content: counter(n, decimal-leading-zero);
@@ -504,8 +504,8 @@
   gap: 8px;
   padding: 15px 0;
   border-top: 1px solid var(--jh-rule);
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 17px;
+  line-height: 26px;
 }
 .jh-timeline time,
 .jh-timeline .jh-timeline__time {
@@ -546,8 +546,8 @@
 }
 .jh-note p {
   margin-top: 8px;
-  font-size: 15px;
-  line-height: 24px;
+  font-size: 16px;
+  line-height: 26px;
   color: #333;
 }
 
