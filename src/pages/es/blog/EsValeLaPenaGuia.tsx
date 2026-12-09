@@ -265,7 +265,7 @@ const EsValeLaPenaGuia = () => {
             {/* Guía Privado vs Plataformas de Reserva */}
             <div className="section-eyebrow"><span>Section 05 · Guía Privado vs Plataformas de Reserva</span></div>
             <h2 id="section-05-guía-privado-vs-plataformas-de-reserva" className="scroll-mt-20">
-              Guía Privado vs Plataformas de Reserva: GoWithGuide, Magical Trip, Viator, GetYourGuide
+              Guía Privado vs Plataformas de Reserva: GoWithGuide, Magical Trip, Viator y Otras
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Muchos viajeros encuentran guías de Tokio a través de plataformas de reserva en lugar de contactar directamente con un guía. Son cómodas, tienen muchas reseñas y resultan más seguras para quienes reservan por primera vez. Habiendo visto la industria desde dentro, aquí tienes una comparación honesta — incluyendo cuándo estas plataformas son realmente la mejor opción para tu viaje.

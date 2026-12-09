@@ -266,7 +266,7 @@ const IsItWorthHiringGuide = () => {
             {/* Private Guide vs Booking Platforms */}
             <div className="section-eyebrow"><span>Section 05 · Private Guide vs Booking Platforms</span></div>
             <h2 id="section-05-private-guide-vs-booking-platforms" className="scroll-mt-20">
-              Private Guide vs Booking Platforms: GoWithGuide, Magical Trip, Viator, GetYourGuide
+              Private Guide vs Booking Platforms: GoWithGuide, Magical Trip, Viator and Others
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Many travelers find Tokyo guides through booking platforms rather than reaching out to a guide directly. They're convenient, have lots of reviews, and feel safer for first-time bookers. Having seen the industry from inside, here's an honest comparison — including when these platforms are actually the better choice for your trip.

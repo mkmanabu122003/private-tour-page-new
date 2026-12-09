@@ -378,7 +378,7 @@ const PrivateMountFujiTour2026 = () => {
                 {/* ---------- SECTION 05 ---------- */}
                 <div className="section-eyebrow"><span>Section 05 · vs Viator</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Licensed guide vs Viator and GetYourGuide
+                  Licensed guide vs Viator-style group tours
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   This is the comparison clients ask about most often. A group bus tour on the big booking platforms shows up at around <strong className="text-foreground">¥10,000–¥18,000 per person</strong>, and the headline price will always beat a licensed-guide private tour. The question is what you're actually buying.

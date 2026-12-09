@@ -379,7 +379,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 {/* ---------- SECCIÓN 05 ---------- */}
                 <div className="section-eyebrow"><span>Sección 05 · vs Viator</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Guía oficial vs Viator y GetYourGuide
+                  Guía oficial vs tours grupales tipo Viator
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Es la comparación que los clientes piden con más frecuencia. Un tour en autobús de grupo de las grandes plataformas de reserva aparece en torno a <strong className="text-foreground">¥10.000–¥18.000 por persona</strong>, y el precio anunciado siempre vencerá al de un tour privado con guía oficial. La pregunta es qué estás comprando realmente.
