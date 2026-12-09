@@ -75,7 +75,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   Llevo años organizando tours nocturnos privados en Tokio. Aproximadamente la mitad de mis clientes buscan la experiencia de Golden Gai que vende cada OTA. La otra mitad busca algo diferente — profundidad cultural, comida en vez de alcohol, una ruta que su familia pueda hacer junta, o un lado de Tokio que no aparece en el tour estándar. Este artículo es para ambos grupos.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Todo lo que sigue refleja precios de 2026, los cuatro barrios que realmente uso para tours nocturnos, y la comparación real frente al autobús OTA de ¥10.000 por asiento al que por defecto recurren el 90% de quienes visitan Tokio por primera vez.
+                  Todo lo que sigue refleja precios de 2026, los cuatro barrios que realmente uso para tours nocturnos, y la comparación real frente al tour grupal OTA de ¥10.000 por plaza al que por defecto recurren el 90% de quienes visitan Tokio por primera vez.
                 </p>
 
                 <div className="guide-note-callout">
@@ -189,7 +189,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                 </div>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Con 4 personas, el coste por cabeza de un privado con guía oficial (¥15.000) es aproximadamente 1,25× el asiento de un grupo de autobús (¥12.000). Por esa pequeña prima cambias el grupo de desconocidos + lista fija de bares por tu propio ritmo, ruta a medida y un guía que sabe cuándo Golden Gai está demasiado lleno para entrar.
+                  Con 4 personas, el coste por cabeza de un privado con guía oficial (¥15.000) es aproximadamente 1,25× una plaza en un tour de grupo (¥12.000). Por esa pequeña prima cambias el grupo de desconocidos + lista fija de bares por tu propio ritmo, ruta a medida y un guía que sabe cuándo Golden Gai está demasiado lleno para entrar.
                 </p>
 
                 <h3>Costes ocultos en los recorridos nocturnos por libre</h3>
@@ -379,7 +379,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                 {/* SECCIÓN 05 */}
                 <div className="section-eyebrow"><span>Sección 05 · vs Viator</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Guía oficial vs Viator y GetYourGuide
+                  Guía oficial vs tours grupales tipo Viator
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   La comparación es similar a la de un tour privado diurno por Tokio, pero con dos diferencias específicas del horario nocturno: los tours grupales de bares tienen un límite duro de cuántos bares pueden caber con un grupo de 20, y la profundidad del inglés del guía importa todavía más cuando intentas seguir una conversación en un ruidoso izakaya de Kabukicho.
@@ -513,7 +513,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuánto cuesta un tour nocturno privado por Tokio en 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Los tours privados con guía oficial cuestan aproximadamente ¥40.000–¥80.000 por grupo durante 3–4 horas, según el tamaño y la ruta. El concierge premium (con comida incluida) empieza en torno a ¥80.000. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona. Por libre en Golden Gai sale entre ¥6.000 y ¥10.000 por persona una vez sumadas las tarifas de mesa y bebidas.
+                      Los tours privados con guía oficial cuestan aproximadamente ¥40.000–¥80.000 por grupo durante 3–4 horas, según el tamaño y la ruta. El concierge premium (con comida incluida) empieza en torno a ¥80.000. Los tours grupales de bares de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona. Por libre en Golden Gai sale entre ¥6.000 y ¥10.000 por persona una vez sumadas las tarifas de mesa y bebidas.
                     </p>
                   </div>
                   <div>

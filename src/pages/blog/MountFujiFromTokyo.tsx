@@ -323,7 +323,7 @@ const MountFujiFromTokyo = () => {
             </p>
 
             <h3>
-              Group bus tour from Tokyo (Viator, GetYourGuide, JTB)
+              Group bus tour from Tokyo (Viator, JTB)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               If you want fixed pickup, lunch, and scenic stops without thinking, <GygLink query="Mount Fuji day trip from Tokyo" campaign="mount-fuji-from-tokyo">group bus tours to Mt. Fuji from Tokyo</GygLink> start around $66/person on the big booking platforms and reach $150 for tours with more inclusions. Standard package: Shinjuku or Hamamatsucho pickup, Fuji 5th Station, Lake Kawaguchiko or Oshino Hakkai, sometimes lunch. The trade-offs are groups of 20-45 people, a fixed schedule, and limited English depth. It's the easiest option for first-time visitors who just want to see Fuji and don't care about the cultural layer.

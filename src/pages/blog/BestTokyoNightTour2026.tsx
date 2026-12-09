@@ -188,7 +188,7 @@ const BestTokyoNightTour2026 = () => {
                 </div>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  At 4 people, the per-head cost of a licensed-guide private (¥15,000) is about 1.25× a group bus seat (¥12,000). For that small premium, you trade group of strangers + fixed bar list for your own pace, custom route, and a guide who knows when Golden Gai is too packed to bother.
+                  At 4 people, the per-head cost of a licensed-guide private (¥15,000) is about 1.25× a group-tour seat (¥12,000). For that small premium, you trade group of strangers + fixed bar list for your own pace, custom route, and a guide who knows when Golden Gai is too packed to bother.
                 </p>
 
                 <h3>The hidden costs in DIY night tours</h3>
@@ -378,7 +378,7 @@ const BestTokyoNightTour2026 = () => {
                 {/* SECTION 05 */}
                 <div className="section-eyebrow"><span>Section 05 · vs Viator</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Licensed guide vs Viator and GetYourGuide
+                  Licensed guide vs Viator-style group tours
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   The comparison is similar to a daytime Tokyo private tour, but with two night-specific differences: group bar-hopping tours have a hard cap on how many bars they can fit a group of 20 into, and the guide's English-language depth matters even more when you're trying to follow a conversation in a noisy Kabukicho izakaya.
@@ -516,7 +516,7 @@ const BestTokyoNightTour2026 = () => {
                   <div>
                     <h3 className="text-foreground">How much does a private Tokyo night tour cost in 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Licensed-guide private tours run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. Premium concierge (with food included) starts around ¥80,000. Group bus tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
+                      Licensed-guide private tours run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. Premium concierge (with food included) starts around ¥80,000. Group bar-hopping tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
                     </p>
                   </div>
                   <div>
