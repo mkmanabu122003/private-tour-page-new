@@ -33,7 +33,7 @@ const EsValelapenaVisitarHakone = () => {
           eyebrow="Ayuda en la Decisión"
           title="¿Vale la pena visitar Hakone? La respuesta honesta de un guía oficial"
           subtitle="Después de más de 50 tours en Hakone, te digo cuándo merece el día y cuándo es mejor elegir otro destino."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

@@ -28,7 +28,7 @@ const EsDeGinzaATsukijiAPie = () => {
           eyebrow="Guías de Barrios de Tokio"
           title="De Ginza a Tsukiji a Pie: 3 Rutas Comparadas (2026)"
           subtitle="Escrito por Manabu, guía-intérprete con licencia nacional (全国通訳案内士) que hace esta ruta con clientes cada semana."
-          date="Última actualización: diciembre de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

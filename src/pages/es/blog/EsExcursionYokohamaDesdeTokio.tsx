@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
-import { QuickAnswer } from "@/components/blog/QuickAnswer";
+import { QuickAnswerEs } from "@/components/blog/QuickAnswer";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
@@ -61,7 +61,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             <article>
               <AffiliateDisclosure lang="es" />
 
-            <QuickAnswer
+            <QuickAnswerEs
               answer="Sí, Yokohama merece la visita: está a solo 30 minutos de Tokio y parece una ciudad completamente diferente. Lo ideal es combinarla con media jornada: mañana en Yokohama, tarde en Kamakura."
               hook="Pero la mayoría de visitantes pierden el tiempo en las atracciones equivocadas. Aquí te cuento exactamente qué ver y qué saltarte, desde la perspectiva de un guía que lleva clientes allí con regularidad."
             />

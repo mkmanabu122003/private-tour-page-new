@@ -38,4 +38,19 @@ describe("RelatedTourCards booking CTA", () => {
     expect(cta).toHaveClass("btn-accent-sm", MOBILE_TAP_TARGET);
     expect(cta).toHaveAttribute("href", "/es/contact?tour=asakusa#inquiry-form");
   });
+
+  it("uses Spanish cards and links on /es pages even when lang is not passed", () => {
+    render(
+      <MemoryRouter initialEntries={["/es/blog/guia-tsukiji"]}>
+        <RelatedTourCards tourIds={["tsukiji-ginza"]} showViewAll />
+      </MemoryRouter>
+    );
+    expect(screen.getByText("Explora Tokio con un Guía con Licencia")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Reservar Ahora/i })).toHaveAttribute(
+      "href",
+      "/es/contact?tour=tsukiji-ginza#inquiry-form"
+    );
+    expect(screen.getByRole("link", { name: /Ver Todos los Tours/i })).toHaveAttribute("href", "/es/tours");
+    expect(screen.queryByText(/Book Now/i)).not.toBeInTheDocument();
+  });
 });

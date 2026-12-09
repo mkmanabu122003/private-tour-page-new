@@ -33,7 +33,7 @@ const EsComoElegirGuiaPrivadoTokio = () => {
           eyebrow="Ayuda en la Decisión"
           title="Cómo Elegir un Guía Privado en Tokio: 7 Preguntas Antes de Reservar"
           subtitle="Un guía oficial de Tokio sobre las diferencias que nadie explica: licenciado vs no licenciado, agencia vs directo, tamaño del grupo y las señales para alejarse."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

@@ -31,7 +31,7 @@ const EsGuiaIzakayasTokio = () => {
         eyebrow="Comida y Vida Nocturna"
         title="Guía de Izakayas en Tokio: Dónde Bebe un Guía Local"
         subtitle="Escrito por Manabu, guía con licencia nacional que ha pasado más noches en los callejones de izakayas de Tokio de las que le gustaría admitir."
-        date="Última actualización: abril 2026"
+        date="abril de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />

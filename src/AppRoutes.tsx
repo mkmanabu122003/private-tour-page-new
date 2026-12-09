@@ -119,6 +119,7 @@ import EsTourGastronomicoTokio from "./pages/es/blog/EsTourGastronomicoTokio";
 import EsCerezosEnFlorTokio from "./pages/es/blog/EsCerezosEnFlorTokio";
 import EsSemanaSantaTokio2027 from "./pages/es/blog/EsSemanaSantaTokio2027";
 import EsAnoNuevoEnTokio from "./pages/es/blog/EsAnoNuevoEnTokio";
+import EsIluminacionesNavidadTokio from "./pages/es/blog/EsIluminacionesNavidadTokio";
 import EsTesorosOcultosTokio from "./pages/es/blog/EsTesorosOcultosTokio";
 import EsRutaGastronomicaTsukijiGinza from "./pages/es/blog/EsRutaGastronomicaTsukijiGinza";
 import EsDeGinzaATsukijiAPie from "./pages/es/blog/EsDeGinzaATsukijiAPie";
@@ -174,9 +175,13 @@ import TeamLabPlanetsVsBorderless from "./pages/blog/TeamLabPlanetsVsBorderless"
 import EsTeamlabPlanetsVsBorderless from "./pages/es/blog/EsTeamlabPlanetsVsBorderless";
 // 2026-12-04: New Year in Tokyo 2027
 import NewYearInTokyo from "./pages/blog/NewYearInTokyo";
+import TokyoWinterIlluminations from "./pages/blog/TokyoWinterIlluminations";
 // 2026-07-20 batch: Autumn Leaves around Tokyo (Tier 1 data-driven)
 import AutumnLeavesAroundTokyo from "./pages/blog/AutumnLeavesAroundTokyo";
 import EsHojasOtonoCercaTokio from "./pages/es/blog/EsHojasOtonoCercaTokio";
+import Logistics from "./pages/Logistics";
+import EsLogistics from "./pages/es/EsLogistics";
+import AffiliateGo from "./pages/AffiliateGo";
 
 const queryClient = new QueryClient();
 
@@ -195,6 +200,7 @@ const AppRoutes = () => (
         <Route path="/contact" element={<Contact />} />
         <Route path="/thank-you" element={<ThankYou />} />
         <Route path="/faq" element={<FAQ />} />
+        <Route path="/logistics" element={<Logistics />} />
         <Route path="/blog" element={<BlogIndex />} />
         <Route path="/blog/tokyo-3-day-itinerary" element={<Tokyo3DayItinerary />} />
         <Route path="/blog/is-it-worth-hiring-a-tour-guide-in-tokyo" element={<IsItWorthHiringGuide />} />
@@ -265,6 +271,7 @@ const AppRoutes = () => (
         <Route path="/es/thank-you" element={<EsThankYou />} />
         <Route path="/es/about" element={<EsAbout />} />
         <Route path="/es/faq" element={<EsFaq />} />
+        <Route path="/es/logistics" element={<EsLogistics />} />
         {/* Spanish Blog */}
         <Route path="/es/blog" element={<EsBlogIndex />} />
         <Route path="/es/blog/itinerario-tokio-3-dias" element={<EsItinerarioTokio3Dias />} />
@@ -303,6 +310,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/cerezos-en-flor-tokio" element={<EsCerezosEnFlorTokio />} />
         <Route path="/es/blog/semana-santa-tokio-2027" element={<EsSemanaSantaTokio2027 />} />
         <Route path="/es/blog/ano-nuevo-en-tokio" element={<EsAnoNuevoEnTokio />} />
+        <Route path="/es/blog/iluminaciones-navidad-tokio" element={<EsIluminacionesNavidadTokio />} />
         <Route path="/es/blog/tesoros-ocultos-tokio" element={<EsTesorosOcultosTokio />} />
         <Route path="/es/blog/ruta-gastronomica-tsukiji-ginza" element={<EsRutaGastronomicaTsukijiGinza />} />
         <Route path="/es/blog/de-ginza-a-tsukiji-a-pie" element={<EsDeGinzaATsukijiAPie />} />
@@ -355,9 +363,11 @@ const AppRoutes = () => (
         <Route path="/es/blog/teamlab-planets-vs-borderless" element={<EsTeamlabPlanetsVsBorderless />} />
         <Route path="/blog/autumn-leaves-around-tokyo" element={<AutumnLeavesAroundTokyo />} />
         <Route path="/blog/new-year-in-tokyo" element={<NewYearInTokyo />} />
+        <Route path="/blog/tokyo-winter-illuminations" element={<TokyoWinterIlluminations />} />
         <Route path="/es/blog/hojas-otono-cerca-tokio" element={<EsHojasOtonoCercaTokio />} />
         <Route path="/es/cancellation-policy" element={<EsCancellationPolicy />} />
         <Route path="/es/affiliate-disclosure" element={<EsAffiliateDisclosure />} />
+        <Route path="/go/:slug" element={<AffiliateGo />} />
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="*" element={<NotFound />} />
       </Routes>

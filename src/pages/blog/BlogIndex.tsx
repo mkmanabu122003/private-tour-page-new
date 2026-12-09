@@ -679,6 +679,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/tours/asakusa-kaminarimon-gate.webp",
   },
+  {
+    slug: "tokyo-winter-illuminations",
+    title: "Tokyo Christmas Lights 2026: Best Illuminations & Dates",
+    description:
+      "Where to see Tokyo's Christmas lights in 2026: Marunouchi, Roppongi, Midtown, Shibuya's Blue Cave and Ebisu, with official dates, hours and stations.",
+    date: "December 8, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/night-tokyo-tower.jpg",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),

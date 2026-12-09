@@ -33,7 +33,7 @@ const EsMejoresExcursionesDesdeTokio = () => {
           eyebrow="Excursiones de un día"
           title="9 Mejores Excursiones desde Tokio: Ranking de un Guía Oficial"
           subtitle="Tiempo de viaje, lo que verás y a quién le conviene cada una — de un guía oficial de Tokio que ha hecho todas estas excursiones decenas de veces."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

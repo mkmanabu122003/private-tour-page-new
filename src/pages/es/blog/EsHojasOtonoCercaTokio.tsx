@@ -33,7 +33,7 @@ const EsHojasOtonoCercaTokio = () => {
           eyebrow="Temporada · Otoño"
           title="Hojas de Otoño cerca de Tokio 2026: Dónde y Cuándo Ir"
           subtitle="Cuándo llegan al pico Nikko, Hakone y Kawaguchiko, y qué excursión de otoño vale tu único día."
-          date="Julio 2026"
+          date="julio de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />

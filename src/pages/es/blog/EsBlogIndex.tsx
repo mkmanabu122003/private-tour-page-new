@@ -573,6 +573,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/tours/senso-ji-temple-tokyo.webp",
   },
   {
+    slug: "iluminaciones-navidad-tokio",
+    title: "Luces de Navidad en Tokio 2026: Iluminaciones y Fechas",
+    description:
+      "Dónde ver las luces de Navidad de Tokio en 2026: Marunouchi, Roppongi, Midtown, el Blue Cave de Shibuya y Ebisu, con fechas y horarios oficiales.",
+    date: "9 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/night-tokyo-tower.jpg",
+  },
+  {
     slug: "ano-nuevo-en-tokio",
     title: "Año Nuevo en Tokio 2027: Hatsumode y Qué Abre",
     description:

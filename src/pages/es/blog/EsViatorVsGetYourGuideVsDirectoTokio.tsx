@@ -33,7 +33,7 @@ const EsViatorVsGetYourGuideVsDirectoTokio = () => {
           eyebrow="Ayuda en la Decisión"
           title="Viator vs GetYourGuide vs Directo: Cómo Reservar un Tour en Tokio en 2026"
           subtitle="Un guía oficial de Tokio que ha provisto tours en las tres plataformas explica las diferencias reales en precio, política de reembolsos y qué obtienes."
-          date="Mayo 2026"
+          date="mayo de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
