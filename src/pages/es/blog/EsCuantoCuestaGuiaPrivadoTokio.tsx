@@ -73,7 +73,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Tabla comparativa */}
-            <div className="section-eyebrow"><span>Section 01 · Tabla de Precios</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Tabla de Precios</span></div>
             <h2 id="section-01-tabla-de-precios" className="scroll-mt-20">
               Tabla de Precios: Todas las Opciones Comparadas
             </h2>
@@ -137,7 +137,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Por qué los guías en español son más escasos */}
-            <div className="section-eyebrow"><span>Section 02 · Por Qué los Guías en Español Son Más Escasos</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Por Qué los Guías en Español Son Más Escasos</span></div>
             <h2 id="section-02-por-qué-los-guías-en-español-son-más-escasos" className="scroll-mt-20">
               Por Qué los Guías en Español Son Más Escasos (y Qué Significa para el Precio)
             </h2>
@@ -152,7 +152,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Qué está incluido */}
-            <div className="section-eyebrow"><span>Section 03 · ¿Qué Está Incluido en el Precio?</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · ¿Qué Está Incluido en el Precio?</span></div>
             <h2 id="section-03-qué-está-incluido-en-el-precio" className="scroll-mt-20">
               ¿Qué Está Incluido en el Precio? (Y Qué No)
             </h2>
@@ -207,7 +207,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Qué afecta el precio */}
-            <div className="section-eyebrow"><span>Section 04 · ¿Qué Determina el Precio?</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · ¿Qué Determina el Precio?</span></div>
             <h2 id="section-04-qué-determina-el-precio" className="scroll-mt-20">
               ¿Qué Determina el Precio?
             </h2>
@@ -257,7 +257,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* ¿Merece la pena? */}
-            <div className="section-eyebrow"><span>Section 05 · ¿Merece la Pena el Gasto?</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · ¿Merece la Pena el Gasto?</span></div>
             <h2 id="section-05-merece-la-pena-el-gasto" className="scroll-mt-20">
               ¿Merece la Pena el Gasto? (Respuesta Honesta)
             </h2>
@@ -306,7 +306,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Cómo elegir */}
-            <div className="section-eyebrow"><span>Section 06 · Cómo Elegir Bien</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Cómo Elegir Bien</span></div>
             <h2 id="section-06-cómo-elegir-bien" className="scroll-mt-20">
               Cómo Elegir Bien (Checklist)
             </h2>
@@ -340,7 +340,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Mis tarifas */}
-            <div className="section-eyebrow"><span>Section 07 · Mis Tarifas</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Mis Tarifas</span></div>
             <h2 id="section-07-mis-tarifas" className="scroll-mt-20">
               Mis Tarifas (Con Total Transparencia)
             </h2>
@@ -420,7 +420,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 08 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 08 · Preguntas Frecuentes</span></div>
               <h2 id="section-08-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

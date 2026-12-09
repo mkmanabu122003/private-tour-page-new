@@ -70,7 +70,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
             </p>
 
             {/* Por qué se llama Pequeña Edo */}
-            <div className="section-eyebrow"><span>Section 01 · Por qué Kawagoe se llama "la Pequeña Edo"</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Por qué Kawagoe se llama "la Pequeña Edo"</span></div>
             <h2 id="section-01-por-qué-kawagoe-se-llama-la-pequeña-edo" className="scroll-mt-20">
               Por qué Kawagoe se llama "la Pequeña Edo"
             </h2>
@@ -85,7 +85,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
             </p>
 
             {/* Cómo llegar */}
-            <div className="section-eyebrow"><span>Section 02 · Cómo llegar</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Cómo llegar</span></div>
             <h2 id="section-02-cómo-llegar" className="scroll-mt-20">
               Cómo llegar (y qué tren tomar)
             </h2>
@@ -149,7 +149,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
             </p>
 
             {/* Qué ver */}
-            <div className="section-eyebrow"><span>Section 03 · Qué ver</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué ver</span></div>
             <h2 id="section-03-qué-ver" className="scroll-mt-20">
               Qué ver: El barrio de almacenes, la torre de campana y el callejón de los dulces
             </h2>
@@ -178,7 +178,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
             </p>
 
             {/* Qué comer */}
-            <div className="section-eyebrow"><span>Section 04 · Qué comer en Kawagoe</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Qué comer en Kawagoe</span></div>
             <h2 id="section-04-qué-comer-en-kawagoe" className="scroll-mt-20">
               Qué comer en Kawagoe (boniato en todas las formas imaginables)
             </h2>
@@ -199,7 +199,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
             />
 
             {/* Kawagoe vs Nikko vs Kamakura */}
-            <div className="section-eyebrow"><span>Section 05 · Kawagoe vs. Nikko vs. Kamakura</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Kawagoe vs. Nikko vs. Kamakura</span></div>
             <h2 id="section-05-kawagoe-vs-nikko-vs-kamakura" className="scroll-mt-20">
               Kawagoe vs. Nikko vs. Kamakura: ¿Qué excursión es la adecuada para ti?
             </h2>
@@ -243,7 +243,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas frecuentes sobre Kawagoe desde Tokio</h2>
               <div className="faq-block space-y-8">
                 <div>

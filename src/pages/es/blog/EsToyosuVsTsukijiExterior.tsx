@@ -284,7 +284,7 @@ const EsToyosuVsTsukijiExterior = () => {
                 </div>
 
                 <div className="mt-16 faq-block">
-                  <div className="section-eyebrow"><span>Sección 07 · FAQ</span></div>
+                  <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
                   <h2 id="section-07-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
                   <div className="faq-block space-y-8">
                     <div>

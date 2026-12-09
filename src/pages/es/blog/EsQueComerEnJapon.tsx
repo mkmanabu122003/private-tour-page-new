@@ -68,7 +68,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* Cómo usar esta guía */}
-            <div className="section-eyebrow"><span>Section 01 · Cómo Usar Esta Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Cómo Usar Esta Guía</span></div>
             <h2 id="section-01-cómo-usar-esta-guía" className="scroll-mt-20">
               Cómo Usar Esta Guía (Organizada por Momento del Día)
             </h2>
@@ -80,7 +80,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* Desayuno */}
-            <div className="section-eyebrow"><span>Section 02 · Para el Desayuno</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Para el Desayuno</span></div>
             <h2 id="section-02-para-el-desayuno" className="scroll-mt-20">
               Para el Desayuno (Platos 1-3)
             </h2>
@@ -110,7 +110,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* Almuerzo */}
-            <div className="section-eyebrow"><span>Section 03 · Para el Almuerzo</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Para el Almuerzo</span></div>
             <h2 id="section-03-para-el-almuerzo" className="scroll-mt-20">
               Para el Almuerzo (Platos 4-8)
             </h2>
@@ -154,7 +154,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* Cena */}
-            <div className="section-eyebrow"><span>Section 04 · Para la Cena</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Para la Cena</span></div>
             <h2 id="section-04-para-la-cena" className="scroll-mt-20">
               Para la Cena (Platos 9-12)
             </h2>
@@ -195,7 +195,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* Picar entre comidas */}
-            <div className="section-eyebrow"><span>Section 05 · Para Picar Entre Comidas</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Para Picar Entre Comidas</span></div>
             <h2 id="section-05-para-picar-entre-comidas" className="scroll-mt-20">
               Para Picar Entre Comidas (Platos 13-15)
             </h2>
@@ -225,7 +225,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* Plan de 5 días */}
-            <div className="section-eyebrow"><span>Section 06 · En Qué Orden Probar Todo</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · En Qué Orden Probar Todo</span></div>
             <h2 id="section-06-en-qué-orden-probar-todo" className="scroll-mt-20">
               En Qué Orden Probar Todo (Mi Plan de 5 Días)
             </h2>
@@ -249,7 +249,7 @@ const EsQueComerEnJapon = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas Frecuentes
             </h2>

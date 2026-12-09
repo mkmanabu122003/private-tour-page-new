@@ -63,7 +63,7 @@ const EsTesorosOcultosTokio = () => {
             </p>
 
             {/* H2: Why "hidden gems" lists are usually wrong */}
-            <div className="section-eyebrow"><span>Section 01 · Por qué las listas de "tesoros ocultos"</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Por qué las listas de "tesoros ocultos"</span></div>
             <h2 id="section-01-por-qué-las-listas-de-tesoros-ocultos" className="scroll-mt-20">
               Por qué las listas de "tesoros ocultos" suelen estar equivocadas
             </h2>
@@ -78,7 +78,7 @@ const EsTesorosOcultosTokio = () => {
             </p>
 
             {/* H2: Yanaka */}
-            <div className="section-eyebrow"><span>Section 02 · Yanaka</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Yanaka</span></div>
             <h2 id="section-02-yanaka" className="scroll-mt-20">
               Yanaka: El barrio que sobrevivió a la guerra
             </h2>
@@ -100,7 +100,7 @@ const EsTesorosOcultosTokio = () => {
             </p>
 
             {/* H2: Kagurazaka */}
-            <div className="section-eyebrow"><span>Section 03 · Kagurazaka</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Kagurazaka</span></div>
             <h2 id="section-03-kagurazaka" className="scroll-mt-20">
               Kagurazaka: El antiguo barrio francés de Tokio con alma japonesa
             </h2>
@@ -115,7 +115,7 @@ const EsTesorosOcultosTokio = () => {
             </p>
 
             {/* H2: Nezu Shrine */}
-            <div className="section-eyebrow"><span>Section 04 · Santuario Nezu</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Santuario Nezu</span></div>
             <h2 id="section-04-santuario-nezu" className="scroll-mt-20">
               Santuario Nezu: El Fushimi Inari sin las multitudes
             </h2>
@@ -137,7 +137,7 @@ const EsTesorosOcultosTokio = () => {
             </p>
 
             {/* H2: Shinbashi */}
-            <div className="section-eyebrow"><span>Section 05 · Shinbashi bajo las vías</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Shinbashi bajo las vías</span></div>
             <h2 id="section-05-shinbashi-bajo-las-vías" className="scroll-mt-20">
               Shinbashi bajo las vías: Donde Tokio realmente se relaja
             </h2>
@@ -212,7 +212,7 @@ const EsTesorosOcultosTokio = () => {
             </figure>
 
             {/* H2: How to find your own hidden gems */}
-            <div className="section-eyebrow"><span>Section 06 · Cómo encontrar tus propios tesoros ocultos</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Cómo encontrar tus propios tesoros ocultos</span></div>
             <h2 id="section-06-cómo-encontrar-tus-propios-tesoros-ocultos" className="scroll-mt-20">
               Cómo encontrar tus propios tesoros ocultos (El método que yo uso)
             </h2>
@@ -264,7 +264,7 @@ const EsTesorosOcultosTokio = () => {
 
             {/* FAQ Section */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

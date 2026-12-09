@@ -55,7 +55,7 @@ const EsGuiaAsakusa = () => {
             </p>
 
             {/* Templo Senso-ji */}
-            <div className="section-eyebrow"><span>Section 01 · Templo Senso-ji</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Templo Senso-ji</span></div>
             <h2 id="section-01-templo-senso-ji" className="scroll-mt-20">
               Templo Senso-ji: Consejos que la Mayoría de Guías No Te Contarán
             </h2>
@@ -117,7 +117,7 @@ const EsGuiaAsakusa = () => {
             <InlineCTAEs href="/es/tours/asakusa" />
 
             {/* Joyas Ocultas */}
-            <div className="section-eyebrow"><span>Section 02 · Joyas Ocultas Alrededor de Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Joyas Ocultas Alrededor de Asakusa</span></div>
             <h2 id="section-02-joyas-ocultas-alrededor-de-asakusa" className="scroll-mt-20">
               Joyas Ocultas Alrededor de Asakusa
             </h2>
@@ -201,7 +201,7 @@ const EsGuiaAsakusa = () => {
             </figure>
 
             {/* Mejor Comida Callejera */}
-            <div className="section-eyebrow"><span>Section 03 · La Mejor Comida Callejera de Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · La Mejor Comida Callejera de Asakusa</span></div>
             <h2 id="section-03-la-mejor-comida-callejera-de-asakusa" className="scroll-mt-20">
               La Mejor Comida Callejera de Asakusa
             </h2>
@@ -243,7 +243,7 @@ const EsGuiaAsakusa = () => {
             </p>
 
             {/* Cuándo Visitar */}
-            <div className="section-eyebrow"><span>Section 04 · Cuándo Visitar Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cuándo Visitar Asakusa</span></div>
             <h2 id="section-04-cuándo-visitar-asakusa" className="scroll-mt-20">
               Cuándo Visitar Asakusa
             </h2>
@@ -258,7 +258,7 @@ const EsGuiaAsakusa = () => {
             </p>
 
             {/* Combinar Con */}
-            <div className="section-eyebrow"><span>Section 05 · Combinar Con</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Combinar Con</span></div>
             <h2 id="section-05-combinar-con" className="scroll-mt-20">
               Combinar Con
             </h2>

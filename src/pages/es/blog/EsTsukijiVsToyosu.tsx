@@ -84,7 +84,7 @@ const EsTsukijiVsToyosu = () => {
             </p>
 
             {/* Section 1: The Confusion */}
-            <div className="section-eyebrow"><span>Section 01 · La confusión</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · La confusión</span></div>
             <h2 id="section-01-la-confusión" className="scroll-mt-20">
               La confusión: ¿Qué se trasladó realmente en 2018?
             </h2>
@@ -105,7 +105,7 @@ const EsTsukijiVsToyosu = () => {
             </p>
 
             {/* Section 2: Comparison Table */}
-            <div className="section-eyebrow"><span>Section 02 · Comparativa lado a lado</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Comparativa lado a lado</span></div>
             <h2 id="section-02-comparativa-lado-a-lado" className="scroll-mt-20">
               Comparativa lado a lado
             </h2>
@@ -184,7 +184,7 @@ const EsTsukijiVsToyosu = () => {
             </div>
 
             {/* Section 3: Tsukiji */}
-            <div className="section-eyebrow"><span>Section 03 · Mercado Exterior de Tsukiji</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Mercado Exterior de Tsukiji</span></div>
             <h2 id="section-03-mercado-exterior-de-tsukiji" className="scroll-mt-20">
               Mercado Exterior de Tsukiji: Qué esperar
             </h2>
@@ -235,7 +235,7 @@ const EsTsukijiVsToyosu = () => {
             />
 
             {/* Section 4: Toyosu */}
-            <div className="section-eyebrow"><span>Section 04 · Mercado de Pescado de Toyosu</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Mercado de Pescado de Toyosu</span></div>
             <h2 id="section-04-mercado-de-pescado-de-toyosu" className="scroll-mt-20">
               Mercado de Pescado de Toyosu: Qué esperar
             </h2>
@@ -262,7 +262,7 @@ const EsTsukijiVsToyosu = () => {
             </p>
 
             {/* Section 5: Both in One Day */}
-            <div className="section-eyebrow"><span>Section 05 · ¿Se pueden visitar los dos en un día?</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · ¿Se pueden visitar los dos en un día?</span></div>
             <h2 id="section-05-se-pueden-visitar-los-dos-en-un-día" className="scroll-mt-20">
               ¿Se pueden visitar los dos en un día?
             </h2>
@@ -294,7 +294,7 @@ const EsTsukijiVsToyosu = () => {
             </p>
 
             {/* Section 6: My Recommendation */}
-            <div className="section-eyebrow"><span>Section 06 · Mi recomendación honesta</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Mi recomendación honesta</span></div>
             <h2 id="section-06-mi-recomendación-honesta" className="scroll-mt-20">
               Mi recomendación honesta
             </h2>
@@ -350,7 +350,7 @@ const EsTsukijiVsToyosu = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">
                 <div>

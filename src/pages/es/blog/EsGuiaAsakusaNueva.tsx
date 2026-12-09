@@ -56,7 +56,7 @@ const EsGuiaAsakusaNueva = () => {
             </p>
 
             {/* Best Times Table */}
-            <div className="section-eyebrow"><span>Section 01 · Mejores Horarios para Visitar Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Mejores Horarios para Visitar Asakusa</span></div>
             <h2 id="section-01-mejores-horarios-para-visitar-asakusa" className="scroll-mt-20">
               Mejores Horarios para Visitar Asakusa
             </h2>
@@ -103,7 +103,7 @@ const EsGuiaAsakusaNueva = () => {
             </p>
 
             {/* Section 1: Why I Always Start Tours at 7am */}
-            <div className="section-eyebrow"><span>Section 02 · Por Qué Siempre Empiezo los Tours a las 7 de</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Por Qué Siempre Empiezo los Tours a las 7 de</span></div>
             <h2 id="section-02-por-qué-siempre-empiezo-los-tours-a-las-7-de" className="scroll-mt-20">
               Por Qué Siempre Empiezo los Tours a las 7 de la Mañana
             </h2>
@@ -147,7 +147,7 @@ const EsGuiaAsakusaNueva = () => {
             </p>
 
             {/* Section 2: Senso-ji */}
-            <div className="section-eyebrow"><span>Section 03 · Senso-ji</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Senso-ji</span></div>
             <h2 id="section-03-senso-ji" className="scroll-mt-20">
               Senso-ji: Lo Que Realmente Estás Viendo
             </h2>
@@ -193,7 +193,7 @@ const EsGuiaAsakusaNueva = () => {
             <InlineCTAEs message="¿Quieres descubrir las historias detrás de los templos de Asakusa?" href="/es/tours" />
 
             {/* Section 3: Beyond the Temple - What Most Tourists Miss */}
-            <div className="section-eyebrow"><span>Section 04 · Más Allá del Templo</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Más Allá del Templo</span></div>
             <h2 id="section-04-más-allá-del-templo" className="scroll-mt-20">
               Más Allá del Templo: Las Calles Que la Mayoría Se Pierde
             </h2>
@@ -231,7 +231,7 @@ const EsGuiaAsakusaNueva = () => {
             <InlineCTAEs message="¿Quieres conocer los rincones que no salen en ninguna guía?" href="/es/tours" />
 
             {/* Section 4: Where to Eat */}
-            <div className="section-eyebrow"><span>Section 05 · Dónde Comer en Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Dónde Comer en Asakusa</span></div>
             <h2 id="section-05-dónde-comer-en-asakusa" className="scroll-mt-20">
               Dónde Comer en Asakusa (Mis Recomendaciones Reales)
             </h2>
@@ -265,7 +265,7 @@ const EsGuiaAsakusaNueva = () => {
             </p>
 
             {/* Section 5: Asakusa in Different Seasons */}
-            <div className="section-eyebrow"><span>Section 06 · Asakusa en Cada Estación del Año</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Asakusa en Cada Estación del Año</span></div>
             <h2 id="section-06-asakusa-en-cada-estación-del-año" className="scroll-mt-20">
               Asakusa en Cada Estación del Año
             </h2>
@@ -290,7 +290,7 @@ const EsGuiaAsakusaNueva = () => {
             </p>
 
             {/* FAQ Section */}
-            <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas Frecuentes sobre Asakusa
             </h2>

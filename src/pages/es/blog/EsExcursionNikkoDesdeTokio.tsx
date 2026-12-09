@@ -61,7 +61,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             </p>
 
             {/* ¿Por qué Nikko? */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Por qué Nikko?</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Por qué Nikko?</span></div>
             <h2 id="section-01-por-qué-nikko" className="scroll-mt-20">
               ¿Por qué Nikko? (y por qué la mayoría se lo pierde)
             </h2>
@@ -84,7 +84,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             </p>
 
             {/* Cómo llegar */}
-            <div className="section-eyebrow"><span>Section 02 · Cómo llegar a Nikko desde Tokio</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Cómo llegar a Nikko desde Tokio</span></div>
             <h2 id="section-02-cómo-llegar-a-nikko-desde-tokio" className="scroll-mt-20">
               Cómo llegar a Nikko desde Tokio
             </h2>
@@ -145,7 +145,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             <InlineCTAEs href="/es/tours/nikko" />
 
             {/* Qué ver */}
-            <div className="section-eyebrow"><span>Section 03 · Qué ver en Nikko</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué ver en Nikko</span></div>
             <h2 id="section-03-qué-ver-en-nikko" className="scroll-mt-20">
               Qué ver en Nikko (itinerario de un día)
             </h2>
@@ -211,7 +211,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             </p>
 
             {/* Qué comer */}
-            <div className="section-eyebrow"><span>Section 04 · Qué comer en Nikko</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Qué comer en Nikko</span></div>
             <h2 id="section-04-qué-comer-en-nikko" className="scroll-mt-20">
               Qué comer en Nikko
             </h2>
@@ -251,7 +251,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             </p>
 
             {/* Cuándo ir */}
-            <div className="section-eyebrow"><span>Section 05 · Cuándo ir a Nikko</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cuándo ir a Nikko</span></div>
             <h2 id="section-05-cuándo-ir-a-nikko" className="scroll-mt-20">
               Cuándo ir a Nikko
             </h2>
@@ -278,7 +278,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             </p>
 
             {/* ¿Con guía o por tu cuenta? */}
-            <div className="section-eyebrow"><span>Section 06 · ¿Con guía o por tu cuenta?</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · ¿Con guía o por tu cuenta?</span></div>
             <h2 id="section-06-con-guía-o-por-tu-cuenta" className="scroll-mt-20">
               ¿Con guía o por tu cuenta?
             </h2>
@@ -316,7 +316,7 @@ const EsExcursionNikkoDesdeTokio = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre la excursión a Nikko desde Tokio
             </h2>

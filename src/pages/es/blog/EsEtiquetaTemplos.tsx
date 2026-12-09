@@ -70,7 +70,7 @@ const EsEtiquetaTemplos = () => {
             </p>
 
             {/* Temple vs Shrine */}
-            <div className="section-eyebrow"><span>Section 01 · Templo vs Santuario</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Templo vs Santuario</span></div>
             <h2 id="section-01-templo-vs-santuario" className="scroll-mt-20">
               Templo vs Santuario: ¿Cuál es la Diferencia?
             </h2>
@@ -95,7 +95,7 @@ const EsEtiquetaTemplos = () => {
             </p>
 
             {/* Shrine Step-by-Step */}
-            <div className="section-eyebrow"><span>Section 02 · En un Santuario</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · En un Santuario</span></div>
             <h2 id="section-02-en-un-santuario" className="scroll-mt-20">
               En un Santuario: Paso a Paso
             </h2>
@@ -206,7 +206,7 @@ const EsEtiquetaTemplos = () => {
             <InlineCTAEs />
 
             {/* Temple Step-by-Step */}
-            <div className="section-eyebrow"><span>Section 03 · En un Templo</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · En un Templo</span></div>
             <h2 id="section-03-en-un-templo" className="scroll-mt-20">
               En un Templo: Paso a Paso
             </h2>
@@ -275,7 +275,7 @@ const EsEtiquetaTemplos = () => {
             </figure>
 
             {/* General Etiquette */}
-            <div className="section-eyebrow"><span>Section 04 · Etiqueta General para Templos y Santuarios</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Etiqueta General para Templos y Santuarios</span></div>
             <h2 id="section-04-etiqueta-general-para-templos-y-santuarios" className="scroll-mt-20">
               Etiqueta General para Templos y Santuarios
             </h2>
@@ -326,7 +326,7 @@ const EsEtiquetaTemplos = () => {
             </ul>
 
             {/* Famous Temples & Shrines */}
-            <div className="section-eyebrow"><span>Section 05 · Templos y Santuarios Famosos para Visitar</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Templos y Santuarios Famosos para Visitar</span></div>
             <h2 id="section-05-templos-y-santuarios-famosos-para-visitar" className="scroll-mt-20">
               Templos y Santuarios Famosos para Visitar
             </h2>
@@ -372,7 +372,7 @@ const EsEtiquetaTemplos = () => {
             </ul>
 
             {/* Common Mistakes */}
-            <div className="section-eyebrow"><span>Section 06 · Los Errores Más Comunes que Cometen los Turistas</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Los Errores Más Comunes que Cometen los Turistas</span></div>
             <h2 id="section-06-los-errores-más-comunes-que-cometen-los-turistas" className="scroll-mt-20">
               Los Errores Más Comunes que Cometen los Turistas
             </h2>
@@ -398,7 +398,7 @@ const EsEtiquetaTemplos = () => {
             </ul>
 
             {/* Detailed Differences */}
-            <div className="section-eyebrow"><span>Section 07 · Diferencias entre Templos Budistas y</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Diferencias entre Templos Budistas y</span></div>
             <h2 id="section-07-diferencias-entre-templos-budistas-y" className="scroll-mt-20">
               Diferencias entre Templos Budistas y Santuarios Sintoístas
             </h2>
@@ -441,7 +441,7 @@ const EsEtiquetaTemplos = () => {
             </p>
 
             {/* Senso-ji 30 Million */}
-            <div className="section-eyebrow"><span>Section 08 · Templo Senso-ji</span></div>
+            <div className="section-eyebrow"><span>Sección 08 · Templo Senso-ji</span></div>
             <h2 id="section-08-templo-senso-ji" className="scroll-mt-20">
               Templo Senso-ji: Lo que Realmente Significa la Cifra de 30 Millones de Visitantes Anuales
             </h2>
@@ -499,7 +499,7 @@ const EsEtiquetaTemplos = () => {
 
             {/* FAQ Section */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 09 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 09 · Preguntas Frecuentes</span></div>
               <h2 id="section-09-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

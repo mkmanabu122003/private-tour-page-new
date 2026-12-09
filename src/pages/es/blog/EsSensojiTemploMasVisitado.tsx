@@ -89,7 +89,7 @@ const EsSensojiTemploMasVisitado = () => {
             </p>
 
             {/* Sección 1 */}
-            <div className="section-eyebrow"><span>Section 01 · La cifra de 30 millones</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · La cifra de 30 millones</span></div>
             <h2 id="section-01-la-cifra-de-30-millones" className="scroll-mt-20">
               La cifra de 30 millones: ¿de dónde sale?
             </h2>
@@ -107,7 +107,7 @@ const EsSensojiTemploMasVisitado = () => {
             </p>
 
             {/* Sección 2 */}
-            <div className="section-eyebrow"><span>Section 02 · Cómo se ven 30 millones de visitantes en la</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Cómo se ven 30 millones de visitantes en la</span></div>
             <h2 id="section-02-cómo-se-ven-30-millones-de-visitantes-en-la" className="scroll-mt-20">
               Cómo se ven 30 millones de visitantes en la práctica
             </h2>
@@ -172,7 +172,7 @@ const EsSensojiTemploMasVisitado = () => {
             </p>
 
             {/* Sección 3 */}
-            <div className="section-eyebrow"><span>Section 03 · Por qué Senso-ji atrae a tanta gente</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Por qué Senso-ji atrae a tanta gente</span></div>
             <h2 id="section-03-por-qué-senso-ji-atrae-a-tanta-gente" className="scroll-mt-20">
               Por qué Senso-ji atrae a tanta gente
             </h2>
@@ -196,7 +196,7 @@ const EsSensojiTemploMasVisitado = () => {
             </p>
 
             {/* Sección 4 */}
-            <div className="section-eyebrow"><span>Section 04 · Cómo visitarlo sin multitudes</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo visitarlo sin multitudes</span></div>
             <h2 id="section-04-cómo-visitarlo-sin-multitudes" className="scroll-mt-20">
               Cómo visitarlo sin multitudes
             </h2>
@@ -230,7 +230,7 @@ const EsSensojiTemploMasVisitado = () => {
             </p>
 
             {/* Sección 5 — Rincones Ocultos */}
-            <div className="section-eyebrow"><span>Section 05 · Lo que la mayoría de esos 30 millones se pierde</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Lo que la mayoría de esos 30 millones se pierde</span></div>
             <h2 id="section-05-lo-que-la-mayoría-de-esos-30-millones-se-pierde" className="scroll-mt-20">
               Lo que la mayoría de esos 30 millones se pierde
             </h2>
@@ -276,7 +276,7 @@ const EsSensojiTemploMasVisitado = () => {
 
             {/* CTA principal */}
             <section className="cta-section bg-secondary/50 rounded-lg p-8 mt-12">
-              <div className="section-eyebrow"><span>Section 06 · Descubre Senso-ji más allá de las multitudes</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Descubre Senso-ji más allá de las multitudes</span></div>
               <h2 id="section-06-descubre-senso-ji-más-allá-de-las-multitudes" className="scroll-mt-20">
                 Descubre Senso-ji más allá de las multitudes
               </h2>
@@ -295,7 +295,7 @@ const EsSensojiTemploMasVisitado = () => {
             </p>
             {/* Preguntas Frecuentes */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">
                 <div>

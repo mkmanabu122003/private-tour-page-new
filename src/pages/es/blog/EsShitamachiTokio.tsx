@@ -67,7 +67,7 @@ const EsShitamachiTokio = () => {
             </p>
 
             {/* ¿Qué es el shitamachi? */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Qué es el shitamachi?</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Qué es el shitamachi?</span></div>
             <h2 id="section-01-qué-es-el-shitamachi" className="scroll-mt-20">
               ¿Qué es el shitamachi? (y por qué debería importarte)
             </h2>
@@ -97,7 +97,7 @@ const EsShitamachiTokio = () => {
             </p>
 
             {/* Los barrios del shitamachi */}
-            <div className="section-eyebrow"><span>Section 02 · Los barrios del shitamachi que puedes visitar hoy</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Los barrios del shitamachi que puedes visitar hoy</span></div>
             <h2 id="section-02-los-barrios-del-shitamachi-que-puedes-visitar-hoy" className="scroll-mt-20">
               Los barrios del shitamachi que puedes visitar hoy
             </h2>
@@ -166,7 +166,7 @@ const EsShitamachiTokio = () => {
             </p>
 
             {/* La vida en el shitamachi */}
-            <div className="section-eyebrow"><span>Section 03 · La vida en el shitamachi</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · La vida en el shitamachi</span></div>
             <h2 id="section-03-la-vida-en-el-shitamachi" className="scroll-mt-20">
               La vida en el shitamachi: lo que verás (y sentirás)
             </h2>
@@ -226,7 +226,7 @@ const EsShitamachiTokio = () => {
             </figure>
 
             {/* Cómo visitar */}
-            <div className="section-eyebrow"><span>Section 04 · Cómo visitar el shitamachi sin romper su magia</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo visitar el shitamachi sin romper su magia</span></div>
             <h2 id="section-04-cómo-visitar-el-shitamachi-sin-romper-su-magia" className="scroll-mt-20">
               Cómo visitar el shitamachi sin romper su magia
             </h2>
@@ -253,7 +253,7 @@ const EsShitamachiTokio = () => {
             </p>
 
             {/* Mi ruta personal */}
-            <div className="section-eyebrow"><span>Section 05 · Mi ruta personal por el shitamachi de Tokio</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Mi ruta personal por el shitamachi de Tokio</span></div>
             <h2 id="section-05-mi-ruta-personal-por-el-shitamachi-de-tokio" className="scroll-mt-20">
               Mi ruta personal por el shitamachi de Tokio
             </h2>
@@ -277,7 +277,7 @@ const EsShitamachiTokio = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre el shitamachi de Tokio
             </h2>

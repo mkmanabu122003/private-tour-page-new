@@ -67,7 +67,7 @@ const EsTokioConPresupuesto = () => {
             </p>
 
             {/* El mito del presupuesto */}
-            <div className="section-eyebrow"><span>Section 01 · El Mito de Tokio Caro</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · El Mito de Tokio Caro</span></div>
             <h2 id="section-01-el-mito-de-tokio-caro" className="scroll-mt-20">
               El Mito de Tokio Caro (No Es Tan Caro Como Crees)
             </h2>
@@ -82,7 +82,7 @@ const EsTokioConPresupuesto = () => {
             </p>
 
             {/* Tabla de costes diarios */}
-            <div className="section-eyebrow"><span>Section 02 · Costes Diarios</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Costes Diarios</span></div>
             <h2 id="section-02-costes-diarios" className="scroll-mt-20">
               Costes Diarios: Lo Que Realmente Vas a Gastar
             </h2>
@@ -182,7 +182,7 @@ const EsTokioConPresupuesto = () => {
             />
 
             {/* Dónde comer por menos de 1.000 yenes */}
-            <div className="section-eyebrow"><span>Section 03 · Dónde Comer por Menos de 1.000</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Dónde Comer por Menos de 1.000</span></div>
             <h2 id="section-03-dónde-comer-por-menos-de-1000" className="scroll-mt-20">
               Dónde Comer por Menos de 1.000
             </h2>
@@ -212,7 +212,7 @@ const EsTokioConPresupuesto = () => {
             </p>
 
             {/* Experiencias gratuitas vs de pago */}
-            <div className="section-eyebrow"><span>Section 04 · Experiencias Gratis vs. de Pago</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Experiencias Gratis vs. de Pago</span></div>
             <h2 id="section-04-experiencias-gratis-vs-de-pago" className="scroll-mt-20">
               Experiencias Gratis vs. de Pago: ¿Qué Vale la Pena?
             </h2>
@@ -299,7 +299,7 @@ const EsTokioConPresupuesto = () => {
             />
 
             {/* Dónde NO recortar */}
-            <div className="section-eyebrow"><span>Section 05 · Dónde NO Recortar Gastos</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Dónde NO Recortar Gastos</span></div>
             <h2 id="section-05-dónde-no-recortar-gastos" className="scroll-mt-20">
               Dónde NO Recortar Gastos
             </h2>
@@ -345,7 +345,7 @@ const EsTokioConPresupuesto = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">
                 <div>

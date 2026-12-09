@@ -73,7 +73,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             </p>
 
             {/* El Circuito de Hakone */}
-            <div className="section-eyebrow"><span>Section 01 · El circuito de Hakone explicado</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · El circuito de Hakone explicado</span></div>
             <h2 id="section-01-el-circuito-de-hakone-explicado" className="scroll-mt-20">
               El circuito de Hakone explicado
             </h2>
@@ -105,7 +105,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             </p>
 
             {/* Ir por tu cuenta */}
-            <div className="section-eyebrow"><span>Section 02 · Ir por tu cuenta</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Ir por tu cuenta</span></div>
             <h2 id="section-02-ir-por-tu-cuenta" className="scroll-mt-20">
               Ir por tu cuenta: qué funciona y qué no
             </h2>
@@ -153,7 +153,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             />
 
             {/* Lo que aporta un guía */}
-            <div className="section-eyebrow"><span>Section 03 · Lo que aporta un guía</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Lo que aporta un guía</span></div>
             <h2 id="section-03-lo-que-aporta-un-guía" className="scroll-mt-20">
               Lo que aporta un guía
             </h2>
@@ -176,7 +176,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             </ul>
 
             {/* Cuándo no necesitas guía */}
-            <div className="section-eyebrow"><span>Section 04 · Cuándo no necesitas un guía</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cuándo no necesitas un guía</span></div>
             <h2 id="section-04-cuándo-no-necesitas-un-guía" className="scroll-mt-20">
               Cuándo no necesitas un guía
             </h2>
@@ -200,7 +200,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             </ul>
 
             {/* Cuándo un guía lo cambia todo */}
-            <div className="section-eyebrow"><span>Section 05 · Cuándo un guía lo cambia todo</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cuándo un guía lo cambia todo</span></div>
             <h2 id="section-05-cuándo-un-guía-lo-cambia-todo" className="scroll-mt-20">
               Cuándo un guía lo cambia todo
             </h2>
@@ -229,7 +229,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             />
 
             {/* Preguntas frecuentes */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre la excursión a Hakone desde Tokio
             </h2>

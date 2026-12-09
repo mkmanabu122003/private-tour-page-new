@@ -56,7 +56,7 @@ const EsPropinasenJapon = () => {
               hook="Pero hay 3 situaciones específicas donde mostrar gratitud SÍ se espera — y hacerlo mal puede resultar incómodo. Un guía local explica la etiqueta completa a continuación."
             />
             {/* La primera vez que intenté rechazar una propina */}
-            <div className="section-eyebrow"><span>Section 01 · La primera vez que intenté rechazar una propina</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · La primera vez que intenté rechazar una propina</span></div>
             <h2 id="section-01-la-primera-vez-que-intenté-rechazar-una-propina" className="scroll-mt-20">
               La primera vez que intenté rechazar una propina
             </h2>
@@ -74,7 +74,7 @@ const EsPropinasenJapon = () => {
             </p>
 
             {/* ¿Por qué no se dan propinas en Japón? */}
-            <div className="section-eyebrow"><span>Section 02 · ¿Por qué no se dan propinas en Japón?</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · ¿Por qué no se dan propinas en Japón?</span></div>
             <h2 id="section-02-por-qué-no-se-dan-propinas-en-japón" className="scroll-mt-20">
               ¿Por qué no se dan propinas en Japón?
             </h2>
@@ -119,7 +119,7 @@ const EsPropinasenJapon = () => {
             </p>
 
             {/* ¿Y en hoteles de lujo? ¿Y en ryokan? */}
-            <div className="section-eyebrow"><span>Section 03 · ¿Y en hoteles de lujo? ¿Y en ryokan?</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · ¿Y en hoteles de lujo? ¿Y en ryokan?</span></div>
             <h2 id="section-03-y-en-hoteles-de-lujo-y-en-ryokan" className="scroll-mt-20">
               ¿Y en hoteles de lujo? ¿Y en ryokan?
             </h2>
@@ -181,7 +181,7 @@ const EsPropinasenJapon = () => {
             </figure>
 
             {/* Cómo mostrar agradecimiento sin propina */}
-            <div className="section-eyebrow"><span>Section 04 · Cómo mostrar agradecimiento sin propina</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo mostrar agradecimiento sin propina</span></div>
             <h2 id="section-04-cómo-mostrar-agradecimiento-sin-propina" className="scroll-mt-20">
               Cómo mostrar agradecimiento sin propina
             </h2>
@@ -230,7 +230,7 @@ const EsPropinasenJapon = () => {
             </p>
 
             {/* Lo que sí puedes hacer */}
-            <div className="section-eyebrow"><span>Section 05 · Lo que sí puedes hacer</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Lo que sí puedes hacer</span></div>
             <h2 id="section-05-lo-que-sí-puedes-hacer" className="scroll-mt-20">
               Lo que sí puedes hacer (y que los japoneses valoran más)
             </h2>
@@ -271,7 +271,7 @@ const EsPropinasenJapon = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre las propinas en Japón
             </h2>

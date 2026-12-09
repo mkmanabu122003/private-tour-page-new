@@ -59,7 +59,7 @@ const EsItinerarioTokio3Dias = () => {
             </p>
 
             {/* Día 1 */}
-            <div className="section-eyebrow"><span>Section 01 · Día 1: Este de Tokio, Historia y Tradición</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Día 1: Este de Tokio, Historia y Tradición</span></div>
             <h2 id="section-01-día-1-este-de-tokio-historia-y-tradición" className="scroll-mt-20">
               Día 1: Este de Tokio, Historia y Tradición
             </h2>
@@ -145,7 +145,7 @@ const EsItinerarioTokio3Dias = () => {
             <InlineCTAEs />
 
             {/* Día 2 */}
-            <div className="section-eyebrow"><span>Section 02 · Día 2: Oeste de Tokio, Cultura Moderna y Energía</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Día 2: Oeste de Tokio, Cultura Moderna y Energía</span></div>
             <h2 id="section-02-día-2-oeste-de-tokio-cultura-moderna-y-energía" className="scroll-mt-20">
               Día 2: Oeste de Tokio, Cultura Moderna y Energía
             </h2>
@@ -213,7 +213,7 @@ const EsItinerarioTokio3Dias = () => {
             </p>
 
             {/* Día 3 */}
-            <div className="section-eyebrow"><span>Section 03 · Día 3: Elige Tu Aventura</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Día 3: Elige Tu Aventura</span></div>
             <h2 id="section-03-día-3-elige-tu-aventura" className="scroll-mt-20">
               Día 3: Elige Tu Aventura
             </h2>
@@ -283,7 +283,7 @@ const EsItinerarioTokio3Dias = () => {
             </p>
 
             {/* Consejos Prácticos */}
-            <div className="section-eyebrow"><span>Section 04 · Consejos Prácticos para Tu Visita a Tokio</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Consejos Prácticos para Tu Visita a Tokio</span></div>
             <h2 id="section-04-consejos-prácticos-para-tu-visita-a-tokio" className="scroll-mt-20">
               Consejos Prácticos para Tu Visita a Tokio
             </h2>

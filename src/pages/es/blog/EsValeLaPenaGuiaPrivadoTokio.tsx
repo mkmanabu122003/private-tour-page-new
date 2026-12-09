@@ -62,7 +62,7 @@ const EsValeLaPenaGuiaPrivadoTokio = () => {
             </p>
 
             {/* La respuesta corta (y honesta) */}
-            <div className="section-eyebrow"><span>Section 01 · La Respuesta Corta</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · La Respuesta Corta</span></div>
             <h2 id="section-01-la-respuesta-corta" className="scroll-mt-20">
               La Respuesta Corta (y Honesta)
             </h2>
@@ -104,7 +104,7 @@ const EsValeLaPenaGuiaPrivadoTokio = () => {
             </ul>
 
             {/* Lo que un guía privado te da */}
-            <div className="section-eyebrow"><span>Section 02 · Lo que un Guía Privado Te Da</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Lo que un Guía Privado Te Da</span></div>
             <h2 id="section-02-lo-que-un-guía-privado-te-da" className="scroll-mt-20">
               Lo que un Guía Privado Te Da (que Google No Puede)
             </h2>
@@ -153,7 +153,7 @@ const EsValeLaPenaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Historias reales de mis clientes */}
-            <div className="section-eyebrow"><span>Section 03 · Historias Reales de Mis Clientes</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Historias Reales de Mis Clientes</span></div>
             <h2 id="section-03-historias-reales-de-mis-clientes" className="scroll-mt-20">
               Historias Reales de Mis Clientes
             </h2>
@@ -207,7 +207,7 @@ const EsValeLaPenaGuiaPrivadoTokio = () => {
             </div>
 
             {/* Tokio sin guía: lo que funciona y lo que no */}
-            <div className="section-eyebrow"><span>Section 04 · Tokio Sin Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Tokio Sin Guía</span></div>
             <h2 id="section-04-tokio-sin-guía" className="scroll-mt-20">
               Tokio Sin Guía: Lo que Funciona y Lo que No
             </h2>
@@ -256,7 +256,7 @@ const EsValeLaPenaGuiaPrivadoTokio = () => {
             </p>
 
             {/* Cómo decidir si necesitas un guía */}
-            <div className="section-eyebrow"><span>Section 05 · Cómo Decidir Si Necesitas un Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cómo Decidir Si Necesitas un Guía</span></div>
             <h2 id="section-05-cómo-decidir-si-necesitas-un-guía" className="scroll-mt-20">
               Cómo Decidir Si Necesitas un Guía
             </h2>
@@ -300,7 +300,7 @@ const EsValeLaPenaGuiaPrivadoTokio = () => {
 
             {/* Preguntas Frecuentes */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

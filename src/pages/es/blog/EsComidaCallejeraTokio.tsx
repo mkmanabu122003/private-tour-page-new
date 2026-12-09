@@ -78,7 +78,7 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* ¿Existe realmente la comida callejera en Tokio? */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Existe realmente la "comida callejera" en Tokio?</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Existe realmente la "comida callejera" en Tokio?</span></div>
             <h2 id="section-01-existe-realmente-la-comida-callejera-en-tokio" className="scroll-mt-20">
               ¿Existe realmente la "comida callejera" en Tokio?
             </h2>
@@ -101,7 +101,7 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* Los mejores puestos en Asakusa */}
-            <div className="section-eyebrow"><span>Section 02 · Los mejores puestos en Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Los mejores puestos en Asakusa</span></div>
             <h2 id="section-02-los-mejores-puestos-en-asakusa" className="scroll-mt-20">
               Los mejores puestos en Asakusa
             </h2>
@@ -131,7 +131,7 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* Yanaka Ginza */}
-            <div className="section-eyebrow"><span>Section 03 · Yanaka Ginza</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Yanaka Ginza</span></div>
             <h2 id="section-03-yanaka-ginza" className="scroll-mt-20">
               Yanaka Ginza: el mercado que los turistas aún no han invadido
             </h2>
@@ -161,7 +161,7 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* Qué pedir y cómo */}
-            <div className="section-eyebrow"><span>Section 04 · Qué pedir y cómo</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Qué pedir y cómo</span></div>
             <h2 id="section-04-qué-pedir-y-cómo" className="scroll-mt-20">
               Qué pedir y cómo (sin hablar japonés)
             </h2>
@@ -212,7 +212,7 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* Cuánto cuesta */}
-            <div className="section-eyebrow"><span>Section 05 · Cuánto cuesta comer en la calle en Tokio</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cuánto cuesta comer en la calle en Tokio</span></div>
             <h2 id="section-05-cuánto-cuesta-comer-en-la-calle-en-tokio" className="scroll-mt-20">
               Cuánto cuesta comer en la calle en Tokio
             </h2>
@@ -239,7 +239,7 @@ const EsComidaCallejeraTokio = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre comida callejera en Tokio
             </h2>

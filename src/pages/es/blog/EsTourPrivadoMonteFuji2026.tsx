@@ -541,7 +541,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 />
 
                 {/* ---------- SECCIÓN 08 FAQ ---------- */}
-                <div className="section-eyebrow"><span>Sección 08 · FAQ</span></div>
+                <div className="section-eyebrow"><span>Sección 08 · Preguntas Frecuentes</span></div>
                 <h2 id="section-08-faq" className="scroll-mt-20">
                   Preguntas Frecuentes
                 </h2>

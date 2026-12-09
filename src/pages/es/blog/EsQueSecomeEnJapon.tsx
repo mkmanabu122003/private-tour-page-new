@@ -56,7 +56,7 @@ const EsQueSecomeEnJapon = () => {
             </p>
 
             {/* Lo que comes en Japón vs. lo que comes en tu país */}
-            <div className="section-eyebrow"><span>Section 01 · Lo que comes en Japón vs. lo que comes en tu</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Lo que comes en Japón vs. lo que comes en tu</span></div>
             <h2 id="section-01-lo-que-comes-en-japón-vs-lo-que-comes-en-tu" className="scroll-mt-20">
               Lo que comes en Japón vs. lo que comes en tu país como "japonés"
             </h2>
@@ -79,7 +79,7 @@ const EsQueSecomeEnJapon = () => {
             </p>
 
             {/* Desayuno, almuerzo y cena */}
-            <div className="section-eyebrow"><span>Section 02 · Desayuno, almuerzo y cena japonesa típica</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Desayuno, almuerzo y cena japonesa típica</span></div>
             <h2 id="section-02-desayuno-almuerzo-y-cena-japonesa-típica" className="scroll-mt-20">
               Desayuno, almuerzo y cena japonesa típica
             </h2>
@@ -109,7 +109,7 @@ const EsQueSecomeEnJapon = () => {
             </p>
 
             {/* Los 10 platos que recomiendo */}
-            <div className="section-eyebrow"><span>Section 03 · Los 10 platos que recomiendo a mis clientes</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Los 10 platos que recomiendo a mis clientes</span></div>
             <h2 id="section-03-los-10-platos-que-recomiendo-a-mis-clientes" className="scroll-mt-20">
               Los 10 platos que recomiendo a mis clientes
             </h2>
@@ -188,7 +188,7 @@ const EsQueSecomeEnJapon = () => {
             </p>
 
             {/* Dónde comer sin pagar de más */}
-            <div className="section-eyebrow"><span>Section 04 · Dónde comer sin pagar de más</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Dónde comer sin pagar de más</span></div>
             <h2 id="section-04-dónde-comer-sin-pagar-de-más" className="scroll-mt-20">
               Dónde comer sin pagar de más
             </h2>
@@ -218,7 +218,7 @@ const EsQueSecomeEnJapon = () => {
             </p>
 
             {/* Alergias e intolerancias */}
-            <div className="section-eyebrow"><span>Section 05 · Alergias e intolerancias en Japón</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Alergias e intolerancias en Japón</span></div>
             <h2 id="section-05-alergias-e-intolerancias-en-japón" className="scroll-mt-20">
               Alergias e intolerancias en Japón (la guía práctica)
             </h2>
@@ -248,7 +248,7 @@ const EsQueSecomeEnJapon = () => {
             </p>
 
             {/* Preguntas frecuentes */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre la comida en Japón
             </h2>

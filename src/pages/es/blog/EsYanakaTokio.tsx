@@ -64,7 +64,7 @@ const EsYanakaTokio = () => {
             </p>
 
             {/* Por qué Yanaka es diferente */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Por qué Yanaka es diferente al resto de Tokio?</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Por qué Yanaka es diferente al resto de Tokio?</span></div>
             <h2 id="section-01-por-qué-yanaka-es-diferente-al-resto-de-tokio" className="scroll-mt-20">
               ¿Por qué Yanaka es diferente al resto de Tokio?
             </h2>
@@ -90,7 +90,7 @@ const EsYanakaTokio = () => {
             </p>
 
             {/* Ruta de 3 horas */}
-            <div className="section-eyebrow"><span>Section 02 · Mi ruta de 3 horas por Yanaka</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Mi ruta de 3 horas por Yanaka</span></div>
             <h2 id="section-02-mi-ruta-de-3-horas-por-yanaka" className="scroll-mt-20">
               Mi ruta de 3 horas por Yanaka (paso a paso)
             </h2>
@@ -146,7 +146,7 @@ const EsYanakaTokio = () => {
             </p>
 
             {/* Qué comer */}
-            <div className="section-eyebrow"><span>Section 03 · Qué comer en Yanaka</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué comer en Yanaka</span></div>
             <h2 id="section-03-qué-comer-en-yanaka" className="scroll-mt-20">
               Qué comer en Yanaka
             </h2>
@@ -176,7 +176,7 @@ const EsYanakaTokio = () => {
             </p>
 
             {/* Cuándo ir */}
-            <div className="section-eyebrow"><span>Section 04 · Cuándo ir a Yanaka</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cuándo ir a Yanaka</span></div>
             <h2 id="section-04-cuándo-ir-a-yanaka" className="scroll-mt-20">
               Cuándo ir a Yanaka
             </h2>
@@ -203,7 +203,7 @@ const EsYanakaTokio = () => {
             </p>
 
             {/* Para viajeros repetidores */}
-            <div className="section-eyebrow"><span>Section 05 · Yanaka para el viajero que ya conoce Tokio</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Yanaka para el viajero que ya conoce Tokio</span></div>
             <h2 id="section-05-yanaka-para-el-viajero-que-ya-conoce-tokio" className="scroll-mt-20">
               Yanaka para el viajero que ya conoce Tokio
             </h2>
@@ -230,7 +230,7 @@ const EsYanakaTokio = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre Yanaka
             </h2>

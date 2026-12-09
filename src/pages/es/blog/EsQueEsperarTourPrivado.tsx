@@ -68,7 +68,7 @@ const EsQueEsperarTourPrivado = () => {
             </p>
 
             {/* Antes del Tour */}
-            <div className="section-eyebrow"><span>Section 01 · Antes del Tour</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Antes del Tour</span></div>
             <h2 id="section-01-antes-del-tour" className="scroll-mt-20">
               Antes del Tour
             </h2>
@@ -97,7 +97,7 @@ const EsQueEsperarTourPrivado = () => {
             />
 
             {/* La Mañana del Tour */}
-            <div className="section-eyebrow"><span>Section 02 · La Mañana del Tour</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · La Mañana del Tour</span></div>
             <h2 id="section-02-la-mañana-del-tour" className="scroll-mt-20">
               La Mañana del Tour
             </h2>
@@ -135,7 +135,7 @@ const EsQueEsperarTourPrivado = () => {
             </p>
 
             {/* Durante el Tour */}
-            <div className="section-eyebrow"><span>Section 03 · Durante el Tour</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Durante el Tour</span></div>
             <h2 id="section-03-durante-el-tour" className="scroll-mt-20">
               Durante el Tour
             </h2>
@@ -181,7 +181,7 @@ const EsQueEsperarTourPrivado = () => {
             />
 
             {/* Flexibilidad */}
-            <div className="section-eyebrow"><span>Section 04 · El Factor Flexibilidad</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · El Factor Flexibilidad</span></div>
             <h2 id="section-04-el-factor-flexibilidad" className="scroll-mt-20">
               El Factor Flexibilidad
             </h2>
@@ -224,7 +224,7 @@ const EsQueEsperarTourPrivado = () => {
             </figure>
 
             {/* Lo que No Hago */}
-            <div className="section-eyebrow"><span>Section 05 · Lo que No Hago</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Lo que No Hago</span></div>
             <h2 id="section-05-lo-que-no-hago" className="scroll-mt-20">
               Lo que No Hago
             </h2>
@@ -244,7 +244,7 @@ const EsQueEsperarTourPrivado = () => {
             </ul>
 
             {/* Después del Tour */}
-            <div className="section-eyebrow"><span>Section 06 · Después del Tour</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Después del Tour</span></div>
             <h2 id="section-06-después-del-tour" className="scroll-mt-20">
               Después del Tour
             </h2>
@@ -267,7 +267,7 @@ const EsQueEsperarTourPrivado = () => {
             </ul>
 
             {/* Objeciones comunes */}
-            <div className="section-eyebrow"><span>Section 07 · Dudas Habituales</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Dudas Habituales</span></div>
             <h2 id="section-07-dudas-habituales" className="scroll-mt-20">
               Dudas Habituales (y Mis Respuestas Directas)
             </h2>
@@ -305,7 +305,7 @@ const EsQueEsperarTourPrivado = () => {
 
             {/* Preguntas Frecuentes */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 08 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 08 · Preguntas Frecuentes</span></div>
               <h2 id="section-08-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

@@ -480,7 +480,7 @@ const EsJapanRailPass = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Sección 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre el Japan Rail Pass
             </h2>

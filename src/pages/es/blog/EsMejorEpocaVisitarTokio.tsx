@@ -61,7 +61,7 @@ const EsMejorEpocaVisitarTokio = () => {
             </p>
 
             {/* Tabla Resumen Rápido */}
-            <div className="section-eyebrow"><span>Section 01 · Resumen Rápido</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Resumen Rápido</span></div>
             <h2 id="section-01-resumen-rápido" className="scroll-mt-20">
               Resumen Rápido
             </h2>
@@ -169,7 +169,7 @@ const EsMejorEpocaVisitarTokio = () => {
             </p>
 
             {/* Primavera */}
-            <div className="section-eyebrow"><span>Section 02 · Primavera</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Primavera</span></div>
             <h2 id="section-02-primavera" className="scroll-mt-20">
               Primavera (Marzo - Mayo)
             </h2>
@@ -194,7 +194,7 @@ const EsMejorEpocaVisitarTokio = () => {
             </p>
 
             {/* Verano */}
-            <div className="section-eyebrow"><span>Section 03 · Verano (Junio - Agosto)</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Verano (Junio - Agosto)</span></div>
             <h2 id="section-03-verano-junio-agosto" className="scroll-mt-20">
               Verano (Junio - Agosto)
             </h2>
@@ -212,7 +212,7 @@ const EsMejorEpocaVisitarTokio = () => {
             </p>
 
             {/* Otoño */}
-            <div className="section-eyebrow"><span>Section 04 · Otoño (Septiembre - Noviembre)</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Otoño (Septiembre - Noviembre)</span></div>
             <h2 id="section-04-otoño-septiembre-noviembre" className="scroll-mt-20">
               Otoño (Septiembre - Noviembre)
             </h2>
@@ -241,7 +241,7 @@ const EsMejorEpocaVisitarTokio = () => {
             </p>
 
             {/* Invierno */}
-            <div className="section-eyebrow"><span>Section 05 · Invierno</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Invierno</span></div>
             <h2 id="section-05-invierno" className="scroll-mt-20">
               Invierno (Diciembre - Febrero)
             </h2>
@@ -266,7 +266,7 @@ const EsMejorEpocaVisitarTokio = () => {
             </p>
 
             {/* Mi Recomendación Personal */}
-            <div className="section-eyebrow"><span>Section 06 · Mi Recomendación Personal</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Mi Recomendación Personal</span></div>
             <h2 id="section-06-mi-recomendación-personal" className="scroll-mt-20">
               Mi Recomendación Personal
             </h2>
