@@ -31,7 +31,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
         imageAlt="Monte Fuji visto desde el lago Ashi en Hakone"
         eyebrow="Planifica tu Viaje"
         title="¿Se Ve el Monte Fuji desde Tokio? Cuándo, Desde Dónde y Cómo"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -145,7 +145,9 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               Desde el shinkansen (bonus)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              No es un mirador dentro de Tokio, estrictamente hablando, pero merece una mención. Si coges el Tokaido Shinkansen de Tokio a Kioto o a Osaka, siéntate en el lado derecho del tren (lado E de los asientos). Entre las estaciones de Shin-Yokohama y Shizuoka, el Fuji aparece enorme y cercano durante varios minutos. En un día claro, es una de las mejores vistas del Monte Fuji que existen. Muchos viajeros no lo saben y se pierden este espectáculo por sentarse en el lado equivocado.
+              No es un mirador dentro de Tokio, estrictamente hablando, pero merece una mención. Si coges el{" "}
+              <Link to="/es/logistics#book-ahead" className="text-accent hover:underline">Tokaido Shinkansen</Link>{" "}
+              de Tokio a Kioto o a Osaka, siéntate en el lado derecho del tren (lado E de los asientos). Entre las estaciones de Shin-Yokohama y Shizuoka, el Fuji aparece enorme y cercano durante varios minutos. En un día claro, es una de las mejores vistas del Monte Fuji que existen. Muchos viajeros no lo saben y se pierden este espectáculo por sentarse en el lado equivocado.
             </p>
 
             {/* La mejor hora del día */}
@@ -279,7 +281,9 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               En autobús (la opción más económica)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Los autobuses salen de Shinjuku Busta y llegan a Kawaguchiko en unas 2 horas por unos 2.200 yenes. La mitad del precio del tren, aunque el tráfico puede alargar el viaje en fines de semana.
+              Los autobuses salen de Busta Shinjuku y llegan a Kawaguchiko en aproximadamente 1 hora y 45 minutos por unos 2.200 yenes. La mitad del precio del tren, aunque el tráfico puede alargar el viaje en fines de semana. En mi{" "}
+              <Link to="/es/logistics#bus-who" className="text-accent hover:underline">guía de logística del viaje</Link>{" "}
+              te explico cómo reservar el autobús Shinjuku–Kawaguchiko.
             </p>
 
             <h3>
@@ -586,7 +590,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
-            "dateModified": "2026-05-17",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

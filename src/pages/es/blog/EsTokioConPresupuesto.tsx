@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsTokioConPresupuesto = () => {
   return (
@@ -35,7 +37,7 @@ const EsTokioConPresupuesto = () => {
         eyebrow="Planifica Tu Viaje"
         title="Tokio con Presupuesto: Lo Que Gasta un Guía Local (Y Cómo)"
         subtitle="Escrito por Manabu, guía con licencia que vive en Tokio todo el año y sabe exactamente lo que cuestan las cosas, porque las paga todos los días."
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -55,6 +57,7 @@ const EsTokioConPresupuesto = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               "Tokio debe ser carísimo." Escucho esto de casi todos mis clientes antes de llegar. Han leído los artículos, han visto los precios del wagyu, quizás consultaron tarifas de hoteles en Ginza. Y entiendo la preocupación. "Tokio con presupuesto" suena como una contradicción. Pero la realidad es que yo vivo aquí. Como aquí todos los días. Tomo trenes, visito templos, compro café. Y lo que gasto al día probablemente es menos de lo que gastarías en Nueva York, Londres o Sídney.
@@ -103,7 +106,7 @@ const EsTokioConPresupuesto = () => {
                     <td className="px-4 py-3 font-medium text-foreground">Transporte</td>
                     <td className="px-4 py-3">~1.000</td>
                     <td className="px-4 py-3">~1.500</td>
-                    <td className="px-4 py-3">Pase Metro 24h: 600</td>
+                    <td className="px-4 py-3">Pase Metro 24h: 700</td>
                   </tr>
                   <tr className="border-b border-border bg-secondary/20">
                     <td className="px-4 py-3 font-medium text-foreground">Desayuno</td>
@@ -150,7 +153,7 @@ const EsTokioConPresupuesto = () => {
 
             <h3>Transporte: 1.000-1.500 por día</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El sistema de trenes y metro de Tokio es extenso, puntual y asequible. Un día típico de turista implica 4-6 trayectos entre barrios. Los viajes individuales cuestan 170-300 yenes según la distancia. Si te vas a mover mucho, compra un pase de 24 horas del Metro de Tokio por 600 yenes, que cubre todas las líneas Metro y se amortiza después de tres viajes. El Tokyo Subway Ticket más amplio (que incluye Metro + líneas Toei) cuesta 800 yenes por 24 horas. En cualquier caso, no vas a gastar más de 1.500 yenes en transporte a menos que tomes taxis, algo que casi nunca necesitas hacer.
+              El sistema de trenes y metro de Tokio es extenso, puntual y asequible. Un día típico de turista implica 4-6 trayectos entre barrios. Los viajes individuales cuestan 170-300 yenes según la distancia. Si te vas a mover mucho, compra un pase de 24 horas del Metro de Tokio por 700 yenes, que cubre todas las líneas Metro y se amortiza después de tres o cuatro viajes. El <GygLink query="Tokyo Subway Ticket" campaign="es-tokio-con-presupuesto" lang="es">Tokyo Subway Ticket</GygLink> más amplio (que incluye Metro + líneas Toei) cuesta 1.000 yenes por 24 horas. En cualquier caso, no vas a gastar más de 1.500 yenes en transporte a menos que tomes taxis, algo que casi nunca necesitas hacer.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Mi consejo: consigue una tarjeta Suica o Pasmo (o usa el Suica móvil en tu iPhone), cárgala con 2.000-3.000 yenes y pasa por los torniquetes sin pensar. La comodidad por sí sola ya vale la pena, y también la puedes usar para compras en tiendas de conveniencia.
@@ -166,7 +169,7 @@ const EsTokioConPresupuesto = () => {
 
             <h3>Atracciones y entradas: 500-2.000 por día</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Aquí es donde Tokio realmente brilla para los viajeros con presupuesto. Muchas de las mejores experiencias de Tokio son gratuitas: templos, santuarios, parques, paseos por barrios, mercados. Las atracciones de pago que valen la pena visitar (teamLab, miradores, museos específicos) normalmente cobran 1.000-2.500 yenes por entrada, pero no vas a visitar más de una o dos por día. En un día promedio, calcula 500-2.000 yenes en entradas, y algunos días no gastarás nada.
+              Aquí es donde Tokio realmente brilla para los viajeros con presupuesto. Muchas de las mejores experiencias de Tokio son gratuitas: templos, santuarios, parques, paseos por barrios, mercados. Las atracciones de pago que valen la pena visitar (<GygLink query="teamLab Tokyo" campaign="es-tokio-con-presupuesto" lang="es">teamLab</GygLink>, miradores, museos específicos) normalmente cobran desde unos 1.000 yenes en los museos más pequeños hasta 3.600 yenes o más en teamLab, pero no vas a visitar más de una o dos por día. En un día promedio, calcula 500-2.000 yenes en entradas, y algunos días no gastarás nada.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">En resumen:</strong> un presupuesto diario cómodo para Tokio es de 6.000-12.000 yenes (40-80 USD) en transporte, comida y atracciones, sin incluir alojamiento. Eso es menos que la mayoría de las capitales europeas y mucho menos que Nueva York o Londres.
@@ -360,7 +363,7 @@ const EsTokioConPresupuesto = () => {
                 <div>
                   <h3>¿Es más barato usar un pase de tren o comprar billetes individuales?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Para moverte solo dentro de Tokio, los billetes individuales o un pase de metro de 24 horas (600-800 yenes) son casi siempre más baratos que un Japan Rail Pass, que está diseñado para viajes de larga distancia entre ciudades. Si solo te quedas en Tokio, olvídate del JR Pass y usa una tarjeta Suica/Pasmo para máxima flexibilidad y comodidad. Más información en mi{" "}
+                    Para moverte solo dentro de Tokio, los billetes individuales o un pase de metro de 24 horas (700-1.000 yenes) son casi siempre más baratos que un Japan Rail Pass, que está diseñado para viajes de larga distancia entre ciudades. Si solo te quedas en Tokio, olvídate del JR Pass y usa una tarjeta Suica/Pasmo para máxima flexibilidad y comodidad. Más información en mi{" "}
                     <Link to="/es/blog/japan-rail-pass-vale-la-pena" className="text-accent hover:underline">guía del Japan Rail Pass</Link>.
                   </p>
                 </div>
@@ -409,7 +412,7 @@ const EsTokioConPresupuesto = () => {
           url: "https://tanuki-tabi-travel.com/about"
         },
         datePublished: "2026-03-07",
-        dateModified: "2026-04-06",
+        dateModified: "2026-12-09",
         publisher: {
           "@type": "Organization",
           name: "Tanuki Tabi Travel",
@@ -447,7 +450,7 @@ const EsTokioConPresupuesto = () => {
             name: "¿Es más barato usar un pase de tren o comprar billetes individuales en Tokio?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Para moverse solo dentro de Tokio, los billetes individuales o un pase de metro de 24 horas (600-800 yenes) son más baratos que un Japan Rail Pass. Usa una tarjeta Suica/Pasmo para máxima flexibilidad."
+              text: "Para moverse solo dentro de Tokio, los billetes individuales o un pase de metro de 24 horas (700-1.000 yenes) son más baratos que un Japan Rail Pass. Usa una tarjeta Suica/Pasmo para máxima flexibilidad."
             }
           },
           {

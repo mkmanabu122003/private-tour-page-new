@@ -5,6 +5,8 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TokyoOnABudget = () => {
   return (
@@ -29,7 +31,7 @@ const TokyoOnABudget = () => {
         eyebrow="Planning Your Trip"
         title="Tokyo on a Budget: What a Local Guide Spends (And How)"
         subtitle="Written by Manabu, a licensed guide who lives in Tokyo year-round and knows exactly what things cost, because he pays for them every day."
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -49,6 +51,7 @@ const TokyoOnABudget = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               "Tokyo must be so expensive." I hear this from nearly every client before they arrive. They've read the articles, seen the price tags on Wagyu beef, maybe checked hotel rates in Ginza. And I understand the concern. Tokyo on a budget sounds like a contradiction. But here's the thing: I live here. I eat here every day. I take trains, visit temples, buy coffee. And my daily spending is probably lower than what you'd spend in Manhattan, London, or Sydney.
@@ -78,7 +81,7 @@ const TokyoOnABudget = () => {
             </p>
             <h3>Transport: ¥1,000–1,500 per day</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Tokyo's train and subway system is extensive, punctual, and affordable. A typical tourist day involves 4–6 rides between neighborhoods. Individual rides cost ¥170–300 depending on distance. If you're moving around a lot, grab a 24-hour Tokyo Metro pass for ¥600, which covers all Metro lines and pays for itself after three rides. The broader Tokyo Subway Ticket (covering Metro + Toei lines) runs ¥800 for 24 hours. Either way, you won't spend more than ¥1,500 on transport unless you're taking taxis, which you almost never need to do.
+              Tokyo's train and subway system is extensive, punctual, and affordable. A typical tourist day involves 4–6 rides between neighborhoods. Individual rides cost ¥170–300 depending on distance. If you're moving around a lot, grab a 24-hour Tokyo Metro pass for ¥700, which covers all Metro lines and pays for itself after three or four rides. The broader <GygLink query="Tokyo Subway Ticket" campaign="tokyo-on-a-budget">Tokyo Subway Ticket</GygLink> (covering Metro + Toei lines) runs ¥1,000 for 24 hours. Either way, you won't spend more than ¥1,500 on transport unless you're taking taxis, which you almost never need to do.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               My advice: get a Suica or Pasmo IC card (or use the mobile Suica on your iPhone), load ¥2,000–3,000 on it, and tap through gates without thinking about it. The convenience alone is worth it, and you'll use it for convenience store purchases too.
@@ -92,7 +95,7 @@ const TokyoOnABudget = () => {
             </p>
             <h3>Attractions & Entry Fees: ¥500–2,000 per day</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              This is where Tokyo really shines for budget travelers. Many of Tokyo's best experiences are free: temples, shrines, parks, neighborhood walks, markets. The paid attractions that are worth visiting (teamLab, observation decks, specific museums) typically charge ¥1,000–2,500 per entry, but you won't visit more than one or two per day. On an average day, expect ¥500–2,000 in entry fees, and some days you'll spend nothing at all.
+              This is where Tokyo really shines for budget travelers. Many of Tokyo's best experiences are free: temples, shrines, parks, neighborhood walks, markets. The paid attractions that are worth visiting (<GygLink query="teamLab Tokyo" campaign="tokyo-on-a-budget">teamLab</GygLink>, observation decks, specific museums) typically charge from about ¥1,000 for smaller museums to ¥3,600 or more for teamLab, but you won't visit more than one or two per day. On an average day, expect ¥500–2,000 in entry fees, and some days you'll spend nothing at all.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Bottom line:</strong> A comfortable daily budget for Tokyo on a budget is ¥6,000–12,000 ($40–80 USD) for transport, food, and attractions, excluding accommodation. That's less than most European capitals and far less than New York or London.
@@ -197,7 +200,7 @@ const TokyoOnABudget = () => {
                 <div>
                   <h3>Is it cheaper to use a rail pass or buy individual tickets?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    For getting around within Tokyo, individual tickets or a 24-hour metro pass (¥600–800) are almost always cheaper than a Japan Rail Pass, which is designed for long-distance travel between cities. If you're staying only in Tokyo, skip the JR Pass and use a Suica/Pasmo IC card for maximum flexibility and convenience.
+                    For getting around within Tokyo, individual tickets or a 24-hour metro pass (¥700–1,000) are almost always cheaper than a Japan Rail Pass, which is designed for long-distance travel between cities. If you're staying only in Tokyo, skip the JR Pass and use a Suica/Pasmo IC card for maximum flexibility and convenience.
                   </p>
                 </div>
                 <div>
@@ -229,7 +232,7 @@ const TokyoOnABudget = () => {
         headline: "Tokyo on a Budget: What a Local Guide Spends (And How)",
         description: "Tokyo is more affordable than its reputation. A licensed guide breaks down real daily costs (transport, food, entry fees) and where to save.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-09",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-on-a-budget" }
       })}} />
@@ -237,7 +240,7 @@ const TokyoOnABudget = () => {
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
           { "@type": "Question", name: "How much money do I need per day in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "A comfortable budget is ¥6,000–12,000 ($40–80 USD) per day for transport, food, and attractions, excluding accommodation. Most visitors spend around ¥8,000–10,000 per day." }},
-          { "@type": "Question", name: "Is it cheaper to use a rail pass or buy individual tickets?", acceptedAnswer: { "@type": "Answer", text: "For Tokyo-only travel, individual tickets or a 24-hour metro pass (¥600–800) are cheaper than a Japan Rail Pass. Use a Suica/Pasmo IC card for flexibility." }},
+          { "@type": "Question", name: "Is it cheaper to use a rail pass or buy individual tickets?", acceptedAnswer: { "@type": "Answer", text: "For Tokyo-only travel, individual tickets or a 24-hour metro pass (¥700–1,000) are cheaper than a Japan Rail Pass. Use a Suica/Pasmo IC card for flexibility." }},
           { "@type": "Question", name: "Can I use credit cards everywhere in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Not everywhere. Many small ramen shops, market stalls, and traditional restaurants are cash-only. Carry ¥10,000–15,000 in cash. 7-Eleven ATMs accept international cards." }},
           { "@type": "Question", name: "What's the cheapest area to stay in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Asakusa, Ueno, and Ikebukuro have the lowest rates among well-connected neighborhoods. Asakusa is the top pick for budget travelers: charming, affordable, and well-connected." }}
         ]

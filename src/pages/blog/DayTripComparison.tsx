@@ -7,6 +7,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { dayTripFinderConfig } from "@/data/diagnostics/dayTripFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const DayTripComparison = () => {
   return (
@@ -29,7 +31,7 @@ const DayTripComparison = () => {
         imageAlt="Kamakura vs Hakone vs Nikko - best day trips from Tokyo"
         eyebrow="Day Trips"
         title="Kamakura vs Hakone vs Nikko: Which Day Trip Should You Choose?"
-        date="February 25, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -49,6 +51,8 @@ const DayTripComparison = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure />
+
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               "Which day trip should I do?" I get this question on almost every tour. It's one of the most common dilemmas facing Tokyo visitors, and the answer is genuinely different for every traveler.
@@ -111,7 +115,7 @@ const DayTripComparison = () => {
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Transport cost</td>
                     <td className="p-4 text-muted-foreground">~¥1,900 RT</td>
-                    <td className="p-4 text-muted-foreground">~¥7,100 (Hakone Free Pass, 2-day)</td>
+                    <td className="p-4 text-muted-foreground">~¥7,100 (<GygLink query="Hakone Freepass" campaign="kamakura-vs-hakone-vs-nikko-day-trip">Hakone Free Pass</GygLink>, 2-day)</td>
                     <td className="p-4 text-muted-foreground">~¥5,000-8,000 RT</td>
                   </tr>
                 </tbody>
@@ -185,6 +189,8 @@ const DayTripComparison = () => {
             <h3>How to Get to Kamakura From Tokyo</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               The simplest route is the <strong>JR Yokosuka Line</strong> from Tokyo Station or Shinagawa Station direct to Kamakura Station — about 55–60 minutes, no transfers, around ¥950 one-way, and covered by JR Pass. Once you arrive, the <strong>Enoden (Enoshima Electric Railway)</strong> is a charming local tram that runs from Kamakura Station along the coast to Hase (the Great Buddha area) and Enoshima. Most of Kamakura's main sights are walkable from either Kamakura Station or Hase Station on the Enoden, so a Kamakura day trip rarely involves more than two short train rides total.
+              Doing it on your own? You'll be leaning on Maps between temples, so sort out mobile data before you leave — I compare eSIM and Pocket WiFi in my{" "}
+              <Link to="/logistics#esim" className="text-accent hover:underline">trip logistics guide</Link>.
             </p>
 
             <h3>Top 5 Spots for a Kamakura Day Trip</h3>
@@ -251,7 +257,7 @@ const DayTripComparison = () => {
               The highlight for most visitors is the view of Mt. Fuji across Lake Ashi. When conditions are right (clear winter mornings are best), the snow-capped peak reflected in the lake is one of Japan's most iconic images. The Hakone Ropeway carries you high over Owakudani, an active volcanic valley where you can see sulfurous steam rising from the ground and try the famous black eggs, regular eggs boiled in the volcanic hot springs that turn the shell black. Legend says each one adds seven years to your life.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Hakone Shrine, with its red torii gate standing in the lake, is one of Japan's most photographed spiritual sites. The approach through the ancient cedar forest is atmospheric, and the lakeside torii creates a stunning composition. Beyond the main attractions, Hakone offers the Open-Air Museum (impressive sculpture garden with Picasso pavilion), traditional ryokan inns, and of course, onsen, the natural hot spring baths that are central to Japanese relaxation culture.
+              Hakone Shrine, with its red torii gate standing in the lake, is one of Japan's most photographed spiritual sites. The approach through the ancient cedar forest is atmospheric, and the lakeside torii creates a stunning composition. Beyond the main attractions, Hakone offers the <GygLink query="Hakone Open-Air Museum" campaign="kamakura-vs-hakone-vs-nikko-day-trip">Open-Air Museum</GygLink> (impressive sculpture garden with Picasso pavilion), traditional ryokan inns, and of course, onsen, the natural hot spring baths that are central to Japanese relaxation culture.
             </p>
 
             <h3>

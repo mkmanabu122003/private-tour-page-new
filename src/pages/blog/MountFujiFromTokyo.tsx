@@ -39,7 +39,7 @@ const MountFujiFromTokyo = () => {
         eyebrow="Planning Your Trip"
         title="Can You See Mt. Fuji from Tokyo? A Licensed Guide's 2026 Answer"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who has spent years scanning Tokyo's skyline for Fuji-san on the way to work."
-        date="April 23, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -173,7 +173,9 @@ const MountFujiFromTokyo = () => {
               Bonus: The Shinkansen window trick
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Not technically in Tokyo, but worth knowing. If you're taking the Tokaido Shinkansen from Tokyo toward Kyoto or Osaka, book a seat on the <strong>right side</strong> of the train (window seat column E). Between Shin-Yokohama and Shizuoka, Fuji appears enormous and close for several minutes on a clear day — arguably the best Fuji view in Japan outside of actually being on the mountain. Most travelers don't know this and unwittingly sit on the left side, missing it entirely.
+              Not technically in Tokyo, but worth knowing. If you're taking the{" "}
+              <Link to="/logistics#book-ahead" className="text-accent hover:underline">Tokaido Shinkansen</Link>{" "}
+              from Tokyo toward Kyoto or Osaka, book a seat on the <strong>right side</strong> of the train (window seat column E). Between Shin-Yokohama and Shizuoka, Fuji appears enormous and close for several minutes on a clear day — arguably the best Fuji view in Japan outside of actually being on the mountain. Most travelers don't know this and unwittingly sit on the left side, missing it entirely.
             </p>
 
             {/* Best Time of Day */}
@@ -316,7 +318,8 @@ const MountFujiFromTokyo = () => {
               By highway bus (cheapest option)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Highway buses leave from Busta Shinjuku (above the station's New South Exit) and reach Kawaguchiko in about 1 hour 45 minutes for around ¥2,200 — roughly half the train fare. Traffic can stretch weekend trips, but it's still the best-value option for budget-conscious travelers.
+              Highway buses leave from Busta Shinjuku (above the station's New South Exit) and reach Kawaguchiko in about 1 hour 45 minutes for around ¥2,200 — roughly half the train fare. Traffic can stretch weekend trips, but it's still the best-value option for budget-conscious travelers. I explain how to book the Shinjuku–Kawaguchiko bus in my{" "}
+              <Link to="/logistics#bus-who" className="text-accent hover:underline">trip logistics guide</Link>.
             </p>
 
             <h3>
@@ -573,7 +576,7 @@ const MountFujiFromTokyo = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-23",
-            "dateModified": "2026-05-17",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

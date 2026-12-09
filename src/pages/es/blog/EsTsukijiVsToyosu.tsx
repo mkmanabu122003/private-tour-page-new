@@ -8,6 +8,8 @@ import { foodFinderEsConfig } from "@/data/diagnostics/foodFinderEs";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsTsukijiVsToyosu = () => {
   return (
@@ -57,6 +59,7 @@ const EsTsukijiVsToyosu = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Quick Answer Box */}
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
@@ -254,6 +257,9 @@ const EsTsukijiVsToyosu = () => {
             <p className="text-muted-foreground leading-relaxed mb-8">
               Quiero ser honesto con mi valoración: Toyosu es una operación logística impresionante y la subasta de atún es un espectáculo genuino, pero como experiencia para el visitante, es más aséptica que satisfactoria. La mayoría de mis clientes que visitan Toyosu salen diciendo "ha sido interesante" en vez de "ha sido increíble". Las barreras de cristal, la arquitectura institucional y la falta de inmersión sensorial hacen que se sienta más como visitar un museo sobre el pescado que visitar un mercado de pescado. Si eres un entusiasta serio de la industria del marisco o un profesional gastronómico, Toyosu es fascinante. Para el viajero medio amante de la comida, Tsukiji ofrece una experiencia mucho más rica.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              Si ya estás en Toyosu, teamLab Planets queda a unos 5 minutos a pie de la estación de Shijo-mae: <GygLink query="teamLab Planets" campaign="es-tsukiji-vs-toyosu" lang="es">reserva con antelación una entrada con hora</GygLink> si quieres combinar las dos visitas.
+            </p>
 
             {/* Section 5: Both in One Day */}
             <div className="section-eyebrow"><span>Section 05 · ¿Se pueden visitar los dos en un día?</span></div>
@@ -407,7 +413,7 @@ const EsTsukijiVsToyosu = () => {
         headline: "Tsukiji vs Toyosu 2026: ¿Qué Mercado de Pescado de Tokio Deberías Visitar?",
         description: "Tsukiji (comida callejera, +460 puestos) vs Toyosu (subasta de atún, instalaciones modernas). Un guía local compara ambos mercados y te dice cuál elegir.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Guía Intérprete con Licencia Nacional", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-31", dateModified: "2026-12-02",
+        datePublished: "2026-03-31", dateModified: "2026-12-09",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/tsukiji-vs-toyosu" },
         inLanguage: "es"
