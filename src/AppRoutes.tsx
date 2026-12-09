@@ -176,6 +176,7 @@ import EsTeamlabPlanetsVsBorderless from "./pages/es/blog/EsTeamlabPlanetsVsBord
 // 2026-12-04: New Year in Tokyo 2027
 import NewYearInTokyo from "./pages/blog/NewYearInTokyo";
 import TokyoWinterIlluminations from "./pages/blog/TokyoWinterIlluminations";
+import TokyoPlumBlossoms from "./pages/blog/TokyoPlumBlossoms";
 // 2026-07-20 batch: Autumn Leaves around Tokyo (Tier 1 data-driven)
 import AutumnLeavesAroundTokyo from "./pages/blog/AutumnLeavesAroundTokyo";
 import EsHojasOtonoCercaTokio from "./pages/es/blog/EsHojasOtonoCercaTokio";
@@ -364,6 +365,7 @@ const AppRoutes = () => (
         <Route path="/blog/autumn-leaves-around-tokyo" element={<AutumnLeavesAroundTokyo />} />
         <Route path="/blog/new-year-in-tokyo" element={<NewYearInTokyo />} />
         <Route path="/blog/tokyo-winter-illuminations" element={<TokyoWinterIlluminations />} />
+        <Route path="/blog/tokyo-plum-blossoms" element={<TokyoPlumBlossoms />} />
         <Route path="/es/blog/hojas-otono-cerca-tokio" element={<EsHojasOtonoCercaTokio />} />
         <Route path="/es/cancellation-policy" element={<EsCancellationPolicy />} />
         <Route path="/es/affiliate-disclosure" element={<EsAffiliateDisclosure />} />
