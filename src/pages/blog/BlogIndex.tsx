@@ -689,6 +689,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/blog/night-tokyo-tower.jpg",
   },
+  {
+    slug: "tokyo-plum-blossoms",
+    title: "Plum Blossoms in Tokyo 2027: Best Ume Spots & When to Go",
+    description:
+      "Where to see plum blossoms in Tokyo in 2027: Yushima Tenjin, Koishikawa Korakuen, Mukojima Hyakkaen and Hanegi Park, with usual dates, fees and stations.",
+    date: "December 10, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/hamarikyu-gardens-lawn.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
