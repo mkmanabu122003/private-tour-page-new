@@ -74,7 +74,7 @@ const EsNikkoConGuiaVsSolo = () => {
             </p>
 
             {/* Las dos mitades */}
-            <div className="section-eyebrow"><span>Section 01 · Qué hay en Nikko</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Qué hay en Nikko</span></div>
             <h2 id="section-01-qué-hay-en-nikko" className="scroll-mt-20">
               Qué hay en Nikko: las dos mitades
             </h2>
@@ -89,7 +89,7 @@ const EsNikkoConGuiaVsSolo = () => {
             </p>
 
             {/* Tabla comparativa */}
-            <div className="section-eyebrow"><span>Section 02 · Por tu cuenta vs con guía</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Por tu cuenta vs con guía</span></div>
             <h2 id="section-02-por-tu-cuenta-vs-con-guía" className="scroll-mt-20">
               Por tu cuenta vs con guía: de un vistazo
             </h2>
@@ -148,7 +148,7 @@ const EsNikkoConGuiaVsSolo = () => {
             </div>
 
             {/* Ruta por tu cuenta */}
-            <div className="section-eyebrow"><span>Section 03 · La ruta por tu cuenta</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · La ruta por tu cuenta</span></div>
             <h2 id="section-03-la-ruta-por-tu-cuenta" className="scroll-mt-20">
               La ruta por tu cuenta (transporte público desde Tokio)
             </h2>
@@ -233,7 +233,7 @@ const EsNikkoConGuiaVsSolo = () => {
             </ol>
 
             {/* Ruta con guía */}
-            <div className="section-eyebrow"><span>Section 04 · La ruta con guía</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · La ruta con guía</span></div>
             <h2 id="section-04-la-ruta-con-guía" className="scroll-mt-20">
               La ruta con guía (qué pagas realmente)
             </h2>
@@ -271,7 +271,7 @@ const EsNikkoConGuiaVsSolo = () => {
             </ul>
 
             {/* Marco de decisión */}
-            <div className="section-eyebrow"><span>Section 05 · Qué opción te conviene</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Qué opción te conviene</span></div>
             <h2 id="section-05-qué-opción-te-conviene" className="scroll-mt-20">
               Qué opción te conviene
             </h2>
@@ -313,7 +313,7 @@ const EsNikkoConGuiaVsSolo = () => {
             </div>
 
             {/* Nota estacional */}
-            <div className="section-eyebrow"><span>Section 06 · Nota sobre el invierno</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Nota sobre el invierno</span></div>
             <h2 id="section-06-nota-sobre-el-invierno" className="scroll-mt-20">
               Nota sobre el invierno
             </h2>
@@ -362,7 +362,7 @@ const EsNikkoConGuiaVsSolo = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
               <h2 id="section-07-faq" className="scroll-mt-20">Preguntas frecuentes</h2>
               <div className="faq-block space-y-8">
                 <div>

@@ -65,7 +65,7 @@ const EsTourGastronomicoTokio = () => {
             </p>
 
             {/* Qué te da un food tour */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Qué Te Da un Tour de Comida Que No Puedes</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Qué Te Da un Tour de Comida Que No Puedes</span></div>
             <h2 id="section-01-qué-te-da-un-tour-de-comida-que-no-puedes" className="scroll-mt-20">
               ¿Qué Te Da un Tour de Comida Que No Puedes Conseguir Solo?
             </h2>
@@ -102,7 +102,7 @@ const EsTourGastronomicoTokio = () => {
             </p>
 
             {/* Comparación honesta */}
-            <div className="section-eyebrow"><span>Section 02 · Solo vs. Con Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Solo vs. Con Guía</span></div>
             <h2 id="section-02-solo-vs-con-guía" className="scroll-mt-20">
               Solo vs. Con Guía: Comparación Honesta
             </h2>
@@ -147,7 +147,7 @@ const EsTourGastronomicoTokio = () => {
             </ul>
 
             {/* La doble barrera */}
-            <div className="section-eyebrow"><span>Section 03 · La Doble Barrera Idiomática</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · La Doble Barrera Idiomática</span></div>
             <h2 id="section-03-la-doble-barrera-idiomática" className="scroll-mt-20">
               La Doble Barrera Idiomática
             </h2>
@@ -162,7 +162,7 @@ const EsTourGastronomicoTokio = () => {
             </p>
 
             {/* Lo que hago en mis tours */}
-            <div className="section-eyebrow"><span>Section 04 · Lo Que Hago en Mis Tours de Comida</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Lo Que Hago en Mis Tours de Comida</span></div>
             <h2 id="section-04-lo-que-hago-en-mis-tours-de-comida" className="scroll-mt-20">
               Lo Que Hago en Mis Tours de Comida
             </h2>
@@ -185,7 +185,7 @@ const EsTourGastronomicoTokio = () => {
             </ul>
 
             {/* Mejores zonas para comer */}
-            <div className="section-eyebrow"><span>Section 05 · Las Mejores Zonas de Tokio para Comer</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Las Mejores Zonas de Tokio para Comer</span></div>
             <h2 id="section-05-las-mejores-zonas-de-tokio-para-comer" className="scroll-mt-20">
               Las Mejores Zonas de Tokio para Comer
             </h2>
@@ -228,7 +228,7 @@ const EsTourGastronomicoTokio = () => {
 
             {/* CTA */}
             <div className="bg-secondary/50 rounded-lg p-8 mt-12">
-              <div className="section-eyebrow"><span>Section 06 · ¿Te Interesa un Tour de Comida en Español?</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · ¿Te Interesa un Tour de Comida en Español?</span></div>
               <h2 id="section-06-te-interesa-un-tour-de-comida-en-español" className="scroll-mt-20">
                 ¿Te Interesa un Tour de Comida en Español?
               </h2>

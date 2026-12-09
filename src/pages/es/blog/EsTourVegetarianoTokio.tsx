@@ -61,7 +61,7 @@ const EsTourVegetarianoTokio = () => {
             </p>
 
             {/* Sección 1: ¿Se puede hacer un tour gastronómico como vegetariano? */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Se puede hacer un tour gastronómico en</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Se puede hacer un tour gastronómico en</span></div>
             <h2 id="section-01-se-puede-hacer-un-tour-gastronómico-en" className="scroll-mt-20">
               ¿Se puede hacer un tour gastronómico en Tokio siendo vegetariano?
             </h2>
@@ -95,7 +95,7 @@ const EsTourVegetarianoTokio = () => {
             />
 
             {/* Sección 2: Mejores zonas para comida vegetariana */}
-            <div className="section-eyebrow"><span>Section 02 · Mejores zonas para comida vegetariana</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Mejores zonas para comida vegetariana</span></div>
             <h2 id="section-02-mejores-zonas-para-comida-vegetariana" className="scroll-mt-20">
               Mejores zonas para comida vegetariana (Asakusa, Tsukiji, Shinjuku)
             </h2>
@@ -126,7 +126,7 @@ const EsTourVegetarianoTokio = () => {
             </p>
 
             {/* Sección 3: Qué esperar en un tour privado vegetariano */}
-            <div className="section-eyebrow"><span>Section 03 · Qué esperar en un tour gastronómico</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué esperar en un tour gastronómico</span></div>
             <h2 id="section-03-qué-esperar-en-un-tour-gastronómico" className="scroll-mt-20">
               Qué esperar en un tour gastronómico vegetariano privado
             </h2>
@@ -160,7 +160,7 @@ const EsTourVegetarianoTokio = () => {
             />
 
             {/* Sección 4: Cómo comunicar restricciones alimentarias */}
-            <div className="section-eyebrow"><span>Section 04 · Cómo comunicar restricciones alimentarias en Japón</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo comunicar restricciones alimentarias en Japón</span></div>
             <h2 id="section-04-cómo-comunicar-restricciones-alimentarias-en-japó" className="scroll-mt-20">
               Cómo comunicar restricciones alimentarias en Japón
             </h2>
@@ -188,7 +188,7 @@ const EsTourVegetarianoTokio = () => {
             </p>
 
             {/* Platos vegetarianos imprescindibles */}
-            <div className="section-eyebrow"><span>Section 05 · Platos vegetarianos japoneses que no te</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Platos vegetarianos japoneses que no te</span></div>
             <h2 id="section-05-platos-vegetarianos-japoneses-que-no-te" className="scroll-mt-20">
               Platos vegetarianos japoneses que no te puedes perder
             </h2>
@@ -225,7 +225,7 @@ const EsTourVegetarianoTokio = () => {
             </div>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre comida vegetariana en Japón
             </h2>

@@ -62,7 +62,7 @@ const EsGuiaRamenTokio = () => {
             <p className="text-muted-foreground leading-relaxed mb-8">
               Tokio tiene más de 10.000 ramen-ya (tiendas de ramen). Ninguna lista puede cubrirlos todos, y los artículos de "mejor ramen" que encuentras online suelen estar patrocinados, desactualizados o reflejan la preferencia de un solo escritor. Esta guía de ramen para Tokio es diferente: está organizada por estilos, basada en más de 15 años comiendo ramen en esta ciudad, y pensada para ayudarte a entender lo que estás pidiendo, no solo dónde hacer cola.
             </p>
-            <div className="section-eyebrow"><span>Section 01 · Por Qué las Listas de "Mejor Ramen en Tokio" Están</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Por Qué las Listas de "Mejor Ramen en Tokio" Están</span></div>
             <h2 id="section-01-por-qué-las-listas-de-mejor-ramen-en-tokio-están" className="scroll-mt-20">
               Por Qué las Listas de "Mejor Ramen en Tokio" Están (Casi Siempre) Equivocadas
             </h2>
@@ -72,7 +72,7 @@ const EsGuiaRamenTokio = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               El segundo problema: los locales famosos no siempre son los mejores. Algunas de las ramen-ya más populares de Tokio viven de su reputación de 2015. El local con 90 minutos de cola en Shinjuku puede servir buen ramen, pero el que está tres calles más allá sin cola puede servir uno mejor. Simplemente no tienen presencia viral en Instagram. En mis tours, llevo a los clientes a ambos tipos, y los locales "descubrimiento" casi siempre causan más impacto.
             </p>
-            <div className="section-eyebrow"><span>Section 02 · Los 4 Estilos Principales de Ramen</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Los 4 Estilos Principales de Ramen</span></div>
             <h2 id="section-02-los-4-estilos-principales-de-ramen" className="scroll-mt-20">
               Los 4 Estilos Principales de Ramen (y Qué Barrio de Tokio los Hace Mejor)
             </h2>
@@ -114,7 +114,7 @@ const EsGuiaRamenTokio = () => {
               linkText="Descubre nuestros tours gastronómicos →"
               href="/es/tours"
             />
-            <div className="section-eyebrow"><span>Section 03 · Mis Favoritos Personales por Barrio</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Mis Favoritos Personales por Barrio</span></div>
             <h2 id="section-03-mis-favoritos-personales-por-barrio" className="scroll-mt-20">
               Mis Favoritos Personales por Barrio
             </h2>
@@ -135,7 +135,7 @@ const EsGuiaRamenTokio = () => {
                 <strong className="text-foreground">Ramen Street (Estación de Tokio):</strong> Una selección curada de ramen-ya famosas dentro de la Estación de Tokio. No es mala opción para un bol rápido cuando estás de paso, aunque las colas son más largas y el ambiente es más "food court" que "local auténtico de barrio".
               </li>
             </ul>
-            <div className="section-eyebrow"><span>Section 04 · Cómo Pedir Ramen en Japón Sin Hablar Japonés</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo Pedir Ramen en Japón Sin Hablar Japonés</span></div>
             <h2 id="section-04-cómo-pedir-ramen-en-japón-sin-hablar-japonés" className="scroll-mt-20">
               Cómo Pedir Ramen en Japón Sin Hablar Japonés
             </h2>
@@ -170,7 +170,7 @@ const EsGuiaRamenTokio = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Sorber está bien visto.</strong> En Japón, sorber los fideos no es mala educación. Es como se come el ramen. El sonido airea los fideos y el caldo, los enfría y potencia el sabor. Piensa en ello como agitar una copa de vino: funcional, no solo teatral.
             </p>
-            <div className="section-eyebrow"><span>Section 05 · Qué Comer con tu Ramen</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Qué Comer con tu Ramen</span></div>
             <h2 id="section-05-qué-comer-con-tu-ramen" className="scroll-mt-20">
               Qué Comer con tu Ramen (Los Extras que Nadie te Cuenta)
             </h2>
@@ -221,7 +221,7 @@ const EsGuiaRamenTokio = () => {
             </p>
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas Frecuentes</h2>
               <div className="faq-block space-y-8">
                 <div>

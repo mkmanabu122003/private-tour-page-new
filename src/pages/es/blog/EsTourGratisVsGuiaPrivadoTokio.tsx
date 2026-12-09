@@ -70,7 +70,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
 
             {/* Sección 1: Cuánto cuesta cada opción */}
-            <div className="section-eyebrow"><span>Section 01 · Cuánto Cuesta Realmente Cada Opción</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Cuánto Cuesta Realmente Cada Opción</span></div>
             <h2 id="section-01-cuánto-cuesta-realmente-cada-opción" className="scroll-mt-20">
               Cuánto Cuesta Realmente Cada Opción
             </h2>
@@ -124,7 +124,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
 
             {/* Sección 2: Las cuentas por tamaño de grupo */}
-            <div className="section-eyebrow"><span>Section 02 · Las Cuentas Según el Tamaño del Grupo</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Las Cuentas Según el Tamaño del Grupo</span></div>
             <h2 id="section-02-las-cuentas-según-el-tamaño-del-grupo" className="scroll-mt-20">
               Las Cuentas Según el Tamaño del Grupo
             </h2>
@@ -176,7 +176,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
 
             {/* Sección 3: Lo que el tour gratis te da */}
-            <div className="section-eyebrow"><span>Section 03 · Lo que un Tour "Gratis" Te Da Realmente</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Lo que un Tour "Gratis" Te Da Realmente</span></div>
             <h2 id="section-03-lo-que-un-tour-gratis-te-da-realmente" className="scroll-mt-20">
               Lo que un Tour "Gratis" Te Da Realmente
             </h2>
@@ -200,7 +200,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
 
             {/* Sección 4: Lo que el privado te da */}
-            <div className="section-eyebrow"><span>Section 04 · Lo que un Tour Privado Te Da Realmente</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Lo que un Tour Privado Te Da Realmente</span></div>
             <h2 id="section-04-lo-que-un-tour-privado-te-da-realmente" className="scroll-mt-20">
               Lo que un Tour Privado Te Da Realmente
             </h2>
@@ -227,7 +227,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
 
             {/* Sección 5: Cuándo el tour gratis es la opción correcta */}
-            <div className="section-eyebrow"><span>Section 05 · Cuándo un Tour Gratis Es la Opción Correcta</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cuándo un Tour Gratis Es la Opción Correcta</span></div>
             <h2 id="section-05-cuándo-un-tour-gratis-es-la-opción-correcta" className="scroll-mt-20">
               Cuándo un Tour Gratis Es la Opción Correcta
             </h2>
@@ -253,7 +253,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </ul>
 
             {/* Sección 6: Cuándo el privado es la opción correcta */}
-            <div className="section-eyebrow"><span>Section 06 · Cuándo un Guía Privado Es la Opción Correcta</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Cuándo un Guía Privado Es la Opción Correcta</span></div>
             <h2 id="section-06-cuándo-un-guía-privado-es-la-opción-correcta" className="scroll-mt-20">
               Cuándo un Guía Privado Es la Opción Correcta
             </h2>
@@ -285,7 +285,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </ul>
 
             {/* Sección 7: La trampa intermedia */}
-            <div className="section-eyebrow"><span>Section 07 · La Trampa Intermedia</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · La Trampa Intermedia</span></div>
             <h2 id="section-07-la-trampa-intermedia" className="scroll-mt-20">
               La Trampa Intermedia: Tours en Plataformas OTA
             </h2>
@@ -303,7 +303,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
 
             {/* Sección 8: Mi recomendación honesta */}
-            <div className="section-eyebrow"><span>Section 08 · Mi Recomendación Honesta por Escenario</span></div>
+            <div className="section-eyebrow"><span>Sección 08 · Mi Recomendación Honesta por Escenario</span></div>
             <h2 id="section-08-mi-recomendación-honesta-por-escenario" className="scroll-mt-20">
               Mi Recomendación Honesta por Escenario
             </h2>

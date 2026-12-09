@@ -66,7 +66,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </p>
 
             {/* La respuesta corta */}
-            <div className="section-eyebrow"><span>Section 01 · La Respuesta Corta</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · La Respuesta Corta</span></div>
             <h2 id="section-01-la-respuesta-corta" className="scroll-mt-20">
               La Respuesta Corta: Sí, Pero Depende del Día
             </h2>
@@ -98,7 +98,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </p>
 
             {/* Los mejores miradores */}
-            <div className="section-eyebrow"><span>Section 02 · Los Mejores Miradores del Monte Fuji Dentro</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Los Mejores Miradores del Monte Fuji Dentro</span></div>
             <h2 id="section-02-los-mejores-miradores-del-monte-fuji-dentro" className="scroll-mt-20">
               Los Mejores Miradores del Monte Fuji Dentro de Tokio
             </h2>
@@ -151,7 +151,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </p>
 
             {/* La mejor hora del día */}
-            <div className="section-eyebrow"><span>Section 03 · La Mejor Hora del Día para Ver el Monte Fuji</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · La Mejor Hora del Día para Ver el Monte Fuji</span></div>
             <h2 id="section-03-la-mejor-hora-del-día-para-ver-el-monte-fuji" className="scroll-mt-20">
               La Mejor Hora del Día para Ver el Monte Fuji
             </h2>
@@ -181,7 +181,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </p>
 
             {/* Fuji en la cultura japonesa */}
-            <div className="section-eyebrow"><span>Section 04 · Fuji-san en la Cultura Japonesa</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Fuji-san en la Cultura Japonesa</span></div>
             <h2 id="section-04-fuji-san-en-la-cultura-japonesa" className="scroll-mt-20">
               Fuji-san en la Cultura Japonesa (Por Qué Nos Obsesiona)
             </h2>
@@ -386,7 +386,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </p>
 
             {/* Preguntas frecuentes */}
-            <div className="section-eyebrow"><span>Sección 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas Frecuentes
             </h2>

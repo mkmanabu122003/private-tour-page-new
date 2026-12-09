@@ -69,7 +69,7 @@ const EsGuiaShinjuku = () => {
             </p>
 
             {/* Orientarse */}
-            <div className="section-eyebrow"><span>Section 01 · Orientarse</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Orientarse</span></div>
             <h2 id="section-01-orientarse" className="scroll-mt-20">
               Orientarse: Los Dos Lados de Shinjuku
             </h2>
@@ -100,7 +100,7 @@ const EsGuiaShinjuku = () => {
             </figure>
 
             {/* Golden Gai */}
-            <div className="section-eyebrow"><span>Section 02 · Golden Gai</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Golden Gai</span></div>
             <h2 id="section-02-golden-gai" className="scroll-mt-20">
               Golden Gai: El Distrito de Bares Más Íntimo del Mundo
             </h2>
@@ -134,7 +134,7 @@ const EsGuiaShinjuku = () => {
             <InlineCTAEs />
 
             {/* Omoide Yokocho */}
-            <div className="section-eyebrow"><span>Section 03 · Omoide Yokocho</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Omoide Yokocho</span></div>
             <h2 id="section-03-omoide-yokocho" className="scroll-mt-20">
               Omoide Yokocho (Callejón de los Recuerdos)
             </h2>
@@ -163,7 +163,7 @@ const EsGuiaShinjuku = () => {
             </figure>
 
             {/* Shinjuku Gyoen */}
-            <div className="section-eyebrow"><span>Section 04 · Shinjuku Gyoen</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Shinjuku Gyoen</span></div>
             <h2 id="section-04-shinjuku-gyoen" className="scroll-mt-20">
               Shinjuku Gyoen: Un Oasis Inesperado
             </h2>
@@ -178,7 +178,7 @@ const EsGuiaShinjuku = () => {
             </p>
 
             {/* Kabukicho */}
-            <div className="section-eyebrow"><span>Section 05 · Kabukicho</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Kabukicho</span></div>
             <h2 id="section-05-kabukicho" className="scroll-mt-20">
               Kabukicho: La Capital del Entretenimiento de Tokio
             </h2>
@@ -194,7 +194,7 @@ const EsGuiaShinjuku = () => {
             </p>
 
             {/* Dónde Comer */}
-            <div className="section-eyebrow"><span>Section 06 · Dónde Comer en Shinjuku</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Dónde Comer en Shinjuku</span></div>
             <h2 id="section-06-dónde-comer-en-shinjuku" className="scroll-mt-20">
               Dónde Comer en Shinjuku
             </h2>
@@ -244,7 +244,7 @@ const EsGuiaShinjuku = () => {
             </ul>
 
             {/* Consejos Prácticos */}
-            <div className="section-eyebrow"><span>Section 07 · Consejos Prácticos para Visitar Shinjuku</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Consejos Prácticos para Visitar Shinjuku</span></div>
             <h2 id="section-07-consejos-prácticos-para-visitar-shinjuku" className="scroll-mt-20">
               Consejos Prácticos para Visitar Shinjuku
             </h2>
@@ -264,7 +264,7 @@ const EsGuiaShinjuku = () => {
             </ul>
 
             {/* Shinjuku según la Hora del Día */}
-            <div className="section-eyebrow"><span>Section 08 · Shinjuku según la Hora del Día</span></div>
+            <div className="section-eyebrow"><span>Sección 08 · Shinjuku según la Hora del Día</span></div>
             <h2 id="section-08-shinjuku-según-la-hora-del-día" className="scroll-mt-20">
               Shinjuku según la Hora del Día: La Agenda de un Local
             </h2>
@@ -297,7 +297,7 @@ const EsGuiaShinjuku = () => {
             </p>
 
             {/* Lugares Ocultos */}
-            <div className="section-eyebrow"><span>Section 09 · Lugares Ocultos de Shinjuku que la Mayoría</span></div>
+            <div className="section-eyebrow"><span>Sección 09 · Lugares Ocultos de Shinjuku que la Mayoría</span></div>
             <h2 id="section-09-lugares-ocultos-de-shinjuku-que-la-mayoría" className="scroll-mt-20">
               Lugares Ocultos de Shinjuku que la Mayoría de los Turistas se Pierden
             </h2>
@@ -323,7 +323,7 @@ const EsGuiaShinjuku = () => {
             </ul>
 
             {/* Shinjuku vs. Shibuya */}
-            <div className="section-eyebrow"><span>Section 10 · Shinjuku vs. Shibuya</span></div>
+            <div className="section-eyebrow"><span>Sección 10 · Shinjuku vs. Shibuya</span></div>
             <h2 id="section-10-shinjuku-vs-shibuya" className="scroll-mt-20">
               Shinjuku vs. Shibuya: ¿Cuál Deberías Visitar?
             </h2>
@@ -353,7 +353,7 @@ const EsGuiaShinjuku = () => {
             </p>
 
             {/* Guía de Supervivencia de la Estación */}
-            <div className="section-eyebrow"><span>Section 11 · Moverse por Shinjuku</span></div>
+            <div className="section-eyebrow"><span>Sección 11 · Moverse por Shinjuku</span></div>
             <h2 id="section-11-moverse-por-shinjuku" className="scroll-mt-20">
               Moverse por Shinjuku: Guía de Supervivencia de la Estación
             </h2>
@@ -415,7 +415,7 @@ const EsGuiaShinjuku = () => {
 
             {/* FAQ Section */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 12 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 12 · Preguntas Frecuentes</span></div>
               <h2 id="section-12-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

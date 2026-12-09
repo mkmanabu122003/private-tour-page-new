@@ -67,7 +67,7 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* Asakusa a las 7 de la mañana */}
-            <div className="section-eyebrow"><span>Section 01 · Asakusa a las 7 de la Mañana</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Asakusa a las 7 de la Mañana</span></div>
             <h2 id="section-01-asakusa-a-las-7-de-la-mañana" className="scroll-mt-20">
               Asakusa a las 7 de la Mañana: Otro Mundo
             </h2>
@@ -100,7 +100,7 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* Qué ver en Asakusa */}
-            <div className="section-eyebrow"><span>Section 02 · Qué Ver en Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Qué Ver en Asakusa</span></div>
             <h2 id="section-02-qué-ver-en-asakusa" className="scroll-mt-20">
               Qué Ver en Asakusa (Más Allá de lo Obvio)
             </h2>
@@ -137,7 +137,7 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* Qué evitar en Asakusa */}
-            <div className="section-eyebrow"><span>Section 03 · Qué Evitar en Asakusa</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué Evitar en Asakusa</span></div>
             <h2 id="section-03-qué-evitar-en-asakusa" className="scroll-mt-20">
               Qué Evitar en Asakusa
             </h2>
@@ -167,7 +167,7 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* Dónde comer */}
-            <div className="section-eyebrow"><span>Section 04 · Dónde Comer en Asakusa Como un Local</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Dónde Comer en Asakusa Como un Local</span></div>
             <h2 id="section-04-dónde-comer-en-asakusa-como-un-local" className="scroll-mt-20">
               Dónde Comer en Asakusa Como un Local
             </h2>
@@ -201,7 +201,7 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* Cómo llegar */}
-            <div className="section-eyebrow"><span>Section 05 · Cómo Llegar y Cuánto Tiempo Dedicar</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cómo Llegar y Cuánto Tiempo Dedicar</span></div>
             <h2 id="section-05-cómo-llegar-y-cuánto-tiempo-dedicar" className="scroll-mt-20">
               Cómo Llegar y Cuánto Tiempo Dedicar
             </h2>
@@ -225,7 +225,7 @@ const EsAsakusaTokioGuia = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas Frecuentes Sobre Asakusa
             </h2>

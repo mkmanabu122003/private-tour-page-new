@@ -77,7 +77,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             </p>
 
             {/* Qué es Yokohama */}
-            <div className="section-eyebrow"><span>Section 01 · Qué es Yokohama</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Qué es Yokohama</span></div>
             <h2 id="section-01-qué-es-yokohama" className="scroll-mt-20">
               Qué es Yokohama (y por qué es diferente de Tokio)
             </h2>
@@ -95,7 +95,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             </p>
 
             {/* Qué ver */}
-            <div className="section-eyebrow"><span>Section 02 · Qué ver</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Qué ver</span></div>
             <h2 id="section-02-qué-ver" className="scroll-mt-20">
               Qué ver: Chinatown, el paseo marítimo y el jardín Sankeien
             </h2>
@@ -136,7 +136,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             </p>
 
             {/* Cuánto tiempo necesitas */}
-            <div className="section-eyebrow"><span>Section 03 · ¿Cuánto tiempo necesitas realmente?</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · ¿Cuánto tiempo necesitas realmente?</span></div>
             <h2 id="section-03-cuánto-tiempo-necesitas-realmente" className="scroll-mt-20">
               ¿Cuánto tiempo necesitas realmente?
             </h2>
@@ -159,7 +159,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             </p>
 
             {/* Comparativa */}
-            <div className="section-eyebrow"><span>Section 04 · Yokohama vs. Kamakura vs. Kawagoe</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Yokohama vs. Kamakura vs. Kawagoe</span></div>
             <h2 id="section-04-yokohama-vs-kamakura-vs-kawagoe" className="scroll-mt-20">
               Yokohama vs. Kamakura vs. Kawagoe: ¿Cuál elegir?
             </h2>
@@ -184,7 +184,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
             </p>
 
             {/* Cómo combinar */}
-            <div className="section-eyebrow"><span>Section 05 · Cómo combinar Yokohama con otros destinos</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Cómo combinar Yokohama con otros destinos</span></div>
             <h2 id="section-05-cómo-combinar-yokohama-con-otros-destinos" className="scroll-mt-20">
               Cómo combinar Yokohama con otros destinos
             </h2>
@@ -230,7 +230,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
 
             {/* FAQ */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas frecuentes</h2>
               <div className="faq-block space-y-8">
                 <div>

@@ -71,7 +71,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Sección 01: Comparación rápida */}
-                <div className="section-eyebrow"><span>Section 01 · Comparación rápida</span></div>
+                <div className="section-eyebrow"><span>Sección 01 · Comparación rápida</span></div>
                 <h2 id="section-01-comparacion-rapida" className="scroll-mt-20">
                   Comparación rápida: 3 puntos de partida
                 </h2>
@@ -116,7 +116,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Ruta 1: desde la estación Ginza */}
-                <div className="section-eyebrow"><span>Section 02 · Ruta 1 &mdash; Estación Ginza</span></div>
+                <div className="section-eyebrow"><span>Sección 02 · Ruta 1 &mdash; Estación Ginza</span></div>
                 <h2 id="section-02-ruta-1-estacion-ginza" className="scroll-mt-20">
                   Ruta 1 &mdash; Desde la estación Ginza (15 min, la caminata clásica)
                 </h2>
@@ -152,7 +152,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Ruta 2: desde Higashi-Ginza */}
-                <div className="section-eyebrow"><span>Section 03 · Ruta 2 &mdash; Higashi-Ginza</span></div>
+                <div className="section-eyebrow"><span>Sección 03 · Ruta 2 &mdash; Higashi-Ginza</span></div>
                 <h2 id="section-03-ruta-2-higashi-ginza" className="scroll-mt-20">
                   Ruta 2 &mdash; Desde Higashi-Ginza (3 min, prácticamente has llegado)
                 </h2>
@@ -173,7 +173,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Ruta 3: desde Ginza-Itchome */}
-                <div className="section-eyebrow"><span>Section 04 · Ruta 3 &mdash; Ginza-Itchome</span></div>
+                <div className="section-eyebrow"><span>Sección 04 · Ruta 3 &mdash; Ginza-Itchome</span></div>
                 <h2 id="section-04-ruta-3-ginza-itchome" className="scroll-mt-20">
                   Ruta 3 &mdash; Desde Ginza-Itchome (~12&ndash;15 min, la opción tranquila)
                 </h2>
@@ -190,7 +190,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Qué verás en el camino */}
-                <div className="section-eyebrow"><span>Section 05 · Qué verás en el camino</span></div>
+                <div className="section-eyebrow"><span>Sección 05 · Qué verás en el camino</span></div>
                 <h2 id="section-05-que-veras-en-el-camino" className="scroll-mt-20">
                   Dos lugares gratuitos que pasarás
                 </h2>
@@ -239,7 +239,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Cuándo caminar */}
-                <div className="section-eyebrow"><span>Section 06 · Cuándo caminar</span></div>
+                <div className="section-eyebrow"><span>Sección 06 · Cuándo caminar</span></div>
                 <h2 id="section-06-cuando-caminar" className="scroll-mt-20">
                   Cuándo caminar: consejos de horario
                 </h2>
@@ -265,7 +265,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Cuándo NO caminar */}
-                <div className="section-eyebrow"><span>Section 07 · Cuándo NO caminar</span></div>
+                <div className="section-eyebrow"><span>Sección 07 · Cuándo NO caminar</span></div>
                 <h2 id="section-07-cuando-no-caminar" className="scroll-mt-20">
                   Cuándo NO caminar: la alternativa de 5 minutos en metro
                 </h2>
@@ -286,7 +286,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* ¿Volver a pie? */}
-                <div className="section-eyebrow"><span>Section 08 · ¿Volver a pie?</span></div>
+                <div className="section-eyebrow"><span>Sección 08 · ¿Volver a pie?</span></div>
                 <h2 id="section-08-volver-a-pie" className="scroll-mt-20">
                   ¿Volver a pie de Tsukiji a Ginza?
                 </h2>
@@ -302,7 +302,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </p>
 
                 {/* Preguntas frecuentes */}
-                <div className="section-eyebrow"><span>Section 09 · Preguntas frecuentes</span></div>
+                <div className="section-eyebrow"><span>Sección 09 · Preguntas frecuentes</span></div>
                 <h2 id="section-09-preguntas-frecuentes" className="scroll-mt-20">
                   Preguntas frecuentes
                 </h2>
@@ -356,7 +356,7 @@ const EsDeGinzaATsukijiAPie = () => {
                 </div>
 
                 {/* Artículos relacionados */}
-                <div className="section-eyebrow"><span>Section 10 · Artículos relacionados</span></div>
+                <div className="section-eyebrow"><span>Sección 10 · Artículos relacionados</span></div>
                 <h2 id="section-10-articulos-relacionados" className="scroll-mt-20">
                   Artículos relacionados
                 </h2>

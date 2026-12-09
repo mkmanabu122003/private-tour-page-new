@@ -66,7 +66,7 @@ const EsTokioConNinosTourFamiliar = () => {
             </p>
 
             {/* Los Retos */}
-            <div className="section-eyebrow"><span>Section 01 · Los Retos Reales</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Los Retos Reales</span></div>
             <h2 id="section-01-los-retos-reales" className="scroll-mt-20">
               Los Retos Reales (Y Cómo Resolverlos)
             </h2>
@@ -128,7 +128,7 @@ const EsTokioConNinosTourFamiliar = () => {
             />
 
             {/* Mejores Lugares de Tokio para Familias */}
-            <div className="section-eyebrow"><span>Section 02 · Mejores Lugares de Tokio para Familias</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Mejores Lugares de Tokio para Familias</span></div>
             <h2 id="section-02-mejores-lugares-de-tokio-para-familias" className="scroll-mt-20">
               Mejores Lugares de Tokio para Familias
             </h2>
@@ -188,7 +188,7 @@ const EsTokioConNinosTourFamiliar = () => {
             />
 
             {/* Qué Hace Diferente un Guía Familiar */}
-            <div className="section-eyebrow"><span>Section 03 · Qué Hace Diferente un Guía para Familias</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué Hace Diferente un Guía para Familias</span></div>
             <h2 id="section-03-qué-hace-diferente-un-guía-para-familias" className="scroll-mt-20">
               Qué Hace Diferente un Guía para Familias
             </h2>
@@ -215,7 +215,7 @@ const EsTokioConNinosTourFamiliar = () => {
             </ul>
 
             {/* Itinerario Familiar de 3 Días */}
-            <div className="section-eyebrow"><span>Section 04 · Itinerario Familiar de 3 Días</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Itinerario Familiar de 3 Días</span></div>
             <h2 id="section-04-itinerario-familiar-de-3-días" className="scroll-mt-20">
               Itinerario Familiar de 3 Días (Edades 4-10)
             </h2>
@@ -302,7 +302,7 @@ const EsTokioConNinosTourFamiliar = () => {
             />
 
             {/* Precios para Familias */}
-            <div className="section-eyebrow"><span>Section 05 · ¿Cuánto Cuesta para Familias?</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · ¿Cuánto Cuesta para Familias?</span></div>
             <h2 id="section-05-cuánto-cuesta-para-familias" className="scroll-mt-20">
               ¿Cuánto Cuesta para Familias?
             </h2>
@@ -335,7 +335,7 @@ const EsTokioConNinosTourFamiliar = () => {
 
             {/* CTA Principal */}
             <div className="bg-secondary/50 rounded-lg p-8 mt-12">
-              <div className="section-eyebrow"><span>Section 06 · Cada Familia Es Diferente</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · Cada Familia Es Diferente</span></div>
               <h2 id="section-06-cada-familia-es-diferente" className="scroll-mt-20">
                 Cada Familia Es Diferente
               </h2>
@@ -354,7 +354,7 @@ const EsTokioConNinosTourFamiliar = () => {
             </div>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas Frecuentes: Tokio con Niños
             </h2>

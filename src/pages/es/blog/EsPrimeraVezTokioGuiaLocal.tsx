@@ -63,7 +63,7 @@ const EsPrimeraVezTokioGuiaLocal = () => {
             </p>
 
             {/* Un día real con guía */}
-            <div className="section-eyebrow"><span>Section 01 · Un Día Real con Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Un Día Real con Guía</span></div>
             <h2 id="section-01-un-día-real-con-guía" className="scroll-mt-20">
               Un Día Real con Guía (De Tsukiji a Asakusa)
             </h2>
@@ -120,7 +120,7 @@ const EsPrimeraVezTokioGuiaLocal = () => {
             </div>
 
             {/* El valor oculto */}
-            <div className="section-eyebrow"><span>Section 02 · El Valor Que No Se Ve</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · El Valor Que No Se Ve</span></div>
             <h2 id="section-02-el-valor-que-no-se-ve" className="scroll-mt-20">
               El Valor Que No Se Ve
             </h2>
@@ -155,7 +155,7 @@ const EsPrimeraVezTokioGuiaLocal = () => {
             </p>
 
             {/* Cuándo NO necesitas un guía */}
-            <div className="section-eyebrow"><span>Section 03 · Cuándo NO Necesitas un Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Cuándo NO Necesitas un Guía</span></div>
             <h2 id="section-03-cuándo-no-necesitas-un-guía" className="scroll-mt-20">
               Cuándo NO Necesitas un Guía
             </h2>
@@ -178,7 +178,7 @@ const EsPrimeraVezTokioGuiaLocal = () => {
             </ul>
 
             {/* Cuándo un guía cambia todo */}
-            <div className="section-eyebrow"><span>Section 04 · Cuándo un Guía Cambia Todo</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cuándo un Guía Cambia Todo</span></div>
             <h2 id="section-04-cuándo-un-guía-cambia-todo" className="scroll-mt-20">
               Cuándo un Guía Cambia Todo
             </h2>
@@ -201,7 +201,7 @@ const EsPrimeraVezTokioGuiaLocal = () => {
             </ul>
 
             {/* Nota personal */}
-            <div className="section-eyebrow"><span>Section 05 · Una Nota Personal</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Una Nota Personal</span></div>
             <h2 id="section-05-una-nota-personal" className="scroll-mt-20">
               Una Nota Personal
             </h2>
@@ -225,7 +225,7 @@ const EsPrimeraVezTokioGuiaLocal = () => {
 
             {/* CTA */}
             <div className="bg-secondary/50 rounded-lg p-8 mt-12">
-              <div className="section-eyebrow"><span>Section 06 · ¿Es Tu Primera Vez en Tokio?</span></div>
+              <div className="section-eyebrow"><span>Sección 06 · ¿Es Tu Primera Vez en Tokio?</span></div>
               <h2 id="section-06-es-tu-primera-vez-en-tokio" className="scroll-mt-20">
                 ¿Es Tu Primera Vez en Tokio?
               </h2>

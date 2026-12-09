@@ -79,7 +79,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </p>
 
             {/* Parada 1: Mercado exterior de Tsukiji */}
-            <div className="section-eyebrow"><span>Section 01 · Parada 1</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Parada 1</span></div>
             <h2 id="section-01-parada-1" className="scroll-mt-20">
               Parada 1: Mercado Exterior de Tsukiji (9:00 - 10:30)
             </h2>
@@ -111,7 +111,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </p>
 
             {/* Parada 2: Zona del templo Tsukiji Honganji */}
-            <div className="section-eyebrow"><span>Section 02 · Parada 2</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Parada 2</span></div>
             <h2 id="section-02-parada-2" className="scroll-mt-20">
               Parada 2: Zona del Templo Tsukiji Honganji (10:30 - 11:00)
             </h2>
@@ -137,7 +137,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </figure>
 
             {/* Desvío opcional: Jardines Hamarikyu */}
-            <div className="section-eyebrow"><span>Section 03 · Desvío Opcional: Jardines Hamarikyu (Añade 60</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Desvío Opcional: Jardines Hamarikyu (Añade 60</span></div>
             <h2 id="section-03-desvío-opcional-jardines-hamarikyu-añade-60" className="scroll-mt-20">
               Desvío Opcional: Jardines Hamarikyu (Añade 60–90 min)
             </h2>
@@ -181,7 +181,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </ul>
 
             {/* Parada 3: Caminata hacia las callejuelas de Ginza */}
-            <div className="section-eyebrow"><span>Section 04 · Parada 3</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Parada 3</span></div>
             <h2 id="section-04-parada-3" className="scroll-mt-20">
               Parada 3: Caminata Hacia las Callejuelas de Ginza (11:00 - 12:00)
             </h2>
@@ -196,7 +196,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </p>
 
             {/* Parada 4: Callejón de izakayas en Yurakucho */}
-            <div className="section-eyebrow"><span>Section 05 · Parada 4</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Parada 4</span></div>
             <h2 id="section-05-parada-4" className="scroll-mt-20">
               Parada 4: Callejón de Izakayas en Yurakucho (16:00 en adelante)
             </h2>
@@ -227,7 +227,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
                 Bajo las vías: los diminutos izakayas brillan bajo la línea elevada del JR entre Yurakucho y Shinbashi
               </figcaption>
             </figure>
-            <div className="section-eyebrow"><span>Section 06 · Parada 5: Shinbashi</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Parada 5: Shinbashi</span></div>
             <h2 id="section-06-parada-5-shinbashi" className="scroll-mt-20">
               Parada 5: Shinbashi — El Tramo Más Profundo (17:30 en adelante)
             </h2>
@@ -275,7 +275,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </p>
 
             {/* Solo vs. Con un guía */}
-            <div className="section-eyebrow"><span>Section 07 · Solo vs. Con un Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Solo vs. Con un Guía</span></div>
             <h2 id="section-07-solo-vs-con-un-guía" className="scroll-mt-20">
               Solo vs. Con un Guía
             </h2>
@@ -301,7 +301,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
             </ul>
 
             {/* Información práctica */}
-            <div className="section-eyebrow"><span>Section 08 · Información Práctica</span></div>
+            <div className="section-eyebrow"><span>Sección 08 · Información Práctica</span></div>
             <h2 id="section-08-información-práctica" className="scroll-mt-20">
               Información Práctica
             </h2>

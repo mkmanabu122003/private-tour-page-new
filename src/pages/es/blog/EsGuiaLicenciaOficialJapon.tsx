@@ -59,7 +59,7 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             {/* Qué es la licencia */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Qué es la licencia de guía oficial en Japón?</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Qué es la licencia de guía oficial en Japón?</span></div>
             <h2 id="section-01-qué-es-la-licencia-de-guía-oficial-en-japón" className="scroll-mt-20">
               ¿Qué es la licencia de guía oficial en Japón?
             </h2>
@@ -92,7 +92,7 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             {/* Licencia vs sin licencia */}
-            <div className="section-eyebrow"><span>Section 02 · Guía con licencia vs. guía sin licencia</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Guía con licencia vs. guía sin licencia</span></div>
             <h2 id="section-02-guía-con-licencia-vs-guía-sin-licencia" className="scroll-mt-20">
               Guía con licencia vs. guía sin licencia: las diferencias reales
             </h2>
@@ -122,7 +122,7 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             {/* Por qué debería importarte */}
-            <div className="section-eyebrow"><span>Section 03 · ¿Por qué debería importarte como viajero?</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · ¿Por qué debería importarte como viajero?</span></div>
             <h2 id="section-03-por-qué-debería-importarte-como-viajero" className="scroll-mt-20">
               ¿Por qué debería importarte como viajero?
             </h2>
@@ -152,7 +152,7 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             {/* Cómo verificar */}
-            <div className="section-eyebrow"><span>Section 04 · Cómo verificar si un guía tiene licencia</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo verificar si un guía tiene licencia</span></div>
             <h2 id="section-04-cómo-verificar-si-un-guía-tiene-licencia" className="scroll-mt-20">
               Cómo verificar si un guía tiene licencia
             </h2>
@@ -179,7 +179,7 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             {/* Mi experiencia */}
-            <div className="section-eyebrow"><span>Section 05 · Mi experiencia obteniendo la licencia</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Mi experiencia obteniendo la licencia</span></div>
             <h2 id="section-05-mi-experiencia-obteniendo-la-licencia" className="scroll-mt-20">
               Mi experiencia obteniendo la licencia
             </h2>
@@ -206,7 +206,7 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre guías con licencia en Japón
             </h2>

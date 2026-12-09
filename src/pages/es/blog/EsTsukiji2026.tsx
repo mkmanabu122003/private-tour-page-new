@@ -58,7 +58,7 @@ const EsTsukiji2026 = () => {
             </p>
 
             {/* Mi mañana típica en Tsukiji */}
-            <div className="section-eyebrow"><span>Section 01 · Mi mañana típica en Tsukiji</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Mi mañana típica en Tsukiji</span></div>
             <h2 id="section-01-mi-mañana-típica-en-tsukiji" className="scroll-mt-20">
               Mi mañana típica en Tsukiji (el diario de un guía)
             </h2>
@@ -88,7 +88,7 @@ const EsTsukiji2026 = () => {
             </p>
 
             {/* Los 7 bocados imprescindibles */}
-            <div className="section-eyebrow"><span>Section 02 · Los 7 bocados imprescindibles en 2026</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Los 7 bocados imprescindibles en 2026</span></div>
             <h2 id="section-02-los-7-bocados-imprescindibles-en-2026" className="scroll-mt-20">
               Los 7 bocados imprescindibles en 2026
             </h2>
@@ -146,7 +146,7 @@ const EsTsukiji2026 = () => {
             </p>
 
             {/* Lo nuevo en Tsukiji este año */}
-            <div className="section-eyebrow"><span>Section 03 · Lo nuevo en Tsukiji este año</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Lo nuevo en Tsukiji este año</span></div>
             <h2 id="section-03-lo-nuevo-en-tsukiji-este-año" className="scroll-mt-20">
               Lo nuevo en Tsukiji este año
             </h2>
@@ -169,7 +169,7 @@ const EsTsukiji2026 = () => {
             </p>
 
             {/* Presupuesto real */}
-            <div className="section-eyebrow"><span>Section 04 · Presupuesto real</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Presupuesto real</span></div>
             <h2 id="section-04-presupuesto-real" className="scroll-mt-20">
               Presupuesto real: cuánto gasto yo en una mañana
             </h2>
@@ -199,7 +199,7 @@ const EsTsukiji2026 = () => {
             </p>
 
             {/* Preguntas frecuentes */}
-            <div className="section-eyebrow"><span>Section 05 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Preguntas Frecuentes</span></div>
             <h2 id="section-05-faq" className="scroll-mt-20">
               Preguntas frecuentes
             </h2>

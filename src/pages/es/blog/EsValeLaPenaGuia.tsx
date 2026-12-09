@@ -71,7 +71,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Cuándo Merece la Pena un Guía */}
-            <div className="section-eyebrow"><span>Section 01 · Cuándo Merece la Pena un Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Cuándo Merece la Pena un Guía</span></div>
             <h2 id="section-01-cuándo-merece-la-pena-un-guía" className="scroll-mt-20">
               Cuándo Merece la Pena un Guía
             </h2>
@@ -146,7 +146,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Cuándo Podrías No Necesitar un Guía */}
-            <div className="section-eyebrow"><span>Section 02 · Cuándo Podrías No Necesitar un Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Cuándo Podrías No Necesitar un Guía</span></div>
             <h2 id="section-02-cuándo-podrías-no-necesitar-un-guía" className="scroll-mt-20">
               Cuándo Podrías No Necesitar un Guía
             </h2>
@@ -176,7 +176,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Lo que Proporciona un Guía con Licencia */}
-            <div className="section-eyebrow"><span>Section 03 · Lo que un Guía con Licencia Ofrece y Google</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Lo que un Guía con Licencia Ofrece y Google</span></div>
             <h2 id="section-03-lo-que-un-guía-con-licencia-ofrece-y-google" className="scroll-mt-20">
               Lo que un Guía con Licencia Ofrece y Google No Puede
             </h2>
@@ -222,7 +222,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Cuánto Cuesta */}
-            <div className="section-eyebrow"><span>Section 04 · ¿Cuánto Cuesta un Guía Privado en Tokio?</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · ¿Cuánto Cuesta un Guía Privado en Tokio?</span></div>
             <h2 id="section-04-cuánto-cuesta-un-guía-privado-en-tokio" className="scroll-mt-20">
               ¿Cuánto Cuesta un Guía Privado en Tokio?
             </h2>
@@ -263,7 +263,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Guía Privado vs Plataformas de Reserva */}
-            <div className="section-eyebrow"><span>Section 05 · Guía Privado vs Plataformas de Reserva</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Guía Privado vs Plataformas de Reserva</span></div>
             <h2 id="section-05-guía-privado-vs-plataformas-de-reserva" className="scroll-mt-20">
               Guía Privado vs Plataformas de Reserva: GoWithGuide, Magical Trip, Viator y Otras
             </h2>
@@ -391,7 +391,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Guía con Licencia vs. sin Licencia */}
-            <div className="section-eyebrow"><span>Section 06 · Lo que Realmente Obtienes con un Guía con</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Lo que Realmente Obtienes con un Guía con</span></div>
             <h2 id="section-06-lo-que-realmente-obtienes-con-un-guía-con" className="scroll-mt-20">
               Lo que Realmente Obtienes con un Guía con Licencia vs. uno sin Licencia
             </h2>
@@ -433,7 +433,7 @@ const EsValeLaPenaGuia = () => {
             </ul>
 
             {/* Experiencias Reales de Huéspedes */}
-            <div className="section-eyebrow"><span>Section 07 · Experiencias Reales de Huéspedes</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Experiencias Reales de Huéspedes</span></div>
             <h2 id="section-07-experiencias-reales-de-huéspedes" className="scroll-mt-20">
               Experiencias Reales de Huéspedes: Cuando un Guía Marcó la Diferencia
             </h2>
@@ -457,7 +457,7 @@ const EsValeLaPenaGuia = () => {
             </div>
 
             {/* Cuándo No Necesitas un Guía */}
-            <div className="section-eyebrow"><span>Section 08 · Cuándo No Necesitas un Guía</span></div>
+            <div className="section-eyebrow"><span>Sección 08 · Cuándo No Necesitas un Guía</span></div>
             <h2 id="section-08-cuándo-no-necesitas-un-guía" className="scroll-mt-20">
               Cuándo No Necesitas un Guía
             </h2>
@@ -480,7 +480,7 @@ const EsValeLaPenaGuia = () => {
             </p>
 
             {/* Cómo Elegir el Guía Adecuado */}
-            <div className="section-eyebrow"><span>Section 09 · Cómo Elegir el Guía Adecuado en Tokio</span></div>
+            <div className="section-eyebrow"><span>Sección 09 · Cómo Elegir el Guía Adecuado en Tokio</span></div>
             <h2 id="section-09-cómo-elegir-el-guía-adecuado-en-tokio" className="scroll-mt-20">
               Cómo Elegir el Guía Adecuado en Tokio
             </h2>
@@ -526,7 +526,7 @@ const EsValeLaPenaGuia = () => {
 
             {/* Sección de Preguntas Frecuentes */}
             <div className="mt-16">
-              <div className="section-eyebrow"><span>Section 10 · FAQ</span></div>
+              <div className="section-eyebrow"><span>Sección 10 · Preguntas Frecuentes</span></div>
               <h2 id="section-10-faq" className="scroll-mt-20">
                 Preguntas Frecuentes
               </h2>

@@ -65,7 +65,7 @@ const EsGuiaShibuyaHarajuku = () => {
             </p>
 
             {/* Cruce de Shibuya */}
-            <div className="section-eyebrow"><span>Section 01 · Cruce de Shibuya</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Cruce de Shibuya</span></div>
             <h2 id="section-01-cruce-de-shibuya" className="scroll-mt-20">
               Cruce de Shibuya: Cómo Disfrutarlo de Verdad
             </h2>
@@ -96,7 +96,7 @@ const EsGuiaShibuyaHarajuku = () => {
             </p>
 
             {/* Más Allá del Cruce */}
-            <div className="section-eyebrow"><span>Section 02 · Más Allá del Cruce</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Más Allá del Cruce</span></div>
             <h2 id="section-02-más-allá-del-cruce" className="scroll-mt-20">
               Más Allá del Cruce: Los Secretos Mejor Guardados de Shibuya
             </h2>
@@ -148,7 +148,7 @@ const EsGuiaShibuyaHarajuku = () => {
             <InlineCTAEs href="/es/tours/shibuya-harajuku" />
 
             {/* Harajuku */}
-            <div className="section-eyebrow"><span>Section 03 · Harajuku</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Harajuku</span></div>
             <h2 id="section-03-harajuku" className="scroll-mt-20">
               Harajuku: Más que la Calle Takeshita
             </h2>
@@ -238,7 +238,7 @@ const EsGuiaShibuyaHarajuku = () => {
             </p>
 
             {/* Dónde Comer */}
-            <div className="section-eyebrow"><span>Section 04 · Dónde Comer</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Dónde Comer</span></div>
             <h2 id="section-04-dónde-comer" className="scroll-mt-20">
               Dónde Comer
             </h2>
@@ -261,7 +261,7 @@ const EsGuiaShibuyaHarajuku = () => {
             </p>
 
             {/* Planes Nocturnos */}
-            <div className="section-eyebrow"><span>Section 05 · Planes Nocturnos</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Planes Nocturnos</span></div>
             <h2 id="section-05-planes-nocturnos" className="scroll-mt-20">
               Planes Nocturnos
             </h2>

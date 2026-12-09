@@ -61,7 +61,7 @@ const EsTemplosFamososJapon = () => {
             </p>
 
             {/* Templo vs. Santuario */}
-            <div className="section-eyebrow"><span>Section 01 · Templo vs. Santuario</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Templo vs. Santuario</span></div>
             <h2 id="section-01-templo-vs-santuario" className="scroll-mt-20">
               Templo vs. Santuario: la Diferencia que Casi Nadie Entiende
             </h2>
@@ -97,7 +97,7 @@ const EsTemplosFamososJapon = () => {
             </p>
 
             {/* Los 5 templos más famosos */}
-            <div className="section-eyebrow"><span>Section 02 · Los 5 Templos Más Famosos de Japón</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Los 5 Templos Más Famosos de Japón</span></div>
             <h2 id="section-02-los-5-templos-más-famosos-de-japón" className="scroll-mt-20">
               Los 5 Templos Más Famosos de Japón
             </h2>
@@ -141,7 +141,7 @@ const EsTemplosFamososJapon = () => {
             </p>
 
             {/* Los 5 santuarios */}
-            <div className="section-eyebrow"><span>Section 03 · Los 5 Santuarios que Debes Conocer</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Los 5 Santuarios que Debes Conocer</span></div>
             <h2 id="section-03-los-5-santuarios-que-debes-conocer" className="scroll-mt-20">
               Los 5 Santuarios que Debes Conocer
             </h2>
@@ -185,7 +185,7 @@ const EsTemplosFamososJapon = () => {
             </p>
 
             {/* Cómo comportarse */}
-            <div className="section-eyebrow"><span>Section 04 · Cómo Comportarse en Templos y Santuarios</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Cómo Comportarse en Templos y Santuarios</span></div>
             <h2 id="section-04-cómo-comportarse-en-templos-y-santuarios" className="scroll-mt-20">
               Cómo Comportarse en Templos y Santuarios
             </h2>
@@ -219,7 +219,7 @@ const EsTemplosFamososJapon = () => {
             </p>
 
             {/* Recomendación según itinerario */}
-            <div className="section-eyebrow"><span>Section 05 · Mi Recomendación</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Mi Recomendación</span></div>
             <h2 id="section-05-mi-recomendación" className="scroll-mt-20">
               Mi Recomendación: Cuáles Visitar Según tu Itinerario
             </h2>
@@ -241,7 +241,7 @@ const EsTemplosFamososJapon = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas Frecuentes Sobre los Templos Famosos de Japón
             </h2>

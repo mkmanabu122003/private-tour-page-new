@@ -67,7 +67,7 @@ const EsKamakuraDesdeTokio = () => {
             </p>
 
             {/* Por qué Kamakura merece un día completo */}
-            <div className="section-eyebrow"><span>Section 01 · Por qué Kamakura merece un día completo</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Por qué Kamakura merece un día completo</span></div>
             <h2 id="section-01-por-qué-kamakura-merece-un-día-completo" className="scroll-mt-20">
               Por qué Kamakura merece un día completo
             </h2>
@@ -90,7 +90,7 @@ const EsKamakuraDesdeTokio = () => {
             </p>
 
             {/* Cómo ir de Tokio a Kamakura */}
-            <div className="section-eyebrow"><span>Section 02 · Cómo ir de Tokio a Kamakura</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Cómo ir de Tokio a Kamakura</span></div>
             <h2 id="section-02-cómo-ir-de-tokio-a-kamakura" className="scroll-mt-20">
               Cómo ir de Tokio a Kamakura
             </h2>
@@ -122,7 +122,7 @@ const EsKamakuraDesdeTokio = () => {
             <InlineCTAEs href="/es/tours/kamakura" />
 
             {/* Qué ver en Kamakura */}
-            <div className="section-eyebrow"><span>Section 03 · Qué ver en Kamakura</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Qué ver en Kamakura</span></div>
             <h2 id="section-03-qué-ver-en-kamakura" className="scroll-mt-20">
               Qué ver en Kamakura (mi ruta recomendada)
             </h2>
@@ -159,7 +159,7 @@ const EsKamakuraDesdeTokio = () => {
             </p>
 
             {/* Dónde comer en Kamakura */}
-            <div className="section-eyebrow"><span>Section 04 · Dónde comer en Kamakura</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Dónde comer en Kamakura</span></div>
             <h2 id="section-04-dónde-comer-en-kamakura" className="scroll-mt-20">
               Dónde comer en Kamakura
             </h2>
@@ -197,7 +197,7 @@ const EsKamakuraDesdeTokio = () => {
             </p>
 
             {/* Los errores que veo en mis clientes */}
-            <div className="section-eyebrow"><span>Section 05 · Los errores que veo en mis clientes</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Los errores que veo en mis clientes</span></div>
             <h2 id="section-05-los-errores-que-veo-en-mis-clientes" className="scroll-mt-20">
               Los errores que veo en mis clientes
             </h2>
@@ -227,7 +227,7 @@ const EsKamakuraDesdeTokio = () => {
             </p>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 06 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
             <h2 id="section-06-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre Kamakura desde Tokio
             </h2>

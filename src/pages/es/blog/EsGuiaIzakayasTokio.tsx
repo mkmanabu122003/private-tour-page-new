@@ -61,7 +61,7 @@ const EsGuiaIzakayasTokio = () => {
             </p>
 
             {/* Qué es una izakaya */}
-            <div className="section-eyebrow"><span>Section 01 · ¿Qué es exactamente una izakaya?</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · ¿Qué es exactamente una izakaya?</span></div>
             <h2 id="section-01-qué-es-exactamente-una-izakaya" className="scroll-mt-20">
               ¿Qué es exactamente una izakaya?
             </h2>
@@ -76,7 +76,7 @@ const EsGuiaIzakayasTokio = () => {
             </p>
 
             {/* Las 5 zonas */}
-            <div className="section-eyebrow"><span>Section 02 · 5 zonas de izakayas a las que llevo a mis clientes</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · 5 zonas de izakayas a las que llevo a mis clientes</span></div>
             <h2 id="section-02-5-zonas-de-izakayas-a-las-que-llevo-a-mis-cliente" className="scroll-mt-20">
               5 zonas de izakayas a las que llevo a mis clientes
             </h2>
@@ -160,7 +160,7 @@ const EsGuiaIzakayasTokio = () => {
             </p>
 
             {/* Cómo pedir */}
-            <div className="section-eyebrow"><span>Section 03 · Cómo pedir en una izakaya</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Cómo pedir en una izakaya</span></div>
             <h2 id="section-03-cómo-pedir-en-una-izakaya" className="scroll-mt-20">
               Cómo pedir en una izakaya (sin pasar vergüenza)
             </h2>
@@ -190,7 +190,7 @@ const EsGuiaIzakayasTokio = () => {
             </p>
 
             {/* Cuánto gastar */}
-            <div className="section-eyebrow"><span>Section 04 · ¿Cuánto cuesta?</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · ¿Cuánto cuesta?</span></div>
             <h2 id="section-04-cuánto-cuesta" className="scroll-mt-20">
               ¿Cuánto cuesta?
             </h2>
@@ -222,7 +222,7 @@ const EsGuiaIzakayasTokio = () => {
             </div>
 
             {/* Por qué un guía */}
-            <div className="section-eyebrow"><span>Section 05 · Por qué en las izakayas es donde más importa</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Por qué en las izakayas es donde más importa</span></div>
             <h2 id="section-05-por-qué-en-las-izakayas-es-donde-más-importa" className="scroll-mt-20">
               Por qué en las izakayas es donde más importa tener un guía
             </h2>
@@ -243,7 +243,7 @@ const EsGuiaIzakayasTokio = () => {
             </p>
 
             {/* Consejos prácticos */}
-            <div className="section-eyebrow"><span>Section 06 · Consejos prácticos</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Consejos prácticos</span></div>
             <h2 id="section-06-consejos-prácticos" className="scroll-mt-20">
               Consejos prácticos
             </h2>

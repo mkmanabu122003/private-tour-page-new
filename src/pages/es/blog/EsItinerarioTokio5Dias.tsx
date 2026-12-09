@@ -64,7 +64,7 @@ const EsItinerarioTokio5Dias = () => {
             </p>
 
             {/* Antes de empezar */}
-            <div className="section-eyebrow"><span>Section 01 · Antes de empezar</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Antes de empezar</span></div>
             <h2 id="section-01-antes-de-empezar" className="scroll-mt-20">
               Antes de empezar: cómo usar este itinerario
             </h2>
@@ -87,7 +87,7 @@ const EsItinerarioTokio5Dias = () => {
             </p>
 
             {/* Día 1 */}
-            <div className="section-eyebrow"><span>Section 02 · Día 1: Asakusa, Ueno y el Tokio tradicional</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Día 1: Asakusa, Ueno y el Tokio tradicional</span></div>
             <h2 id="section-02-día-1-asakusa-ueno-y-el-tokio-tradicional" className="scroll-mt-20">
               Día 1: Asakusa, Ueno y el Tokio tradicional
             </h2>
@@ -127,7 +127,7 @@ const EsItinerarioTokio5Dias = () => {
             </div>
 
             {/* Día 2 */}
-            <div className="section-eyebrow"><span>Section 03 · Día 2: Shibuya, Harajuku y Shinjuku</span></div>
+            <div className="section-eyebrow"><span>Sección 03 · Día 2: Shibuya, Harajuku y Shinjuku</span></div>
             <h2 id="section-03-día-2-shibuya-harajuku-y-shinjuku" className="scroll-mt-20">
               Día 2: Shibuya, Harajuku y Shinjuku
             </h2>
@@ -166,7 +166,7 @@ const EsItinerarioTokio5Dias = () => {
             <InlineCTAEs />
 
             {/* Día 3 */}
-            <div className="section-eyebrow"><span>Section 04 · Día 3: Tsukiji, Ginza y el Tokio elegante</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Día 3: Tsukiji, Ginza y el Tokio elegante</span></div>
             <h2 id="section-04-día-3-tsukiji-ginza-y-el-tokio-elegante" className="scroll-mt-20">
               Día 3: Tsukiji, Ginza y el Tokio elegante
             </h2>
@@ -196,7 +196,7 @@ const EsItinerarioTokio5Dias = () => {
             </p>
 
             {/* Día 4 */}
-            <div className="section-eyebrow"><span>Section 05 · Día 4: Excursión de un día</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Día 4: Excursión de un día</span></div>
             <h2 id="section-05-día-4-excursión-de-un-día" className="scroll-mt-20">
               Día 4: Excursión de un día (Kamakura o Hakone)
             </h2>
@@ -236,7 +236,7 @@ const EsItinerarioTokio5Dias = () => {
             </div>
 
             {/* Día 5 */}
-            <div className="section-eyebrow"><span>Section 06 · Día 5: Yanaka, Nezu y el Tokio que nadie ve</span></div>
+            <div className="section-eyebrow"><span>Sección 06 · Día 5: Yanaka, Nezu y el Tokio que nadie ve</span></div>
             <h2 id="section-06-día-5-yanaka-nezu-y-el-tokio-que-nadie-ve" className="scroll-mt-20">
               Día 5: Yanaka, Nezu y el Tokio que nadie ve
             </h2>
@@ -273,7 +273,7 @@ const EsItinerarioTokio5Dias = () => {
             </div>
 
             {/* FAQ */}
-            <div className="section-eyebrow"><span>Section 07 · FAQ</span></div>
+            <div className="section-eyebrow"><span>Sección 07 · Preguntas Frecuentes</span></div>
             <h2 id="section-07-faq" className="scroll-mt-20">
               Preguntas frecuentes sobre un itinerario de 5 días en Tokio
             </h2>

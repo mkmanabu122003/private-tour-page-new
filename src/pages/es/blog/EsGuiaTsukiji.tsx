@@ -93,7 +93,7 @@ const EsGuiaTsukiji = () => {
             </div>
 
             {/* Tsukiji vs Toyosu */}
-            <div className="section-eyebrow"><span>Section 01 · Tsukiji vs Toyosu</span></div>
+            <div className="section-eyebrow"><span>Sección 01 · Tsukiji vs Toyosu</span></div>
             <h2 id="section-01-tsukiji-vs-toyosu" className="scroll-mt-20">
               Tsukiji vs Toyosu: ¿Cuál Deberías Visitar?
             </h2>
@@ -124,7 +124,7 @@ const EsGuiaTsukiji = () => {
             </p>
 
             {/* Qué Comer */}
-            <div className="section-eyebrow"><span>Section 02 · Qué Comer en Tsukiji</span></div>
+            <div className="section-eyebrow"><span>Sección 02 · Qué Comer en Tsukiji</span></div>
             <h2 id="section-02-qué-comer-en-tsukiji" className="scroll-mt-20">
               Qué Comer en Tsukiji
             </h2>
@@ -359,7 +359,7 @@ const EsGuiaTsukiji = () => {
             </figure>
 
             {/* Combinar con Ginza */}
-            <div className="section-eyebrow"><span>Section 04 · Combínalo con Ginza para la Media Jornada Perfecta</span></div>
+            <div className="section-eyebrow"><span>Sección 04 · Combínalo con Ginza para la Media Jornada Perfecta</span></div>
             <h2 id="section-04-combínalo-con-ginza-para-la-media-jornada-perfect" className="scroll-mt-20">
               Combínalo con Ginza para la Media Jornada Perfecta
             </h2>
@@ -378,7 +378,7 @@ const EsGuiaTsukiji = () => {
             </p>
 
             {/* Resumen Rápido de Toyosu */}
-            <div className="section-eyebrow"><span>Section 05 · Mercado de Toyosu</span></div>
+            <div className="section-eyebrow"><span>Sección 05 · Mercado de Toyosu</span></div>
             <h2 id="section-05-mercado-de-toyosu" className="scroll-mt-20">
               Mercado de Toyosu: Resumen Rápido
             </h2>
