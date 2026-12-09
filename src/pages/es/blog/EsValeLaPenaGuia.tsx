@@ -30,7 +30,7 @@ const EsValeLaPenaGuia = () => {
         eyebrow="Consejos de Viaje"
         title="¿Vale la Pena Contratar un Guía Turístico Privado en Tokio?"
         subtitle="Escrito por Manabu, Guía Intérprete con Licencia del Gobierno Nacional (全国通訳案内士) con más de 500 tours privados completados en Tokio. Esta es una respuesta honesta de alguien que se dedica a esto profesionalmente."
-        date="25 de febrero de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -301,7 +301,7 @@ const EsValeLaPenaGuia = () => {
                 <strong className="text-foreground">Viator:</strong> Un agregador propiedad de Tripadvisor. Los tours privados personalizados en Tokio suelen costar entre 100 $ y 150 $ por persona, aunque el catálogo incluye desde caminatas en grupo de 8 $ hasta experiencias privadas de más de 400 $. La calidad y las licencias varían enormemente según el operador.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">GetYourGuide:</strong> Otro gran agregador. Los tours privados a pie en Tokio empiezan en torno a 140 $ por persona con cancelación gratuita hasta 24 horas antes. Como Viator, los anuncios provienen de muchos operadores diferentes con estándares distintos.
+                <strong className="text-foreground">Otros grandes agregadores:</strong> Funcionan de forma muy parecida a Viator. Los anuncios provienen de muchos operadores diferentes con estándares distintos, y los precios y las condiciones de cancelación varían de un anuncio a otro.
               </li>
             </ul>
 
@@ -615,7 +615,7 @@ const EsValeLaPenaGuia = () => {
               "url": "https://tanuki-tabi-travel.com/es/about",
             },
             "datePublished": "2026-02-25",
-            "dateModified": "2026-05-09",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

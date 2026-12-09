@@ -32,7 +32,7 @@ const GroupVsPrivateTourTokyo = () => {
           eyebrow="Decision Helpers"
           title="Group vs Private Tour in Tokyo: The Honest Comparison"
           subtitle="A licensed Tokyo guide who runs both formats explains where each one wins, where each one loses, and the 4 trips where private is the only real option."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -101,7 +101,7 @@ const GroupVsPrivateTourTokyo = () => {
                   The Real Price Breakdown
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Headline prices for Tokyo group tours run roughly <strong className="text-foreground">¥3,000–5,000 per person</strong> for half-day walks (3-4 hours), and <strong className="text-foreground">¥6,000–12,000 per person</strong> for full-day group experiences. These are typical Viator/GetYourGuide rates for tours led by smaller agencies.
+                  Headline prices for Tokyo group tours run roughly <strong className="text-foreground">¥3,000–5,000 per person</strong> for half-day walks (3-4 hours), and <strong className="text-foreground">¥6,000–12,000 per person</strong> for full-day group experiences. These are typical rates on the big booking platforms for tours led by smaller agencies.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Private tour pricing in Tokyo runs <strong className="text-foreground">¥40,000–50,000 per group</strong> for half-day and <strong className="text-foreground">¥60,000–80,000 per group</strong> for full-day, regardless of party size (up to 6-8 people for most licensed guides). See my full <Link to="/blog/tokyo-private-tour-guide-cost" className="text-accent hover:underline">Tokyo private tour cost breakdown</Link>.
@@ -256,7 +256,7 @@ const GroupVsPrivateTourTokyo = () => {
               description: "A licensed Tokyo guide compares group and private tour formats: real pricing, what you lose in groups, and the 4 trips where private is the only real option.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/group-vs-private-tour-tokyo" },
             }),

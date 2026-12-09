@@ -29,7 +29,7 @@ const FreeWalkingTourVsPrivate = () => {
         eyebrow="Decision Helpers"
         title="Free Walking Tour vs Private Guide in Tokyo: The Honest Math (2026)"
         subtitle="When each option is actually the right call — from a guide who runs private tours in Tokyo full-time."
-        date="April 30, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -54,7 +54,7 @@ const FreeWalkingTourVsPrivate = () => {
               In Tokyo, a free walking tour costs ¥1,000–2,000 per person in expected tips. A direct private tour with a licensed guide like me costs ¥45,000 for your whole group (1–6 people). Even at six people, you're not paying free-tour money.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              So why does anyone book private? Because price isn't the only thing that matters, and because there's a third option in the middle — OTA platform tours like Viator and GetYourGuide — that's quietly the worst of all options for most travelers. This article walks you through all three so you can pick the right one for your trip.
+              So why does anyone book private? Because price isn't the only thing that matters, and because there's a third option in the middle — tours sold on the big online booking platforms (OTAs) — that's quietly the worst of all options for most travelers. This article walks you through all three so you can pick the right one for your trip.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               I'm a licensed private guide. I've also walked alongside free walking tour guides on the same routes in Asakusa and Shinjuku. I know what each model does well, and where each one falls short.
@@ -86,7 +86,7 @@ const FreeWalkingTourVsPrivate = () => {
               OTA Platform Tours: ¥5,000–25,000 per person
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              This is the middle tier — the tours you see on Viator, GetYourGuide, Klook, and similar marketplaces. They come in two flavors: shared group tours (¥5,000–15,000 per person, usually 8–20 guests) and "private" tours (¥20,000–50,000 per group).
+              This is the middle tier — the tours you see on the big online booking marketplaces. They come in two flavors: shared group tours (¥5,000–15,000 per person, usually 8–20 guests) and "private" tours (¥20,000–50,000 per group).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               I want to be honest about this tier because most travelers don't know the math. Online travel agencies typically take a 20–25% commission on every booking. For a Viator-listed tour at ¥10,000 per person, roughly ¥2,000–2,500 per person goes to the platform, not the guide or the experience. Multiply that by your group, and you're paying a meaningful tax for the platform's marketing reach.
@@ -290,7 +290,7 @@ const FreeWalkingTourVsPrivate = () => {
               For an OTA private tour at ¥30,000–50,000 per group, you're paying close to direct private prices, but 20–25% of that money goes to the platform, not to the guide. Most platform guides aren't required to be licensed. The reviews are real but the licensing isn't always specified.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              My honest take: if you've found a guide on Viator or GetYourGuide that you like, search their name on Google. Most independent guides have their own website where you can book directly. You'll usually save the platform commission and get a guide who's invested enough in their craft to maintain their own business. If they don't have a direct site, that's information too.
+              My honest take: if you've found a guide you like on a booking platform, search their name on Google. Most independent guides have their own website where you can book directly. You'll usually save the platform commission and get a guide who's invested enough in their craft to maintain their own business. If they don't have a direct site, that's information too.
             </p>
 
             {/* Section 8: My Honest Recommendation */}
@@ -318,7 +318,7 @@ const FreeWalkingTourVsPrivate = () => {
                 <strong className="text-foreground">Group of 6:</strong> Direct licensed private, every time. The per-person cost drops to ¥7,500, which is below most OTA per-person rates.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Anyone considering a Viator/GetYourGuide tour above ¥10,000 per person:</strong> Search the guide's name. Find their direct site. Book there.
+                <strong className="text-foreground">Anyone considering a booking-platform tour above ¥10,000 per person:</strong> Search the guide's name. Find their direct site. Book there.
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -370,6 +370,7 @@ const FreeWalkingTourVsPrivate = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-30",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

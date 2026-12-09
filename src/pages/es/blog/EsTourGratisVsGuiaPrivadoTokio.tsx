@@ -31,7 +31,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
         eyebrow="Guías Útiles"
         title="Tour Gratis vs Guía Privado en Tokio: Las Cuentas Reales (2026)"
         subtitle="Escrito por Manabu, guía-intérprete con licencia nacional (全国通訳案内士) que trabaja a tiempo completo en Tokio. Este artículo no pretende decir que los tours gratis sean malos — a menudo son una buena opción. Lo que hace es "
-        date="30 de abril de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -63,7 +63,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               En Tokio, un tour gratis cuesta entre ¥1,000 y ¥2,000 de propina por persona. Un tour privado directo conmigo cuesta ¥50,000 para todo tu grupo (1–6 personas). Incluso con seis personas, no estás pagando precios de tour gratis.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Entonces, ¿por qué reservar un tour privado? Porque el precio no es lo único que importa, y porque hay una tercera opción intermedia — los tours en plataformas tipo Viator o GetYourGuide — que en silencio es la peor de las tres opciones para la mayoría de viajeros. Este artículo te explica los tres formatos para que elijas el correcto para tu viaje.
+              Entonces, ¿por qué reservar un tour privado? Porque el precio no es lo único que importa, y porque hay una tercera opción intermedia — los tours de las grandes plataformas de reserva online (OTA) — que en silencio es la peor de las tres opciones para la mayoría de viajeros. Este artículo te explica los tres formatos para que elijas el correcto para tu viaje.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Soy guía privado con licencia. También he caminado al lado de guías de tours gratis por las mismas rutas en Asakusa y Shinjuku. Sé qué hace bien cada modelo y dónde falla cada uno.
@@ -95,7 +95,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               Tours en plataformas (OTA): ¥5,000–25,000 por persona
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Este es el nivel intermedio: los tours que ves en Viator, GetYourGuide, Klook y plataformas similares. Hay dos tipos: tours en grupo compartido (¥5,000–15,000 por persona, normalmente 8–20 personas) y tours "privados" (¥20,000–50,000 por grupo).
+              Este es el nivel intermedio: los tours que ves en las grandes plataformas de reserva online. Hay dos tipos: tours en grupo compartido (¥5,000–15,000 por persona, normalmente 8–20 personas) y tours "privados" (¥20,000–50,000 por grupo).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Quiero ser sincero sobre este nivel porque la mayoría de viajeros no conocen las cuentas. Las plataformas de reservas online (OTAs) suelen quedarse con un 20–25% de comisión sobre cada reserva. Para un tour listado en Viator a ¥10,000 por persona, alrededor de ¥2,000–2,500 por persona se va a la plataforma, no al guía ni a la experiencia. Multiplícalo por tu grupo y estás pagando un impuesto considerable por el alcance publicitario de la plataforma.
@@ -299,7 +299,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               Para un tour OTA "privado" a ¥30.000–50.000 por grupo, pagas un precio cercano al privado directo, pero un 20–25% de ese dinero se va a la plataforma, no al guía. La mayoría de los guías de plataforma no tienen licencia obligatoriamente. Las reseñas son reales pero la licencia no siempre se especifica.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Mi consejo honesto: si has encontrado un guía en Viator o GetYourGuide que te gusta, busca su nombre en Google. La mayoría de guías independientes tenemos web propia donde se puede reservar directamente. Te ahorras la comisión de la plataforma y consigues un guía lo bastante implicado en su trabajo como para mantener su propio negocio. Si no tienen web propia, eso también es información.
+              Mi consejo honesto: si has encontrado en una plataforma de reservas un guía que te gusta, busca su nombre en Google. La mayoría de guías independientes tenemos web propia donde se puede reservar directamente. Te ahorras la comisión de la plataforma y consigues un guía lo bastante implicado en su trabajo como para mantener su propio negocio. Si no tienen web propia, eso también es información.
             </p>
 
             {/* Sección 8: Mi recomendación honesta */}
@@ -327,7 +327,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
                 <strong className="text-foreground">Grupo de 6:</strong> Tour privado directo, sin dudarlo. El coste por persona baja a ¥7.500, por debajo de la mayoría de tarifas OTA por persona.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Cualquiera que esté valorando un tour de Viator/GetYourGuide a más de ¥10.000 por persona:</strong> Busca el nombre del guía. Encuentra su web directa. Reserva ahí.
+                <strong className="text-foreground">Cualquiera que esté valorando un tour de plataforma de reservas a más de ¥10.000 por persona:</strong> Busca el nombre del guía. Encuentra su web directa. Reserva ahí.
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -381,6 +381,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-30",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

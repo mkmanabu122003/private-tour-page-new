@@ -33,7 +33,7 @@ const EsComoElegirGuiaPrivadoTokio = () => {
           eyebrow="Ayuda en la Decisión"
           title="Cómo Elegir un Guía Privado en Tokio: 7 Preguntas Antes de Reservar"
           subtitle="Un guía oficial de Tokio sobre las diferencias que nadie explica: licenciado vs no licenciado, agencia vs directo, tamaño del grupo y las señales para alejarse."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -80,7 +80,7 @@ const EsComoElegirGuiaPrivadoTokio = () => {
                 </h2>
                 <ul className="list-disc pl-6 mb-8 space-y-2 text-muted-foreground leading-relaxed">
                   <li>Guía Intérprete Nacional licenciado (全国通訳案内士)</li>
-                  <li>Opción de reserva directa (no solo vía Viator/GetYourGuide)</li>
+                  <li>Opción de reserva directa (no solo vía las grandes plataformas de reserva)</li>
                   <li>Política clara de tamaño máximo de grupo</li>
                   <li>Términos de reembolso/reprogramación por escrito</li>
                   <li>Fotos reales y bio identificable (no imágenes de stock)</li>
@@ -107,7 +107,7 @@ const EsComoElegirGuiaPrivadoTokio = () => {
                   Agencia vs Reserva Directa
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Los guías de Tokio se reservan por tres canales principales: <strong className="text-foreground">agencias grandes</strong> (Viator, GetYourGuide, Klook), <strong className="text-foreground">agencias locales pequeñas</strong>, y <strong className="text-foreground">directo del guía</strong>.
+                  Los guías de Tokio se reservan por tres canales principales: <strong className="text-foreground">agencias grandes</strong> (las grandes plataformas de reserva online), <strong className="text-foreground">agencias locales pequeñas</strong>, y <strong className="text-foreground">directo del guía</strong>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Las agencias grandes típicamente cobran 20-25% de comisión, que se integra al precio que pagas. El beneficio es un proceso de reembolso conocido y un amortiguador de servicio al cliente. La desventaja es que no siempre sabes qué guía específico tendrás.
@@ -234,7 +234,7 @@ const EsComoElegirGuiaPrivadoTokio = () => {
               description: "Un guía oficial de Tokio explica cómo evaluar guías privados: licenciado vs no licenciado, agencia vs directo, tamaño del grupo y señales de alerta.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/como-elegir-guia-privado-tokio" },
             }),

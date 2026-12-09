@@ -273,7 +273,7 @@ const MountFujiFromTokyo = () => {
                   <div className="p-4">Lowest cost, time flexible</div>
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
-                  <div className="p-4 border-r border-border">Group bus tour (Viator/GYG)</div>
+                  <div className="p-4 border-r border-border">Group bus tour (booking platforms)</div>
                   <div className="p-4 border-r border-border">$66-150/person</div>
                   <div className="p-4 border-r border-border">20-45 people</div>
                   <div className="p-4 border-r border-border">Low (fixed)</div>
@@ -326,7 +326,7 @@ const MountFujiFromTokyo = () => {
               Group bus tour from Tokyo (Viator, GetYourGuide, JTB)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you want fixed pickup, lunch, and scenic stops without thinking, <GygLink query="Mount Fuji day trip from Tokyo" campaign="mount-fuji-from-tokyo">group bus tours to Mt. Fuji from Tokyo</GygLink> start around $66/person on Viator and GetYourGuide and reach $150 for tours with more inclusions. Standard package: Shinjuku or Hamamatsucho pickup, Fuji 5th Station, Lake Kawaguchiko or Oshino Hakkai, sometimes lunch. The trade-offs are groups of 20-45 people, a fixed schedule, and limited English depth. It's the easiest option for first-time visitors who just want to see Fuji and don't care about the cultural layer.
+              If you want fixed pickup, lunch, and scenic stops without thinking, <GygLink query="Mount Fuji day trip from Tokyo" campaign="mount-fuji-from-tokyo">group bus tours to Mt. Fuji from Tokyo</GygLink> start around $66/person on the big booking platforms and reach $150 for tours with more inclusions. Standard package: Shinjuku or Hamamatsucho pickup, Fuji 5th Station, Lake Kawaguchiko or Oshino Hakkai, sometimes lunch. The trade-offs are groups of 20-45 people, a fixed schedule, and limited English depth. It's the easiest option for first-time visitors who just want to see Fuji and don't care about the cultural layer.
             </p>
 
             <h3>
@@ -499,7 +499,7 @@ const MountFujiFromTokyo = () => {
                   How much does a Mt. Fuji tour from Tokyo cost?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Group bus tours from Tokyo start around $66/person on Viator and GetYourGuide and reach $150 for tours with more inclusions. Small-group experiences (Magical Trip/Klook) run $76-168/person. Private driver-only tours run roughly $80-100/person for a 4-person group. A private licensed-guide tour via my{" "}
+                  Group bus tours from Tokyo start around $66/person on the big booking platforms and reach $150 for tours with more inclusions. Small-group experiences (such as Magical Trip) run $76-168/person. Private driver-only tours run roughly $80-100/person for a 4-person group. A private licensed-guide tour via my{" "}
                   <Link to="/tours/hakone-day-trip" className="text-accent hover:underline">
                     Hakone day trip
                   </Link>

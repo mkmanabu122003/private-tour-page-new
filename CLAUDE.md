@@ -19,6 +19,13 @@
 - 実体験に基づく記述は事実に反しない限りそのまま残す
 - 読者はこれから日本を旅行する英語話者。専門用語には簡潔な説明を添える
 
+### 提携先・予約サイトの社名
+- 記事本文・見出し・表・FAQ に提携先（Klook、GetYourGuide など）の社名を不必要に書かない。比較記事など社名そのものが主題の場合のみ可（例：viator-vs-getyourguide-vs-direct-tokyo とその ES 版）
+- 代わりに一般名詞を使う：EN "the big booking platforms" / "online booking platforms (OTAs)"、ES "las grandes plataformas de reserva"
+- アフィリエイトリンクの文言（AffiliateDisclosure などの告知文、リンクのアンカーテキスト）も一般名詞で書く。提携先の社名は /affiliate-disclosure ページでのみ開示する
+- 比較記事へのリンクのアンカーテキスト（記事タイトル）、コード識別子・slug・非表示コメントは対象外
+- FAQ の可視テキストを変えたら、JSON-LD の FAQ も同一内容に揃える
+
 ### SEO要件
 - titleタグ：60文字以内（英語）、主要キーワードと年号（2026等）を含める
 - meta description：155文字以内、具体的なベネフィットと行動喚起を含める

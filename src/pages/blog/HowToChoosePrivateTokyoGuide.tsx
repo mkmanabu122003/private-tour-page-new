@@ -32,7 +32,7 @@ const HowToChoosePrivateTokyoGuide = () => {
           eyebrow="Decision Helpers"
           title="How to Choose a Private Tokyo Guide: 7 Questions to Ask"
           subtitle="A licensed Tokyo guide on the differences nobody explains: licensed vs unlicensed, agency vs direct, group size limits, and the red flags that mean you should walk away."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -82,7 +82,7 @@ const HowToChoosePrivateTokyoGuide = () => {
                 </p>
                 <ul className="list-disc pl-6 mb-8 space-y-2 text-muted-foreground leading-relaxed">
                   <li>Licensed National Government Guide Interpreter (全国通訳案内士)</li>
-                  <li>Direct booking option (not only through Viator/GetYourGuide)</li>
+                  <li>Direct booking option (not only through the big booking platforms)</li>
                   <li>Clear maximum party size policy</li>
                   <li>Refund/reschedule terms stated in writing</li>
                   <li>Real photos and identifiable bio (not stock images)</li>
@@ -109,7 +109,7 @@ const HowToChoosePrivateTokyoGuide = () => {
                   Agency vs Direct Booking
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Tokyo guides are booked through three main channels: <strong className="text-foreground">large agencies</strong> (Viator, GetYourGuide, Klook), <strong className="text-foreground">small local agencies</strong>, and <strong className="text-foreground">direct from the guide</strong>.
+                  Tokyo guides are booked through three main channels: <strong className="text-foreground">large agencies</strong> (the big online booking platforms), <strong className="text-foreground">small local agencies</strong>, and <strong className="text-foreground">direct from the guide</strong>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Large agencies typically charge 20-25% commission, which is built into the price you pay. The benefit is a known refund process and a customer-service buffer. The downside is you don't always know which specific guide you'll get, and the agency rules can prevent the guide from customizing the tour to your interests.
@@ -255,7 +255,7 @@ const HowToChoosePrivateTokyoGuide = () => {
               description: "A licensed Tokyo guide explains how to evaluate private tour guides: licensed vs unlicensed, agency vs direct, group size limits, and the red flags to walk away from.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/how-to-choose-private-tokyo-guide" },
             }),

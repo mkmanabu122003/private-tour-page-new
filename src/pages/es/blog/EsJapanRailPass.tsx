@@ -216,7 +216,7 @@ const EsJapanRailPass = () => {
               Aumento de Precio del JR Pass en Octubre de 2026: ¿Sigue Valiendo la Pena?
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              JR Group anunció el <strong className="text-foreground">9 de abril de 2026</strong> una nueva subida del Japan Rail Pass, en vigor desde el <strong className="text-foreground">1 de octubre de 2026</strong>. El aumento es de aproximadamente un 5-6%, mucho más moderado que el 69% de 2023, pero llega con un detalle clave que muchos blogs aún no han actualizado: <strong className="text-foreground">la subida afecta sobre todo a las compras realizadas a través de agencias extranjeras</strong> (Klook, JRailPass.com, agencias de viaje, etc.). La web oficial japanrailpass.net <strong className="text-foreground">mantiene los precios anteriores por un periodo limitado</strong> — JR anunciará más adelante cuándo termina.
+              JR Group anunció el <strong className="text-foreground">9 de abril de 2026</strong> una nueva subida del Japan Rail Pass, en vigor desde el <strong className="text-foreground">1 de octubre de 2026</strong>. El aumento es de aproximadamente un 5-6%, mucho más moderado que el 69% de 2023, pero llega con un detalle clave que muchos blogs aún no han actualizado: <strong className="text-foreground">la subida afecta sobre todo a las compras realizadas a través de agencias extranjeras</strong> (JRailPass.com, agencias de viaje, etc.). La web oficial japanrailpass.net <strong className="text-foreground">mantiene los precios anteriores por un periodo limitado</strong> — JR anunciará más adelante cuándo termina.
             </p>
 
             <h3>

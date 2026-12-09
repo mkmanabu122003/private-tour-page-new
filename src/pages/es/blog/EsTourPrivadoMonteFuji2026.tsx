@@ -35,7 +35,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
           eyebrow="Guía de Reserva · Tours Privados"
           title="Tour Privado al Monte Fuji desde Tokio 2026: Guía de un Guía Oficial"
           subtitle="Escrito por Manabu, Guía Intérprete Oficial Nacional (全国通訳案内士) que organiza tours privados de día completo al Monte Fuji desde Tokio durante todo el año."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -149,7 +149,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   Costes reales en 2026: privado vs grupo vs por libre
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Lo que sigue es lo que realmente veo en el mercado en 2026. Los precios de autobús de grupo son el rango público en Viator, GetYourGuide y Klook para tours de día completo al Monte Fuji. Los precios privados son los del segmento medio de operadores con guía oficial en Tokio — no concierge de lujo.
+                  Lo que sigue es lo que realmente veo en el mercado en 2026. Los precios de autobús de grupo son el rango público en las grandes plataformas de reserva online (OTA) para tours de día completo al Monte Fuji. Los precios privados son los del segmento medio de operadores con guía oficial en Tokio — no concierge de lujo.
                 </p>
 
                 <div className="cost-table-cap"><span>Día completo al Monte Fuji desde Tokio · coste por grupo en 2026</span></div>
@@ -171,7 +171,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                         <td className="savings">¥7.000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Autobús de grupo Viator/GetYourGuide</td>
+                        <td className="scenario">Autobús de grupo (plataformas de reserva)</td>
                         <td className="bar-cell">¥24.000<span className="bar"><i style={{ width: '20%' }} /></span></td>
                         <td className="bar-cell">¥48.000<span className="bar"><i style={{ width: '40%' }} /></span></td>
                         <td className="savings">¥12.000</td>
@@ -382,7 +382,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   Guía oficial vs Viator y GetYourGuide
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Es la comparación que los clientes piden con más frecuencia. Un tour en autobús de grupo en Viator o GetYourGuide aparece en torno a <strong className="text-foreground">¥10.000–¥18.000 por persona</strong>, y el precio anunciado siempre vencerá al de un tour privado con guía oficial. La pregunta es qué estás comprando realmente.
+                  Es la comparación que los clientes piden con más frecuencia. Un tour en autobús de grupo de las grandes plataformas de reserva aparece en torno a <strong className="text-foreground">¥10.000–¥18.000 por persona</strong>, y el precio anunciado siempre vencerá al de un tour privado con guía oficial. La pregunta es qué estás comprando realmente.
                 </p>
 
                 <div className="cost-table-cap"><span>Qué estás pagando</span></div>
@@ -549,7 +549,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuánto cuesta un tour privado al Monte Fuji desde Tokio en 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Un tour privado de día completo con guía oficial cuesta aproximadamente ¥70.000–¥120.000 por grupo según el tamaño, el vehículo y la ruta. Los servicios de solo chófer salen por ¥50.000–¥60.000. El concierge premium empieza en torno a ¥120.000 y sube. Los tours en autobús de grupo en Viator y GetYourGuide cuestan ¥10.000–¥18.000 por persona.
+                      Un tour privado de día completo con guía oficial cuesta aproximadamente ¥70.000–¥120.000 por grupo según el tamaño, el vehículo y la ruta. Los servicios de solo chófer salen por ¥50.000–¥60.000. El concierge premium empieza en torno a ¥120.000 y sube. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona.
                     </p>
                   </div>
                   <div>
