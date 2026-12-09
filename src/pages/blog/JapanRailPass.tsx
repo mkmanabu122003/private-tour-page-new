@@ -469,10 +469,13 @@ const JapanRailPass = () => {
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Individual Shinkansen tickets:</strong> If you're making one or two long-distance trips, buying individual tickets is often cheaper than the pass.{" "}
                 <a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">SmartEX</a>{" "}
-                (an app for booking Shinkansen tickets) sometimes offers early-bird discounts.
+                (an app for booking Shinkansen tickets) sometimes offers early-bird discounts. Traveling during cherry blossom season, Golden Week, or year-end? I explain how to lock in reserved seats ahead of time in my{" "}
+                <Link to="/logistics#book-ahead" className="text-accent hover:underline">trip logistics guide</Link>.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Highway buses:</strong> For budget travelers, overnight highway buses between Tokyo and Kyoto/Osaka cost ¥3,000–6,000, a fraction of the Shinkansen price. They're comfortable, safe, and save you a night of hotel costs. Not glamorous, but extremely practical.
+                <strong className="text-foreground">Highway buses:</strong> For budget travelers,{" "}
+                <Link to="/logistics#overnight-bus" className="text-accent hover:underline">overnight highway buses</Link>{" "}
+                between Tokyo and Kyoto/Osaka cost ¥3,000–6,000, a fraction of the Shinkansen price. They're comfortable, safe, and save you a night of hotel costs. Not glamorous, but extremely practical.
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -587,7 +590,7 @@ const JapanRailPass = () => {
         headline: "Japan Rail Pass in 2026: Is It Actually Worth It? (With Real Numbers)",
         description: "The JR Pass price went up significantly. Is it still worth buying? A licensed guide does the math for common itineraries.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-12-02",
+        datePublished: "2026-03-07", dateModified: "2026-12-09",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/japan-rail-pass-worth-it" }
       })}} />

@@ -5,6 +5,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const RainyDayTokyo = () => {
   return (
@@ -32,7 +34,7 @@ const RainyDayTokyo = () => {
           eyebrow="Plan Your Trip"
           title="Rainy Day Tokyo: 14 Things to Do When the Weather Turns"
           subtitle="Indoor markets, museums, hidden cafes — and three places that are genuinely better in the rain. From a licensed Tokyo guide who's run more wet-weather days than dry ones."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -52,6 +54,8 @@ const RainyDayTokyo = () => {
               ]} />
 
               <article>
+                <AffiliateDisclosure />
+
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Quick picks</p>
                   <h2>If it's raining, switch to indoor markets, museums, or depachika. Don't try to push through outdoor temples in the rain.</h2>
@@ -128,7 +132,7 @@ const RainyDayTokyo = () => {
                   <strong className="text-foreground">Mori Art Museum (Roppongi).</strong> Contemporary art with rotating exhibitions, plus a 360-degree city observation deck on the same ticket. Two attractions in one building.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">teamLab Planets (Toyosu).</strong> Immersive digital art installation. Book ahead — sells out routinely. Fully indoor, but you walk through water installations so wear shorts or roll up your pants.
+                  <strong className="text-foreground">teamLab Planets (Toyosu).</strong> Immersive digital art installation. <GygLink query="teamLab Planets" campaign="rainy-day-tokyo">Book ahead</GygLink> — sells out routinely. Fully indoor, but you walk through water installations so wear shorts or roll up your pants.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Edo-Tokyo Museum.</strong> Reopened on March 31, 2026 after a four-year renovation. An unmatched look at the history of Tokyo as a city, with a full-scale recreation of the Edo-period Hattori Watch Shop and new large-scale screens recreating Edo and modern Tokyo skies.
@@ -140,10 +144,10 @@ const RainyDayTokyo = () => {
                   Observation Decks (Indoor Levels)
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Tokyo Skytree.</strong> Two observation levels (350m and 450m), both fully enclosed. Even in rain, the dynamic clouds and weather create dramatic views. Tokyo Solamachi at the base is a full shopping/dining mall.
+                  <strong className="text-foreground"><GygLink query="Tokyo Skytree" campaign="rainy-day-tokyo">Tokyo Skytree</GygLink>.</strong> Two observation levels (350m and 450m), both fully enclosed. Even in rain, the dynamic clouds and weather create dramatic views. Tokyo Solamachi at the base is a full shopping/dining mall.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Shibuya Sky.</strong> Indoor lower level remains open even when the outdoor roof closes for weather. Worth visiting for the Shibuya Crossing aerial view alone.
+                  <strong className="text-foreground"><GygLink query="Shibuya Sky" campaign="rainy-day-tokyo">Shibuya Sky</GygLink>.</strong> Indoor lower level remains open even when the outdoor roof closes for weather. Worth visiting for the Shibuya Crossing aerial view alone.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Tokyo Tower Top Deck.</strong> Smaller and less visited than Skytree. Indoor views over Tokyo. Worth it as a quieter alternative.
@@ -272,7 +276,7 @@ const RainyDayTokyo = () => {
               description: "A licensed Tokyo guide ranks 14 indoor and rain-friendly activities, plus three places that are actually better in the rain.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/rainy-day-tokyo" },
             }),

@@ -78,7 +78,7 @@ const NaritaVsHaneda = () => {
               <span className="meta-dot-light"></span>
               <span className="flex items-center gap-2">
                 <Calendar className="w-4 h-4" />
-                Last updated April 2026
+                Last updated December 2026
               </span>
               <span className="meta-dot-light"></span>
               <span>10 min read</span>
@@ -295,7 +295,8 @@ const NaritaVsHaneda = () => {
               Luggage volume matters more than people think
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you're traveling with a large suitcase per person plus carry-ons, the "cheapest option" breaks down fast. Keikyu and Monorail trains have luggage racks but they fill up, and moving through Shinagawa or Hamamatsucho with three bags is genuinely unpleasant. The Limousine Bus stores your bags in the underside compartment and drops you at the hotel door. My rule of thumb: 2+ large suitcases per person → Limousine Bus or taxi, regardless of airport.
+              If you're traveling with a large suitcase per person plus carry-ons, the "cheapest option" breaks down fast. Keikyu and Monorail trains have luggage racks but they fill up, and moving through Shinagawa or Hamamatsucho with three bags is genuinely unpleasant. The Limousine Bus stores your bags in the underside compartment and drops you at the hotel door. My rule of thumb: 2+ large suitcases per person → Limousine Bus or taxi, regardless of airport. If that's you, a pre-booked fixed-fare car is worth comparing too — I lay out when a car beats the train in my{" "}
+              <Link to="/logistics#train-vs-car" className="text-accent hover:underline">trip logistics guide</Link>.
             </p>
 
             <h3>

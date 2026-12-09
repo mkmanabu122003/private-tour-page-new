@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { foodFinderConfig } from "@/data/diagnostics/foodFinder";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const TsukijiVsToyosu = () => {
   return (
@@ -107,6 +109,8 @@ const TsukijiVsToyosu = () => {
 
             {/* Middle: Article */}
             <article id="quick-decision">
+              <AffiliateDisclosure />
+
             {/* Quick Decision — Plan A module */}
             <div className="quick-decision">
               <p className="qd-eyebrow">Quick decision</p>
@@ -364,6 +368,9 @@ const TsukijiVsToyosu = () => {
             <p className="text-muted-foreground leading-relaxed mb-8">
               I want to be honest with my assessment: Toyosu is an impressive logistics operation and the tuna auction is a genuine spectacle, but as a visitor experience, it's more sterile than satisfying. Most of my clients who visit Toyosu come away saying "that was interesting" rather than "that was amazing." The glass barriers, the institutional architecture, and the lack of sensory immersion make it feel more like visiting a museum about fish than visiting a fish market. If you're a serious seafood industry enthusiast or a food professional, Toyosu is fascinating. For the average food-loving traveler, Tsukiji delivers a far richer experience.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              If you're already out at Toyosu, teamLab Planets is about a 5-minute walk from Shijo-mae Station — <GygLink query="teamLab Planets" campaign="tsukiji-vs-toyosu">book a timed-entry ticket</GygLink> in advance if you'd like to pair the two.
+            </p>
 
             {/* Section 5: Both in One Day */}
             <div className="section-eyebrow"><span>Section 05 · Combined Itinerary</span></div>
@@ -535,7 +542,7 @@ const TsukijiVsToyosu = () => {
         headline: "Tsukiji vs Toyosu 2026: Which Tokyo Fish Market Should You Visit?",
         description: "Tsukiji Outer Market (street food, 460+ stalls) vs Toyosu Fish Market (tuna auction, modern facility). A local guide compares both and tells you which to choose.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-31", dateModified: "2026-12-02",
+        datePublished: "2026-03-31", dateModified: "2026-12-09",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tsukiji-vs-toyosu" }
       })}} />

@@ -32,7 +32,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
           eyebrow="Day Trips · Mt Fuji"
           title="Kawaguchiko vs Hakone for Mt Fuji: A Local Guide's Verdict"
           subtitle="The honest comparison. Closer views vs more to do. Clear days vs conditional weather. From a licensed Tokyo guide who's done both dozens of times."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -204,6 +204,8 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   Hakone is more expensive on the day because of the multiple modes of transport and the museums — but the Hakone Free Pass bundles everything and is the right move if you do the full loop.
+                  Going the Kawaguchiko way? The direct highway bus from Busta Shinjuku is the easy option — I explain how booking works in my{" "}
+                  <Link to="/logistics#bus-who" className="text-accent hover:underline">trip logistics guide</Link>.
                 </p>
 
                 {/* Section 05 */}
@@ -294,7 +296,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
               description: "Kawaguchiko gives the closer, more reliable Mt Fuji view. Hakone gives a full day with onsen, art, and lake — but Fuji is conditional. A licensed Tokyo guide compares both.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/kawaguchiko-vs-hakone-for-mt-fuji" },
             }),

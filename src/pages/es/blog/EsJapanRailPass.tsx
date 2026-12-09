@@ -474,7 +474,9 @@ const EsJapanRailPass = () => {
               Billetes de shinkansen individuales con descuento
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Pocos turistas saben que existen descuentos para billetes de shinkansen si compras con antelación. El servicio <strong className="text-foreground"><a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">SmartEX</a></strong> permite a los extranjeros reservar billetes de shinkansen Tokaido-Sanyo (Tokio-Osaka-Hiroshima-Fukuoka) con descuentos de hasta un 30% si compras con semanas de antelación. La app funciona en inglés y puedes usar tu tarjeta de crédito internacional. Para trayectos puntuales, esta opción puede ser significativamente más barata que el JR Pass.
+              Pocos turistas saben que existen descuentos para billetes de shinkansen si compras con antelación. El servicio <strong className="text-foreground"><a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">SmartEX</a></strong> permite a los extranjeros reservar billetes de shinkansen Tokaido-Sanyo (Tokio-Osaka-Hiroshima-Fukuoka) con descuentos de hasta un 30% si compras con semanas de antelación. La app funciona en inglés y puedes usar tu tarjeta de crédito internacional. Para trayectos puntuales, esta opción puede ser significativamente más barata que el JR Pass. Y si viajas en fechas de mucha demanda (sakura, Golden Week o fin de año), en mi{" "}
+              <Link to="/es/logistics#book-ahead" className="text-accent hover:underline">guía de logística del viaje</Link>{" "}
+              te explico cómo asegurar tus asientos reservados con antelación.
             </p>
 
             {/* FAQ */}
@@ -621,7 +623,7 @@ const EsJapanRailPass = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
-            "dateModified": "2026-12-02",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

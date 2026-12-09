@@ -33,7 +33,7 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
           eyebrow="Excursiones · Monte Fuji"
           title="Kawaguchiko vs Hakone para el Monte Fuji: Veredicto de un Guía Oficial"
           subtitle="La comparación honesta. Vistas más cercanas vs más cosas que hacer. Días despejados vs clima impredecible. De un guía oficial de Tokio que ha hecho ambos decenas de veces."
-          date="Mayo 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -181,6 +181,11 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
                     </tbody>
                   </table>
                 </div>
+                <p className="text-muted-foreground leading-relaxed mb-8">
+                  ¿Vas a Kawaguchiko? Lo más cómodo es el autobús directo desde Busta Shinjuku; en mi{" "}
+                  <Link to="/es/logistics#bus-who" className="text-accent hover:underline">guía de logística del viaje</Link>{" "}
+                  te cuento cómo reservarlo.
+                </p>
 
                 {/* Sección 05 */}
                 <div className="section-eyebrow"><span>Sección 05 · Mejor Época</span></div>
@@ -271,7 +276,7 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
               description: "Un guía oficial de Tokio compara Kawaguchiko y Hakone para ver el Monte Fuji: confiabilidad de la vista, qué más hacer, costo y mejor temporada.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/kawaguchiko-vs-hakone-monte-fuji" },
             }),

@@ -8,6 +8,8 @@ import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { dayTripFinderConfigEs } from "@/data/diagnostics/dayTripFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsComparativaExcursiones = () => {
   return (
@@ -33,7 +35,7 @@ const EsComparativaExcursiones = () => {
         imageAlt="Kamakura vs Hakone vs Nikko - mejores excursiones desde Tokio"
         eyebrow="Excursiones"
         title="Kamakura vs Hakone vs Nikko: ¿Qué Excursión Elegir desde Tokio?"
-        date="25 de febrero de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -53,6 +55,7 @@ const EsComparativaExcursiones = () => {
             ]} />
 
             <article>
+              <AffiliateDisclosure lang="es" />
 
             {/* Introduction */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -117,7 +120,7 @@ const EsComparativaExcursiones = () => {
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Coste transporte</td>
                     <td className="p-4 text-muted-foreground">~¥1.900 ida y vuelta</td>
-                    <td className="p-4 text-muted-foreground">~¥7.100 (Hakone Free Pass, 2 días)</td>
+                    <td className="p-4 text-muted-foreground">~¥7.100 (<GygLink query="Hakone Freepass" campaign="es-comparativa-excursiones" lang="es">Hakone Free Pass</GygLink>, 2 días)</td>
                     <td className="p-4 text-muted-foreground">~¥5.000-8.000 ida y vuelta</td>
                   </tr>
                 </tbody>
@@ -186,6 +189,9 @@ const EsComparativaExcursiones = () => {
             <h3>Cómo Llegar a Kamakura desde Tokio</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               La ruta más sencilla es la <strong>Línea JR Yokosuka</strong> desde la Estación de Tokio o de Shinagawa directa a la Estación de Kamakura — unos 55–60 minutos, sin transbordos, alrededor de ¥950 por trayecto, e incluida en el JR Pass. Una vez allí, el <strong>Enoden (Ferrocarril Eléctrico de Enoshima)</strong> es un encantador tranvía local que va desde la Estación de Kamakura por la costa hasta Hase (la zona del Gran Buda) y Enoshima. La mayoría de las atracciones principales de Kamakura están a poca distancia caminando desde la Estación de Kamakura o de Hase, así que una excursión a Kamakura rara vez implica más de dos cortos viajes en tren en total.
+              ¿Vas por tu cuenta? Entre templo y templo vas a depender del mapa del móvil, así que deja resuelto el tema de los datos antes de salir: en mi{" "}
+              <Link to="/es/logistics#esim" className="text-accent hover:underline">guía de logística del viaje</Link>{" "}
+              comparo la eSIM y el Pocket WiFi.
             </p>
 
             <h3>Los 5 Mejores Lugares para una Excursión a Kamakura</h3>
@@ -249,7 +255,7 @@ const EsComparativaExcursiones = () => {
               El punto culminante para la mayoría de los visitantes es la vista del Monte Fuji sobre el Lago Ashi. Cuando las condiciones son favorables (las mañanas despejadas de invierno son las mejores), la cima nevada reflejada en el lago es una de las imágenes más icónicas de Japón. El teleférico de Hakone te lleva por encima de Owakudani, un valle volcánico activo donde puedes ver vapor sulfuroso saliendo del suelo y probar los famosos huevos negros, huevos normales cocidos en las aguas termales volcánicas que tiñen la cáscara de negro. La leyenda dice que cada uno añade siete años a tu vida.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El Santuario de Hakone, con su torii rojo situado en el lago, es uno de los lugares espirituales más fotografiados de Japón. El camino de acceso a través del antiguo bosque de cedros es atmosférico, y el torii junto al lago crea una composición impresionante. Más allá de las atracciones principales, Hakone ofrece el Museo al Aire Libre (impresionante jardín de esculturas con pabellón de Picasso), posadas tradicionales ryokan y, por supuesto, onsen, los baños termales naturales que son fundamentales en la cultura japonesa de relajación.
+              El Santuario de Hakone, con su torii rojo situado en el lago, es uno de los lugares espirituales más fotografiados de Japón. El camino de acceso a través del antiguo bosque de cedros es atmosférico, y el torii junto al lago crea una composición impresionante. Más allá de las atracciones principales, Hakone ofrece el <GygLink query="Hakone Open-Air Museum" campaign="es-comparativa-excursiones" lang="es">Museo al Aire Libre</GygLink> (impresionante jardín de esculturas con pabellón de Picasso), posadas tradicionales ryokan y, por supuesto, onsen, los baños termales naturales que son fundamentales en la cultura japonesa de relajación.
             </p>
 
             <h3>

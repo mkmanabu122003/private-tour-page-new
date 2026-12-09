@@ -6,6 +6,8 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
+import { GygLink } from "@/components/affiliate/GygLink";
+import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
 
 const EsDiaDeLluviaEnTokio = () => {
   return (
@@ -33,7 +35,7 @@ const EsDiaDeLluviaEnTokio = () => {
           eyebrow="Planifica Tu Viaje"
           title="Día de Lluvia en Tokio: 14 Cosas que Hacer Cuando el Clima Cambia"
           subtitle="Mercados cubiertos, museos, cafés escondidos — y tres lugares que son genuinamente mejores bajo la lluvia. De un guía oficial de Tokio."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -53,6 +55,8 @@ const EsDiaDeLluviaEnTokio = () => {
               ]} />
 
               <article>
+                <AffiliateDisclosure lang="es" />
+
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Opciones rápidas</p>
                   <h2>Si llueve, cambia a mercados cubiertos, museos o depachika. No insistas en templos al aire libre bajo la lluvia.</h2>
@@ -123,7 +127,7 @@ const EsDiaDeLluviaEnTokio = () => {
                   <strong className="text-foreground">Mori Art Museum (Roppongi).</strong> Arte contemporáneo con exhibiciones rotativas, más un mirador de 360 grados en el mismo boleto.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">teamLab Planets (Toyosu).</strong> Instalación inmersiva de arte digital. Reserva con anticipación.
+                  <strong className="text-foreground">teamLab Planets (Toyosu).</strong> Instalación inmersiva de arte digital. <GygLink query="teamLab Planets" campaign="es-dia-de-lluvia-en-tokio" lang="es">Reserva con anticipación</GygLink>.
                 </p>
 
                 {/* Sección 04 */}
@@ -132,10 +136,10 @@ const EsDiaDeLluviaEnTokio = () => {
                   Miradores (Niveles Interiores)
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Tokyo Skytree.</strong> Dos niveles de observación (350m y 450m), ambos totalmente cerrados. Incluso con lluvia, las nubes dinámicas crean vistas dramáticas.
+                  <strong className="text-foreground"><GygLink query="Tokyo Skytree" campaign="es-dia-de-lluvia-en-tokio" lang="es">Tokyo Skytree</GygLink>.</strong> Dos niveles de observación (350m y 450m), ambos totalmente cerrados. Incluso con lluvia, las nubes dinámicas crean vistas dramáticas.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Shibuya Sky.</strong> El nivel inferior interior permanece abierto incluso cuando el techo exterior cierra por clima.
+                  <strong className="text-foreground"><GygLink query="Shibuya Sky" campaign="es-dia-de-lluvia-en-tokio" lang="es">Shibuya Sky</GygLink>.</strong> El nivel inferior interior permanece abierto incluso cuando el techo exterior cierra por clima.
                 </p>
 
                 {/* Sección 05 */}
@@ -259,7 +263,7 @@ const EsDiaDeLluviaEnTokio = () => {
               description: "Un guía oficial de Tokio clasifica 14 actividades interiores y compatibles con lluvia, más tres lugares que realmente son mejores bajo la lluvia.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-09",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/dia-de-lluvia-en-tokio" },
             }),
