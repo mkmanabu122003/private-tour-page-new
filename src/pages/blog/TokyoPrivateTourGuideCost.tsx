@@ -30,7 +30,7 @@ const TokyoPrivateTourGuideCost = () => {
         eyebrow="Planning Your Trip"
         title="How Much Does a Private Tour Guide Cost in Tokyo? A 2026 Price Guide"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who works as a private tour guide in Tokyo. These are real prices from someone who does this every day."
-        date="March 14, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -127,7 +127,7 @@ const TokyoPrivateTourGuideCost = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-8">
-              A few things to note: platform-based tours (Viator, GetYourGuide, GoWithGuide) add a commission of roughly 20-30% on top of the guide's fee, which means either the guide earns less or you pay more. Independent guides like me set our own prices and keep what we charge, which often means better value for both sides.
+              A few things to note: platform-based tours (big booking sites and guide marketplaces) add a commission of roughly 20-30% on top of the guide's fee, which means either the guide earns less or you pay more. Independent guides like me set our own prices and keep what we charge, which often means better value for both sides.
               {/* <!-- VERIFIED: OTA commission 20-30% confirmed (Viator ~20-25%, GetYourGuide ~20-30%). Checked: 2026-03-14 --> */}
             </p>
 
@@ -541,7 +541,7 @@ const TokyoPrivateTourGuideCost = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-02",
+            dateModified: "2026-12-09",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

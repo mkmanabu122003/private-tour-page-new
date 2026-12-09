@@ -31,7 +31,7 @@ const TokyoIzakayaGuide = () => {
         eyebrow="Food & Nightlife"
         title="Tokyo Izakaya Guide: Where a Local Guide Actually Drinks"
         subtitle="Written by Manabu, a National Government Licensed Guide who has spent more evenings in Tokyo's izakaya alleys than he'd like to admit."
-        date="April 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -242,7 +242,7 @@ const TokyoIzakayaGuide = () => {
               My <Link to="/tours/tokyo-night-tour" className="text-accent hover:underline">Tokyo Night Tour</Link> covers 2–3 izakaya spots in one evening, including areas from this guide. Every night is different because I adapt to what you want — quiet bars, lively alleys, or a mix of both.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              For the deeper comparison — what private night tours cost in 2026, how Viator/GetYourGuide group bar hops stack up, and the 4 districts beyond Shinjuku worth a night — see my{" "}
+              For the deeper comparison — what private night tours cost in 2026, how booking-platform group bar hops stack up, and the 4 districts beyond Shinjuku worth a night — see my{" "}
               <Link to="/blog/best-tokyo-night-tour-2026" className="text-accent hover:underline">
                 Best Tokyo Night Tour 2026 guide
               </Link>
@@ -289,7 +289,7 @@ const TokyoIzakayaGuide = () => {
         headline: "Tokyo Izakaya Guide: Where a Local Guide Actually Drinks",
         description: "A licensed Tokyo guide reveals the izakaya alleys, ordering customs, and hidden bars tourists can't find alone.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-04-13", dateModified: "2026-04-13",
+        datePublished: "2026-04-13", dateModified: "2026-12-09",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-izakaya-guide" }
       })}} />

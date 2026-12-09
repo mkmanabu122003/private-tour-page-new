@@ -34,7 +34,7 @@ const PrivateMountFujiTour2026 = () => {
           eyebrow="Booking Guide · Private Tours"
           title="Private Mt. Fuji Tour from Tokyo 2026: A Licensed Guide's Guide"
           subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who runs private Mt. Fuji day trips from Tokyo year-round."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -148,7 +148,7 @@ const PrivateMountFujiTour2026 = () => {
                   Real 2026 cost breakdown: private vs group vs DIY
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Below is what I actually see in the market in 2026. Group bus tour prices are the public OTA range on Viator, GetYourGuide, and Klook for full-day Mt. Fuji day trips. Private tour prices are mid-market for full-day, licensed-guide operators in Tokyo — not luxury concierge.
+                  Below is what I actually see in the market in 2026. Group bus tour prices are the public range on the big online booking platforms (OTAs) for full-day Mt. Fuji day trips. Private tour prices are mid-market for full-day, licensed-guide operators in Tokyo — not luxury concierge.
                 </p>
 
                 <div className="cost-table-cap"><span>Full-day Mt. Fuji from Tokyo · 2026 per-group cost</span></div>
@@ -170,7 +170,7 @@ const PrivateMountFujiTour2026 = () => {
                         <td className="savings">¥7,000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Viator/GetYourGuide group bus</td>
+                        <td className="scenario">Booking-platform group bus</td>
                         <td className="bar-cell">¥24,000<span className="bar"><i style={{ width: '20%' }} /></span></td>
                         <td className="bar-cell">¥48,000<span className="bar"><i style={{ width: '40%' }} /></span></td>
                         <td className="savings">¥12,000</td>
@@ -381,7 +381,7 @@ const PrivateMountFujiTour2026 = () => {
                   Licensed guide vs Viator and GetYourGuide
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  This is the comparison clients ask about most often. A Viator or GetYourGuide group bus tour shows up at around <strong className="text-foreground">¥10,000–¥18,000 per person</strong>, and the headline price will always beat a licensed-guide private tour. The question is what you're actually buying.
+                  This is the comparison clients ask about most often. A group bus tour on the big booking platforms shows up at around <strong className="text-foreground">¥10,000–¥18,000 per person</strong>, and the headline price will always beat a licensed-guide private tour. The question is what you're actually buying.
                 </p>
 
                 <div className="cost-table-cap"><span>What you're paying for</span></div>
@@ -548,7 +548,7 @@ const PrivateMountFujiTour2026 = () => {
                   <div>
                     <h3 className="text-foreground">How much does a private Mt. Fuji tour from Tokyo cost in 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      For a full-day licensed-guide private tour, expect roughly ¥80,000–¥120,000 per group depending on size, vehicle, and route. Driver-only services run ¥50,000–¥60,000. Premium concierge starts around ¥120,000 and climbs. Group bus tours through Viator and GetYourGuide are ¥10,000–¥18,000 per person.
+                      For a full-day licensed-guide private tour, expect roughly ¥80,000–¥120,000 per group depending on size, vehicle, and route. Driver-only services run ¥50,000–¥60,000. Premium concierge starts around ¥120,000 and climbs. Group bus tours on the big booking platforms are ¥10,000–¥18,000 per person.
                     </p>
                   </div>
                   <div>

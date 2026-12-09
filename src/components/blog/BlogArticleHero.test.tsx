@@ -18,7 +18,7 @@ describe("BlogArticleHero byline language", () => {
   it("keeps the English byline on an English article, without a doubled label", () => {
     const html = textOf(render("/blog/tokyo-izakaya-guide").html);
     expect(html).toContain("By Manabu, Licensed Tour Guide");
-    expect(html).toContain("Last updated April 2026");
+    expect(html).toContain("Last updated December 2026");
     expect(html).not.toContain("Last updated Last updated");
   });
 });

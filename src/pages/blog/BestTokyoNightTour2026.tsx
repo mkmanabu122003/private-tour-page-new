@@ -34,7 +34,7 @@ const BestTokyoNightTour2026 = () => {
           eyebrow="Booking Guide · Night Tours"
           title="Best Tokyo Night Tour 2026: A Licensed Guide's Honest Pick"
           subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who runs private evening walks in Tokyo year-round."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -60,7 +60,7 @@ const BestTokyoNightTour2026 = () => {
                   <p className="qd-eyebrow">Quick decision</p>
                   <h2>For most travelers, a private Tokyo night tour runs roughly <span className="hl-gold">¥40,000–¥80,000 for the whole group</span> for 3–4 hours.</h2>
                   <p>
-                    Bar-hopping group tours on Viator/GetYourGuide are ¥10,000–¥18,000 per person — fine for solo drinkers. Private licensed-guide tours at ¥40,000–¥80,000 per group make sense at 3+ people, and they're the only option if you want cultural context, non-drinking activities, or a route beyond the standard Golden Gai loop.
+                    Bar-hopping group tours on the big booking platforms are ¥10,000–¥18,000 per person — fine for solo drinkers. Private licensed-guide tours at ¥40,000–¥80,000 per group make sense at 3+ people, and they're the only option if you want cultural context, non-drinking activities, or a route beyond the standard Golden Gai loop.
                   </p>
                   <p>
                     If you came to Tokyo for the neon, the food, and the late-night atmosphere — not just the alcohol — a private guide is the right call.
@@ -166,7 +166,7 @@ const BestTokyoNightTour2026 = () => {
                         <td className="savings">¥3,000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Viator/GetYourGuide group bar hop</td>
+                        <td className="scenario">Booking-platform group bar hop</td>
                         <td className="bar-cell">¥24,000<span className="bar"><i style={{ width: '30%' }} /></span></td>
                         <td className="bar-cell">¥48,000<span className="bar"><i style={{ width: '60%' }} /></span></td>
                         <td className="savings">¥12,000</td>
@@ -516,13 +516,13 @@ const BestTokyoNightTour2026 = () => {
                   <div>
                     <h3 className="text-foreground">How much does a private Tokyo night tour cost in 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Licensed-guide private tours run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. Premium concierge (with food included) starts around ¥80,000. Group bus tours on Viator and GetYourGuide are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
+                      Licensed-guide private tours run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. Premium concierge (with food included) starts around ¥80,000. Group bus tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
                     </p>
                   </div>
                   <div>
                     <h3 className="text-foreground">Is a Tokyo night tour worth it for solo travelers?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      For solo travelers specifically looking to meet other travelers, a group bar-hopping tour on Viator or GetYourGuide is the right call — the group format is the point. For solo travelers who want depth or cultural context, a private licensed guide is better but the per-head cost is steep at one person.
+                      For solo travelers specifically looking to meet other travelers, a group bar-hopping tour from one of the big booking platforms is the right call — the group format is the point. For solo travelers who want depth or cultural context, a private licensed guide is better but the per-head cost is steep at one person.
                     </p>
                   </div>
                   <div>

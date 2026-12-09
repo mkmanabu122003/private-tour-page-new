@@ -35,7 +35,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
           eyebrow="Guía de Reserva · Tours Nocturnos"
           title="Mejor Tour Nocturno por Tokio 2026: Una Recomendación Honesta de un Guía Oficial"
           subtitle="Escrito por Manabu, Guía Intérprete Oficial Nacional (全国通訳案内士) que organiza paseos nocturnos privados por Tokio durante todo el año."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -61,7 +61,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   <p className="qd-eyebrow">Decisión rápida</p>
                   <h2>Para la mayoría de viajeros, un tour nocturno privado por Tokio cuesta entre <span className="hl-gold">¥40.000 y ¥80.000 para todo el grupo</span> por 3–4 horas.</h2>
                   <p>
-                    Los tours grupales de bares en Viator/GetYourGuide cuestan ¥10.000–¥18.000 por persona — bien para bebedores solitarios. Los tours privados con guía oficial a ¥40.000–¥80.000 por grupo tienen sentido a partir de 3 personas, y son la única opción si quieres contexto cultural, actividades sin alcohol o una ruta más allá del circuito estándar de Golden Gai.
+                    Los tours grupales de bares de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona — bien para bebedores solitarios. Los tours privados con guía oficial a ¥40.000–¥80.000 por grupo tienen sentido a partir de 3 personas, y son la única opción si quieres contexto cultural, actividades sin alcohol o una ruta más allá del circuito estándar de Golden Gai.
                   </p>
                   <p>
                     Si has venido a Tokio por el neón, la comida y la atmósfera nocturna — no solo por el alcohol — un guía privado es la elección correcta.
@@ -167,7 +167,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                         <td className="savings">¥3.000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Grupo Viator/GetYourGuide</td>
+                        <td className="scenario">Grupo (plataformas de reserva)</td>
                         <td className="bar-cell">¥24.000<span className="bar"><i style={{ width: '30%' }} /></span></td>
                         <td className="bar-cell">¥48.000<span className="bar"><i style={{ width: '60%' }} /></span></td>
                         <td className="savings">¥12.000</td>
@@ -513,13 +513,13 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuánto cuesta un tour nocturno privado por Tokio en 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Los tours privados con guía oficial cuestan aproximadamente ¥40.000–¥80.000 por grupo durante 3–4 horas, según el tamaño y la ruta. El concierge premium (con comida incluida) empieza en torno a ¥80.000. Los tours en autobús de grupo de Viator y GetYourGuide cuestan ¥10.000–¥18.000 por persona. Por libre en Golden Gai sale entre ¥6.000 y ¥10.000 por persona una vez sumadas las tarifas de mesa y bebidas.
+                      Los tours privados con guía oficial cuestan aproximadamente ¥40.000–¥80.000 por grupo durante 3–4 horas, según el tamaño y la ruta. El concierge premium (con comida incluida) empieza en torno a ¥80.000. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona. Por libre en Golden Gai sale entre ¥6.000 y ¥10.000 por persona una vez sumadas las tarifas de mesa y bebidas.
                     </p>
                   </div>
                   <div>
                     <h3 className="text-foreground">¿Merece la pena un tour nocturno por Tokio para viajeros solos?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Para viajeros solos que buscan específicamente conocer a otros viajeros, un tour grupal de bares en Viator o GetYourGuide es lo más acertado — el formato grupal es el punto. Para viajeros solos que quieren profundidad o contexto cultural, un guía oficial privado es mejor pero el coste por cabeza es elevado para una sola persona.
+                      Para viajeros solos que buscan específicamente conocer a otros viajeros, un tour grupal de bares de una de las grandes plataformas de reserva es lo más acertado — el formato grupal es el punto. Para viajeros solos que quieren profundidad o contexto cultural, un guía oficial privado es mejor pero el coste por cabeza es elevado para una sola persona.
                     </p>
                   </div>
                   <div>

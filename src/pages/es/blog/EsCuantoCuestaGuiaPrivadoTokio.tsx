@@ -30,7 +30,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
         eyebrow="Guías Útiles"
         title="¿Cuánto Cuesta un Guía Privado en Tokio? Precios Reales 2026"
         subtitle="Escrito por Manabu, guía-intérprete con licencia nacional (全国通訳案内士) que trabaja en Tokio. Estos son precios reales de alguien que hace esto cada día, no de una plataforma de reservas."
-        date="14 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -132,7 +132,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Un dato clave: las plataformas como Civitatis, Viator o GetYourGuide cobran una comisión del 20-30% al guía. Eso significa que o el guía cobra menos (y posiblemente ofrece menos), o tú pagas más. Reservar directamente con un guía independiente suele dar mejor relación calidad-precio.
+              Un dato clave: las grandes plataformas de reserva online cobran una comisión del 20-30% al guía. Eso significa que o el guía cobra menos (y posiblemente ofrece menos), o tú pagas más. Reservar directamente con un guía independiente suele dar mejor relación calidad-precio.
               {/* <!-- VERIFIED: OTA commission 20-30% confirmed (Viator ~20-25%, GetYourGuide ~20-30%). Checked: 2026-03-14 --> */}
             </p>
 
@@ -535,7 +535,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-02",
+            dateModified: "2026-12-09",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

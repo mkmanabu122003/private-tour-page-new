@@ -29,7 +29,7 @@ const IsItWorthHiringGuide = () => {
         eyebrow="Travel Tips"
         title="Is It Worth Hiring a Private Guide in Tokyo? My Honest Take (I'm a Guide)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who has completed 500+ private tours in Tokyo. This is an honest answer from someone who does this for a living."
-        date="February 25, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -302,7 +302,7 @@ const IsItWorthHiringGuide = () => {
                 <strong className="text-foreground">Viator:</strong> An aggregator owned by Tripadvisor. Tokyo private custom tours typically run $100–$150 per person, though the catalog includes everything from $8 group walks to $400+ private experiences. Quality and licensing vary widely by individual operator.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">GetYourGuide:</strong> Another large aggregator. Tokyo private walking tours start at around $140 per person with free 24-hour cancellation. Like Viator, listings come from many different operators with different standards.
+                <strong className="text-foreground">Other large aggregators:</strong> They work much like Viator. Listings come from many different operators with different standards, and prices and cancellation terms vary from listing to listing.
               </li>
             </ul>
 
@@ -611,7 +611,7 @@ const IsItWorthHiringGuide = () => {
               "url": "https://tanuki-tabi-travel.com/about",
             },
             "datePublished": "2026-02-25",
-            "dateModified": "2026-05-09",
+            "dateModified": "2026-12-09",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

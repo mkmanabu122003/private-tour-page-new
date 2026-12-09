@@ -236,7 +236,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   <div className="p-4">Coste mínimo, horario flexible</div>
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
-                  <div className="p-4 border-r border-border">Tour grupal en autobús (Viator/GYG)</div>
+                  <div className="p-4 border-r border-border">Tour grupal en autobús (plataformas de reserva)</div>
                   <div className="p-4 border-r border-border">$66-150/persona</div>
                   <div className="p-4 border-r border-border">20-45 personas</div>
                   <div className="p-4 border-r border-border">Baja (fijo)</div>
@@ -290,7 +290,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               Tour grupal en autobús desde Tokio (Viator, GetYourGuide, JTB)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si prefieres recogida fija, almuerzo y paradas escénicas sin pensar, <GygLink query="excursión monte Fuji desde Tokio" campaign="es-monte-fuji-se-ve-desde-tokio" lang="es">los tours grupales en autobús al Monte Fuji desde Tokio</GygLink> empiezan en unos $66/persona en Viator y GetYourGuide, y llegan a $150 en tours con más inclusiones. Paquete estándar: recogida en Shinjuku o Hamamatsucho, 5ª Estación del Fuji, Lago Kawaguchiko u Oshino Hakkai, a veces almuerzo. Las contraprestaciones son grupos de 20-45 personas, horario fijo y profundidad lingüística limitada. Es la opción más fácil para quien visita por primera vez y solo quiere ver el Fuji sin preocuparse por la capa cultural.
+              Si prefieres recogida fija, almuerzo y paradas escénicas sin pensar, <GygLink query="excursión monte Fuji desde Tokio" campaign="es-monte-fuji-se-ve-desde-tokio" lang="es">los tours grupales en autobús al Monte Fuji desde Tokio</GygLink> empiezan en unos $66/persona en las grandes plataformas de reserva, y llegan a $150 en tours con más inclusiones. Paquete estándar: recogida en Shinjuku o Hamamatsucho, 5ª Estación del Fuji, Lago Kawaguchiko u Oshino Hakkai, a veces almuerzo. Las contraprestaciones son grupos de 20-45 personas, horario fijo y profundidad lingüística limitada. Es la opción más fácil para quien visita por primera vez y solo quiere ver el Fuji sin preocuparse por la capa cultural.
             </p>
 
             <h3>
@@ -513,7 +513,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   ¿Cuánto cuesta un tour al Monte Fuji desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Los tours grupales en autobús desde Tokio empiezan en unos $66/persona en Viator y GetYourGuide y llegan a $150 con más inclusiones. Las experiencias en grupo pequeño (Magical Trip/Klook) van de $76-168/persona. Los tours solo conductor cuestan unos $80-100/persona en grupo de 4. Un tour privado con guía licenciado vía mi{" "}
+                  Los tours grupales en autobús desde Tokio empiezan en unos $66/persona en las grandes plataformas de reserva y llegan a $150 con más inclusiones. Las experiencias en grupo pequeño (como Magical Trip) van de $76-168/persona. Los tours solo conductor cuestan unos $80-100/persona en grupo de 4. Un tour privado con guía licenciado vía mi{" "}
                   <Link to="/es/tours/hakone-day-trip" className="text-accent hover:underline">
                     excursión a Hakone
                   </Link>
