@@ -169,6 +169,10 @@ const TokyoNightTour = () => {
         title="Tokyo Night Tour 2026: Private Yokocho & Izakaya Walk"
         description="Private evening tour of Tokyo nightlife with a licensed guide. Golden Gai, Omoide Yokocho, izakayas, hidden alleys. 3-4 hours, starts 6-7 PM. Groups 1-6."
         canonicalPath="/tours/tokyo-night-tour"
+        hreflang={[
+          { lang: "en", path: "/tours/tokyo-night-tour" },
+          { lang: "x-default", path: "/tours/tokyo-night-tour" },
+        ]}
         breadcrumbs={crumbs}
       />
       <JhPage>

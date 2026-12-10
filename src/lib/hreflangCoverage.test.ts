@@ -53,4 +53,30 @@ describe("hreflang coverage", () => {
       expect(byCanonical.get(other)?.langs).toEqual(d.langs);
     },
   );
+
+  // Every indexable page that is its own canonical URL should say which language
+  // it is in, even when it has no translation (self reference + x-default).
+  // Routes whose canonical points elsewhere (old duplicate URLs) are skipped.
+  const routesSrc = readFileSync(path.resolve(__dirname, "../AppRoutes.tsx"), "utf8");
+  const importPaths = Object.fromEntries(
+    [...routesSrc.matchAll(/import (\w+) from "\.\/(pages\/[^"]+)";/g)].map((m) => [m[1], m[2]]),
+  );
+  const selfCanonicalRoutes = [...routesSrc.matchAll(/<Route path="([^"]+)" element=\{<(\w+) \/>\}/g)].flatMap(
+    ([, route, component]) => {
+      const rel = importPaths[component];
+      if (!rel) return [];
+      const src = readFileSync(path.resolve(__dirname, "..", `${rel}.tsx`), "utf8");
+      const canonical = /canonicalPath="([^"]+)"/.exec(src)?.[1];
+      if (canonical !== route || /noindex/.test(src)) return [];
+      return [[route, src] as const];
+    },
+  );
+
+  it("finds the self-canonical routes", () => {
+    expect(selfCanonicalRoutes.length).toBeGreaterThan(100);
+  });
+
+  it.each(selfCanonicalRoutes)("%s declares hreflang", (_route, src) => {
+    expect(src).toMatch(/hreflang=\{\[/);
+  });
 });

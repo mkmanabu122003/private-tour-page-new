@@ -15,6 +15,10 @@ const YanakaWalkingTourGuide = () => {
         title="Yanaka Walking Tour: Tokyo's Best-Kept Secret"
         description="Yanaka is old Tokyo at its finest — temples, shotengai, and no crowds. A local guide shares the best walking route through this hidden gem."
         canonicalPath="/blog/yanaka-walking-tour-guide"
+        hreflang={[
+          { lang: "en", path: "/blog/yanaka-walking-tour-guide" },
+          { lang: "x-default", path: "/blog/yanaka-walking-tour-guide" },
+        ]}
       />
 
       <div className="prose-editorial">

@@ -80,6 +80,10 @@ const EsSemanaSantaTokio2027 = () => {
         title="Semana Santa 2027 en Tokio: Cerezos y Tours en Español"
         description="Semana Santa 2027 (21–28 de marzo) coincide con el inicio de los cerezos en Tokio. Fechas, qué esperar y 4 planes en español. Reserva con antelación."
         canonicalPath="/es/blog/semana-santa-tokio-2027"
+        hreflang={[
+          { lang: "es", path: "/es/blog/semana-santa-tokio-2027" },
+          { lang: "x-default", path: "/es/blog/semana-santa-tokio-2027" },
+        ]}
         breadcrumbs={[
           { name: "Inicio", path: "/es" },
           { name: "Blog", path: "/es/blog" },

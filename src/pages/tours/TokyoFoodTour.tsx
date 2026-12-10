@@ -272,6 +272,10 @@ const TokyoFoodTour = () => {
         title="Tokyo Food Tour 2026: Private Tasting Walk (¥50,000~)"
         description="Taste Tokyo's best street food, hidden izakayas & local favorites on a private food tour. Vegetarian, halal & gluten-free options. Licensed guide, groups 1-6."
         canonicalPath="/tours/tokyo-food-tour"
+        hreflang={[
+          { lang: "en", path: "/tours/tokyo-food-tour" },
+          { lang: "x-default", path: "/tours/tokyo-food-tour" },
+        ]}
         breadcrumbs={crumbs}
       />
       <JhPage>

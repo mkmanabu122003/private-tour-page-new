@@ -15,6 +15,10 @@ const SushiGuideTokyo = () => {
         title="Sushi Guide Tokyo: What a Licensed Guide Orders"
         description="Tokyo has more Michelin-starred sushi restaurants than anywhere. A local guide tells you what to order, where to go, and how not to embarrass yourself."
         canonicalPath="/blog/sushi-guide-tokyo"
+        hreflang={[
+          { lang: "en", path: "/blog/sushi-guide-tokyo" },
+          { lang: "x-default", path: "/blog/sushi-guide-tokyo" },
+        ]}
       />
 
       <div className="prose-editorial">
