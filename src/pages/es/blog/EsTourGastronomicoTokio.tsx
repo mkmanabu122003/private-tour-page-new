@@ -16,6 +16,10 @@ const EsTourGastronomicoTokio = () => {
         title="Tour Gastronómico en Tokio: Lo Que Nadie Te Cuenta (Guía Local)"
         description="¿Tour de comida en Tokio o explorar solo? Un guía que habla español te cuenta qué esperar, cuánto cuesta y cuándo merece la pena."
         canonicalPath="/es/blog/tour-gastronomico-tokio"
+        hreflang={[
+          { lang: "es", path: "/es/blog/tour-gastronomico-tokio" },
+          { lang: "x-default", path: "/es/blog/tour-gastronomico-tokio" },
+        ]}
       />
 
       <div className="prose-editorial">
