@@ -39,6 +39,7 @@ const TokyoPlumBlossoms = () => {
         canonicalPath="/blog/tokyo-plum-blossoms"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-plum-blossoms" },
+          { lang: "es", path: "/es/blog/ciruelos-en-flor-tokio" },
           { lang: "x-default", path: "/blog/tokyo-plum-blossoms" },
         ]}
         breadcrumbs={[
