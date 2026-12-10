@@ -583,6 +583,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/night-tokyo-tower.jpg",
   },
   {
+    slug: "ciruelos-en-flor-tokio",
+    title: "Ciruelos en Flor en Tokio 2027: Dónde y Cuándo Verlos",
+    description:
+      "Dónde ver ciruelos en flor en Tokio en 2027: Yushima Tenjin, Koishikawa Korakuen, Mukojima Hyakkaen y Hanegi, con fechas habituales, precios y estaciones.",
+    date: "11 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/hamarikyu-gardens-lawn.webp",
+  },
+  {
     slug: "ano-nuevo-en-tokio",
     title: "Año Nuevo en Tokio 2027: Hatsumode y Qué Abre",
     description:
