@@ -120,7 +120,7 @@ export const foodFinderEsConfig: DiagnosticConfig = {
       heroImage: "/images/tours/night-tour-omoide-yokocho.webp",
       narrative:
         "Quieres el Tokio que se abre cuando oscurece — el humo de yakitori en Omoide Yokocho, los bares de seis asientos en Golden Gai, las izakayas de pie bajo las vías del tren en Yurakucho donde los oficinistas se aflojan la corbata con un highball y pollo a la parrilla. Estos sitios a menudo no tienen menú en inglés, ni presencia online, y una puerta que parece la de un apartamento. Ir con un local lo cambia todo.",
-      tourPath: "/es/tours/tokyo-night-tour",
+      tourPath: "/es/blog/mejor-tour-nocturno-tokio-2026",
       tourLabel: "Comer de noche en Tokio conmigo",
       readMoreLabel: "Leer la Guía de Izakayas",
       readMorePath: "/es/blog/guia-izakayas-tokio",

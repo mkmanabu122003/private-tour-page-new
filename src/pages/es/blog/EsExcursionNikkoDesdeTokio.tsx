@@ -142,7 +142,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               Para que lo tengas claro de un vistazo: <strong className="text-foreground">Tobu Express desde Asakusa: ~1h50min, ~2.800 yenes</strong>. <strong className="text-foreground">Tobu Rápido desde Asakusa: ~2h20min, ~1.400 yenes</strong>. <strong className="text-foreground">JR Shinkansen + local: ~1h40min, ~5.500 yenes (cubierto por JR Pass)</strong>. Mi consejo: sal temprano. El primer tren Tobu Express sale alrededor de las 7:30 AM y te permite estar en Nikko a las 9:20, justo cuando abren los santuarios y antes de que lleguen los autobuses turísticos.
             </p>
 
-            <InlineCTAEs href="/es/tours/nikko" />
+            <InlineCTAEs href="/es/tours/nikko-day-trip" />
 
             {/* Qué ver */}
             <div className="section-eyebrow"><span>Sección 03 · Qué ver en Nikko</span></div>

@@ -579,7 +579,7 @@ const EsJapanRailPass = () => {
                 <Link to="/es/tours/asakusa" className="text-accent hover:underline">Tour por Asakusa y el Tokio Tradicional</Link> — templos, santuarios y la cultura del viejo Tokio
               </li>
               <li>
-                <Link to="/es/tours/nikko" className="text-accent hover:underline">Excursión de un día a Nikko</Link> — el santuario más espectacular de Japón, a 2 horas de Tokio
+                <Link to="/es/tours/nikko-day-trip" className="text-accent hover:underline">Excursión de un día a Nikko</Link> — el santuario más espectacular de Japón, a 2 horas de Tokio
               </li>
             </ul>
 

@@ -119,7 +119,7 @@ const EsKamakuraDesdeTokio = () => {
               Para que puedas planificar tu presupuesto con datos actuales: el trayecto JR Yokosuka Line desde Tokio Station cuesta unos 950 yenes por trayecto (tarifa actualizada tras la subida de marzo de 2026, incluido en el JR Pass). El Enoden cuesta 200-310 yenes por trayecto individual o 800 yenes el pase de día. El tren Shonan-Shinjuku Line desde Shinjuku es otra opción, con un tiempo similar y precio comparable. En total, el transporte de ida y vuelta te costará entre 1.900 y 2.500 yenes sin JR Pass. Con JR Pass, solo pagarás el Enoden local.
             </p>
 
-            <InlineCTAEs href="/es/tours/kamakura" />
+            <InlineCTAEs href="/es/tours/kamakura-day-trip" />
 
             {/* Qué ver en Kamakura */}
             <div className="section-eyebrow"><span>Sección 03 · Qué ver en Kamakura</span></div>
