@@ -239,7 +239,7 @@ const EsGuiaIzakayasTokio = () => {
               <li><strong className="text-foreground">Traduce la conversación</strong> — El dueño empieza a hablar. La persona de al lado te propone un brindis. Sin guía, esos momentos se pierden. Con guía, se convierten en historias.</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Mi <Link to="/es/tours/tokyo-night-tour" className="text-accent hover:underline">Tour Nocturno por Tokio</Link> cubre 2-3 izakayas en una sola noche, incluyendo zonas de esta guía. Cada noche es diferente porque me adapto a lo que tú quieres: bares tranquilos, callejones animados o una mezcla de ambos.
+              Mi <Link to="/es/blog/mejor-tour-nocturno-tokio-2026" className="text-accent hover:underline">Tour Nocturno por Tokio</Link> cubre 2-3 izakayas en una sola noche, incluyendo zonas de esta guía. Cada noche es diferente porque me adapto a lo que tú quieres: bares tranquilos, callejones animados o una mezcla de ambos.
             </p>
 
             {/* Consejos prácticos */}
@@ -260,7 +260,7 @@ const EsGuiaIzakayasTokio = () => {
               <p className="text-sm text-muted-foreground mb-6">
                 Mi Tour Nocturno cubre Golden Gai, Omoide Yokocho e izakayas ocultas que no encontrarás en ninguna guía de viaje.
               </p>
-              <Link to="/es/tours/tokyo-night-tour" className="btn-accent">
+              <Link to="/es/blog/mejor-tour-nocturno-tokio-2026" className="btn-accent">
                 Ver Detalles del Tour Nocturno
               </Link>
             </div>

@@ -47,8 +47,8 @@ export const Footer = () => {
                 <li><Link to="/es/tours/shibuya-harajuku" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour por Shibuya y Harajuku</Link></li>
                 <li><Link to="/es/tours/tsukiji-ginza" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour por Tsukiji y Ginza</Link></li>
                 <li><Link to="/es/tours/imperial-palace" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Palacio Imperial</Link></li>
-                <li><Link to="/es/tours/tokyo-food-tour" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour Gastronómico por Tokio</Link></li>
-                <li><Link to="/es/tours/tokyo-night-tour" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour Nocturno por Tokio</Link></li>
+                <li><Link to="/es/blog/tour-gastronomico-tokio" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour Gastronómico por Tokio</Link></li>
+                <li><Link to="/es/blog/mejor-tour-nocturno-tokio-2026" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour Nocturno por Tokio</Link></li>
                 <li><Link to="/es/tours/custom" className="text-[#d4d2ce] hover:text-white hover:underline underline-offset-4 transition-colors">Tour Personalizado</Link></li>
               </ul>
             </div>

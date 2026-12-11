@@ -331,7 +331,7 @@ const EsRutaGastronomicaTsukijiGinza = () => {
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 Si esto suena como tu plan ideal pero te preocupa la barrera del idioma, o quieres que alguien te lleve a los puestos que están mejor en este momento, esto es básicamente lo que cubre mi{" "}
-                <Link to="/es/tours/tokyo-food-tour" className="text-accent hover:underline">
+                <Link to="/es/blog/tour-gastronomico-tokio" className="text-accent hover:underline">
                   tour gastronómico
                 </Link>
                 . La misma ruta, pero con acceso privilegiado y el contexto cultural que convierte un paseo gastronómico en una educación culinaria.
