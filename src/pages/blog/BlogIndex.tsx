@@ -699,6 +699,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/blog/hamarikyu-gardens-lawn.webp",
   },
+  {
+    slug: "setsubun-in-tokyo",
+    title: "Setsubun in Tokyo 2027: Bean-Throwing at Temples & Shrines",
+    description:
+      "Setsubun is February 3, 2027. Where to watch bean-throwing in Tokyo (Senso-ji, Zojoji, Kanda Myojin), with 2026 times, the customs and how to get there.",
+    date: "December 12, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/asakusa-sensoji-pagoda.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
