@@ -139,7 +139,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
               What still sets a licensed guide apart
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Even though the law no longer requires the license for guiding, two rules still separate a registered guide. Only registered guides may use the title Licensed Guide Interpreter (全国通訳案内士), and we must complete official refresher training every five years to stay registered. That training keeps us current on the law, safety, and how to handle incidents (a traveler falls ill, a transport problem, an emergency), and it makes a real difference in how we respond when something goes wrong.
+              Even though the law no longer requires the license for guiding, two rules still separate a registered guide. Only registered guides may use the title National Government Licensed Guide Interpreter (全国通訳案内士), and we must complete official training every five years, or the prefecture can cancel our registration. That training covers practical skills such as trip management and disaster response, and it makes a real difference in how we respond when something goes wrong.
             </p>
 
             {/* What about SGG volunteers */}
@@ -181,7 +181,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
               Safety and trust
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Japan is one of the safest countries in the world, so talking about safety can feel unnecessary. But "safety" isn't just avoiding crime. It's knowing what to do if there's an earthquake during the tour. It's knowing which hospitals are nearby and being able to communicate with medical staff. It's understanding the warning signs on hiking trails. It's knowing that certain foods can trigger allergic reactions visitors don't anticipate. A licensed guide has trained on all of these areas.
+              Japan is one of the safest countries in the world, so talking about safety can feel unnecessary. But "safety" isn't just avoiding crime. It's knowing what to do if there's an earthquake during the tour. It's knowing which hospitals are nearby and being able to communicate with medical staff. It's understanding the warning signs on hiking trails. It's knowing that certain foods can trigger allergic reactions visitors don't anticipate. Disaster response is part of the official training; the rest comes from experience.
             </p>
 
             {/* How to verify */}
@@ -306,7 +306,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
                 <div>
                   <h3>Does a licensed guide cost more?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Often, but there's no official price list, and rates vary by guide, language, and itinerary, so I won't give you a fixed percentage. The fair way to compare is to ask for quotes covering the same hours and stops. Any difference reflects depth of knowledge, professional training, insurance, and peace of mind. It's like the difference between a business hotel and a boutique hotel — both give you a bed, but the experience is different.
+                    Often, yes, but there's no official price list, and rates vary by guide, language, and itinerary, so I won't give you a fixed percentage. The fair way to compare is to ask for quotes covering the same hours and stops. Any difference reflects depth of knowledge, professional training, insurance, and peace of mind. It's like the difference between a business hotel and a boutique hotel — both give you a bed, but the experience is different.
                   </p>
                 </div>
                 <div>

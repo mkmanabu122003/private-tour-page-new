@@ -118,7 +118,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               Lo que todavía distingue a un guía con licencia
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Aunque la ley ya no exige la licencia para guiar, dos reglas siguen marcando la diferencia. Solo los guías registrados podemos usar el título de Guía Intérprete Licenciado (全国通訳案内士), y para mantener el registro debemos completar una capacitación oficial de actualización cada cinco años. Esa capacitación nos mantiene al día en la ley, la seguridad y el manejo de incidentes (un viajero que se enferma, un problema con el transporte, una emergencia), y marca una diferencia real en cómo respondemos.
+              Aunque la ley ya no exige la licencia para guiar, dos reglas siguen marcando la diferencia. Solo los guías registrados podemos usar el título de Guía Intérprete Licenciado por el Gobierno (全国通訳案内士), y debemos completar una capacitación oficial cada cinco años; si no, la prefectura puede cancelar nuestro registro. Esa capacitación cubre conocimientos prácticos como la gestión de itinerarios y la respuesta ante desastres, y marca una diferencia real en cómo respondemos cuando algo sale mal.
             </p>
 
             {/* Por qué debería importarte */}
@@ -148,7 +148,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               Seguridad y confianza
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Japón es uno de los países más seguros del mundo, así que puede parecer innecesario hablar de seguridad. Pero "seguridad" no es solo evitar el crimen. Es saber qué hacer si hay un terremoto durante el tour. Es conocer los hospitales cercanos y poder comunicarse con el personal médico. Es entender las señales de advertencia en las rutas de senderismo. Es saber que ciertos alimentos pueden causar reacciones alérgicas que los visitantes no anticipan. Un guía con licencia tiene formación en todas estas áreas.
+              Japón es uno de los países más seguros del mundo, así que puede parecer innecesario hablar de seguridad. Pero "seguridad" no es solo evitar el crimen. Es saber qué hacer si hay un terremoto durante el tour. Es conocer los hospitales cercanos y poder comunicarse con el personal médico. Es entender las señales de advertencia en las rutas de senderismo. Es saber que ciertos alimentos pueden causar reacciones alérgicas que los visitantes no anticipan. La respuesta ante desastres forma parte de la capacitación oficial; lo demás lo da la experiencia.
             </p>
 
             {/* Cómo verificar */}
@@ -202,7 +202,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               Lo que cambió después de obtenerla
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Profesionalmente, se abrieron puertas que antes estaban cerradas. Hoteles de lujo, agencias internacionales, clientes corporativos: todos requieren o prefieren guías con licencia. Pero el cambio más importante fue personal: la preparación para el examen me obligó a estudiar aspectos de Japón que nunca habría explorado por mi cuenta. Hoy puedo hablar con conocimiento sobre cerámica japonesa, sobre las diferencias entre los jardines de Kioto y los de Kanazawa, sobre la historia del sake, sobre la evolución del sistema ferroviario. Todo eso hace que cada tour sea más rico, no solo para mis clientes, sino para mí.
+              Profesionalmente, se abrieron puertas que antes estaban cerradas. Hoteles de lujo, agencias internacionales, clientes corporativos: muchos requieren o prefieren guías con licencia. Pero el cambio más importante fue personal: la preparación para el examen me obligó a estudiar aspectos de Japón que nunca habría explorado por mi cuenta. Hoy puedo hablar con conocimiento sobre cerámica japonesa, sobre las diferencias entre los jardines de Kioto y los de Kanazawa, sobre la historia del sake, sobre la evolución del sistema ferroviario. Todo eso hace que cada tour sea más rico, no solo para mis clientes, sino para mí.
             </p>
 
             {/* FAQ */}
