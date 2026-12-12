@@ -29,7 +29,7 @@ const EsGuiaLicenciaOficialJapon = () => {
         imageAlt="Guía con licencia oficial durante un tour privado en Tokio"
         eyebrow="Guías Útiles"
         title="Guía con Licencia Oficial en Japón: Qué Significa y Por Qué Importa"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -71,7 +71,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               El examen nacional (Tsūyaku Annai-shi)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El examen lo administra la Japan National Tourism Organization (JNTO) bajo la supervisión del Ministerio de Tierra, Infraestructura, Transporte y Turismo. Consta de dos fases: un examen escrito y un examen oral. La parte escrita cubre historia japonesa (desde la era Jōmon hasta la actualidad), geografía de todo el país, industria turística, leyes relacionadas con el turismo y cultura general japonesa. Todo esto además de demostrar un nivel avanzado en el idioma extranjero que elijas (en mi caso, español e inglés).
+              El examen lo administra la Organización Nacional de Turismo de Japón (JNTO) bajo la supervisión del Ministerio de Tierra, Infraestructura, Transporte y Turismo. Consta de dos fases: un examen escrito y un examen oral. La parte escrita cubre historia japonesa (desde la era Jōmon hasta la actualidad), geografía de todo el país, industria turística, leyes relacionadas con el turismo y cultura general japonesa. Todo esto además de demostrar un nivel avanzado en el idioma extranjero que elijas (en mi caso, español e inglés).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               La parte oral es una entrevista donde los examinadores evalúan tu capacidad de explicar aspectos de la cultura japonesa a visitantes extranjeros de forma clara, precisa y natural. No basta con saber los datos: tienes que saber comunicarlos de una manera que un viajero realmente entienda y disfrute.
@@ -88,7 +88,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               Cuántos guías con licencia hay en Japón
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Según los datos oficiales del Ministerio de Turismo de Japón (Kankōchō), a 1 de abril de 2025 había <strong className="text-foreground">27.950 guías con licencia</strong> registrados en total en todo Japón (contando registros por idioma, una persona puede aparecer en más de un idioma). Pero esa cifra es engañosa: la gran mayoría están registrados para inglés. Para español, el número es significativamente menor, estamos hablando de unos pocos cientos en todo el país. Si buscas específicamente un <strong className="text-foreground">guía con licencia oficial en Japón</strong> que hable español, las opciones son genuinamente limitadas. Esto no es marketing, es la realidad del mercado.
+              Según los datos oficiales de la Agencia de Turismo de Japón (Kankōchō), a 1 de abril de 2025 había <strong className="text-foreground">27.950 guías con licencia</strong> registrados en total en todo Japón (contando registros por idioma, una persona puede aparecer en más de un idioma). Pero esa cifra es engañosa: la gran mayoría están registrados para inglés. Para español, el número es mucho menor. Si buscas específicamente un <strong className="text-foreground">guía con licencia oficial en Japón</strong> que hable español, las opciones son genuinamente limitadas. Esto no es marketing, es la realidad del mercado.
             </p>
 
             {/* Licencia vs sin licencia */}
@@ -158,17 +158,17 @@ const EsGuiaLicenciaOficialJapon = () => {
             </h2>
 
             <h3>
-              La insignia oficial
+              La tarjeta de registro oficial
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Todo guía con licencia debe llevar una insignia visible durante los tours. Es una insignia emitida por el gobierno con un número de registro único. Si tu guía no la lleva, pregúntale por ella. Un guía legítimo no tendrá ningún problema en mostrártela; de hecho, estará orgulloso de hacerlo.
+              Todo guía con licencia tiene una tarjeta de registro oficial (登録証), emitida por la prefectura donde está registrado, con su número de registro. La Ley de Guías-Intérpretes le obliga a mostrártela antes de empezar el tour y a llevarla consigo mientras trabaja. Si no te la enseña, pídesela. Un guía legítimo no tendrá ningún problema en mostrártela.
             </p>
 
             <h3>
               El registro del gobierno
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Los guías con licencia estamos registrados en las bases de datos de las prefecturas donde operamos. Puedes verificar el registro de un guía contactando a la oficina de turismo de la prefectura correspondiente. También la JNTO mantiene un directorio de guías registrados que puedes consultar. No es un proceso complicado, y cualquier guía con licencia debería facilitarte la verificación si lo solicitas.
+              Cada guía con licencia está registrado en una prefectura. Pídele su número de registro y la prefectura que lo emitió, y podrás confirmarlo con la oficina de turismo de esa prefectura. No es un proceso complicado, y cualquier guía con licencia debería facilitarte la verificación si lo solicitas.
             </p>
 
             <h3>
@@ -235,7 +235,7 @@ const EsGuiaLicenciaOficialJapon = () => {
                   ¿Cuesta más un guía con licencia?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Generalmente sí, aunque la diferencia no es tan grande como podrías pensar. Un guía con licencia cobra entre un 10% y un 30% más que un guía sin licencia para un tour comparable. La diferencia se justifica por la profundidad de conocimiento, la formación profesional, los seguros y la tranquilidad que obtienes. Es como la diferencia entre un hotel de negocio y uno boutique: ambos te dan una cama, pero la experiencia es distinta.
+                  Generalmente sí, aunque la diferencia no es tan grande como podrías pensar. Un guía con licencia cobra entre un 10% y un 30% más que un guía sin licencia para un tour comparable. La diferencia se justifica por la profundidad de conocimiento, la formación profesional, los seguros y la tranquilidad que obtienes. Es como la diferencia entre un hotel de negocios y uno boutique: ambos te dan una cama, pero la experiencia es distinta.
                 </p>
               </div>
 
@@ -244,7 +244,7 @@ const EsGuiaLicenciaOficialJapon = () => {
                   ¿Cómo encuentro un guía con licencia que hable español?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  La opción más directa es consultar el directorio de la JNTO o contactar directamente a empresas de tours que especifiquen que trabajan con guías licenciados. Si estás leyendo esto, ya has encontrado uno. Puedes ver nuestros{" "}
+                  La opción más directa es contactar a empresas de tours que especifiquen que trabajan con guías licenciados y pedir al guía su número de registro. Si estás leyendo esto, ya has encontrado uno. Puedes ver nuestros{" "}
                   <Link to="/es/tours" className="text-accent hover:underline">
                     tours disponibles aquí
                   </Link>
@@ -307,6 +307,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
+            "dateModified": "2026-12-12",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

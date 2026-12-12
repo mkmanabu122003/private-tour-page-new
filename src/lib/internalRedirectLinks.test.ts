@@ -16,11 +16,6 @@ const redirectSources = [
   .map((m) => m[1])
   .filter((from) => from.startsWith("/") && !from.includes("*") && !from.includes(":"));
 
-// Known open item, left for an owner decision: this Spanish article is still a
-// route and in the sitemap, but netlify.toml force-redirects it to
-// /es/blog/vale-la-pena-contratar-guia.
-const knownExceptions = new Set(["/es/blog/guia-licencia-oficial-japon"]);
-
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((name) => {
     const full = path.join(dir, name);
@@ -41,7 +36,7 @@ describe("internal links avoid redirected URLs", () => {
     expect(redirectSources).toContain("/es/tours/tokyo-night-tour");
   });
 
-  it.each(redirectSources.filter((from) => !knownExceptions.has(from)).map((from) => [from]))(
+  it.each(redirectSources.map((from) => [from]))(
     "no link points at %s",
     (from) => {
       // to="…", href="…", and data fields such as link: "…" / tourPath: "…"
@@ -52,4 +47,21 @@ describe("internal links avoid redirected URLs", () => {
       expect(offenders).toEqual([]);
     },
   );
+});
+
+describe("sitemap avoids redirected URLs", () => {
+  // A page listed in the sitemap should load, not 301 elsewhere.
+  const sitemapPaths = [
+    ...readFileSync(path.join(root, "public/sitemap.xml"), "utf8").matchAll(
+      /<loc>https:\/\/tanuki-tabi-travel\.com([^<]*)<\/loc>/g,
+    ),
+  ].map((m) => m[1] || "/");
+
+  it("reads the sitemap", () => {
+    expect(sitemapPaths).toContain("/es/blog/guia-licencia-oficial-japon");
+  });
+
+  it("lists no redirected URL", () => {
+    expect(sitemapPaths.filter((p) => redirectSources.includes(p))).toEqual([]);
+  });
 });
