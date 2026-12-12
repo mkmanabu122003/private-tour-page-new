@@ -583,6 +583,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/night-tokyo-tower.jpg",
   },
   {
+    slug: "setsubun-tokio",
+    title: "Setsubun en Tokio 2027: Lanzamiento de Soya en Templos",
+    description:
+      "Setsubun es el 3 de febrero de 2027. Dónde ver el lanzamiento de soya en Tokio (Senso-ji, Zojoji, Kanda Myojin), horarios de 2026 y cómo llegar.",
+    date: "13 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/asakusa-sensoji-pagoda.webp",
+  },
+  {
     slug: "ciruelos-en-flor-tokio",
     title: "Ciruelos en Flor en Tokio 2027: Dónde y Cuándo Verlos",
     description:
