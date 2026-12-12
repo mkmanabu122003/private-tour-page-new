@@ -39,6 +39,7 @@ const SetsubunInTokyo = () => {
         canonicalPath="/blog/setsubun-in-tokyo"
         hreflang={[
           { lang: "en", path: "/blog/setsubun-in-tokyo" },
+          { lang: "es", path: "/es/blog/setsubun-tokio" },
           { lang: "x-default", path: "/blog/setsubun-in-tokyo" },
         ]}
         breadcrumbs={[
@@ -112,7 +113,7 @@ const SetsubunInTokyo = () => {
                   Senso-ji, Asakusa: Celebrities and a Different Chant
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Senso-ji</strong> (浅草寺), Tokyo's oldest temple, holds its <strong className="text-foreground">Setsubun-e</strong> (節分会) on February 3. GO TOKYO says Senso-ji was the first temple to hold Setsubun for ordinary people, and its scale is described in <em>Edo Meisho Zue</em>, an illustrated Edo-period guidebook.
+                  <strong className="text-foreground">Senso-ji</strong> (浅草寺), Tokyo's oldest temple, holds its <strong className="text-foreground">Setsubun-e</strong> (節分会) on February 3. GO TOKYO says Senso-ji was the first temple to hold Setsubun for ordinary people, and that its scale was already described in an old guide to Edo's famous places.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>2026 schedule:</strong> Processions at about 11:30 AM and 1:30 PM, each followed by a Buddhist service, bean-throwing and the Fukuju-no-mai dance of the seven lucky gods</li>
@@ -163,7 +164,7 @@ const SetsubunInTokyo = () => {
                   <li><strong>Getting there:</strong> About 5 minutes on foot from Ochanomizu Station (JR or Tokyo Metro Marunouchi Line), about 5 minutes from Exit B1 of Shin-Ochanomizu Station (Tokyo Metro Chiyoda Line), or about 7 minutes from Akihabara Station (JR or Tokyo Metro Hibiya Line)</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  GO TOKYO notes that this ceremony draws big crowds. Akihabara is right next door if you'd like to pair old and new Tokyo in one afternoon.
+                  Akihabara is right next door if you'd like to pair old and new Tokyo in one afternoon.
                 </p>
 
                 {/* Section 05 */}
@@ -230,7 +231,7 @@ const SetsubunInTokyo = () => {
           "@type": "BlogPosting",
           headline: "Setsubun in Tokyo 2027: Where to See the Bean-Throwing",
           datePublished: "2026-12-12",
-          dateModified: "2026-12-12",
+          dateModified: "2026-12-13",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/setsubun-in-tokyo" },
