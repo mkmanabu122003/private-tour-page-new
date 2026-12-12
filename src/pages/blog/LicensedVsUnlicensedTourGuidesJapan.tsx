@@ -35,7 +35,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
         eyebrow="Helpful Guides"
         title="Licensed vs Unlicensed Tour Guides in Japan: The One Thing Most Travelers Don't Know (2026)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) registered in Tokyo."
-        date="April 20, 2026"
+        date="December 12, 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -100,7 +100,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
               How many licensed guides are there in Japan?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              According to the Japan Tourism Agency's published figures, as of April 1, 2025 there were approximately <strong className="text-foreground">27,950 licensed guides registered nationwide</strong> (counting registrations by language — a single person can be registered in more than one language). That number is misleading, though: the vast majority are registered for English. For Spanish, the number is significantly smaller — we're talking a few hundred nationwide. If you specifically need a <strong className="text-foreground">licensed guide in Japan</strong> who speaks Spanish, the supply is genuinely limited. That's not marketing. That's the market.
+              According to the Japan Tourism Agency's published figures, as of April 1, 2025 there were approximately <strong className="text-foreground">27,950 licensed guides registered nationwide</strong> (counting registrations by language — a single person can be registered in more than one language). That number is misleading, though: the vast majority are registered for English. For Spanish, the number is far smaller. If you specifically need a <strong className="text-foreground">licensed guide in Japan</strong> who speaks Spanish, the supply is genuinely limited. That's not marketing. That's the market.
             </p>
 
             {/* What changed in 2018 */}
@@ -132,7 +132,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
               Legal accountability and insurance
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Licensed guides are registered with the prefectural authorities where they operate. That means there's a framework for accountability: if something goes wrong, there's a record, there's an entity to turn to. Many licensed guides also carry professional liability insurance. An unlicensed guide operating informally has none of these protections, for themselves or for you.
+              Licensed guides are registered with a prefectural government. That means there's a framework for accountability: if something goes wrong, there's a record, there's an entity to turn to. Many licensed guides also carry professional liability insurance. An unlicensed guide operating informally has none of these protections, for themselves or for you.
             </p>
 
             <h3>
@@ -191,17 +191,17 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
             </h2>
 
             <h3>
-              The official badge
+              The official registration card
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Every licensed guide is issued a government badge with a unique registration number and is expected to have it available during tours. If you don't see one, ask. A legitimate licensed guide won't have a problem showing it — most are proud to.
+              Every licensed guide holds an official registration card (登録証) issued by a prefecture, with their registration number on it. The Licensed Guide Interpreters Act requires the guide to show it to you before the tour starts and to carry it while working. If you don't see it, ask. A legitimate licensed guide won't have a problem showing it.
             </p>
 
             <h3>
               The government registry
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Licensed guides are registered in the databases of the prefectures where they operate. You can verify a guide's registration by contacting the prefecture's tourism office. JNTO also maintains directories of registered guides. It's not a complicated process, and any licensed guide should help you verify if you ask.
+              Every licensed guide is registered with a prefecture. Ask for their registration number and the prefecture that issued it, and you can confirm it with that prefecture's tourism office. It's not a complicated process, and any licensed guide should help you verify if you ask.
             </p>
 
             <h3>
@@ -312,7 +312,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
                 <div>
                   <h3>How do I find a licensed English-speaking guide in Japan?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    The most direct options are consulting the JNTO directory, or contacting tour operators that specifically state they work with licensed guides. If you're reading this, you've already found one. You can see our{" "}
+                    The most direct option is contacting tour operators that specifically state they work with licensed guides, and asking the guide for their registration number. If you're reading this, you've already found one. You can see our{" "}
                     <Link to="/tours" className="text-accent hover:underline">
                       available tours here
                     </Link>
@@ -359,7 +359,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-04-20",
+            dateModified: "2026-12-12",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -394,7 +394,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
                 name: "How do I verify whether a tour guide in Japan is licensed?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Ask for their Zenkoku Tsūyaku Annai-shi (全国通訳案内士) registration number and the prefecture they're registered in. Licensed guides also carry a government-issued badge. You can cross-check with the prefecture's tourism office or JNTO directories.",
+                  text: "Ask for their Zenkoku Tsūyaku Annai-shi (全国通訳案内士) registration number and the prefecture they're registered in. By law they must show you their registration card (登録証) before the tour. You can cross-check with that prefecture's tourism office.",
                 },
               },
               {
@@ -432,12 +432,13 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
 
         DELIBERATELY ABSTRACTED:
         - Language-by-language registered guide counts (English vs Spanish specifics)
-          not publicly broken down in verifiable form — article says "majority English,
-          a few hundred Spanish".
+          not publicly broken down in verifiable form — article says only that the
+          Spanish number is far smaller (Dec 2026 fix).
         - Specific penalty amounts for title misuse not quoted — article says
           "subject to penalties" without numeric detail.
-        - No unified individual "approved guide" mark exists beyond the government
-          badge; article mentions the badge only.
+        - Act art. 29: guide must show the registration card (登録証) before working
+          and carry it while working; no mandatory badge. No public traveler-facing
+          guide directory (JTA search service is for businesses only). Fixed Dec 2026.
       */}
     </div>
 
