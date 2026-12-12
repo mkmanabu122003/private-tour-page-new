@@ -115,10 +115,10 @@ const EsGuiaLicenciaOficialJapon = () => {
             </p>
 
             <h3>
-              Lo que puedo hacer que un guía sin licencia no puede
+              Lo que todavía distingue a un guía con licencia
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Aunque la ley ya no exige la licencia para guiar, en la práctica hay diferencias operativas importantes. Ciertos sitios históricos, templos y museos dan acceso preferente o exclusivo a guías con licencia. Algunas agencias y hoteles de alto nivel solo trabajan con guías licenciados. Y cuando hay incidentes (un viajero que se enferma, un problema con el transporte, una situación de emergencia), la formación que recibimos como parte del proceso de licencia marca una diferencia real en cómo respondemos.
+              Aunque la ley ya no exige la licencia para guiar, dos reglas siguen marcando la diferencia. Solo los guías registrados podemos usar el título de Guía Intérprete Licenciado (全国通訳案内士), y para mantener el registro debemos completar una capacitación oficial de actualización cada cinco años. Esa capacitación nos mantiene al día en la ley, la seguridad y el manejo de incidentes (un viajero que se enferma, un problema con el transporte, una emergencia), y marca una diferencia real en cómo respondemos.
             </p>
 
             {/* Por qué debería importarte */}
@@ -235,7 +235,7 @@ const EsGuiaLicenciaOficialJapon = () => {
                   ¿Cuesta más un guía con licencia?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Generalmente sí, aunque la diferencia no es tan grande como podrías pensar. Un guía con licencia cobra entre un 10% y un 30% más que un guía sin licencia para un tour comparable. La diferencia se justifica por la profundidad de conocimiento, la formación profesional, los seguros y la tranquilidad que obtienes. Es como la diferencia entre un hotel de negocios y uno boutique: ambos te dan una cama, pero la experiencia es distinta.
+                  Muchas veces sí, pero no existe una tarifa oficial y los precios varían según el guía, el idioma y el itinerario, así que no te voy a dar un porcentaje fijo. Lo justo es pedir presupuestos por las mismas horas y paradas. La diferencia, si la hay, se explica por la profundidad de conocimiento, la formación profesional, los seguros y la tranquilidad que obtienes. Es como la diferencia entre un hotel de negocios y uno boutique: ambos te dan una cama, pero la experiencia es distinta.
                 </p>
               </div>
 
@@ -307,7 +307,7 @@ const EsGuiaLicenciaOficialJapon = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
-            "dateModified": "2026-12-12",
+            "dateModified": "2026-12-13",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

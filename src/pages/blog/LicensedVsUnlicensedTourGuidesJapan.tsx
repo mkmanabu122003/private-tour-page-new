@@ -35,7 +35,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
         eyebrow="Helpful Guides"
         title="Licensed vs Unlicensed Tour Guides in Japan: The One Thing Most Travelers Don't Know (2026)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) registered in Tokyo."
-        date="December 12, 2026"
+        date="December 13, 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -136,10 +136,10 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
             </p>
 
             <h3>
-              What a licensed guide can do that an unlicensed one often can't
+              What still sets a licensed guide apart
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Even though the law no longer requires the license for guiding, in practice there are real operational differences. Some historic sites, temples, and museums give priority or exclusive access to licensed guides. High-end hotels and international agencies frequently only work with licensed guides. And when incidents happen (a traveler falls ill, a transport problem, an emergency), the training that's part of the licensing process makes a real difference in how you respond.
+              Even though the law no longer requires the license for guiding, two rules still separate a registered guide. Only registered guides may use the title Licensed Guide Interpreter (全国通訳案内士), and we must complete official refresher training every five years to stay registered. That training keeps us current on the law, safety, and how to handle incidents (a traveler falls ill, a transport problem, an emergency), and it makes a real difference in how we respond when something goes wrong.
             </p>
 
             {/* What about SGG volunteers */}
@@ -306,7 +306,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
                 <div>
                   <h3>Does a licensed guide cost more?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Generally yes, but the difference is smaller than you might think. A licensed guide typically charges 10–30% more than an unlicensed guide for a comparable tour. The difference is justified by depth of knowledge, professional training, insurance, and peace of mind. It's like the difference between a business hotel and a boutique hotel — both give you a bed, but the experience is different.
+                    Often, but there's no official price list, and rates vary by guide, language, and itinerary, so I won't give you a fixed percentage. The fair way to compare is to ask for quotes covering the same hours and stops. Any difference reflects depth of knowledge, professional training, insurance, and peace of mind. It's like the difference between a business hotel and a boutique hotel — both give you a bed, but the experience is different.
                   </p>
                 </div>
                 <div>
@@ -359,7 +359,7 @@ const LicensedVsUnlicensedTourGuidesJapan = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-12-12",
+            dateModified: "2026-12-13",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
