@@ -191,7 +191,7 @@ const TokyoPlumBlossoms = () => {
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>2026 festival:</strong> February 7 to March 1</li>
-                  <li><strong>2027:</strong> The festival dates weren't posted when I checked in December 2026, but Setagaya City's park page says the park's buildings are closed for the plum festival on weekends and holidays from February 6 to 28, 2027, so expect it around then</li>
+                  <li><strong>2027:</strong> The festival dates weren't posted when I checked in December 2026, but Setagaya City's park page says two of the park's buildings, Seishindo and the Nichigetsu-an tea house, can't be used on most weekends and holidays from February 6 to 28, 2027 because of the plum festival, so expect it around then</li>
                   <li><strong>Entry:</strong> Free</li>
                   <li><strong>Getting there:</strong> About 5 minutes on foot from Umegaoka Station on the Odakyu Line, or about 7 minutes from Higashi-Matsubara Station on the Keio Inokashira Line</li>
                 </ul>
@@ -263,7 +263,7 @@ const TokyoPlumBlossoms = () => {
           "@type": "BlogPosting",
           headline: "Plum Blossoms in Tokyo 2027: Where and When to See Ume",
           datePublished: "2026-12-10",
-          dateModified: "2026-12-10",
+          dateModified: "2026-12-14",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-plum-blossoms" },

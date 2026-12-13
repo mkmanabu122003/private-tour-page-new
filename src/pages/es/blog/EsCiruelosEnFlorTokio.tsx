@@ -129,7 +129,7 @@ const EsCiruelosEnFlorTokio = () => {
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Festival de 2026:</strong> del 8 de febrero al 8 de marzo. El distrito de Bunkyo indica que los árboles están en su mejor momento entre mediados de febrero y principios de marzo</li>
-                  <li><strong>Horario del festival:</strong> de 8:00 a 19:30 en 2026, con iluminación nocturna de los ciruelos al caer la tarde</li>
+                  <li><strong>Horario del festival:</strong> de 8:00 a 19:30 en 2026, con iluminación nocturna de los ciruelos al caer la tarde (el distrito la llama <em>Yakanbai</em>, 夜神梅)</li>
                   <li><strong>Entrada:</strong> gratuita</li>
                   <li><strong>Cómo llegar:</strong> a unos 2 minutos de la salida 3 de la estación de Yushima (línea Chiyoda del metro de Tokio), a unos 5 de la estación de Ueno-hirokoji (línea Ginza) o de Ueno-okachimachi (línea Toei Oedo), y a unos 8 de la estación JR de Okachimachi</li>
                 </ul>
@@ -191,7 +191,7 @@ const EsCiruelosEnFlorTokio = () => {
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Festival de 2026:</strong> del 7 de febrero al 1 de marzo</li>
-                  <li><strong>2027:</strong> las fechas del festival aún no estaban publicadas cuando lo revisé en diciembre de 2026, pero la página del parque del distrito de Setagaya indica que sus edificios cierran por el festival los fines de semana y festivos del 6 al 28 de febrero de 2027, así que cuenta con esas fechas aproximadas</li>
+                  <li><strong>2027:</strong> las fechas del festival aún no estaban publicadas cuando lo revisé en diciembre de 2026, pero la página del parque del distrito de Setagaya indica que dos de sus edificios, Seishindo y la casa de té Nichigetsu-an, no se pueden usar la mayoría de los fines de semana y festivos del 6 al 28 de febrero de 2027 por el festival, así que toma esas fechas como referencia</li>
                   <li><strong>Entrada:</strong> gratuita</li>
                   <li><strong>Cómo llegar:</strong> a unos 5 minutos a pie de la estación de Umegaoka (línea Odakyu) o a unos 7 de la estación de Higashi-Matsubara (línea Keio Inokashira)</li>
                 </ul>
@@ -262,7 +262,7 @@ const EsCiruelosEnFlorTokio = () => {
           "@type": "BlogPosting",
           headline: "Ciruelos en Flor en Tokio 2027: Dónde y Cuándo Ver el Ume",
           datePublished: "2026-12-11",
-          dateModified: "2026-12-11",
+          dateModified: "2026-12-14",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es",
