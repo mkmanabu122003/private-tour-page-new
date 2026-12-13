@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "Can I visit the Sumo Museum without a tournament ticket?",
-    a: "Yes, outside tournaments. The Sumo Museum inside the Kokugikan is free and opens 10:00 AM to 4:30 PM (last entry 4:00 PM) on weekdays; it closes on weekends, national holidays and over the New Year. During a Tokyo tournament its hours are 12:30 to 4:00 PM and you need a tournament ticket.",
+    a: "Yes, outside tournaments. The Sumo Museum inside the Kokugikan is free and opens 10:00 AM to 4:30 PM (last entry 4:00 PM) on weekdays; it closes on weekends, national holidays (with some exceptions) and over the New Year, so check its calendar first. During a Tokyo tournament its hours are 12:30 to 4:00 PM and you need a tournament ticket.",
   },
 ];
 
@@ -126,14 +126,14 @@ const SumoInTokyo = () => {
                 </h2>
                 <h3>Buy on the official site, in English</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The Japan Sumo Association sells tickets through its official ticket site, <strong className="text-foreground">Ticket Oosumo</strong>, which has an English version. You pick a date and a seat type and pay online. Sales for each tournament open about five weeks ahead, on the dates in the table above, so put that date in your calendar if you're set on a particular day.
+                  The Japan Sumo Association sells tickets through its official ticket site, <strong className="text-foreground">Ticket Oosumo</strong>, which has an English version. You pick a date and a seat type and pay online. Sales for each tournament open four to five weeks ahead, on the dates in the table above, so put that date in your calendar if you're set on a particular day.
                 </p>
                 <h3>If the day you want is sold out</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   For January 2027, the association's ticket page said "入場券は完売しました" (tickets are sold out) when I checked on December 14, 2026. Its answer for sold-out days is an official <strong className="text-foreground">face-value resale service</strong> on the same ticket site: people who can't go list their tickets at the original price, and buyers pick them up first come, first served.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong>When:</strong> Resale starts on the Monday after general sale opens. QR tickets can be traded until 11:59 PM three days before the day</li>
+                  <li><strong>When:</strong> Resale starts on the Monday after general sale opens. QR tickets can be traded until 11:59 PM three days before the day, and tickets not yet issued until 11:59 PM the day before</li>
                   <li><strong>Price:</strong> Face value plus the fees the original buyer paid</li>
                   <li><strong>Language:</strong> The resale guide I read is in Japanese and doesn't say whether the service is set up for overseas buyers, so allow time if you try it</li>
                 </ul>
@@ -153,7 +153,7 @@ const SumoInTokyo = () => {
                   Seats and Prices at the Kokugikan
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The association raised its prices from the January 2027 tournament. These are the January 2027 prices from its official price list, tax included, with a handling fee on top. Each seat type has three prices: weekdays, weekends and holidays, and the last two days (day 14 and the final day).
+                  The association raised its prices from the January 2027 tournament. These are the January 2027 prices from its official price list, tax included, with a handling fee on top. Each seat type has three prices: weekdays, weekends and national holidays (January 11, 2027 is a holiday), and the last two days (day 14 and the final day).
                 </p>
                 <div className="overflow-x-auto mb-4">
                   <table className="cost-table">
@@ -161,7 +161,7 @@ const SumoInTokyo = () => {
                       <tr>
                         <th>Seat</th>
                         <th>Weekday</th>
-                        <th>Weekend</th>
+                        <th>Weekend/holiday</th>
                         <th>Days 14–15</th>
                       </tr>
                     </thead>
@@ -181,9 +181,9 @@ const SumoInTokyo = () => {
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
                   <li><strong>Chair seats</strong> (イス席) are on the second floor. They're the easiest choice if sitting on the floor for hours isn't comfortable</li>
-                  <li><strong>Box seats</strong> (<em>masu-seki</em>, 枡席) are small floor areas with cushions on the first floor, sold as a whole box for one to six people depending on the box. You sit on the floor, Japanese style</li>
-                  <li><strong>Ringside seats</strong> (<em>tamari-seki</em>, 溜席) are cushions right around the ring, for one person aged 16 or over</li>
-                  <li><strong>Children:</strong> Anyone aged 4 or over needs a ticket. There's a child price for the back-row Chair D seats (¥500 on weekdays and ¥1,000 on weekends in January 2027)</li>
+                  <li><strong>Box seats</strong> (<em>masu-seki</em>, 枡席) are small boxed-off areas on the first floor where you sit on the floor, sold as a whole box for one to six people depending on the box</li>
+                  <li><strong>Ringside seats</strong> (<em>tamari-seki</em>, 溜席) are the floor seats closest to the ring, for one person aged 16 or over</li>
+                  <li><strong>Children:</strong> Anyone aged 4 or over needs a ticket. There's a child price for the back-row Chair D seats (¥500 on weekdays and ¥1,000 on weekends and holidays in January 2027)</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   These prices are for January 2027. The May and September lists may differ, so check the price page for your tournament. If you're travelling with older parents, chair seats are kinder on knees and backs; my{" "}
@@ -202,7 +202,7 @@ const SumoInTokyo = () => {
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Doors open (January 2027):</strong> 8:45 AM from day 1 to day 12, 10:30 AM on days 13 and 14, and 10:00 AM on the final day</li>
                   <li><strong>Second division ring-entering ceremony (<em>juryo</em>):</strong> around 2:15 PM</li>
-                  <li><strong>Top division ring-entering ceremony:</strong> around 3:40 PM, followed by the <em>yokozuna</em> ring-entering ceremony around 3:55 PM</li>
+                  <li><strong>Top division ring-entering ceremony:</strong> around 3:40 PM, followed by the ring-entering ceremony of the <em>yokozuna</em> (grand champions) around 3:55 PM</li>
                   <li><strong>Top division bouts:</strong> from around 4:05 PM. The <em>sanyaku</em> ranks, from <em>komusubi</em> up to <em>ozeki</em>, come on after 5 PM</li>
                   <li><strong>Bow-twirling ceremony (<em>yumitori-shiki</em>):</strong> around 5:55 PM, after the last bout</li>
                 </ul>
