@@ -709,6 +709,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/blog/asakusa-sensoji-pagoda.webp",
   },
+  {
+    slug: "sumo-in-tokyo",
+    title: "Sumo in Tokyo 2027: Tournament Dates, Tickets & Tips",
+    description:
+      "Tokyo's 2027 sumo tournaments are in January, May and September. Official dates, January ticket prices, the daily timetable and how to get to Ryogoku.",
+    date: "December 14, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/night-asakusa-lanterns.jpg",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
