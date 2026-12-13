@@ -128,8 +128,8 @@ const TokyoPlumBlossoms = () => {
                   <strong className="text-foreground">Yushima Tenmangu</strong> (湯島天満宮), usually called Yushima Tenjin, is a shrine to Sugawara no Michizane, a scholar who is honored as the god of learning. Its grounds hold about 300 plum trees, mostly white-flowered plums, and the <strong className="text-foreground">Bunkyo Plum Festival</strong> (文京梅まつり) is held here each year. The 2026 festival was the 69th.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong>2026 festival:</strong> February 8 to March 8. Bunkyo City says it's normally held from early February to early March</li>
-                  <li><strong>Festival hours:</strong> 8:00 AM to 7:30 PM in 2026</li>
+                  <li><strong>2026 festival:</strong> February 8 to March 8. Bunkyo City says the trees are at their best from mid-February to early March</li>
+                  <li><strong>Festival hours:</strong> 8:00 AM to 7:30 PM in 2026, and after sunset the plum trees are lit up (the ward calls the night viewing <em>Yakanbai</em>, 夜神梅)</li>
                   <li><strong>Entry:</strong> Free</li>
                   <li><strong>Getting there:</strong> About 2 minutes from Exit 3 of Yushima Station (Tokyo Metro Chiyoda Line), about 5 minutes from Ueno-hirokoji Station (Ginza Line) or Ueno-okachimachi Station (Toei Oedo Line), and about 8 minutes from JR Okachimachi Station</li>
                 </ul>
@@ -151,7 +151,7 @@ const TokyoPlumBlossoms = () => {
                   Koishikawa Korakuen: A Plum Grove in an Edo-Period Garden
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) is one of Tokyo's nine Metropolitan gardens, a landscape garden begun in 1629 by the lords of the Mito domain. Its plum grove has about 150 trees of around 45 varieties, so you'll see whites, pinks and reds side by side. In 2026 the garden held its plum event, "Baika Kaoru Teien e" (梅香る庭園へ), from February 7 to March 1.
+                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) is one of Tokyo's nine Metropolitan gardens, a landscape garden begun in 1629 by Tokugawa Yorifusa, the first lord of the Mito domain, and continued by his successor, Mitsukuni. Its plum grove has about 150 trees of around 45 varieties, so you'll see whites, pinks and reds side by side. In 2026 the garden held its plum event, "Baika Kaoru Teien e" (梅香る庭園へ), from February 7 to March 1.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Hours:</strong> 9:00 AM to 5:00 PM, last entry 4:30 PM. Closed for the New Year holidays</li>
@@ -187,10 +187,11 @@ const TokyoPlumBlossoms = () => {
                   Hanegi Park: Tokyo's Big Neighborhood Plum Festival
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  For the largest number of trees, head west to <strong className="text-foreground">Hanegi Park</strong> (羽根木公園) in Setagaya, a residential part of the city. Setagaya City says the park has about 650 plum trees of about 60 varieties, and it holds the <strong className="text-foreground">Setagaya Plum Festival</strong> (せたがや梅まつり) each year. The 2026 festival was the 47th.
+                  For the largest number of trees, head west to <strong className="text-foreground">Hanegi Park</strong> (羽根木公園) in Setagaya, a residential part of the city. Setagaya City says the park has about 650 plum trees of about 60 varieties (the park's own page on the city site gives about 670), and it holds the <strong className="text-foreground">Setagaya Plum Festival</strong> (せたがや梅まつり) each year. The 2026 festival was the 47th.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>2026 festival:</strong> February 7 to March 1</li>
+                  <li><strong>2027:</strong> The festival dates weren't posted when I checked in December 2026, but Setagaya City's park page says the park's buildings are closed for the plum festival on weekends and holidays from February 6 to 28, 2027, so expect it around then</li>
                   <li><strong>Entry:</strong> Free</li>
                   <li><strong>Getting there:</strong> About 5 minutes on foot from Umegaoka Station on the Odakyu Line, or about 7 minutes from Higashi-Matsubara Station on the Keio Inokashira Line</li>
                 </ul>

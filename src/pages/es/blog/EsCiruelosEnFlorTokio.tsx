@@ -151,7 +151,7 @@ const EsCiruelosEnFlorTokio = () => {
                   Koishikawa Korakuen: ciruelos en un jardín de la época Edo
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) es uno de los nueve jardines metropolitanos de Tokio, un jardín paisajista que empezó a construir en 1629 Tokugawa Yorifusa, fundador de la rama de Mito del clan Tokugawa. Su arboleda de ciruelos tiene unos 150 árboles de unas 45 variedades, así que verás flores blancas, rosas y rojas una junto a otra. En 2026 el jardín celebró su evento del ciruelo, "Baika Kaoru Teien e" (梅香る庭園へ), del 7 de febrero al 1 de marzo.
+                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) es uno de los nueve jardines metropolitanos de Tokio, un jardín paisajista que empezó a construir en 1629 Tokugawa Yorifusa, fundador de la rama de Mito del clan Tokugawa, y que continuó su sucesor, Mitsukuni. Su arboleda de ciruelos tiene unos 150 árboles de unas 45 variedades, así que verás flores blancas, rosas y rojas una junto a otra. En 2026 el jardín celebró su evento del ciruelo, "Baika Kaoru Teien e" (梅香る庭園へ), del 7 de febrero al 1 de marzo.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Horario:</strong> de 9:00 a 17:00, última entrada a las 16:30. Cerrado en las fiestas de Año Nuevo</li>
@@ -187,10 +187,11 @@ const EsCiruelosEnFlorTokio = () => {
                   Parque Hanegi: el gran festival del ciruelo de barrio
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Para ver la mayor cantidad de árboles, ve al oeste, al <strong className="text-foreground">parque Hanegi</strong> (羽根木公園), en Setagaya, una zona residencial de la ciudad. Según el distrito de Setagaya, el parque tiene unos 650 ciruelos de unas 60 variedades, y cada año celebra el <strong className="text-foreground">Festival del Ciruelo de Setagaya</strong> (せたがや梅まつり). El de 2026 fue la 47.ª edición.
+                  Para ver la mayor cantidad de árboles, ve al oeste, al <strong className="text-foreground">parque Hanegi</strong> (羽根木公園), en Setagaya, una zona residencial de la ciudad. Según el distrito de Setagaya, el parque tiene unos 650 ciruelos de unas 60 variedades (la ficha del propio parque en la web del distrito habla de unos 670), y cada año celebra el <strong className="text-foreground">Festival del Ciruelo de Setagaya</strong> (せたがや梅まつり). El de 2026 fue la 47.ª edición.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Festival de 2026:</strong> del 7 de febrero al 1 de marzo</li>
+                  <li><strong>2027:</strong> las fechas del festival aún no estaban publicadas cuando lo revisé en diciembre de 2026, pero la página del parque del distrito de Setagaya indica que sus edificios cierran por el festival los fines de semana y festivos del 6 al 28 de febrero de 2027, así que cuenta con esas fechas aproximadas</li>
                   <li><strong>Entrada:</strong> gratuita</li>
                   <li><strong>Cómo llegar:</strong> a unos 5 minutos a pie de la estación de Umegaoka (línea Odakyu) o a unos 7 de la estación de Higashi-Matsubara (línea Keio Inokashira)</li>
                 </ul>

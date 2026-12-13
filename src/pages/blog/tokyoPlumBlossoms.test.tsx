@@ -20,6 +20,16 @@ describe("Tokyo plum blossoms article", () => {
     expect(links).toContain("https://tanuki-tabi-travel.com/blog/tokyo-plum-blossoms");
   });
 
+  it("carries the same facts as the Spanish version (peak, night viewing, Hanegi 2027)", () => {
+    const { html } = render("/blog/tokyo-plum-blossoms");
+    expect(html).toContain("mid-February to early March");
+    expect(html).toContain("夜神梅");
+    expect(html).toContain("Tokugawa Yorifusa");
+    expect(html).toContain("February 6 to 28, 2027");
+    const es = render("/es/blog/ciruelos-en-flor-tokio").html;
+    expect(es).toContain("del 6 al 28 de febrero de 2027");
+  });
+
   it("is listed in the blog index and the sitemap", () => {
     const root = path.resolve(__dirname, "../../..");
     const index = readFileSync(path.join(root, "src/pages/blog/BlogIndex.tsx"), "utf8");
