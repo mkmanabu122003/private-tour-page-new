@@ -1,0 +1,20 @@
+{
+  "tokyo-food-tour": {
+    "includesEn": "food included",
+    "includesEs": "comida incluida",
+    "tiers": [
+      { "minSize": 1, "maxSize": 2, "amount": 65000, "amountEs": 70000, "fullDayAmount": 75000, "fullDayAmountEs": 85000 },
+      { "minSize": 3, "maxSize": 4, "amount": 79000, "amountEs": 84000, "fullDayAmount": 89000, "fullDayAmountEs": 99000 },
+      { "minSize": 5, "maxSize": 6, "amount": 93000, "amountEs": 98000, "fullDayAmount": 103000, "fullDayAmountEs": 113000 }
+    ]
+  },
+  "tokyo-night-tour": {
+    "includesEn": "food and drinks included",
+    "includesEs": "comida y bebidas incluidas",
+    "tiers": [
+      { "minSize": 1, "maxSize": 2, "amount": 70000, "amountEs": 75000 },
+      { "minSize": 3, "maxSize": 4, "amount": 88000, "amountEs": 93000 },
+      { "minSize": 5, "maxSize": 6, "amount": 106000, "amountEs": 111000 }
+    ]
+  }
+}

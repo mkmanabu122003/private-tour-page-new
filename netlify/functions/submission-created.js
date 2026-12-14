@@ -7,7 +7,32 @@ const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL;
 const FROM_EMAIL = "Manabu | Tanuki Tabi Travel <info@tanuki-tabi-travel.com>";
 const MANABU_EMAIL = "info@tanuki-tabi-travel.com";
 
-const { formatAutoReplyPrice, formatAutoReplyPeakNote, formatAutoReplyGroupNote } = require("./tourCatalog.cjs");
+const {
+  formatAutoReplyPrice,
+  formatAutoReplyPeakNote,
+  formatAutoReplyGroupNote,
+  isTieredTour,
+  formatAutoReplyTierPrice,
+  formatAutoReplyTierPeakNote,
+  formatAutoReplyTierGroupNote,
+} = require("./tourCatalog.cjs");
+
+/** Price, peak and group lines for the auto-reply (tiered food tours or flat-priced tours). */
+function priceLines(tourType, groupSize, lang) {
+  if (isTieredTour(tourType)) {
+    return {
+      priceLine: formatAutoReplyTierPrice(tourType, groupSize, lang),
+      peakNote: formatAutoReplyTierPeakNote(tourType, groupSize, lang),
+      groupNote: formatAutoReplyTierGroupNote(tourType, groupSize, lang),
+    };
+  }
+  const priceLine = formatAutoReplyPrice(tourType, lang);
+  return {
+    priceLine,
+    peakNote: formatAutoReplyPeakNote(tourType, lang),
+    groupNote: priceLine ? formatAutoReplyGroupNote(groupSize, lang) : undefined,
+  };
+}
 const { buildNotificationSubject } = require("./inquirySubject.cjs");
 const { assessSubmission } = require("./inquiryGate.cjs");
 
@@ -29,9 +54,7 @@ function buildCustomerEmail(data) {
   const { name, email, tourType, date, groupSize } = data;
   const tour = tourInfo[tourType];
   const firstName = (name || "").split(" ")[0] || "there";
-  const priceLine = formatAutoReplyPrice(tourType, "en");
-  const peakNote = formatAutoReplyPeakNote(tourType, "en");
-  const groupNote = priceLine ? formatAutoReplyGroupNote(groupSize, "en") : undefined;
+  const { priceLine, peakNote, groupNote } = priceLines(tourType, groupSize, "en");
 
   const tourSection = tour
     ? `
@@ -106,9 +129,7 @@ function buildCustomerEmailEs(data) {
   const { name, email, tourType, date, groupSize } = data;
   const tour = tourInfo[tourType];
   const firstName = (name || "").split(" ")[0] || "Hola";
-  const priceLine = formatAutoReplyPrice(tourType, "es");
-  const peakNote = formatAutoReplyPeakNote(tourType, "es");
-  const groupNote = priceLine ? formatAutoReplyGroupNote(groupSize, "es") : undefined;
+  const { priceLine, peakNote, groupNote } = priceLines(tourType, groupSize, "es");
 
   const tourSection = tour
     ? `

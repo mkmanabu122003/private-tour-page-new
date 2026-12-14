@@ -13,9 +13,11 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
+import { siteDisplayPrice, withFrom, perGroupNote, formatYen, PEAK_SEASON } from "@/data/tourPrices";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import { ValueComparison } from "@/components/tours/ValueComparison";
+import { GroupTierPriceTable } from "@/components/tours/GroupTierPriceTable";
+import { tierAmount, tiersFor } from "@/data/groupTierPrices";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
 import hamarikyu from "@/assets/hamarikyu.webp";
 import shibuyaCrossing from "@/assets/shibuya-crossing.webp";
@@ -24,6 +26,15 @@ import "@/styles/jh-experience.css";
 const SLUG = "tokyo-night-tour";
 const contactHref = getTourContactHref("en", SLUG);
 const displayPrice = siteDisplayPrice("tokyo-night-tour", "en");
+const fromAmount = tierAmount(tiersFor("tokyo-night-tour")[0], "en") as number;
+
+function tierPriceFaqAnswer(): string {
+  const tiers = tiersFor("tokyo-night-tour");
+  const parts = tiers.map((t) => `${formatYen(tierAmount(t, "en") as number)} for ${t.minSize}-${t.maxSize} people`);
+  const first = tiers[0];
+  const esHalf = formatYen(first.amountEs - first.amount);
+  return `The price is for your whole group, tax, food and drinks included, and depends on group size: ${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]} for 3-4 hours. With a Spanish-speaking guide, add ${esHalf}. ${PEAK_SEASON.summaryEn} on the total. For 7 or more, tell us your group size and we'll send a quote.`;
+}
 
 const crumbs = [
   { name: "Home", path: "/" },
@@ -65,7 +76,11 @@ const nightTourFaqs: TourFaqItem[] = [
   {
     question: "Are food and drinks included?",
     answer:
-      "Yes. Food and drinks at the stops on your route are included in the tour price. If you don't drink alcohol or have dietary needs, tell us when you book and we'll plan the stops around them.",
+      "Yes. The food at each stop, one drink per stop and any bar cover charges on your route are included in the tour price. Extra rounds and premium drinks are paid at the venue. If you don't drink alcohol or have dietary needs, tell us when you book and we'll plan the stops around them.",
+  },
+  {
+    question: "How much does the private night tour cost?",
+    answer: tierPriceFaqAnswer(),
   },
 ];
 
@@ -317,12 +332,11 @@ const TokyoNightTour = () => {
                   <div className="jh-card">
                     <h3>Food &amp; drinks</h3>
                     <p>
-                      Food and drinks at the stops on your route are included in the
-                      tour price, so you don't need to budget for them separately.
+                      The food at each stop, one drink per stop and the small cover
+                      charges some Golden Gai bars ask for are included in the tour
+                      price. Extra rounds and premium drinks are paid at the venue.
                       Tell us when you book if you don't drink alcohol or have dietary
-                      needs. Some Golden Gai bars have a
-                      small cover charge (¥500-1,000), which your guide will explain
-                      in advance.
+                      needs.
                     </p>
                   </div>
                   <div className="jh-card">
@@ -338,17 +352,28 @@ const TokyoNightTour = () => {
                   <div className="jh-card">
                     <h3>Pricing</h3>
                     <p>
-                      The tour price covers planning, guiding, and the food and
-                      drinks at the stops on your route.
+                      One price for your whole group, set by group size. It covers
+                      planning, guiding, and the food and drinks at the stops on
+                      your route.
                     </p>
                   </div>
                 </div>
               </section>
 
-              {/* What's included */}
+              {/* Price by group size */}
               <section>
                 <span className="jh-eyebrow jh-experience-eyebrow">Pricing</span>
-                <TourInclusions lang="en" includeMeals />
+                <GroupTierPriceTable id="tokyo-night-tour" lang="en" halfDayLabel="3–4 hours" />
+              </section>
+
+              {/* What's included */}
+              <section>
+                <TourInclusions
+                  lang="en"
+                  includeMeals
+                  tourIncluded={["Food at each stop", "One drink per stop", "Bar cover charges on your route"]}
+                  tourExcluded={["Extra rounds and premium drinks (pay at the venue)"]}
+                />
               </section>
             </div>
 
@@ -368,7 +393,7 @@ const TokyoNightTour = () => {
         </div>
 
         {/* Value Comparison */}
-        <ValueComparison tourPrice={50000} tourName="Tokyo Night Tour" />
+        <ValueComparison tourPrice={fromAmount} tieredId="tokyo-night-tour" tourName="Tokyo Night Tour" />
 
         <TourCommonFaq lang="en" extraFaqs={nightTourFaqs} />
 

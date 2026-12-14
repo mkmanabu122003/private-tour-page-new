@@ -6,6 +6,7 @@
 const tourPrices = require("../../src/data/tourPrices.json");
 const peakSeason = require("../../src/data/peakSeason.json");
 const bookingRules = require("../../src/data/bookingRules.json");
+const groupTierPrices = require("../../src/data/groupTierPrices.json");
 
 function getTourPriceRow(slug) {
   return tourPrices[slug] || null;
@@ -67,7 +68,69 @@ function formatAutoReplyGroupNote(groupSize, lang) {
     : "Groups of " + g.minSize + " to " + g.maxSize + ": +" + yen(g.halfDaySurcharge) + " (half day) or +" + yen(g.fullDaySurcharge) + " (full day).";
 }
 
+function isTieredTour(slug) {
+  return Boolean(groupTierPrices[slug]);
+}
+
+function tierFor(slug, groupSize) {
+  const row = groupTierPrices[slug];
+  if (!row) return null;
+  const total = totalGuests(groupSize);
+  return row.tiers.find((t) => total >= t.minSize && total <= t.maxSize) || null;
+}
+
+function tierLabel(tier, lang) {
+  return tier.minSize + "–" + tier.maxSize + (lang === "es" ? " personas" : " people");
+}
+
+/**
+ * Price line for food-included tours priced by group size. Known size of 1–6:
+ * that group's price. Unknown or 7+: the full tier list. Other tours: undefined.
+ */
+function formatAutoReplyTierPrice(slug, groupSize, lang) {
+  const row = groupTierPrices[slug];
+  if (!row) return undefined;
+  const includes = lang === "es" ? row.includesEs : row.includesEn;
+  const tier = tierFor(slug, groupSize);
+  if (tier) {
+    const amount = lang === "es" ? tier.amountEs : tier.amount;
+    return lang === "es"
+      ? yen(amount) + " para tu grupo (" + includes + ")"
+      : yen(amount) + " for your group (" + includes + ")";
+  }
+  const list = row.tiers
+    .map((t) => tierLabel(t, lang) + " " + yen(lang === "es" ? t.amountEs : t.amount))
+    .join(" · ");
+  return list + " (" + includes + ")";
+}
+
+/** Peak note for tiered tours: that group's peak price, or the rule alone. */
+function formatAutoReplyTierPeakNote(slug, groupSize, lang) {
+  if (!isTieredTour(slug)) return undefined;
+  const summary = lang === "es" ? peakSeason.summaryEs : peakSeason.summaryEn;
+  const tier = tierFor(slug, groupSize);
+  if (!tier) return summary + (lang === "es" ? " sobre el total" : " on the total");
+  const amount = lang === "es" ? tier.amountEs : tier.amount;
+  return summary + " (" + yen(peakAmount(amount)) + ")";
+}
+
+/** Group note for tiered tours: a quote for groups above the last tier. */
+function formatAutoReplyTierGroupNote(slug, groupSize, lang) {
+  const row = groupTierPrices[slug];
+  if (!row) return undefined;
+  const max = row.tiers[row.tiers.length - 1].maxSize;
+  if (totalGuests(groupSize) <= max) return undefined;
+  return lang === "es"
+    ? "Para grupos de " + (max + 1) + " o más personas te enviaremos un presupuesto aparte."
+    : "For groups of " + (max + 1) + " or more we'll send you a separate quote.";
+}
+
 module.exports = {
+  groupTierPrices,
+  isTieredTour,
+  formatAutoReplyTierPrice,
+  formatAutoReplyTierPeakNote,
+  formatAutoReplyTierGroupNote,
   tourPrices,
   peakSeason,
   bookingRules,

@@ -29,6 +29,11 @@ const extraFaqs: TourFaqItem[] = [
       "Podemos adaptarnos a la mayoría de las restricciones alimentarias, incluyendo vegetariana, pescetariana, halal y alergias comunes. Indícanoslo al reservar y planificaremos las paradas gastronómicas en consecuencia.",
   },
   {
+    question: "¿La comida está incluida en el precio?",
+    answer:
+      "No. El precio del tour cubre al guía, y lo que comas lo pagas en cada puesto; normalmente son unos ¥3.000–5.000 por persona. Así puedes comer tanto o tan poco como quieras.",
+  },
+  {
     question: "¿Cuántas personas pueden unirse al tour?",
     answer:
       "Nuestros tours privados acomodan de 1 a 6 personas por grupo. El precio es por grupo, lo que significa que cuantas más personas vengan, mejor es el valor por persona.",
@@ -93,10 +98,13 @@ const EsTsukijiGinza = () => {
         ]}
         included={[
           "Guía con licencia oficial que habla español",
-          "Degustaciones en el mercado (valor ¥500-800)",
+          "Ayuda para elegir y pedir en los puestos del mercado",
           "Recomendaciones de compras y restaurantes",
           "Información cultural sobre la gastronomía japonesa",
           "Asistencia fotográfica en lugares clave",
+        ]}
+        excluded={[
+          "Comida y bebida en el mercado (se paga en cada puesto; normalmente ¥3.000–5.000 por persona)",
         ]}
         suitableFor={[
           "Amantes de la gastronomía",
