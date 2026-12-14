@@ -39,7 +39,7 @@ const faqs = [
 ];
 
 const photos = [
-  { file: "hero-1600.webp", alt: "Bright living room with a sofa at Tokyo Kanamachi Inn", caption: "The living room" },
+  { file: "living1-1600.webp", alt: "Living room with a sofa and wooden table at Tokyo Kanamachi Inn", caption: "The living room" },
   { file: "kitchen1-1600.webp", alt: "Fully equipped kitchen and counter at Tokyo Kanamachi Inn", caption: "The kitchen" },
   { file: "bed1a-1600.webp", alt: "Upstairs bedroom with two beds at Tokyo Kanamachi Inn", caption: "Bedroom 1, upstairs" },
   { file: "bath-1600.webp", alt: "Japanese-style bathroom with a soaking tub at Tokyo Kanamachi Inn", caption: "The bathroom with a soaking tub" },
@@ -52,6 +52,8 @@ const StayNearShibamata = () => {
         title="Where to Stay Near Shibamata, Old Tokyo (2027 Guide)"
         description="Want to stay in old Tokyo, not just visit? A licensed guide on why Shibamata and Kanamachi suit families, and a whole-house rental one stop away."
         canonicalPath="/blog/stay-near-shibamata"
+        ogImage={`${INN_IMG}/og.jpg`}
+        ogImageAlt="Living room at Tokyo Kanamachi Inn, a whole-house rental near Shibamata"
         hreflang={[
           { lang: "en", path: "/blog/stay-near-shibamata" },
           { lang: "x-default", path: "/blog/stay-near-shibamata" },
@@ -65,8 +67,8 @@ const StayNearShibamata = () => {
 
       <div className="prose-editorial">
         <BlogArticleHero
-          image="/images/tours/asakusa-backstreet-local.webp"
-          imageAlt="A quiet backstreet on Tokyo's old east side, the shitamachi"
+          image={`${INN_IMG}/hero-1600.webp`}
+          imageAlt="Bright living room at Tokyo Kanamachi Inn, a whole-house rental near Shibamata"
           eyebrow="Tokyo Neighborhoods · Where to Stay"
           title="Where to Stay Near Shibamata: A Base in Old Tokyo"
           subtitle="Why Tokyo's far east side makes a calm base for families, how you get around from there, and a whole-house rental one stop from Shibamata."
@@ -285,7 +287,7 @@ const StayNearShibamata = () => {
           "@context": "https://schema.org",
           "@type": "BlogPosting",
           headline: "Where to Stay Near Shibamata: A Base in Old Tokyo",
-          image: "https://tanuki-tabi-travel.com/images/tours/asakusa-backstreet-local.webp",
+          image: `${INN_IMG}/hero-1600.webp`,
           datePublished: "2026-12-14",
           dateModified: "2026-12-14",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },

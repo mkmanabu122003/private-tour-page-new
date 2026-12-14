@@ -28,6 +28,17 @@ describe("Where to stay near Shibamata article", () => {
     expect(html).toContain("used with the owner");
   });
 
+  it("uses the inn's own photos for the hero, the blog card and the share image", () => {
+    const { html, helmet } = render("/blog/stay-near-shibamata");
+    expect(html).not.toContain("asakusa-backstreet-local");
+    const meta = helmet?.meta.toString() ?? "";
+    expect(meta).toContain("https://tokyo-kanamachi-inn.tri-as.co.jp/img/og.jpg");
+    const root = path.resolve(__dirname, "../../..");
+    const index = readFileSync(path.join(root, "src/pages/blog/BlogIndex.tsx"), "utf8");
+    const entry = index.slice(index.indexOf('slug: "stay-near-shibamata"'));
+    expect(entry.slice(0, entry.indexOf("},"))).toContain("tokyo-kanamachi-inn.tri-as.co.jp/img/hero-1600.webp");
+  });
+
   it("is listed in the blog index and the sitemap, and linked from the shitamachi guide", () => {
     const root = path.resolve(__dirname, "../../..");
     const index = readFileSync(path.join(root, "src/pages/blog/BlogIndex.tsx"), "utf8");
