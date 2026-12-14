@@ -42,7 +42,7 @@ const bookingFacts: Fact[] = [
   { label: "Duration", value: "3–4 hours" },
   { label: "Start", value: "6–7 PM" },
   { label: "Group size", value: "1–6 people" },
-  { label: "Food & drinks", value: "Paid at each venue" },
+  { label: "Food & drinks", value: "Included in the price" },
   { label: "Language", value: "English or Spanish" },
 ];
 
@@ -63,9 +63,9 @@ const nightTourFaqs: TourFaqItem[] = [
       "We can create family-friendly evening routes focusing on illuminated landmarks, night markets, and family restaurants. For bar-focused tours, we recommend 18+ only.",
   },
   {
-    question: "How much should I budget for food and drinks?",
+    question: "Are food and drinks included?",
     answer:
-      "Budget ¥5,000-8,000 per person for drinks and food. Izakaya dishes are typically ¥300-800 each, and drinks ¥500-1,000. Your guide will recommend spots at various price points.",
+      "Yes. Food and drinks at the stops on your route are included in the tour price. If you don't drink alcohol or have dietary needs, tell us when you book and we'll plan the stops around them.",
   },
 ];
 
@@ -315,11 +315,12 @@ const TokyoNightTour = () => {
                     </p>
                   </div>
                   <div className="jh-card">
-                    <h3>Budget for food &amp; drinks</h3>
+                    <h3>Food &amp; drinks</h3>
                     <p>
-                      Plan for approximately ¥5,000-8,000 per person for food and
-                      drinks throughout the evening. This typically covers 2-3 venues
-                      with food and beverages at each. Some Golden Gai bars have a
+                      Food and drinks at the stops on your route are included in the
+                      tour price, so you don't need to budget for them separately.
+                      Tell us when you book if you don't drink alcohol or have dietary
+                      needs. Some Golden Gai bars have a
                       small cover charge (¥500-1,000), which your guide will explain
                       in advance.
                     </p>
@@ -337,8 +338,8 @@ const TokyoNightTour = () => {
                   <div className="jh-card">
                     <h3>Pricing</h3>
                     <p>
-                      The guide fee covers planning, guiding, and all local
-                      expertise. Food and drink costs are paid directly at each venue.
+                      The tour price covers planning, guiding, and the food and
+                      drinks at the stops on your route.
                     </p>
                   </div>
                 </div>
@@ -347,7 +348,7 @@ const TokyoNightTour = () => {
               {/* What's included */}
               <section>
                 <span className="jh-eyebrow jh-experience-eyebrow">Pricing</span>
-                <TourInclusions lang="en" />
+                <TourInclusions lang="en" includeMeals />
               </section>
             </div>
 
