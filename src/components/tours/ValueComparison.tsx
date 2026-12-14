@@ -1,7 +1,12 @@
+import { tierAmount, tierForGroup, type TieredTourId } from "@/data/groupTierPrices";
+import type { PriceLang } from "@/data/tourPrices";
+
 
 interface ValueComparisonProps {
   tourPrice: number;
   tourName: string;
+  /** Food-included tours priced by group size (groupTierPrices.json). */
+  tieredId?: TieredTourId;
 }
 
 interface ComparisonRowData {
@@ -43,6 +48,7 @@ interface Copy {
   privateHeading: string;
   aspect: string;
   fixedNote: (amount: string) => string;
+  tieredNote: (amount: string) => string;
   person: (n: number) => string;
   perPerson: string;
   tipLabel: string;
@@ -57,6 +63,7 @@ const copyEn: Copy = {
   privateHeading: "Private tour",
   aspect: "Aspect",
   fixedNote: (amount) => `${amount} fixed for your entire group · the more you bring, the better the per-person value.`,
+  tieredNote: (amount) => `From ${amount} for 1–2 people, food included · the group price rises in steps, so the per-person cost still drops as you bring more people.`,
   person: (n) => (n === 1 ? "1 person" : `${n} people`),
   perPerson: "per person",
   tipLabel: "Tip:",
@@ -71,14 +78,20 @@ const copyEs: Copy = {
   privateHeading: "Tour privado",
   aspect: "Aspecto",
   fixedNote: (amount) => `${amount} fijo para todo tu grupo · cuantas más personas, mejor precio por persona.`,
+  tieredNote: (amount) => `Desde ${amount} para 1–2 personas, comida incluida · el precio del grupo sube por tramos, así que el precio por persona sigue bajando cuantas más personas vengan.`,
   person: (n) => (n === 1 ? "1 persona" : `${n} personas`),
   perPerson: "por persona",
   tipLabel: "Consejo:",
   tip: "La mayoría viaja con 2–4 personas. Compartirlo con amigos o familia lo deja casi al mismo precio que un tour público — pero privado.",
 };
 
-const Comparison = ({ tourPrice, tourName, rows, copy }: ValueComparisonProps & { rows: ComparisonRowData[]; copy: Copy }) => {
-  const perPerson = (people: number) => "¥" + Math.ceil(tourPrice / people).toLocaleString("en-US");
+const Comparison = ({ tourPrice, tourName, tieredId, rows, copy, lang }: ValueComparisonProps & { rows: ComparisonRowData[]; copy: Copy; lang: PriceLang }) => {
+  const groupPrice = (people: number) => {
+    const tier = tieredId ? tierForGroup(tieredId, people) : null;
+    return tier ? (tierAmount(tier, lang) as number) : tourPrice;
+  };
+  const perPersonAmount = (people: number) => Math.ceil(groupPrice(people) / people);
+  const perPerson = (people: number) => "¥" + perPersonAmount(people).toLocaleString("en-US");
 
   return (
     <section className="jh-sec jh-sec--rule">
@@ -111,13 +124,13 @@ const Comparison = ({ tourPrice, tourName, rows, copy }: ValueComparisonProps & 
           </div>
           <div className="jh-card">
             <h3>{tourName}</h3>
-            <p>{copy.fixedNote(perPerson(1))}</p>
+            <p>{tieredId ? copy.tieredNote("¥" + groupPrice(1).toLocaleString("en-US")) : copy.fixedNote(perPerson(1))}</p>
             <div className="jh-cost" style={{ marginTop: 20 }}>
               {[1, 2, 3, 4, 5, 6].map((n) => (
                 <div key={n} className="jh-cost__row">
                   <span>{copy.person(n)}</span>
                   <div className="jh-cost__bar" aria-hidden="true">
-                    <i style={{ width: `${(1 / n) * 100}%` }} />
+                    <i style={{ width: `${(perPersonAmount(n) / perPersonAmount(1)) * 100}%` }} />
                   </div>
                   <b>
                     {perPerson(n)}
@@ -136,10 +149,10 @@ const Comparison = ({ tourPrice, tourName, rows, copy }: ValueComparisonProps & 
   );
 };
 
-export const ValueComparison = ({ tourPrice, tourName }: ValueComparisonProps) => (
-  <Comparison tourPrice={tourPrice} tourName={tourName} rows={rowsEn} copy={copyEn} />
+export const ValueComparison = ({ tourPrice, tourName, tieredId }: ValueComparisonProps) => (
+  <Comparison tourPrice={tourPrice} tourName={tourName} tieredId={tieredId} rows={rowsEn} copy={copyEn} lang="en" />
 );
 
-export const ValueComparisonEs = ({ tourPrice, tourName }: ValueComparisonProps) => (
-  <Comparison tourPrice={tourPrice} tourName={tourName} rows={rowsEs} copy={copyEs} />
+export const ValueComparisonEs = ({ tourPrice, tourName, tieredId }: ValueComparisonProps) => (
+  <Comparison tourPrice={tourPrice} tourName={tourName} tieredId={tieredId} rows={rowsEs} copy={copyEs} lang="es" />
 );

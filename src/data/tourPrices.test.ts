@@ -94,10 +94,10 @@ describe("auto-reply prices vs site catalog", () => {
       formatAutoReplyPrice("hakone-day-trip", "en"),
     );
     expect(runCatalog(`c.formatAutoReplyPrice("tokyo-food-tour", "en")`)).toBe(
-      "From ¥50,000",
+      "From ¥65,000",
     );
     expect(runCatalog(`c.formatAutoReplyPrice("tokyo-night-tour", "en")`)).toBe(
-      "From ¥50,000",
+      "From ¥70,000",
     );
     expect(runCatalog(`c.formatAutoReplyPrice("custom", "en")`)).toBe(
       "Tailored to your trip",

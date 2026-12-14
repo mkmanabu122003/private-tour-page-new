@@ -13,9 +13,11 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
-import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
+import { siteDisplayPrice, withFrom, perGroupNote, formatYen, PEAK_SEASON } from "@/data/tourPrices";
 import { trackBookNowClick, trackTourPageView } from "@/lib/ga4";
 import { ValueComparison } from "@/components/tours/ValueComparison";
+import { GroupTierPriceTable } from "@/components/tours/GroupTierPriceTable";
+import { tierAmount, tiersFor } from "@/data/groupTierPrices";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
 import hamarikyu from "@/assets/hamarikyu.webp";
 import "@/styles/jh-experience.css";
@@ -23,6 +25,17 @@ import "@/styles/jh-experience.css";
 const SLUG = "tokyo-food-tour";
 const contactHref = getTourContactHref("en", SLUG);
 const displayPrice = siteDisplayPrice("tokyo-food-tour", "en");
+const fromAmount = tierAmount(tiersFor("tokyo-food-tour")[0], "en") as number;
+
+function tierPriceFaqAnswer(): string {
+  const tiers = tiersFor("tokyo-food-tour");
+  const half = tiers.map((t) => `${formatYen(tierAmount(t, "en") as number)} for ${t.minSize}-${t.maxSize} people`);
+  const full = tiers.map((t) => formatYen(tierAmount(t, "en", true) as number));
+  const first = tiers[0];
+  const esHalf = formatYen(first.amountEs - first.amount);
+  const esFull = formatYen((first.fullDayAmountEs as number) - (first.fullDayAmount as number));
+  return `The price is for your whole group, tax and food included, and depends on group size: ${half.slice(0, -1).join(", ")} and ${half[half.length - 1]} for a 3-4 hour tour (${full.slice(0, -1).join(", ")} and ${full[full.length - 1]} for 6-7 hours). With a Spanish-speaking guide, add ${esHalf} for a half day or ${esFull} for a full day. ${PEAK_SEASON.summaryEn} on the total.`;
+}
 
 const crumbs = [
   { name: "Home", path: "/" },
@@ -41,7 +54,7 @@ const bookingFacts: Fact[] = [
   { label: "Half day", value: "3–4 hours" },
   { label: "Full day", value: "6–7 hours" },
   { label: "Group size", value: "1–6 people" },
-  { label: "Meals", value: "Included" },
+  { label: "Food", value: "Included in the price" },
   { label: "Language", value: "English or Spanish" },
 ];
 
@@ -54,7 +67,11 @@ const foodTourFaqs: TourFaqItem[] = [
   {
     question: "How many people can join the tour?",
     answer:
-      "Our private food tours accommodate 1-6 people per group. Smaller groups (2-4) work best for intimate restaurant experiences, as many of the hidden spots we visit have limited seating.",
+      "Our private food tours accommodate 1-6 people per group. Smaller groups (2-4) work best for intimate restaurant experiences, as many of the hidden spots we visit have limited seating. For 7 or more, tell us your group size and we'll send a quote.",
+  },
+  {
+    question: "How much does the private food tour cost?",
+    answer: tierPriceFaqAnswer(),
   },
   {
     question: "What areas do you visit on the food tour?",
@@ -64,7 +81,7 @@ const foodTourFaqs: TourFaqItem[] = [
   {
     question: "Are meals included on the food tour?",
     answer:
-      "Yes. Meal costs are included in the tour price, including tastings and a sit-down meal.",
+      "Yes. The food at every stop is included in the tour price, including tastings and a sit-down meal, and so are tea and soft drinks. Alcoholic drinks are not included; you can order them at the stops and pay there.",
   },
 ];
 
@@ -204,13 +221,14 @@ const foodIncluded = [
   "Custom route based on your dietary needs",
   "Meals",
   "All food tastings (6-8 stops)",
+  "Tea and soft drinks at the stops",
   "Restaurant reservations where needed",
   "Restaurant navigation and ordering help",
   "Cultural context and food history at each stop",
   "Personalized restaurant recommendations for your trip",
 ];
 
-const foodExcluded = ["Additional food purchases beyond tastings", "Alcoholic beverages"];
+const foodExcluded = ["Extra food you buy beyond the planned stops", "Alcoholic drinks (pay at the stop)"];
 
 const relatedTours = [
   {
@@ -269,8 +287,8 @@ const TokyoFoodTour = () => {
   return (
     <Layout>
       <SEO
-        title="Tokyo Food Tour 2026: Private Tasting Walk (¥50,000~)"
-        description="Taste Tokyo's best street food, hidden izakayas & local favorites on a private food tour. Vegetarian, halal & gluten-free options. Licensed guide, groups 1-6."
+        title={`Tokyo Food Tour 2026: Private Tasting Walk (${formatYen(fromAmount)}~)`}
+        description="Private Tokyo food tour with all food included. Street food, hidden izakayas & local favorites; vegetarian, halal & gluten-free options. Groups 1-6."
         canonicalPath="/tours/tokyo-food-tour"
         hreflang={[
           { lang: "en", path: "/tours/tokyo-food-tour" },
@@ -410,9 +428,14 @@ const TokyoFoodTour = () => {
                 </p>
               </section>
 
-              {/* What's included */}
+              {/* Price by group size */}
               <section>
                 <span className="jh-eyebrow jh-experience-eyebrow">Pricing</span>
+                <GroupTierPriceTable id="tokyo-food-tour" lang="en" halfDayLabel="3–4 hours" fullDayLabel="6–7 hours" />
+              </section>
+
+              {/* What's included */}
+              <section>
                 <TourInclusions lang="en" includeMeals tourIncluded={foodIncluded} tourExcluded={foodExcluded} />
               </section>
             </div>
@@ -433,7 +456,7 @@ const TokyoFoodTour = () => {
         </div>
 
         {/* Value Comparison */}
-        <ValueComparison tourPrice={50000} tourName="Tokyo Food Tour" />
+        <ValueComparison tourPrice={fromAmount} tieredId="tokyo-food-tour" tourName="Tokyo Food Tour" />
 
         <TourCommonFaq lang="en" extraFaqs={foodTourFaqs} omitCommon={["Can the tour work around dietary restrictions?"]} />
 

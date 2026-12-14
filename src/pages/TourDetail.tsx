@@ -262,10 +262,13 @@ const tourData = {
     ],
     includes: [
       "English & Spanish-speaking guide",
-      "Market food tastings (¥500-800 worth)",
+      "Help choosing and ordering at the market stalls",
       "Shopping and dining recommendations",
       "Cultural insights on Japanese cuisine",
       "Photo assistance at key locations",
+    ],
+    notIncluded: [
+      "Food and drinks at the market (pay at each stall, usually ¥3,000–5,000 per person)",
     ],
     suitableFor: [
       "Food lovers and culinary enthusiasts",
@@ -556,6 +559,7 @@ const tourFAQs: Record<string, { question: string; answer: string }[]> = {
     { question: "What time should I book the Tsukiji & Ginza tour?", answer: "The morning session starting at 9:00 AM is strongly recommended. Tsukiji Outer Market is at its freshest and liveliest early in the morning, with most stalls closing by 2:00 PM." },
     { question: "Is Tsukiji Outer Market still open?", answer: "Yes! Only the inner wholesale market moved to Toyosu in 2018. The outer market with 460+ shops, restaurants, and food stalls remains fully open." },
     { question: "What dietary restrictions can you accommodate?", answer: "We can accommodate most dietary restrictions including vegetarian, pescatarian, halal, and common allergies. Let us know when booking and we'll plan the food stops accordingly." },
+    { question: "Is food included in the price?", answer: "No. The tour price covers your guide, and you pay for what you eat at each stall, usually about ¥3,000–5,000 per person. That way you can eat as much or as little as you like. If you'd rather have all the food included in one price, the Tokyo Food Tour is built that way." },
     { question: "How many people can join the tour?", answer: `The listed price covers 1-6 people per group, so larger groups get better value per person. ${largeGroupLine("en")}` },
   ],
   "nikko-day-trip": [
