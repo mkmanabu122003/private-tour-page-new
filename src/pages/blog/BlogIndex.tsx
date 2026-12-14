@@ -727,7 +727,7 @@ const blogPosts: BlogPost[] = [
     date: "December 14, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Tokyo Neighborhoods",
-    image: "/images/tours/asakusa-backstreet-local.webp",
+    image: "https://tokyo-kanamachi-inn.tri-as.co.jp/img/hero-1600.webp",
   },
 ];
 
