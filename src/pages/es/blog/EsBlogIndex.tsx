@@ -583,6 +583,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/night-tokyo-tower.jpg",
   },
   {
+    slug: "sumo-tokio",
+    title: "Sumo en Tokio 2027: Fechas, Boletos y Consejos",
+    description:
+      "Los torneos de sumo de Tokio en 2027 son en enero, mayo y septiembre. Fechas oficiales, precios de enero, horario del día y cómo llegar a Ryogoku.",
+    date: "15 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/night-asakusa-lanterns.jpg",
+  },
+  {
     slug: "setsubun-tokio",
     title: "Setsubun en Tokio 2027: Lanzamiento de Soya en Templos",
     description:

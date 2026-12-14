@@ -39,6 +39,7 @@ const SumoInTokyo = () => {
         canonicalPath="/blog/sumo-in-tokyo"
         hreflang={[
           { lang: "en", path: "/blog/sumo-in-tokyo" },
+          { lang: "es", path: "/es/blog/sumo-tokio" },
           { lang: "x-default", path: "/blog/sumo-in-tokyo" },
         ]}
         breadcrumbs={[
@@ -126,7 +127,7 @@ const SumoInTokyo = () => {
                 </h2>
                 <h3>Buy on the official site, in English</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The Japan Sumo Association sells tickets through its official ticket site, <strong className="text-foreground">Ticket Oosumo</strong>, which has an English version. You pick a date and a seat type and pay online. Sales for each tournament open four to five weeks ahead, on the dates in the table above, so put that date in your calendar if you're set on a particular day.
+                  The Japan Sumo Association sells tickets through its official ticket site, <strong className="text-foreground">Ticket Oosumo</strong>, which has an English version. You pick a date and a seat type and pay online. Sales for the Tokyo tournaments open four to five weeks ahead, on the dates in the table above, so put that date in your calendar if you're set on a particular day.
                 </p>
                 <h3>If the day you want is sold out</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
@@ -278,7 +279,7 @@ const SumoInTokyo = () => {
           "@type": "BlogPosting",
           headline: "Sumo in Tokyo 2027: Tournament Dates, Tickets and a Day at Ryogoku",
           datePublished: "2026-12-14",
-          dateModified: "2026-12-14",
+          dateModified: "2026-12-15",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/sumo-in-tokyo" },
