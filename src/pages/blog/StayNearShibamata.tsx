@@ -9,7 +9,8 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 
 const INN_URL = "https://tokyo-kanamachi-inn.tri-as.co.jp/en/";
 const INN_GUIDE_URL = "https://tokyo-kanamachi-inn.tri-as.co.jp/en/guide/";
-const INN_IMG = "https://tokyo-kanamachi-inn.tri-as.co.jp/img";
+const IMG = "/images/blog";
+const HERO = `${IMG}/kanamachi-inn-living-room-1.webp`;
 
 const faqs = [
   {
@@ -39,10 +40,11 @@ const faqs = [
 ];
 
 const photos = [
-  { file: "living1-1600.webp", alt: "Living room with a sofa and wooden table at Tokyo Kanamachi Inn", caption: "The living room" },
-  { file: "kitchen1-1600.webp", alt: "Fully equipped kitchen and counter at Tokyo Kanamachi Inn", caption: "The kitchen" },
-  { file: "bed1a-1600.webp", alt: "Upstairs bedroom with two beds at Tokyo Kanamachi Inn", caption: "Bedroom 1, upstairs" },
-  { file: "bath-1600.webp", alt: "Japanese-style bathroom with a soaking tub at Tokyo Kanamachi Inn", caption: "The bathroom with a soaking tub" },
+  { file: "kanamachi-inn-living-room-2.webp", alt: "Living room with a sofa, armchair and wooden table at Tokyo Kanamachi Inn", caption: "The living room" },
+  { file: "kanamachi-inn-kitchen.webp", alt: "Fully equipped kitchen with a counter facing the living room at Tokyo Kanamachi Inn", caption: "The kitchen" },
+  { file: "kanamachi-inn-bedroom.webp", alt: "Bedroom with two beds at Tokyo Kanamachi Inn", caption: "A bedroom with two beds" },
+  { file: "kanamachi-inn-bathroom.webp", alt: "Bathroom with a soaking tub at Tokyo Kanamachi Inn", caption: "The bathroom with a soaking tub" },
+  { file: "kanamachi-inn-exterior-entrance.webp", alt: "Front door and entrance area of Tokyo Kanamachi Inn", caption: "The entrance", wide: true },
 ];
 
 const StayNearShibamata = () => {
@@ -52,7 +54,7 @@ const StayNearShibamata = () => {
         title="Where to Stay Near Shibamata, Old Tokyo (2027 Guide)"
         description="Want to stay in old Tokyo, not just visit? A licensed guide on why Shibamata and Kanamachi suit families, and a whole-house rental one stop away."
         canonicalPath="/blog/stay-near-shibamata"
-        ogImage={`${INN_IMG}/og.jpg`}
+        ogImage="https://tanuki-tabi-travel.com/images/og/kanamachi-inn.jpg"
         ogImageAlt="Living room at Tokyo Kanamachi Inn, a whole-house rental near Shibamata"
         hreflang={[
           { lang: "en", path: "/blog/stay-near-shibamata" },
@@ -67,7 +69,7 @@ const StayNearShibamata = () => {
 
       <div className="prose-editorial">
         <BlogArticleHero
-          image={`${INN_IMG}/hero-1600.webp`}
+          image={HERO}
           imageAlt="Bright living room at Tokyo Kanamachi Inn, a whole-house rental near Shibamata"
           eyebrow="Tokyo Neighborhoods · Where to Stay"
           title="Where to Stay Near Shibamata: A Base in Old Tokyo"
@@ -161,9 +163,9 @@ const StayNearShibamata = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-8">
                   {photos.map((p) => (
-                    <figure key={p.file}>
+                    <figure key={p.file} className={p.wide ? "sm:col-span-2" : undefined}>
                       <img
-                        src={`${INN_IMG}/${p.file}`}
+                        src={`${IMG}/${p.file}`}
                         alt={p.alt}
                         loading="lazy"
                         className="w-full h-[220px] object-cover rounded-lg shadow-md"
@@ -175,7 +177,7 @@ const StayNearShibamata = () => {
                   ))}
                 </div>
                 <p className="text-xs text-muted-foreground text-center mb-8">
-                  Photos: Tokyo Kanamachi Inn (official site), used with the owner's permission.
+                  Photos courtesy of Tokyo Kanamachi Inn, used with the owner's permission.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   Rates and availability are on the inn's own site, which shows where you can book. I haven't listed prices here because they change by date.
@@ -287,7 +289,7 @@ const StayNearShibamata = () => {
           "@context": "https://schema.org",
           "@type": "BlogPosting",
           headline: "Where to Stay Near Shibamata: A Base in Old Tokyo",
-          image: `${INN_IMG}/hero-1600.webp`,
+          image: `https://tanuki-tabi-travel.com${HERO}`,
           datePublished: "2026-12-14",
           dateModified: "2026-12-14",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },

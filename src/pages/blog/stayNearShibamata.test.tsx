@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "@/entry-server";
@@ -24,19 +24,26 @@ describe("Where to stay near Shibamata article", () => {
   it("credits the inn's photos and links to its official site", () => {
     const { html } = render("/blog/stay-near-shibamata");
     expect(html).toContain("https://tokyo-kanamachi-inn.tri-as.co.jp/en/");
-    expect(html).toContain("https://tokyo-kanamachi-inn.tri-as.co.jp/img/hero-1600.webp");
+    expect(html).toContain("/images/blog/kanamachi-inn-living-room-1.webp");
+    expect(html).toContain("/images/blog/kanamachi-inn-exterior-entrance.webp");
+    expect(html).not.toContain("tokyo-kanamachi-inn.tri-as.co.jp/img/");
     expect(html).toContain("used with the owner");
   });
 
-  it("uses the inn's own photos for the hero, the blog card and the share image", () => {
+  it("serves the inn's photos from this site for the hero, the blog card and the share image", () => {
+    const root0 = path.resolve(__dirname, "../../..");
+    for (const f of ["living-room-1", "living-room-2", "kitchen", "bedroom", "bathroom", "exterior-entrance"]) {
+      expect(existsSync(path.join(root0, `public/images/blog/kanamachi-inn-${f}.webp`))).toBe(true);
+    }
+    expect(existsSync(path.join(root0, "public/images/og/kanamachi-inn.jpg"))).toBe(true);
     const { html, helmet } = render("/blog/stay-near-shibamata");
     expect(html).not.toContain("asakusa-backstreet-local");
     const meta = helmet?.meta.toString() ?? "";
-    expect(meta).toContain("https://tokyo-kanamachi-inn.tri-as.co.jp/img/og.jpg");
+    expect(meta).toContain("https://tanuki-tabi-travel.com/images/og/kanamachi-inn.jpg");
     const root = path.resolve(__dirname, "../../..");
     const index = readFileSync(path.join(root, "src/pages/blog/BlogIndex.tsx"), "utf8");
     const entry = index.slice(index.indexOf('slug: "stay-near-shibamata"'));
-    expect(entry.slice(0, entry.indexOf("},"))).toContain("tokyo-kanamachi-inn.tri-as.co.jp/img/hero-1600.webp");
+    expect(entry.slice(0, entry.indexOf("},"))).toContain("/images/blog/kanamachi-inn-living-room-1.webp");
   });
 
   it("is listed in the blog index and the sitemap, and linked from the shitamachi guide", () => {
