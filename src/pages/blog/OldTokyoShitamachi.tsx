@@ -146,7 +146,8 @@ const OldTokyoShitamachi = () => {
 
             <h3>Shibamata</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Shibamata is the old Tokyo neighborhood that time truly forgot. Located on the far eastern edge of Tokyo, its approach to the Taishakuten temple looks almost exactly as it did in the early 1900s: a narrow lane lined with traditional shops selling dango (rice dumplings), senbei, and souvenirs. It's famous in Japan as the setting for the beloved "Tora-san" film series (imagine 48 films over 26 years, all set in this one neighborhood). Most foreign visitors have never heard of Shibamata, which is exactly why it retains its authenticity.
+              Shibamata is the old Tokyo neighborhood that time truly forgot. Located on the far eastern edge of Tokyo, its approach to the Taishakuten temple looks almost exactly as it did in the early 1900s: a narrow lane lined with traditional shops selling dango (rice dumplings), senbei, and souvenirs. It's famous in Japan as the setting for the beloved "Tora-san" film series (imagine 48 films over 26 years, all set in this one neighborhood). Most foreign visitors have never heard of Shibamata, which is exactly why it retains its authenticity. If you'd like to stay out here rather than visit for a day, I cover that in{" "}
+              <Link to="/blog/stay-near-shibamata" className="text-accent hover:underline">where to stay near Shibamata</Link>.
             </p>
             <div className="section-eyebrow"><span>Section 03 · What You'll Actually See</span></div>
             <h2 id="section-03-what-youll-actually-see" className="scroll-mt-20">

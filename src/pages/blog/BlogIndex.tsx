@@ -719,6 +719,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/blog/night-asakusa-lanterns.jpg",
   },
+  {
+    slug: "stay-near-shibamata",
+    title: "Where to Stay Near Shibamata: A Base in Old Tokyo",
+    description:
+      "Why Shibamata and Kanamachi make a calm, family-friendly base in old Tokyo, how you get around from there, and a licensed whole-house rental one stop from Shibamata.",
+    date: "December 14, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Tokyo Neighborhoods",
+    image: "/images/tours/asakusa-backstreet-local.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
