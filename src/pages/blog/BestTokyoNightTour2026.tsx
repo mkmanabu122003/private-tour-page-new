@@ -362,12 +362,12 @@ const BestTokyoNightTour2026 = () => {
 
                 <h3>The bar-hopping version</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Typical flow: meet at your hotel around 18:30, walk Kabukicho, stop at Omoide Yokocho for skewers and beer, two or three Golden Gai bars (covering ¥500-¥1,500 + drinks each), wrap up by 22:30. Roughly ¥6,000-¥10,000 per person in food and drinks on top of the guide fee. Most fun for groups who actually want to drink and chat with strangers.
+                  Typical flow: meet at your hotel around 18:30, walk Kabukicho, stop at Omoide Yokocho for skewers and beer, two or three Golden Gai bars (covering ¥500-¥1,500 + drinks each), wrap up by 22:30. On my private night tours, the food and drinks along the route are included in the tour price. Most fun for groups who actually want to drink and chat with strangers.
                 </p>
 
                 <h3>The cultural / food version</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Typical flow: meet around 19:00, walk Asakusa with the lit Senso-ji gate, stop at a Showa-era beer hall for Japanese small dishes (oden, tofu, yakitori), end with a stroll past the Sumida River with Tokyo Skytree lit up across the water. No drinking required, no late-night noise. Roughly ¥3,500-¥5,500 per person in food on top of the guide fee.
+                  Typical flow: meet around 19:00, walk Asakusa with the lit Senso-ji gate, stop at a Showa-era beer hall for Japanese small dishes (oden, tofu, yakitori), end with a stroll past the Sumida River with Tokyo Skytree lit up across the water. No drinking required, no late-night noise. The food along the route is included in the tour price too.
                 </p>
 
                 <h3>The hybrid (most common)</h3>
