@@ -727,7 +727,7 @@ const blogPosts: BlogPost[] = [
     date: "December 14, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Tokyo Neighborhoods",
-    image: "https://tokyo-kanamachi-inn.tri-as.co.jp/img/hero-1600.webp",
+    image: "/images/blog/kanamachi-inn-living-room-1.webp",
   },
 ];
 
