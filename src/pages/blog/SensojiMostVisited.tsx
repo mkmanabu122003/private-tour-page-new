@@ -136,7 +136,9 @@ const SensojiMostVisited = () => {
               <strong className="text-foreground">Accessibility:</strong> Senso-ji is absurdly easy to reach. Asakusa Station is served by the Ginza Line, the Asakusa Line, and the Tobu Skytree Line. The temple is a five-minute walk from the station. There is no admission fee, no ticket required, no reservation needed. You can visit for five minutes or five hours. This frictionless access is a huge factor. Compare it to, say, the Fushimi Inari Shrine in Kyoto, which requires a train ride to a less central station and a significant uphill hike to see the full trail.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The festival calendar:</strong> Senso-ji hosts or anchors dozens of annual events. Sanja Matsuri in May draws nearly two million people over three days. The Hozuki-ichi (ground cherry market) in July is a tradition dating back centuries. The Hagoita-ichi (battledore fair) in December fills the grounds with colorful stalls. Setsubun in February brings bean-throwing ceremonies. Each festival adds another wave of visitors and keeps the temple relevant in the cultural life of the city year-round.
+              <strong className="text-foreground">The festival calendar:</strong> Senso-ji hosts or anchors dozens of annual events. Sanja Matsuri in May draws nearly two million people over three days. The Hozuki-ichi (ground cherry market) in July is a tradition dating back centuries. The Hagoita-ichi (battledore fair) in December fills the grounds with colorful stalls. Setsubun in February brings bean-throwing ceremonies (my{" "}
+              <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun guide</Link>{" "}
+              covers the dates and times). Each festival adds another wave of visitors and keeps the temple relevant in the cultural life of the city year-round.
             </p>
 
             {/* Section 4 */}
