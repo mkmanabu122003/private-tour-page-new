@@ -363,12 +363,12 @@ const EsMejorTourNocturnoTokio2026 = () => {
 
                 <h3>La versión de bar hopping</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Flujo típico: encuentro en tu hotel sobre las 18:30, paseo por Kabukicho, parada en Omoide Yokocho para brochetas y cerveza, dos o tres bares en Golden Gai (cubriendo ¥500–¥1.500 + bebidas en cada uno), terminamos hacia las 22:30. Aproximadamente ¥6.000–¥10.000 por persona en comida y bebida sobre la tarifa del guía. Más divertido para grupos que realmente quieren beber y charlar con desconocidos.
+                  Flujo típico: encuentro en tu hotel sobre las 18:30, paseo por Kabukicho, parada en Omoide Yokocho para brochetas y cerveza, dos o tres bares en Golden Gai (cubriendo ¥500–¥1.500 + bebidas en cada uno), terminamos hacia las 22:30. En mis tours nocturnos privados, la comida y la bebida de la ruta están incluidas en el precio del tour. Más divertido para grupos que realmente quieren beber y charlar con desconocidos.
                 </p>
 
                 <h3>La versión cultural / gastronómica</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Flujo típico: encuentro hacia las 19:00, paseo por Asakusa con la puerta de Senso-ji iluminada, parada en una cervecería de la era Showa para pequeños platos japoneses (oden, tofu, yakitori), terminamos con un paseo junto al río Sumida con Tokyo Skytree iluminado al otro lado. No hace falta beber, sin ruido tardío. Aproximadamente ¥3.500–¥5.500 por persona en comida sobre la tarifa del guía.
+                  Flujo típico: encuentro hacia las 19:00, paseo por Asakusa con la puerta de Senso-ji iluminada, parada en una cervecería de la era Showa para pequeños platos japoneses (oden, tofu, yakitori), terminamos con un paseo junto al río Sumida con Tokyo Skytree iluminado al otro lado. No hace falta beber, sin ruido tardío. La comida de la ruta también está incluida en el precio del tour.
                 </p>
 
                 <h3>El híbrido (lo más común)</h3>
