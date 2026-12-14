@@ -8,6 +8,7 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourInclusions } from "@/components/tours/TourInclusions";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { siteDisplayPrice, fixedTourAmount, peakSeasonLine, withFrom, perGroupNote } from "@/data/tourPrices";
+import { customTokyoLine, largeGroupLine } from "@/data/bookingRules";
 import { JhPage } from "@/components/jh/JhPage";
 import { PageHero } from "@/components/jh/PageHero";
 import { TourHero } from "@/components/jh/TourHero";
@@ -555,7 +556,7 @@ const tourFAQs: Record<string, { question: string; answer: string }[]> = {
     { question: "What time should I book the Tsukiji & Ginza tour?", answer: "The morning session starting at 9:00 AM is strongly recommended. Tsukiji Outer Market is at its freshest and liveliest early in the morning, with most stalls closing by 2:00 PM." },
     { question: "Is Tsukiji Outer Market still open?", answer: "Yes! Only the inner wholesale market moved to Toyosu in 2018. The outer market with 460+ shops, restaurants, and food stalls remains fully open." },
     { question: "What dietary restrictions can you accommodate?", answer: "We can accommodate most dietary restrictions including vegetarian, pescatarian, halal, and common allergies. Let us know when booking and we'll plan the food stops accordingly." },
-    { question: "How many people can join the tour?", answer: "Our private tours accommodate 1-6 people per group. The per-group pricing means larger groups get better value per person." },
+    { question: "How many people can join the tour?", answer: `The listed price covers 1-6 people per group, so larger groups get better value per person. ${largeGroupLine("en")}` },
   ],
   "nikko-day-trip": [
     { question: "How do we get to Nikko from Tokyo?", answer: "We take the JR Tohoku Shinkansen to Utsunomiya, then transfer to the JR Nikko Line. Total journey is about 2 hours. Your guide handles all navigation and tickets." },
@@ -594,6 +595,7 @@ const tourFAQs: Record<string, { question: string; answer: string }[]> = {
   custom: [
     { question: "How do I tell you what I want to see?", answer: "After booking, we'll exchange messages about your interests, pace, food preferences, and any specific places you want to visit. Your guide then designs a custom itinerary." },
     { question: "What's the minimum booking time for a custom tour?", answer: "The minimum is 3 hours. Most guests book 4-6 hours for a half-day experience or 7-8 hours for a full day." },
+    { question: "How much does a custom Tokyo tour cost?", answer: `${customTokyoLine("en")} (1-6 people). Day trips outside Tokyo and trips of several days are quoted separately.` },
     { question: "Can you combine multiple neighborhoods?", answer: "Yes! A custom tour can cover 2-3 areas depending on the duration. Your guide plans efficient routes using Tokyo's excellent train network." },
   ],
 };

@@ -3,6 +3,7 @@ import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { Link } from "react-router-dom";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { customTokyoLine, largeGroupLine, paymentLine } from "@/data/bookingRules";
 import { JhPage } from "@/components/jh/JhPage";
 import { PageHero } from "@/components/jh/PageHero";
 import { AnchorNav } from "@/components/jh/AnchorNav";
@@ -29,7 +30,7 @@ const faqCategories: FAQCategory[] = [
     items: [
       {
         question: "¿Cuánto cuesta un tour privado?",
-        answer: `Nuestros tours a pie por Tokio con guía en español oscilan entre ${siteDisplayPrice("imperial-palace", "es")} y ${siteDisplayPrice("yanaka", "es")} por grupo, dependiendo del tour y la duración. Las excursiones de un día a Kamakura (${siteDisplayPrice("kamakura-day-trip", "es")}), Hakone (${siteDisplayPrice("hakone-day-trip", "es")}) y Nikko (${siteDisplayPrice("nikko-day-trip", "es")}) también tienen precio por grupo. En fechas de cerezos (20 mar – 10 abr) y hojas de otoño (15 nov – 5 dic), los precios suben un 15%. Consulta cada página de tour para tarifas específicas, o contáctanos para un presupuesto personalizado.`,
+        answer: `Nuestros tours a pie por Tokio con guía en español oscilan entre ${siteDisplayPrice("imperial-palace", "es")} y ${siteDisplayPrice("yanaka", "es")} por grupo, dependiendo del tour y la duración. Las excursiones de un día a Kamakura (${siteDisplayPrice("kamakura-day-trip", "es")}), Hakone (${siteDisplayPrice("hakone-day-trip", "es")}) y Nikko (${siteDisplayPrice("nikko-day-trip", "es")}) también tienen precio por grupo. En fechas de cerezos (20 mar – 10 abr) y hojas de otoño (15 nov – 5 dic), los precios suben un 15%. ${customTokyoLine("es")}. Los precios cubren de 1 a 6 personas. ${largeGroupLine("es")} Consulta cada página de tour para tarifas específicas, o contáctanos para un presupuesto personalizado.`,
       },
       {
         question: "¿Cómo reservo un tour?",
@@ -41,7 +42,11 @@ const faqCategories: FAQCategory[] = [
       },
       {
         question: "¿Puedo reservar para una sola persona?",
-        answer: "¡Sí! Los viajeros individuales son muy bienvenidos. El precio puede variar respecto a las tarifas de grupo, así que contáctanos para un presupuesto.",
+        answer: "¡Sí! Los viajeros individuales son muy bienvenidos. El precio es por grupo de 1 a 6 personas, así que una persona sola paga el mismo precio de grupo.",
+      },
+      {
+        question: "¿Cómo se paga?",
+        answer: `${paymentLine("es")} Te enviamos una factura de PayPal y no necesitas cuenta de PayPal para pagarla. El tour queda confirmado al recibir el pago.`,
       },
     ],
   },

@@ -32,7 +32,7 @@ const ViatorVsGetYourGuideVsDirectTokyo = () => {
           eyebrow="Decision Helpers"
           title="Viator vs GetYourGuide vs Direct: How to Book a Tokyo Tour in 2026"
           subtitle="A licensed Tokyo guide who's provided tours on all three platforms explains the real differences in price, refund terms, and what you actually get."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -135,7 +135,7 @@ const ViatorVsGetYourGuideVsDirectTokyo = () => {
                   This is where platforms genuinely add value. <strong className="text-foreground">Viator</strong> offers a "free cancellation" policy up to 24 hours before most tours, with a refund processed through them. <strong className="text-foreground">GetYourGuide</strong> matches this in most cases. <strong className="text-foreground">Klook</strong> varies by listing.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Direct booking refund terms depend on the individual guide. My standard policy: full refund 48+ hours before, 50% within 24-48, 0% within 24 hours — but always negotiable for genuine emergencies. Most licensed guides offer something similar.
+                  Direct booking refund terms depend on the individual guide. My standard policy: full refund 7 or more days before, 50% from 3 to 6 days before, no refund within 72 hours. Genuine emergencies such as illness or a cancelled flight get a full refund or a new date. The details are on my <Link to="/cancellation-policy" className="text-accent hover:underline">cancellation policy</Link> page.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">The real question:</strong> is the refund cushion worth ~¥10,000 of overpaid commission? For most travelers who don't cancel, no. For travelers booking 3-6 months ahead with uncertain plans, possibly yes.
@@ -256,7 +256,7 @@ const ViatorVsGetYourGuideVsDirectTokyo = () => {
               description: "A licensed Tokyo guide compares Viator, GetYourGuide, Klook, and direct booking: real pricing, refund terms, what each channel gives you, and when to choose each.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-14",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/viator-vs-getyourguide-vs-direct-tokyo" },
             }),

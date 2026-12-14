@@ -6,6 +6,7 @@ import { JhPage } from "@/components/jh/JhPage";
 import { PageHero } from "@/components/jh/PageHero";
 import { CtaBand } from "@/components/jh/CtaBand";
 import "@/styles/jh-policy.css";
+import { depositRefundLine, paymentLine } from "@/data/bookingRules";
 
 interface PolicySection {
   title: string;
@@ -62,6 +63,7 @@ const sections: PolicySection[] = [
           Todos los horarios se basan en la hora estándar de Japón (JST / UTC+9). Para cancelar, envíanos un
           correo a {mail}.
         </p>
+        <p>{depositRefundLine("es")}</p>
       </>
     ),
   },
@@ -189,7 +191,8 @@ const sections: PolicySection[] = [
     title: "Pago y reembolsos",
     content: (
       <ul className="jh-list">
-        <li>El pago completo es necesario al momento de la reserva para confirmar tu tour</li>
+        <li>{paymentLine("es")}</li>
+        <li>Tu tour queda confirmado cuando recibimos el pago (factura de PayPal; no necesitas cuenta de PayPal)</li>
         <li>
           Los reembolsos se procesan al método de pago original en un plazo de 7 a 14 días hábiles
         </li>

@@ -18,7 +18,9 @@ describe("TourInclusions", () => {
     expect(screen.getByText(tourInclusionsCopy.en.included[0])).toBeInTheDocument();
     expect(screen.getByText(tourInclusionsCopy.en.excluded[0])).toBeInTheDocument();
     expect(screen.getByText(tourInclusionsCopy.en.included[1])).toBeInTheDocument();
-    expect(screen.getByText(/full amount is due at booking time/i)).toBeInTheDocument();
+    expect(screen.getByText(/Single-day tours: full payment at booking/i)).toBeInTheDocument();
+    expect(screen.getByText(/30% deposit, balance due 30 days before/i)).toBeInTheDocument();
+    expect(screen.getByText(/confirmed once payment arrives/i)).toBeInTheDocument();
     expect(screen.queryByText(/50% deposit/i)).not.toBeInTheDocument();
     expect(screen.getByText(/not included in any tour/i)).toBeInTheDocument();
     expect(screen.getByText(/introduction and quote only/i)).toBeInTheDocument();
@@ -42,7 +44,7 @@ describe("TourInclusions", () => {
     expect(screen.getByRole("heading", { name: tourInclusionsCopy.es.heading })).toBeInTheDocument();
     expect(screen.getByText("Incluido")).toBeInTheDocument();
     expect(screen.getByText("No incluido")).toBeInTheDocument();
-    expect(screen.getByText(/importe completo se paga en el momento de la reserva/i)).toBeInTheDocument();
+    expect(screen.getByText(/depósito del 30%/i)).toBeInTheDocument();
     expect(screen.queryByText(/depósito del 50%/i)).not.toBeInTheDocument();
   });
 });

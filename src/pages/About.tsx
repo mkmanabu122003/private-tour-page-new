@@ -352,7 +352,7 @@ const About = () => {
             "@type": ["LocalBusiness", "TouristInformationCenter"],
             "name": "Tanuki Tabi Travel",
             "url": "https://tanuki-tabi-travel.com",
-            "description": "Private walking tours of Tokyo led by Manabu, a government-licensed guide interpreter with 500+ tours and a 4.86★ rating.",
+            "description": "Private walking tours of Tokyo planned by Manabu, a government-licensed guide interpreter with 500+ tours and a 4.86★ rating, and led by licensed guides.",
             "image": "https://tanuki-tabi-travel.com/assets/About_page_Manabu_team_photo-kZpmorG3.webp",
             "email": "info@tanuki-tabi-travel.com",
             "address": {

@@ -49,7 +49,7 @@ const foodTourFaqs: TourFaqItem[] = [
   {
     question: "What dietary restrictions can you accommodate?",
     answer:
-      "We accommodate vegetarian, vegan, pescatarian, halal, gluten-free, and most common allergies. Let us know your needs when booking and we'll plan every stop around your requirements. Your guide carries allergy cards in Japanese for restaurant communication.",
+      "We accommodate vegetarian, vegan, pescatarian, halal, gluten-free, and most common allergies. Let us know your needs when booking and we'll plan every stop around your requirements. Your guide carries allergy cards in Japanese for restaurant communication. Shops and restaurants cannot guarantee that a dish is completely free of an allergen or of cross-contact, so please tell us about severe allergies in advance.",
   },
   {
     question: "How many people can join the tour?",
@@ -142,7 +142,7 @@ const itinerary = [
   {
     time: "09:00",
     title: "Meet at Tsukiji Station (Exit 1)",
-    text: "Your guide Manabu greets you and asks about dietary preferences, allergies, and how adventurous you are feeling today.",
+    text: "Your guide greets you and asks about dietary preferences, allergies, and how adventurous you are feeling today.",
   },
   {
     time: "09:15",
@@ -195,7 +195,7 @@ const dietaryOptions = [
   {
     title: "Allergies & restrictions",
     description:
-      "Shellfish, nuts, eggs, dairy: whatever your allergy, your guide will communicate directly with each vendor and restaurant in Japanese to ensure your safety. We carry allergy cards in Japanese and know how to ask the right questions. Your peace of mind is non-negotiable.",
+      "Shellfish, nuts, eggs, dairy: whatever your allergy, your guide will communicate directly with each vendor and restaurant in Japanese and check each dish before you eat. Kitchens cannot guarantee zero cross-contact, so tell us about severe allergies in advance. We carry allergy cards in Japanese and know how to ask the right questions. Your peace of mind is non-negotiable.",
   },
 ];
 
