@@ -7,7 +7,7 @@ const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL;
 const FROM_EMAIL = "Manabu | Tanuki Tabi Travel <info@tanuki-tabi-travel.com>";
 const MANABU_EMAIL = "info@tanuki-tabi-travel.com";
 
-const { formatAutoReplyPrice, formatAutoReplyPeakNote } = require("./tourCatalog.cjs");
+const { formatAutoReplyPrice, formatAutoReplyPeakNote, formatAutoReplyGroupNote } = require("./tourCatalog.cjs");
 const { buildNotificationSubject } = require("./inquirySubject.cjs");
 const { assessSubmission } = require("./inquiryGate.cjs");
 
@@ -31,6 +31,7 @@ function buildCustomerEmail(data) {
   const firstName = (name || "").split(" ")[0] || "there";
   const priceLine = formatAutoReplyPrice(tourType, "en");
   const peakNote = formatAutoReplyPeakNote(tourType, "en");
+  const groupNote = priceLine ? formatAutoReplyGroupNote(groupSize, "en") : undefined;
 
   const tourSection = tour
     ? `
@@ -42,6 +43,7 @@ function buildCustomerEmail(data) {
             ${groupSize ? `<tr><td style="padding: 4px 0;">Group size:</td><td style="padding: 4px 0;">${groupSize}</td></tr>` : ""}
             ${priceLine ? `<tr><td style="padding: 4px 0;">Price:</td><td style="padding: 4px 0; font-weight: 500; color: #2d2a26;">${priceLine}</td></tr>` : ""}
             ${peakNote ? `<tr><td style="padding: 4px 0;"></td><td style="padding: 4px 0; font-size: 13px;">${peakNote}</td></tr>` : ""}
+            ${groupNote ? `<tr><td style="padding: 4px 0;"></td><td style="padding: 4px 0; font-size: 13px;">${groupNote}</td></tr>` : ""}
             <tr><td style="padding: 4px 0;">Duration:</td><td style="padding: 4px 0;">${tour.duration}</td></tr>
           </table>
         </div>`
@@ -70,9 +72,10 @@ function buildCustomerEmail(data) {
     <strong>What happens next:</strong>
   </p>
   <ol style="font-size: 15px; line-height: 1.8; color: #5a554e;">
-    <li>I'll review your request and plan a custom route based on your interests</li>
-    <li>You'll receive a detailed itinerary with my recommendations</li>
-    <li>We confirm the booking and finalize the details</li>
+    <li>I'll review your request and plan a route based on your interests</li>
+    <li>Within 24 hours you'll receive a detailed itinerary and a quote</li>
+    <li>Once you're happy with the plan, I'll check availability with our licensed guides within 1 business day</li>
+    <li>You pay by PayPal invoice (no PayPal account needed). Your tour is confirmed once payment arrives</li>
   </ol>
 
   <p style="font-size: 14px; line-height: 1.6; color: #5a554e;">
@@ -105,6 +108,7 @@ function buildCustomerEmailEs(data) {
   const firstName = (name || "").split(" ")[0] || "Hola";
   const priceLine = formatAutoReplyPrice(tourType, "es");
   const peakNote = formatAutoReplyPeakNote(tourType, "es");
+  const groupNote = priceLine ? formatAutoReplyGroupNote(groupSize, "es") : undefined;
 
   const tourSection = tour
     ? `
@@ -116,6 +120,7 @@ function buildCustomerEmailEs(data) {
             ${groupSize ? `<tr><td style="padding: 4px 0;">Grupo:</td><td style="padding: 4px 0;">${groupSize}</td></tr>` : ""}
             ${priceLine ? `<tr><td style="padding: 4px 0;">Precio:</td><td style="padding: 4px 0; font-weight: 500; color: #2d2a26;">${priceLine}</td></tr>` : ""}
             ${peakNote ? `<tr><td style="padding: 4px 0;"></td><td style="padding: 4px 0; font-size: 13px;">${peakNote}</td></tr>` : ""}
+            ${groupNote ? `<tr><td style="padding: 4px 0;"></td><td style="padding: 4px 0; font-size: 13px;">${groupNote}</td></tr>` : ""}
             <tr><td style="padding: 4px 0;">Duraci&oacute;n:</td><td style="padding: 4px 0;">${tour.duration}</td></tr>
           </table>
         </div>`
@@ -144,9 +149,10 @@ function buildCustomerEmailEs(data) {
     <strong>Pr&oacute;ximos pasos:</strong>
   </p>
   <ol style="font-size: 15px; line-height: 1.8; color: #5a554e;">
-    <li>Revisar&eacute; tu solicitud y planificar&eacute; una ruta personalizada seg&uacute;n tus intereses</li>
-    <li>Recibir&aacute;s un itinerario detallado con mis recomendaciones</li>
-    <li>Confirmamos la reserva y finalizamos los detalles</li>
+    <li>Revisar&eacute; tu solicitud y planificar&eacute; una ruta seg&uacute;n tus intereses</li>
+    <li>En menos de 24 horas recibir&aacute;s un itinerario detallado y un presupuesto</li>
+    <li>Cuando el plan te convenza, consultar&eacute; la disponibilidad de nuestros gu&iacute;as certificados en 1 d&iacute;a h&aacute;bil</li>
+    <li>Pagas con una factura de PayPal (no necesitas cuenta de PayPal). El tour queda confirmado al recibir el pago</li>
   </ol>
 
   <p style="font-size: 14px; line-height: 1.6; color: #5a554e;">

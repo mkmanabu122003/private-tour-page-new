@@ -33,7 +33,7 @@ const EsViatorVsGetYourGuideVsDirectoTokio = () => {
           eyebrow="Ayuda en la Decisión"
           title="Viator vs GetYourGuide vs Directo: Cómo Reservar un Tour en Tokio en 2026"
           subtitle="Un guía oficial de Tokio que ha provisto tours en las tres plataformas explica las diferencias reales en precio, política de reembolsos y qué obtienes."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -130,7 +130,7 @@ const EsViatorVsGetYourGuideVsDirectoTokio = () => {
                   Aquí es donde las plataformas genuinamente añaden valor. <strong className="text-foreground">Viator</strong> ofrece política de "cancelación gratuita" hasta 24 horas antes para la mayoría de tours.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Los términos de reembolso directo dependen del guía individual. Mi política estándar: reembolso completo 48+ horas antes, 50% dentro de 24-48 horas, 0% dentro de 24 horas — pero siempre negociable para emergencias reales.
+                  Los términos de reembolso directo dependen del guía individual. Mi política estándar: reembolso completo con 7 días o más de antelación, 50% entre 3 y 6 días antes y sin reembolso con menos de 72 horas. Las emergencias reales, como una enfermedad o un vuelo cancelado, tienen reembolso completo o cambio de fecha. Los detalles están en mi página de <Link to="/es/cancellation-policy" className="text-accent hover:underline">política de cancelación</Link>.
                 </p>
 
                 {/* Sección 04 */}
@@ -240,7 +240,7 @@ const EsViatorVsGetYourGuideVsDirectoTokio = () => {
               description: "Un guía oficial de Tokio compara Viator, GetYourGuide, Klook y reserva directa: precios reales, política de reembolsos y cuándo elegir cada uno.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-14",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/viator-vs-getyourguide-vs-directo-tokio" },
             }),

@@ -9,6 +9,7 @@ import { TourSection } from "@/components/jh/TourSection";
 import { InfoBand } from "@/components/jh/InfoBand";
 import { CtaBand } from "@/components/jh/CtaBand";
 import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
+import { customTokyoLine, largeGroupShort, paymentShort } from "@/data/bookingRules";
 import tourUeno from "@/assets/tour-ueno.webp";
 import tourYanaka from "@/assets/tour-yanaka.webp";
 import shibuyaCrossing from "@/assets/shibuya-crossing.webp";
@@ -200,6 +201,8 @@ const EsTours = () => {
                 "Guía en español o inglés",
                 "Horarios de mañana o tarde",
                 "Con lluvia o sol (con ajustes)",
+                customTokyoLine("es"),
+                largeGroupShort("es"),
               ],
             },
             {
@@ -207,7 +210,7 @@ const EsTours = () => {
               title: "Información de Reserva",
               items: [
                 "Reserva con al menos 48 horas de antelación",
-                "Pago completo al reservar (PayPal o Wise)",
+                ...paymentShort("es"),
                 "Tours personalizados disponibles",
                 <Link key="cancel" to="/es/cancellation-policy">Política de cancelación</Link>,
               ],

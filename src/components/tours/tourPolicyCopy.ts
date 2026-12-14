@@ -1,3 +1,5 @@
+import { paymentLine } from "@/data/bookingRules";
+
 export type TourLang = "en" | "es";
 
 export interface TourFaqItem {
@@ -25,8 +27,7 @@ export const tourInclusionsCopy = {
       "Each traveler's own transport (paid on the day)",
     ],
     paymentTitle: "Payment",
-    payment:
-      "The full amount is due at booking time. Wise is the preferred method; PayPal also works.",
+    payment: `${paymentLine("en")} Payment is by PayPal invoice (no PayPal account needed). Your tour is confirmed once payment arrives.`,
     vehicleTitle: "Private vehicle",
     vehicle:
       "A private or charter vehicle is not included in any tour. It is always a separate quote. This site does not book or reserve the vehicle — introduction and quote only.",
@@ -45,8 +46,7 @@ export const tourInclusionsCopy = {
       "El transporte de cada viajero (se paga el mismo día)",
     ],
     paymentTitle: "Pago",
-    payment:
-      "El importe completo se paga en el momento de la reserva. Se recomienda Wise; también se acepta PayPal.",
+    payment: `${paymentLine("es")} El pago se hace con una factura de PayPal (no necesitas cuenta de PayPal). El tour queda confirmado al recibir el pago.`,
     vehicleTitle: "Vehículo privado",
     vehicle:
       "Un vehículo privado o de alquiler con conductor no está incluido en ningún tour. Siempre es un presupuesto aparte. Este sitio no reserva ni contrata el vehículo: solo presentación y presupuesto.",

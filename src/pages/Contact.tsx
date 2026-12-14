@@ -15,7 +15,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Contact" }];
 const steps: [string, string][] = [
   ["Inquiry", "Tell us your travel dates, region, and interests."],
   ["Matching", "Manabu reviews your request and selects the guide best suited to your trip."],
-  ["Quote & Payment", "You receive a quote within 24 hours. Your booking is confirmed with full payment by PayPal or Wise."],
+  ["Quote & Payment", "You receive a quote within 24 hours. Your booking is confirmed once payment arrives by PayPal: in full, or a 30% deposit for bookings of 2+ days."],
   ["Tour Day", "Your guide meets you at the arranged spot. Just enjoy the tour."],
 ];
 

@@ -7,6 +7,7 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 import { TourCommonFaq } from "@/components/tours/TourCommonFaq";
 import { TourJsonLd } from "@/components/tours/TourJsonLd";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { customTokyoLine } from "@/data/bookingRules";
 import { trackTourPageView } from "@/lib/ga4";
 import { EsTourLayout, esTourCrumbs } from "./EsTourLayout";
 import type { TourFaqItem } from "@/components/tours/tourPolicyCopy";
@@ -22,6 +23,10 @@ const extraFaqs: TourFaqItem[] = [
     question: "¿Cuál es la duración mínima de un tour personalizado?",
     answer:
       "El mínimo es de 3 horas. La mayoría de los visitantes reservan de 4 a 6 horas para una experiencia de medio día, o de 7 a 8 horas para un día completo.",
+  },
+  {
+    question: "¿Cuánto cuesta un tour personalizado por Tokio?",
+    answer: `${customTokyoLine("es")} (de 1 a 6 personas). Las excursiones fuera de Tokio y los viajes de varios días se presupuestan aparte.`,
   },
   {
     question: "¿Se pueden combinar varios barrios?",

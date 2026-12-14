@@ -1,0 +1,21 @@
+{
+  "customTokyo": [
+    { "hours": 4, "amount": 50000, "amountEs": 55000 },
+    { "hours": 6, "amount": 60000, "amountEs": 70000 },
+    { "hours": 8, "amount": 70000, "amountEs": 80000 }
+  ],
+  "baseGroupMax": 6,
+  "largeGroup": {
+    "minSize": 7,
+    "maxSize": 12,
+    "halfDaySurcharge": 20000,
+    "fullDaySurcharge": 30000
+  },
+  "deposit": {
+    "percent": 30,
+    "minDays": 2,
+    "minTotal": 150000,
+    "balanceDueDaysBefore": 30,
+    "nonRefundableDaysBefore": 30
+  }
+}

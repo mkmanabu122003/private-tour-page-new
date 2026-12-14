@@ -2,6 +2,7 @@ import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { Link } from "react-router-dom";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { customTokyoLine, largeGroupLine, paymentLine } from "@/data/bookingRules";
 import { JhPage } from "@/components/jh/JhPage";
 import { PageHero } from "@/components/jh/PageHero";
 import { AnchorNav } from "@/components/jh/AnchorNav";
@@ -28,7 +29,7 @@ const faqCategories: FAQCategory[] = [
     items: [
       {
         question: "How much does a private tour cost?",
-        answer: `Our Tokyo walking tours range from ${siteDisplayPrice("imperial-palace", "en")} to ${siteDisplayPrice("yanaka", "en")} per group depending on the tour and duration. Day trips to Kamakura (${siteDisplayPrice("kamakura-day-trip", "en")}), Hakone (${siteDisplayPrice("hakone-day-trip", "en")}), and Nikko (${siteDisplayPrice("nikko-day-trip", "en")}) are priced per group too. On cherry blossom (Mar 20 – Apr 10) and autumn leaves (Nov 15 – Dec 5) dates, prices are 15% higher. Check each tour page for specific rates, or contact us for a custom quote.`,
+        answer: `Our Tokyo walking tours range from ${siteDisplayPrice("imperial-palace", "en")} to ${siteDisplayPrice("yanaka", "en")} per group depending on the tour and duration. Day trips to Kamakura (${siteDisplayPrice("kamakura-day-trip", "en")}), Hakone (${siteDisplayPrice("hakone-day-trip", "en")}), and Nikko (${siteDisplayPrice("nikko-day-trip", "en")}) are priced per group too. On cherry blossom (Mar 20 – Apr 10) and autumn leaves (Nov 15 – Dec 5) dates, prices are 15% higher. ${customTokyoLine("en")}. Prices cover 1 to 6 people. ${largeGroupLine("en")} Check each tour page for specific rates, or contact us for a custom quote.`,
       },
       {
         question: "How do I book a tour?",
@@ -40,7 +41,11 @@ const faqCategories: FAQCategory[] = [
       },
       {
         question: "Can I book for just 1 person?",
-        answer: "Yes! Solo travelers are very welcome. Pricing may differ from group rates, so contact us for a quote.",
+        answer: "Yes! Solo travelers are very welcome. Prices are per group for 1 to 6 people, so a solo traveler pays the same group price.",
+      },
+      {
+        question: "How do I pay?",
+        answer: `${paymentLine("en")} We send a PayPal invoice, and you don't need a PayPal account to pay it. Your tour is confirmed once payment arrives.`,
       },
     ],
   },

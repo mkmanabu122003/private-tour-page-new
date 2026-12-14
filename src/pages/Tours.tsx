@@ -8,6 +8,7 @@ import { TourSection } from "@/components/jh/TourSection";
 import { InfoBand } from "@/components/jh/InfoBand";
 import { CtaBand } from "@/components/jh/CtaBand";
 import { siteDisplayPrice, withFrom, perGroupNote } from "@/data/tourPrices";
+import { customTokyoLine, largeGroupShort, paymentShort } from "@/data/bookingRules";
 import tourAsakusa from "@/assets/tour-asakusa.webp";
 import tourUeno from "@/assets/tour-ueno.webp";
 import tourYanaka from "@/assets/tour-yanaka.webp";
@@ -230,6 +231,8 @@ const Tours = () => {
                 "Guided in English or Spanish",
                 "Morning or afternoon slots",
                 "Rain or shine (with adjustments)",
+                customTokyoLine("en"),
+                largeGroupShort("en"),
               ],
             },
             {
@@ -237,7 +240,7 @@ const Tours = () => {
               title: "Booking Info",
               items: [
                 "Book at least 48 hours ahead",
-                "Full payment at booking (PayPal or Wise)",
+                ...paymentShort("en"),
                 "Custom tours available",
                 <Link key="cancel" to="/cancellation-policy">Cancellation policy</Link>,
               ],
