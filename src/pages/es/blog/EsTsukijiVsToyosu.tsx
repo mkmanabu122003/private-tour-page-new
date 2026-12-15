@@ -10,6 +10,7 @@ import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
+import { siteDisplayPrice } from "@/data/tourPrices";
 
 const EsTsukijiVsToyosu = () => {
   return (
@@ -333,10 +334,10 @@ const EsTsukijiVsToyosu = () => {
               </p>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 Nuestro{" "}
-                <Link to="/es/tours" className="text-accent hover:underline font-medium">
-                  food tour por Tokio
+                <Link to="/es/tours/tsukiji-ginza" className="text-accent hover:underline font-medium">
+                  tour privado por Tsukiji y Ginza
                 </Link>{" "}
-                cuesta ¥45.000 por grupo (no por persona) e incluye Tsukiji como parada estrella. Es la forma más auténtica y económica de descubrir la gastronomía callejera de la capital.
+                cuesta {siteDisplayPrice("tsukiji-ginza", "es")} por grupo (no por persona), con Tsukiji como parada estrella. La comida se paga aparte en cada puesto, así comes tanto o tan poco como quieras.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/es/tours/tsukiji-ginza" className="btn-accent">
@@ -386,7 +387,7 @@ const EsTsukijiVsToyosu = () => {
                 <div>
                   <h3>¿Cuánto cuesta un tour privado por el mercado de pescado de Tokio?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Nuestro tour gastronómico privado por Tokio, que incluye Tsukiji como parada principal, cuesta ¥45.000 por grupo (no por persona), lo que lo convierte en una opción muy asequible para parejas, familias o grupos pequeños. El tour incluye orientación personalizada del mercado, recomendaciones de comida adaptadas a tus gustos y explicaciones culturales que no encontrarás en ninguna guía escrita.
+                    Nuestro tour privado por Tsukiji y Ginza en español cuesta {siteDisplayPrice("tsukiji-ginza", "es")} por grupo (no por persona) y dura unas 3 horas, así que conviene mucho para parejas, familias o grupos pequeños. El precio cubre al guía; lo que comas lo pagas en cada puesto, normalmente unos ¥3.000–5.000 por persona. El tour incluye orientación personalizada del mercado, recomendaciones de comida adaptadas a tus gustos y explicaciones culturales que no encontrarás en ninguna guía escrita.
                   </p>
                 </div>
               </div>
@@ -413,7 +414,7 @@ const EsTsukijiVsToyosu = () => {
         headline: "Tsukiji vs Toyosu 2026: ¿Qué Mercado de Pescado de Tokio Deberías Visitar?",
         description: "Tsukiji (comida callejera, +460 puestos) vs Toyosu (subasta de atún, instalaciones modernas). Un guía local compara ambos mercados y te dice cuál elegir.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Guía Intérprete con Licencia Nacional", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-31", dateModified: "2026-12-09",
+        datePublished: "2026-03-31", dateModified: "2026-12-16",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/tsukiji-vs-toyosu" },
         inLanguage: "es"
@@ -428,7 +429,7 @@ const EsTsukijiVsToyosu = () => {
           { "@type": "Question", name: "¿Qué mercado tiene mejor sushi?", acceptedAnswer: { "@type": "Answer", text: "Ambos sirven sushi excelente. Tsukiji ofrece más variedad y valor con barras de sushi de pie (8-10 piezas por ¥2.000-3.000) más picoteo callejero. Toyosu tiene restaurantes con mesa a precios más altos (¥2.000-5.000+) y colas más largas. Para la mayoría, Tsukiji es más accesible y divertido." }},
           { "@type": "Question", name: "¿Necesito reservar con antelación para alguno de los mercados?", acceptedAnswer: { "@type": "Answer", text: "Tsukiji no requiere reserva: simplemente preséntate (muchas tiendas cierran domingos, festivos y algunos miércoles). La subasta de Toyosu requiere ganar una lotería mensual solicitada online un mes antes. La planta de restaurantes de Toyosu está abierta sin reserva pero los sitios populares tienen largas colas." }},
           { "@type": "Question", name: "¿Tsukiji sigue abierto en 2026?", acceptedAnswer: { "@type": "Answer", text: "Sí, absolutamente. El mercado exterior de Tsukiji con sus más de 460 puestos sigue abierto y en plena actividad en 2026. Solo el mercado mayorista interior se trasladó a Toyosu en 2018." }},
-          { "@type": "Question", name: "¿Cuánto cuesta un tour privado por el mercado de pescado de Tokio?", acceptedAnswer: { "@type": "Answer", text: "Nuestro tour gastronómico privado por Tokio, que incluye Tsukiji, cuesta ¥45.000 por grupo (no por persona), ideal para parejas, familias o grupos pequeños." }}
+          { "@type": "Question", name: "¿Cuánto cuesta un tour privado por el mercado de pescado de Tokio?", acceptedAnswer: { "@type": "Answer", text: `Nuestro tour privado por Tsukiji y Ginza en español cuesta ${siteDisplayPrice("tsukiji-ginza", "es")} por grupo (no por persona) y dura unas 3 horas, así que conviene mucho para parejas, familias o grupos pequeños. El precio cubre al guía; lo que comas lo pagas en cada puesto, normalmente unos ¥3.000–5.000 por persona. El tour incluye orientación personalizada del mercado, recomendaciones de comida adaptadas a tus gustos y explicaciones culturales que no encontrarás en ninguna guía escrita.` }}
         ]
       })}} />
     </div>

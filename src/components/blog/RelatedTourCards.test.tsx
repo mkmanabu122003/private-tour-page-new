@@ -53,4 +53,25 @@ describe("RelatedTourCards booking CTA", () => {
     expect(screen.getByRole("link", { name: /Ver Todos los Tours/i })).toHaveAttribute("href", "/es/tours");
     expect(screen.queryByText(/Book Now/i)).not.toBeInTheDocument();
   });
+
+  it("shows the catalog price (food included) on the food and night tour cards", () => {
+    const { unmount } = render(
+      <MemoryRouter>
+        <RelatedTourCards tourIds={["tokyo-food-tour", "tokyo-night-tour"]} lang="en" />
+      </MemoryRouter>
+    );
+    expect(screen.getByText("From ¥65,000, food included")).toBeInTheDocument();
+    expect(screen.getByText("From ¥70,000, food and drinks included")).toBeInTheDocument();
+    expect(screen.queryByText(/Contact for quote/i)).not.toBeInTheDocument();
+    unmount();
+
+    render(
+      <MemoryRouter>
+        <RelatedTourCards tourIds={["tokyo-food-tour", "tokyo-night-tour"]} lang="es" />
+      </MemoryRouter>
+    );
+    expect(screen.getByText("Desde ¥70,000, comida incluida")).toBeInTheDocument();
+    expect(screen.getByText("Desde ¥75,000, comida y bebidas incluidas")).toBeInTheDocument();
+    expect(screen.queryByText(/Consultar precio/i)).not.toBeInTheDocument();
+  });
 });

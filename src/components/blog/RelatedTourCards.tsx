@@ -3,6 +3,7 @@ import { Clock, ArrowRight } from "lucide-react";
 import { trackBookNowClick } from "@/lib/ga4";
 import { getTourContactHref } from "@/components/tours/stickyCta";
 import { siteDisplayPrice } from "@/data/tourPrices";
+import { GROUP_TIER_PRICES } from "@/data/groupTierPrices";
 import { useBlogLang } from "./useBlogLang";
 
 interface TourInfo {
@@ -83,7 +84,7 @@ const tourCatalog: Record<string, TourInfo> = {
     id: "tokyo-food-tour",
     title: "Tokyo Food Tour",
     duration: "3-7 hours",
-    price: "Contact for quote",
+    price: `${siteDisplayPrice("tokyo-food-tour", "en")}, ${GROUP_TIER_PRICES["tokyo-food-tour"].includesEn}`,
     link: "/tours/tokyo-food-tour",
     image: tourImages["tokyo-food-tour"],
   },
@@ -91,7 +92,7 @@ const tourCatalog: Record<string, TourInfo> = {
     id: "tokyo-night-tour",
     title: "Tokyo Night Tour",
     duration: "3-4 hours",
-    price: "Contact for quote",
+    price: `${siteDisplayPrice("tokyo-night-tour", "en")}, ${GROUP_TIER_PRICES["tokyo-night-tour"].includesEn}`,
     link: "/tours/tokyo-night-tour",
     image: tourImages["tokyo-night-tour"],
   },
@@ -174,7 +175,7 @@ const esTourCatalog: Record<string, TourInfo> = {
     id: "tokyo-food-tour",
     title: "Tour Gastronómico",
     duration: "3-7 horas",
-    price: "Consultar precio",
+    price: `${siteDisplayPrice("tokyo-food-tour", "es")}, ${GROUP_TIER_PRICES["tokyo-food-tour"].includesEs}`,
     link: "/es/tours/custom",
     image: tourImages["tokyo-food-tour"],
   },
@@ -182,7 +183,7 @@ const esTourCatalog: Record<string, TourInfo> = {
     id: "tokyo-night-tour",
     title: "Tour Nocturno",
     duration: "3-4 horas",
-    price: "Consultar precio",
+    price: `${siteDisplayPrice("tokyo-night-tour", "es")}, ${GROUP_TIER_PRICES["tokyo-night-tour"].includesEs}`,
     link: "/es/tours/custom",
     image: tourImages["tokyo-night-tour"],
   },
@@ -279,7 +280,7 @@ export const RelatedTourCards = ({
                       {customSubtitles[tour.id]}
                     </p>
                   )}
-                  <div className="mt-1.5 flex items-center gap-3 text-xs text-muted-foreground">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-muted-foreground">
                     <span className="flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5" />
                       {tour.duration}
