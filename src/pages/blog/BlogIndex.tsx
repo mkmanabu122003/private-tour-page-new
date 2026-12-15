@@ -729,6 +729,16 @@ const blogPosts: BlogPost[] = [
     category: "Tokyo Neighborhoods",
     image: "/images/blog/kanamachi-inn-living-room-1.webp",
   },
+  {
+    slug: "tokyo-in-january",
+    title: "Tokyo in January 2027: Weather, Events & What's Open",
+    description:
+      "Average weather, sunset times, the two public holidays, New Year closures and January 2027's official event dates, with a licensed guide's planning tips.",
+    date: "December 16, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/meiji-shrine-forest.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
