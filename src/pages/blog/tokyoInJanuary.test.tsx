@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "@/entry-server";
+import { PEAK_SEASON } from "@/data/tourPrices";
 
 // Renders the article through the same entry point the prerender step uses,
 // so a page that fails to render (or falls through to the 404 page) fails CI.
@@ -21,6 +22,14 @@ describe("Tokyo in January article", () => {
     expect(html).toContain("/contact?tour=asakusa#inquiry-form");
     const links = helmet?.link.toString() ?? "";
     expect(links).toContain("https://tanuki-tabi-travel.com/blog/tokyo-in-january");
+  });
+
+  it("says January is outside the peak-season surcharge, matching peakSeason.json", () => {
+    for (const w of PEAK_SEASON.windows) {
+      expect(w.start.startsWith("01-") || w.end.startsWith("01-")).toBe(false);
+    }
+    const { html } = render("/blog/tokyo-in-january");
+    expect(html).toContain("the regular tour prices apply");
   });
 
   it("is listed in the blog index and the sitemap", () => {

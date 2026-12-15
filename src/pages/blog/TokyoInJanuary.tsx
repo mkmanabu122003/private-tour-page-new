@@ -6,7 +6,6 @@ import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { getTourContactHref } from "@/components/tours/stickyCta";
-import { PEAK_SEASON } from "@/data/tourPrices";
 
 const faqs = [
   {
@@ -15,7 +14,7 @@ const faqs = [
   },
   {
     q: "What is closed in Tokyo in early January?",
-    a: "The first three days of January are the main holiday. Government offices are closed until January 3 and banks from December 31 to January 3, and many museums and some shops close for part of the holiday. Shrines and temples are at their busiest. From January 4, 2027, a Monday, most of the city is back to its normal schedule.",
+    a: "The first three days of January are the main holiday. Government offices are closed until January 3 and banks from December 31 to January 3, and some museums and shops close for part of the holiday. Shrines and temples are at their busiest. From January 4, 2027, a Monday, most of the city is back to its normal schedule.",
   },
   {
     q: "What are the public holidays in January 2027?",
@@ -23,11 +22,11 @@ const faqs = [
   },
   {
     q: "How early does it get dark in Tokyo in January?",
-    a: "Early. The National Astronomical Observatory of Japan lists Tokyo's sunset at 4:38 PM on January 1, 2027, 4:51 PM on January 15 and 5:07 PM on January 31. Sunrise is around 6:40 to 6:50 AM all month.",
+    a: "Early. The National Astronomical Observatory of Japan lists Tokyo's sunset at 4:38 PM on January 1, 2027, 4:51 PM on January 15 and 5:07 PM on January 31. Sunrise is between about 6:40 and 6:50 AM all month.",
   },
   {
     q: "Can I see sumo in Tokyo in January 2027?",
-    a: "The January tournament runs January 10–24, 2027, at the Ryogoku Kokugikan. When I checked the Japan Sumo Association's ticket page in mid-December 2026, regular tickets were already sold out, and the association pointed to its official face-value resale service.",
+    a: "The January tournament runs January 10–24, 2027, at the Ryogoku Kokugikan. As of mid-December 2026, the Japan Sumo Association's ticket page listed regular tickets as sold out. The association's ticket site also has a face-value resale service, where returned tickets sometimes appear.",
   },
 ];
 
@@ -36,7 +35,7 @@ const TokyoInJanuary = () => {
     <Layout>
       <SEO
         title="Tokyo in January 2027: Weather, Events & What's Open"
-        description="Tokyo in January 2027: average weather, sunset times, holidays, New Year closures and official event dates, with a licensed guide's tips for planning your days."
+        description="Tokyo in January 2027: average weather, sunset times, holidays, New Year closures and official event dates, plus a licensed guide's planning tips."
         canonicalPath="/blog/tokyo-in-january"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-in-january" },
@@ -135,7 +134,7 @@ const TokyoInJanuary = () => {
                   <li><strong>Monday, January 11:</strong> Coming of Age Day (成人の日), which makes January 9–11 a three-day weekend. Cities hold ceremonies for young adults around this day, so you may see people in formal kimono and suits near ceremony halls and shrines.</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The New Year holiday matters more than either date. Government offices close until January 3 and banks from December 31 to January 3, and many museums and some department stores close for part of the holiday. Trains run on a holiday timetable. Shrines and temples, on the other hand, are at their busiest.
+                  The New Year holiday matters more than either date. Government offices close until January 3 and banks from December 31 to January 3, and some museums and department stores close for part of the holiday. Trains run on a holiday timetable. Shrines and temples, on the other hand, are at their busiest.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   For the day-by-day details of the holiday, including where to go for hatsumode and which trains run overnight on New Year's Eve, see my{" "}
@@ -180,14 +179,14 @@ const TokyoInJanuary = () => {
 
                 <h3>January Grand Sumo Tournament (January 10–24)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Tokyo's first sumo tournament of the year runs for 15 days at the Ryogoku Kokugikan. When I checked the Japan Sumo Association's ticket page in mid-December 2026, regular tickets for January were sold out, and the association directs fans to its official face-value resale service. My{" "}
+                  Tokyo's first sumo tournament of the year runs for 15 days at the Ryogoku Kokugikan. As of mid-December 2026, the Japan Sumo Association's ticket page listed regular tickets for January as sold out. Its ticket site also has a face-value resale service, where returned tickets sometimes appear. My{" "}
                   <Link to="/blog/sumo-in-tokyo" className="text-accent hover:underline">sumo in Tokyo guide</Link>
                   {" "}covers the resale service, the daily timetable and the May and September tournaments.
                 </p>
 
                 <h3>Winter lights</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Most Christmas displays end on December 25, but some keep going. GO TOKYO lists the <strong className="text-foreground">Marunouchi Illumination</strong>, the trees lit along the streets near Tokyo Station, from November 12, 2026, to February 14, 2027, from 4:00 to 11:00 PM, free to view. My{" "}
+                  Many Christmas displays end on December 25, but some keep going. GO TOKYO lists the <strong className="text-foreground">Marunouchi Illumination</strong>, the trees lit along the streets near Tokyo Station, from November 12, 2026, to February 14, 2027, from 4:00 to 11:00 PM, free to view. My{" "}
                   <Link to="/blog/tokyo-winter-illuminations" className="text-accent hover:underline">winter illuminations guide</Link>
                   {" "}lists the others that run into the new year.
                 </p>
@@ -196,7 +195,7 @@ const TokyoInJanuary = () => {
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   If your trip runs into early February, two more seasonal events start soon after January ends. <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun</Link>, the bean-throwing festival, is on February 3, 2027, and Tokyo's{" "}
                   <Link to="/blog/tokyo-plum-blossoms" className="text-accent hover:underline">plum blossom festivals</Link>
-                  {" "}usually begin in early February.
+                  {" "}started in early February in 2026, and the 2027 dates are usually announced in January.
                 </p>
 
                 {/* Section 04 */}
@@ -218,7 +217,7 @@ const TokyoInJanuary = () => {
                 </p>
 
                 <InlineCTA
-                  message={`Visiting Tokyo in January? It's outside my peak-season dates (${PEAK_SEASON.windows.map((w) => w.labelEn).join(" and ")}), so the regular tour prices apply.`}
+                  message="Visiting Tokyo in January? It's outside my cherry blossom and autumn leaves peak seasons, so the regular tour prices apply."
                   linkText="Ask about an Asakusa tour →"
                   href={getTourContactHref("en", "asakusa")}
                 />
@@ -238,7 +237,7 @@ const TokyoInJanuary = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Sources, checked December 15–16, 2026: Japan Meteorological Agency, Tokyo climate normals for January (1991–2020); National Astronomical Observatory of Japan, sunrise and sunset for Tokyo, January 2027; Cabinet Office, national holidays for 2027; GO TOKYO, New Year Greeting 2027 and Marunouchi Illumination 2026; Tokyo Fire Department, 2027 Dezome-shiki page; Japan Sumo Association, 2027 tournament schedule and January ticket page (checked December 14–15, 2026).
+                  Sources, checked December 15–16, 2026: Japan Meteorological Agency, Tokyo climate normals for January (1991–2020); National Astronomical Observatory of Japan, sunrise and sunset for Tokyo, January 2027; Cabinet Office, national holidays for 2027; GO TOKYO, New Year Greeting 2027 and Marunouchi Illumination 2026; Tokyo Fire Department, 2027 Dezome-shiki page; Japan Sumo Association, 2027 tournament schedule and January ticket page (checked December 14–15, 2026). Office and bank closures follow Japan's statutory holidays for government offices and banks.
                 </p>
 
                 <div className="mt-12">
