@@ -280,7 +280,7 @@ export const RelatedTourCards = ({
                       {customSubtitles[tour.id]}
                     </p>
                   )}
-                  <div className="mt-1.5 flex items-center gap-3 text-xs text-muted-foreground">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-muted-foreground">
                     <span className="flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5" />
                       {tour.duration}
