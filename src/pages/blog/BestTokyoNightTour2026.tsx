@@ -7,6 +7,14 @@ import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
+import { formatYen, tierAmount, tierForGroup } from "@/data/groupTierPrices";
+
+// My night tour row comes from groupTierPrices.json, so it follows the price list.
+const nightFor = (size: number) => tierAmount(tierForGroup("tokyo-night-tour", size)!, "en") as number;
+const NIGHT_2 = nightFor(2);
+const NIGHT_4 = nightFor(4);
+// Bars are scaled so that ¥80,000 fills the cell, as in the rest of the table.
+const barWidth = (amount: number) => `${Math.round(amount / 800)}%`;
 
 const BestTokyoNightTour2026 = () => {
   return (
@@ -172,16 +180,16 @@ const BestTokyoNightTour2026 = () => {
                         <td className="savings">¥12,000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Licensed-guide private<span className="tag">Recommended 3+</span></td>
+                        <td className="scenario">Licensed-guide private (guide only)<span className="tag">Recommended 3+</span></td>
                         <td className="bar-cell win">¥40,000<span className="bar"><i style={{ width: '50%' }} /></span></td>
                         <td className="bar-cell win">¥60,000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="savings">¥15,000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Premium concierge (food included)</td>
-                        <td className="bar-cell">¥80,000<span className="bar"><i style={{ width: '100%' }} /></span></td>
-                        <td className="bar-cell">¥120,000<span className="bar"><i style={{ width: '150%' }} /></span></td>
-                        <td className="savings">¥30,000</td>
+                        <td className="scenario">My private night tour (food &amp; drinks included)</td>
+                        <td className="bar-cell">{formatYen(NIGHT_2)}<span className="bar"><i style={{ width: barWidth(NIGHT_2) }} /></span></td>
+                        <td className="bar-cell">{formatYen(NIGHT_4)}<span className="bar"><i style={{ width: barWidth(NIGHT_4) }} /></span></td>
+                        <td className="savings">{formatYen(NIGHT_4 / 4)}</td>
                       </tr>
                     </tbody>
                   </table>
@@ -516,7 +524,7 @@ const BestTokyoNightTour2026 = () => {
                   <div>
                     <h3 className="text-foreground">How much does a private Tokyo night tour cost in 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Licensed-guide private tours run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. Premium concierge (with food included) starts around ¥80,000. Group bar-hopping tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
+                      Licensed-guide private tours (guide only) run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. My own private night tour, with food and drinks included, starts at {formatYen(NIGHT_2)} per group for 1–2 people. Group bar-hopping tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
                     </p>
                   </div>
                   <div>
