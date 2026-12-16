@@ -116,7 +116,7 @@ export const neighborhoodFinderEsConfig: DiagnosticConfig = {
       tourPath: "/es/tours/yanaka",
       tourLabel: "Recorrer Yanaka conmigo",
       readMoreLabel: "Leer la guía de Yanaka",
-      readMorePath: "/es/blog/yanaka-tokio",
+      readMorePath: "/es/blog/yanaka-tokio-itinerario",
       contactQuery: "yanaka",
     },
     shibuya: {
