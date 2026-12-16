@@ -8,16 +8,17 @@ import { GuideInsiderNoteEs } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
-import { formatYen, tierAmount, tierForGroup } from "@/data/groupTierPrices";
+import { formatYen, tierAmount, tierForGroup, tierLabel } from "@/data/groupTierPrices";
 
 // La fila de mi tour nocturno sale de groupTierPrices.json, así sigue la tabla de precios.
 const nightFor = (size: number) => tierAmount(tierForGroup("tokyo-night-tour", size)!, "es") as number;
+const SMALLEST_TIER = tierLabel(tierForGroup("tokyo-night-tour", 1)!, "es");
 const NIGHT_2 = nightFor(2);
 const NIGHT_4 = nightFor(4);
 // Este artículo escribe los yenes con punto (¥80.000).
 const yenEs = (amount: number) => formatYen(amount).replace(/,/g, ".");
-// Las barras usan la misma escala que el resto de la tabla (¥80.000 = celda llena).
-const barWidth = (amount: number) => `${Math.round(amount / 800)}%`;
+// Misma escala que las otras filas (¥40.000 = media barra); desde ¥80.000 la celda se llena.
+const barWidth = (amount: number) => `${Math.min(100, Math.round(amount / 800))}%`;
 
 const EsMejorTourNocturnoTokio2026 = () => {
   return (
@@ -69,9 +70,9 @@ const EsMejorTourNocturnoTokio2026 = () => {
               <article>
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Decisión rápida</p>
-                  <h2>Para la mayoría de viajeros, un tour nocturno privado por Tokio cuesta entre <span className="hl-gold">¥40.000 y ¥80.000 para todo el grupo</span> por 3–4 horas.</h2>
+                  <h2>Para la mayoría de viajeros, un tour nocturno privado por Tokio cuesta entre <span className="hl-gold">¥40.000 y ¥80.000 para todo el grupo</span> por 3–4 horas, sin contar comida ni bebidas.</h2>
                   <p>
-                    Los tours grupales de bares de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona — bien para bebedores solitarios. Los tours privados con guía oficial a ¥40.000–¥80.000 por grupo tienen sentido a partir de 3 personas, y son la única opción si quieres contexto cultural, actividades sin alcohol o una ruta más allá del circuito estándar de Golden Gai.
+                    Los tours grupales de bares de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona — bien para bebedores solitarios. Los tours privados con guía oficial a ¥40.000–¥80.000 por grupo tienen sentido a partir de 3 personas, y son la única opción si quieres contexto cultural, actividades sin alcohol o una ruta más allá del circuito estándar de Golden Gai. Mi propio tour nocturno incluye la comida y la bebida de la ruta y cuesta desde {yenEs(NIGHT_2)} para {SMALLEST_TIER}.
                   </p>
                   <p>
                     Si has venido a Tokio por el neón, la comida y la atmósfera nocturna — no solo por el alcohol — un guía privado es la elección correcta.
@@ -183,7 +184,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                         <td className="savings">¥12.000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Privado con guía oficial (solo guía)<span className="tag">Recomendado 3+</span></td>
+                        <td className="scenario">Privado con guía oficial (sin comida ni bebidas)<span className="tag">Recomendado 3+</span></td>
                         <td className="bar-cell win">¥40.000<span className="bar"><i style={{ width: '50%' }} /></span></td>
                         <td className="bar-cell win">¥60.000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="savings">¥15.000</td>
@@ -402,7 +403,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                       <tr>
                         <th>Característica</th>
                         <th>Grupo OTA de bares</th>
-                        <th>Privado con guía oficial</th>
+                        <th>Privado con guía oficial (sin comida ni bebidas)</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -481,7 +482,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   Cómo organizo mi tour nocturno por Tokio
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Esto es lo que parece un privado de gama media con guía oficial en la práctica. Lo cuento como referencia concreta — hay varios excelentes guías oficiales de tours nocturnos en Tokio.
+                  Así es en la práctica un tour nocturno privado con guía oficial. El mío incluye la comida y la bebida de la ruta. Lo cuento como referencia concreta — hay varios excelentes guías oficiales de tours nocturnos en Tokio.
                 </p>
 
                 <h3>La forma de la noche</h3>
@@ -523,7 +524,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuánto cuesta un tour nocturno privado por Tokio en 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Los tours privados con guía oficial (solo guía) cuestan aproximadamente ¥40.000–¥80.000 por grupo durante 3–4 horas, según el tamaño y la ruta. Mi propio tour nocturno privado, con comida y bebidas incluidas, empieza en {yenEs(NIGHT_2)} por grupo para 1–2 personas. Los tours grupales de bares de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona. Por libre en Golden Gai sale entre ¥6.000 y ¥10.000 por persona una vez sumadas las tarifas de mesa y bebidas.
+                      Los tours privados con guía oficial (sin comida ni bebidas) cuestan aproximadamente ¥40.000–¥80.000 por grupo durante 3–4 horas, según el tamaño y la ruta. Mi propio tour nocturno privado, con comida y bebidas incluidas, cuesta desde {yenEs(NIGHT_2)} por grupo de {SMALLEST_TIER}. Los tours grupales de bares de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona. Por libre en Golden Gai sale entre ¥6.000 y ¥10.000 por persona una vez sumadas las tarifas de mesa y bebidas.
                     </p>
                   </div>
                   <div>

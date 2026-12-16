@@ -15,7 +15,10 @@ describe("night tour comparison articles follow the price list", () => {
     const html = raw.replace(/<!-- -->/g, "");
     const two = tierAmount(tierForGroup("tokyo-night-tour", 2)!, "en") as number;
     const four = tierAmount(tierForGroup("tokyo-night-tour", 4)!, "en") as number;
-    expect(html).toContain("My private night tour (food &amp; drinks included)");
+    expect(html).toMatch(
+      new RegExp(`My private night tour \\(food &amp; drinks included\\)</td>.*?${yen(two, ",")}.*?${yen(four, ",")}.*?${yen(Math.round(four / 4), ",")}`),
+    );
+    expect(html).not.toContain("mid-market");
     expect(html).toContain(yen(two, ","));
     expect(html).toContain(yen(four, ","));
     expect(html).toContain(`starts at ${yen(two, ",")} per group for 1–2 people`);
@@ -27,10 +30,13 @@ describe("night tour comparison articles follow the price list", () => {
     const html = raw.replace(/<!-- -->/g, "");
     const two = tierAmount(tierForGroup("tokyo-night-tour", 2)!, "es") as number;
     const four = tierAmount(tierForGroup("tokyo-night-tour", 4)!, "es") as number;
-    expect(html).toContain("Mi tour nocturno privado (comida y bebidas incluidas)");
+    expect(html).toMatch(
+      new RegExp(`Mi tour nocturno privado \\(comida y bebidas incluidas\\)</td>.*?${yen(two, ".")}.*?${yen(four, ".")}`),
+    );
+    expect(html).not.toContain("gama media");
     expect(html).toContain(yen(two, "."));
     expect(html).toContain(yen(four, "."));
-    expect(html).toContain(`empieza en ${yen(two, ".")} por grupo para 1–2 personas`);
+    expect(html).toContain(`cuesta desde ${yen(two, ".")} por grupo de 1–2 personas`);
     expect(html.toLowerCase()).not.toContain("concierge premium");
   });
 
