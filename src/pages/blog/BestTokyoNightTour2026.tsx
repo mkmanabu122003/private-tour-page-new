@@ -7,6 +7,15 @@ import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
+import { formatYen, tierAmount, tierForGroup, tierLabel } from "@/data/groupTierPrices";
+
+// My night tour row comes from groupTierPrices.json, so it follows the price list.
+const nightFor = (size: number) => tierAmount(tierForGroup("tokyo-night-tour", size)!, "en") as number;
+const SMALLEST_TIER = tierLabel(tierForGroup("tokyo-night-tour", 1)!, "en");
+const NIGHT_2 = nightFor(2);
+const NIGHT_4 = nightFor(4);
+// Same scale as the other rows (¥40,000 = half a bar); anything from ¥80,000 up fills the cell.
+const barWidth = (amount: number) => `${Math.min(100, Math.round(amount / 800))}%`;
 
 const BestTokyoNightTour2026 = () => {
   return (
@@ -58,9 +67,9 @@ const BestTokyoNightTour2026 = () => {
               <article>
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Quick decision</p>
-                  <h2>For most travelers, a private Tokyo night tour runs roughly <span className="hl-gold">¥40,000–¥80,000 for the whole group</span> for 3–4 hours.</h2>
+                  <h2>For most travelers, a private Tokyo night tour runs roughly <span className="hl-gold">¥40,000–¥80,000 for the whole group</span> for 3–4 hours, before food and drinks.</h2>
                   <p>
-                    Bar-hopping group tours on the big booking platforms are ¥10,000–¥18,000 per person — fine for solo drinkers. Private licensed-guide tours at ¥40,000–¥80,000 per group make sense at 3+ people, and they're the only option if you want cultural context, non-drinking activities, or a route beyond the standard Golden Gai loop.
+                    Bar-hopping group tours on the big booking platforms are ¥10,000–¥18,000 per person — fine for solo drinkers. Private licensed-guide tours at ¥40,000–¥80,000 per group make sense at 3+ people, and they're the only option if you want cultural context, non-drinking activities, or a route beyond the standard Golden Gai loop. My own night tour includes the food and drinks along the route and starts at {formatYen(NIGHT_2)} for {SMALLEST_TIER}.
                   </p>
                   <p>
                     If you came to Tokyo for the neon, the food, and the late-night atmosphere — not just the alcohol — a private guide is the right call.
@@ -172,16 +181,16 @@ const BestTokyoNightTour2026 = () => {
                         <td className="savings">¥12,000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Licensed-guide private<span className="tag">Recommended 3+</span></td>
+                        <td className="scenario">Licensed-guide private (guide only)<span className="tag">Recommended 3+</span></td>
                         <td className="bar-cell win">¥40,000<span className="bar"><i style={{ width: '50%' }} /></span></td>
                         <td className="bar-cell win">¥60,000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="savings">¥15,000</td>
                       </tr>
                       <tr>
-                        <td className="scenario">Premium concierge (food included)</td>
-                        <td className="bar-cell">¥80,000<span className="bar"><i style={{ width: '100%' }} /></span></td>
-                        <td className="bar-cell">¥120,000<span className="bar"><i style={{ width: '150%' }} /></span></td>
-                        <td className="savings">¥30,000</td>
+                        <td className="scenario">My private night tour (food &amp; drinks included)</td>
+                        <td className="bar-cell">{formatYen(NIGHT_2)}<span className="bar"><i style={{ width: barWidth(NIGHT_2) }} /></span></td>
+                        <td className="bar-cell">{formatYen(NIGHT_4)}<span className="bar"><i style={{ width: barWidth(NIGHT_4) }} /></span></td>
+                        <td className="savings">{formatYen(Math.round(NIGHT_4 / 4))}</td>
                       </tr>
                     </tbody>
                   </table>
@@ -391,7 +400,7 @@ const BestTokyoNightTour2026 = () => {
                       <tr>
                         <th>Feature</th>
                         <th>OTA group bar hop</th>
-                        <th>Licensed-guide private</th>
+                        <th>Licensed-guide private (guide only)</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -470,7 +479,7 @@ const BestTokyoNightTour2026 = () => {
                   How I run my Tokyo night tour
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Here's what mid-market licensed-guide private looks like in practice. I list it as a concrete reference point — there are several excellent licensed night-tour guides in Tokyo.
+                  Here's what a licensed-guide private night tour looks like in practice. Mine includes the food and drinks along the route. I list it as a concrete reference point — there are several excellent licensed night-tour guides in Tokyo.
                 </p>
 
                 <h3>The shape of the evening</h3>
@@ -516,7 +525,7 @@ const BestTokyoNightTour2026 = () => {
                   <div>
                     <h3 className="text-foreground">How much does a private Tokyo night tour cost in 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Licensed-guide private tours run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. Premium concierge (with food included) starts around ¥80,000. Group bar-hopping tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
+                      Licensed-guide private tours (guide only) run roughly ¥40,000–¥80,000 per group for 3–4 hours, depending on size and route. My own private night tour, with food and drinks included, starts at {formatYen(NIGHT_2)} per group for {SMALLEST_TIER}. Group bar-hopping tours on the big booking platforms are ¥10,000–¥18,000 per person. DIY in Golden Gai lands around ¥6,000–¥10,000 per person once you account for cover charges and drinks.
                     </p>
                   </div>
                   <div>
