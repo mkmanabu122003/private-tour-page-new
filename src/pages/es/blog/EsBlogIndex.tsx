@@ -593,6 +593,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/night-asakusa-lanterns.jpg",
   },
   {
+    slug: "tokio-en-enero",
+    title: "Tokio en Enero 2027: Clima, Eventos y Qué Abre",
+    description:
+      "Clima promedio, horas de sol, los dos feriados, los cierres de Año Nuevo y las fechas oficiales de enero de 2027, con consejos de un guía con licencia.",
+    date: "17 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/meiji-shrine-forest.webp",
+  },
+  {
     slug: "setsubun-tokio",
     title: "Setsubun en Tokio 2027: Lanzamiento de Soya en Templos",
     description:
