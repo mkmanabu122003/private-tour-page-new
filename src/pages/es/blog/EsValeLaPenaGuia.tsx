@@ -384,7 +384,7 @@ const EsValeLaPenaGuia = () => {
                 explorar mis tours privados de Tokio
               </Link>
               {" "}o ponerte en contacto a través de la{" "}
-              <Link to="/es/contacto" className="text-accent hover:underline">
+              <Link to="/es/contact" className="text-accent hover:underline">
                 página de contacto
               </Link>
               .
