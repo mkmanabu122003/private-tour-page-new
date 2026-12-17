@@ -196,7 +196,9 @@ const TokyoInJanuary = () => {
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   If your trip runs into early February, two more seasonal events start soon after January ends. <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun</Link>, the bean-throwing festival, is on February 3, 2027, and Tokyo's{" "}
                   <Link to="/blog/tokyo-plum-blossoms" className="text-accent hover:underline">plum blossom festivals</Link>
-                  {" "}started in early February in 2026, and the 2027 dates are usually announced in January.
+                  {" "}started in early February in 2026, and the 2027 dates are usually announced in January. My{" "}
+                  <Link to="/blog/tokyo-in-february" className="text-accent hover:underline">Tokyo in February guide</Link>
+                  {" "}has the rest of the month.
                 </p>
 
                 {/* Section 04 */}
