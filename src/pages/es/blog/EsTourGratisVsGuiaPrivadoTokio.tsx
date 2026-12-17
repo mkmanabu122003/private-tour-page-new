@@ -172,7 +172,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Hay un par de cosas que destacan en esta tabla. El tour gratis gana en coste a cualquier tamaño de grupo, sin discusión. Pero fíjate en lo que ocurre con el tour OTA en grupo a medida que crece el tuyo: con cuatro personas ya pagas casi lo mismo que un privado directo (¥40.000 frente a ¥50.000), y con seis personas pagas más que el privado directo. Esa es la trampa de las OTAs que mencionaba en la introducción. Si sois una familia de cuatro o un grupo de seis y estáis valorando un tour en grupo de una gran plataforma de reservas a ¥10.000 por persona, la reserva directa de un privado cuesta poco más o incluso menos — y tenéis el tour entero para vosotros.
+              Hay un par de cosas que destacan en esta tabla. El tour gratis gana en coste a cualquier tamaño de grupo, sin discusión. Pero fíjate en lo que ocurre con el tour OTA en grupo a medida que crece el tuyo: con cuatro personas ya no pagas mucho menos que un privado directo (¥40.000 frente a ¥50.000), y con seis personas pagas más que el privado directo. Esa es la trampa de las OTAs que mencionaba en la introducción. Si sois una familia de cuatro o un grupo de seis y estáis valorando un tour en grupo de una gran plataforma de reservas a ¥10.000 por persona, la reserva directa de un privado cuesta poco más o incluso menos — y tenéis el tour entero para vosotros.
             </p>
 
             {/* Sección 3: Lo que el tour gratis te da */}

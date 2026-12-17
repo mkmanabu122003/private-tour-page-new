@@ -163,7 +163,7 @@ const FreeWalkingTourVsPrivate = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A few things stand out from this table. Free wins on cost at every group size, full stop. But notice what happens to the OTA group tour as your group grows: at four people you're paying about the same as a direct private tour, and at six you're paying significantly more than direct private. That's the OTA trap I mentioned in the intro. If you're a family of four or a group of six and you're considering a group tour on one of the big booking platforms at ¥10,000 per person, a direct private booking is the same price or cheaper — and you get the whole tour to yourselves.
+              A few things stand out from this table. Free wins on cost at every group size, full stop. But notice what happens to the OTA group tour as your group grows: at four people you're paying nearly the same as a direct private tour (¥40,000 vs ¥45,000), and at six you're paying significantly more than direct private. That's the OTA trap I mentioned in the intro. If you're a family of four or a group of six and you're considering a group tour on one of the big booking platforms at ¥10,000 per person, a direct private booking costs about the same or less — and you get the whole tour to yourselves.
             </p>
 
             {/* Section 3: What Free Tours Actually Buy You */}
@@ -253,7 +253,7 @@ const FreeWalkingTourVsPrivate = () => {
             </p>
             <ul className="space-y-3 mb-4">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">You're a family or group of three or more.</strong> The per-person math gets reasonable fast. At four people, a direct private tour is around ¥11,250 per person — comparable to (or cheaper than) an OTA group tour, with the whole tour to yourselves.
+                <strong className="text-foreground">You're a family or group of three or more.</strong> The per-person math gets reasonable fast. At four people, a direct private tour is around ¥11,250 per person — only a little more than a ¥10,000 OTA group tour, with the whole tour to yourselves.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">You're traveling with kids or seniors.</strong> Pace flexibility, rest stops, and real-time route adjustment matter more than people expect. A guide who can pivot when your kid melts down is worth the price.
