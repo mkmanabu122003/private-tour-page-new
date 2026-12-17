@@ -20,6 +20,8 @@ describe("Tokyo in February article", () => {
     expect(html).toContain("5:35 PM");
     expect(html).toContain("Thursday, February 11");
     expect(html).toContain("Tuesday, February 23");
+    // Tokyo Metropolitan Government, Mukojima Hyakkaen plum festival 2027.
+    expect(html).toContain("February 6 to 28");
     expect(html).toContain("/contact?tour=asakusa#inquiry-form");
     const links = helmet?.link.toString() ?? "";
     expect(links).toContain("https://tanuki-tabi-travel.com/blog/tokyo-in-february");
