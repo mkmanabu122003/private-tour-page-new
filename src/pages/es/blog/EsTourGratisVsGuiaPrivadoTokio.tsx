@@ -98,7 +98,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               Este es el nivel intermedio: los tours que ves en las grandes plataformas de reserva online. Hay dos tipos: tours en grupo compartido (¥5,000–15,000 por persona, normalmente 8–20 personas) y tours "privados" (¥20,000–50,000 por grupo).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Quiero ser sincero sobre este nivel porque la mayoría de viajeros no conocen las cuentas. Las plataformas de reservas online (OTAs) suelen quedarse con un 20–25% de comisión sobre cada reserva. Para un tour listado en Viator a ¥10,000 por persona, alrededor de ¥2,000–2,500 por persona se va a la plataforma, no al guía ni a la experiencia. Multiplícalo por tu grupo y estás pagando un impuesto considerable por el alcance publicitario de la plataforma.
+              Quiero ser sincero sobre este nivel porque la mayoría de viajeros no conocen las cuentas. Las plataformas de reservas online (OTAs) suelen quedarse con un 20–25% de comisión sobre cada reserva. Para un tour listado en una gran plataforma de reservas a ¥10,000 por persona, alrededor de ¥2,000–2,500 por persona se va a la plataforma, no al guía ni a la experiencia. Multiplícalo por tu grupo y estás pagando un impuesto considerable por el alcance publicitario de la plataforma.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Otro detalle que las plataformas no dejan claro: la mayoría de los guías de plataforma no tienen licencia nacional. Las plataformas no la exigen y no hay forma fácil de filtrar por ella. Puede tocarte un guía excelente, o alguien que empezó el mes pasado. Las reseñas no siempre lo aclaran.
@@ -129,7 +129,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               Las Cuentas Según el Tamaño del Grupo
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Esta es la tabla que debería guiar tu decisión. Uso valores intermedios (¥1.500 de propina por persona en tours gratis, ¥10.000 por persona en tours OTA en grupo, ¥45.000 por grupo en tour privado directo). Tus cifras reales pueden variar, pero la forma relativa se mantiene.
+              Esta es la tabla que debería guiar tu decisión. Uso valores intermedios (¥1.500 de propina por persona en tours gratis, ¥10.000 por persona en tours OTA en grupo, ¥50.000 por grupo en tour privado directo, mi tarifa de 3 horas en español). Tus cifras reales pueden variar, pero la forma relativa se mantiene.
             </p>
 
             <div className="my-8 overflow-x-auto">
@@ -147,32 +147,32 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
                     <td className="p-4 font-medium text-foreground">Solo</td>
                     <td className="p-4 text-muted-foreground">¥1.500</td>
                     <td className="p-4 text-muted-foreground">¥10.000</td>
-                    <td className="p-4 text-muted-foreground">¥45.000</td>
+                    <td className="p-4 text-muted-foreground">¥50.000</td>
                   </tr>
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Pareja (2)</td>
                     <td className="p-4 text-muted-foreground">¥3.000</td>
                     <td className="p-4 text-muted-foreground">¥20.000</td>
-                    <td className="p-4 text-muted-foreground">¥45.000 (¥22.500/persona)</td>
+                    <td className="p-4 text-muted-foreground">¥50.000 (¥25.000/persona)</td>
                   </tr>
                   <tr>
                     <td className="p-4 font-medium text-foreground">Familia de 4</td>
                     <td className="p-4 text-muted-foreground">¥6.000</td>
                     <td className="p-4 text-muted-foreground">¥40.000</td>
-                    <td className="p-4 text-muted-foreground">¥45.000 (¥11.250/persona)</td>
+                    <td className="p-4 text-muted-foreground">¥50.000 (¥12.500/persona)</td>
                   </tr>
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Grupo de 6</td>
                     <td className="p-4 text-muted-foreground">¥9.000</td>
                     <td className="p-4 text-muted-foreground">¥60.000</td>
-                    <td className="p-4 text-muted-foreground">¥45.000 (¥7.500/persona)</td>
+                    <td className="p-4 text-muted-foreground">¥50.000 (unos ¥8.300/persona)</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Hay un par de cosas que destacan en esta tabla. El tour gratis gana en coste a cualquier tamaño de grupo, sin discusión. Pero fíjate en lo que ocurre con el tour OTA en grupo a medida que crece el tuyo: con cuatro personas, pagas más o menos lo mismo que un privado directo, y con seis personas pagas claramente más que el privado directo. Esa es la trampa de las OTAs que mencionaba en la introducción. Si sois una familia de cuatro o un grupo de seis y estáis valorando un tour en grupo de Viator a ¥10.000 por persona, la reserva directa de un privado cuesta lo mismo o menos — y tenéis el tour entero para vosotros.
+              Hay un par de cosas que destacan en esta tabla. El tour gratis gana en coste a cualquier tamaño de grupo, sin discusión. Pero fíjate en lo que ocurre con el tour OTA en grupo a medida que crece el tuyo: con cuatro personas ya pagas casi lo mismo que un privado directo (¥40.000 frente a ¥50.000), y con seis personas pagas más que el privado directo. Esa es la trampa de las OTAs que mencionaba en la introducción. Si sois una familia de cuatro o un grupo de seis y estáis valorando un tour en grupo de una gran plataforma de reservas a ¥10.000 por persona, la reserva directa de un privado cuesta poco más o incluso menos — y tenéis el tour entero para vosotros.
             </p>
 
             {/* Sección 3: Lo que el tour gratis te da */}
@@ -236,7 +236,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
             <ul className="space-y-3 mb-4">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Vas solo y con presupuesto ajustado.</strong> Pagar ¥45.000 para que una persona pasee por Tokio es difícil de justificar salvo que tengas necesidades específicas. ¥1.500 de propina es asumible.
+                <strong className="text-foreground">Vas solo y con presupuesto ajustado.</strong> Pagar ¥50.000 para que una persona pasee por Tokio es difícil de justificar salvo que tengas necesidades específicas. ¥1.500 de propina es asumible.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Quieres conocer a otros viajeros.</strong> Los tours gratis son sociales. Los tours privados, intencionadamente, no.
@@ -262,7 +262,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             </p>
             <ul className="space-y-3 mb-4">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Sois familia o grupo de tres o más.</strong> Las cuentas por persona se vuelven razonables rápido. Con cuatro personas, un tour privado directo sale a unos ¥11.250 por persona — comparable o más barato que un tour OTA en grupo, con todo el tour para vosotros.
+                <strong className="text-foreground">Sois familia o grupo de tres o más.</strong> Las cuentas por persona se vuelven razonables rápido. Con cuatro personas, un tour privado directo sale a unos ¥12.500 por persona — apenas más que un tour OTA en grupo a ¥10.000, con todo el tour para vosotros.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Viajáis con niños o personas mayores.</strong> La flexibilidad de ritmo, las paradas y la capacidad de reajustar la ruta en tiempo real importan más de lo que la gente espera. Un guía que pueda adaptarse cuando tu hijo tiene una crisis vale lo que cuesta.
@@ -324,7 +324,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
                 <strong className="text-foreground">Familia con niños, o familia de 4 o más:</strong> Tour privado directo. Las cuentas por persona son comparables a un tour OTA en grupo, y la flexibilidad para los niños justifica la elección por sí sola.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Grupo de 6:</strong> Tour privado directo, sin dudarlo. El coste por persona baja a ¥7.500, por debajo de la mayoría de tarifas OTA por persona.
+                <strong className="text-foreground">Grupo de 6:</strong> Tour privado directo, sin dudarlo. El coste por persona baja a unos ¥8.300, por debajo de la mayoría de tarifas OTA por persona.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Cualquiera que esté valorando un tour de plataforma de reservas a más de ¥10.000 por persona:</strong> Busca el nombre del guía. Encuentra su web directa. Reserva ahí.
@@ -381,7 +381,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-30",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-18",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

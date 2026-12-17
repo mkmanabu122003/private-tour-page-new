@@ -89,7 +89,7 @@ const FreeWalkingTourVsPrivate = () => {
               This is the middle tier — the tours you see on the big online booking marketplaces. They come in two flavors: shared group tours (¥5,000–15,000 per person, usually 8–20 guests) and "private" tours (¥20,000–50,000 per group).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              I want to be honest about this tier because most travelers don't know the math. Online travel agencies typically take a 20–25% commission on every booking. For a Viator-listed tour at ¥10,000 per person, roughly ¥2,000–2,500 per person goes to the platform, not the guide or the experience. Multiply that by your group, and you're paying a meaningful tax for the platform's marketing reach.
+              I want to be honest about this tier because most travelers don't know the math. Online travel agencies typically take a 20–25% commission on every booking. For a tour listed on one of the big booking platforms at ¥10,000 per person, roughly ¥2,000–2,500 per person goes to the platform, not the guide or the experience. Multiply that by your group, and you're paying a meaningful tax for the platform's marketing reach.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               The other thing OTA listings don't make obvious: most platform guides are not nationally licensed. The platforms don't require licensing, and there's no easy way to filter for it. You may get an excellent guide, or you may get someone who started last month. The reviews don't always sort that out.
@@ -163,7 +163,7 @@ const FreeWalkingTourVsPrivate = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A few things stand out from this table. Free wins on cost at every group size, full stop. But notice what happens to the OTA group tour as your group grows: at four people you're paying about the same as a direct private tour, and at six you're paying significantly more than direct private. That's the OTA trap I mentioned in the intro. If you're a family of four or a group of six and you're considering a Viator group tour at ¥10,000 per person, a direct private booking is the same price or cheaper — and you get the whole tour to yourselves.
+              A few things stand out from this table. Free wins on cost at every group size, full stop. But notice what happens to the OTA group tour as your group grows: at four people you're paying about the same as a direct private tour, and at six you're paying significantly more than direct private. That's the OTA trap I mentioned in the intro. If you're a family of four or a group of six and you're considering a group tour on one of the big booking platforms at ¥10,000 per person, a direct private booking is the same price or cheaper — and you get the whole tour to yourselves.
             </p>
 
             {/* Section 3: What Free Tours Actually Buy You */}
@@ -370,7 +370,7 @@ const FreeWalkingTourVsPrivate = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-30",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-18",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
