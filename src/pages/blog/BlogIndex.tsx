@@ -739,6 +739,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/blog/meiji-shrine-forest.webp",
   },
+  {
+    slug: "tokyo-in-february",
+    title: "Tokyo in February 2027: Weather, Events & What's On",
+    description:
+      "Average weather and snow, sunset times, the two public holidays, Setsubun, plum blossoms and the Emperor's Birthday greeting, with official 2027 dates.",
+    date: "December 18, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/shrine-chozuya-dragon-purification.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
