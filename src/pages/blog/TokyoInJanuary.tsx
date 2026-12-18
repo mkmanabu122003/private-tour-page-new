@@ -196,7 +196,7 @@ const TokyoInJanuary = () => {
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   If your trip runs into early February, two more seasonal events start soon after January ends. <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun</Link>, the bean-throwing festival, is on February 3, 2027, and Tokyo's{" "}
                   <Link to="/blog/tokyo-plum-blossoms" className="text-accent hover:underline">plum blossom festivals</Link>
-                  {" "}started in early February in 2026, and the 2027 dates are usually announced in January. My{" "}
+                  {" "}start in early February: Mukojima Hyakkaen's and Koishikawa Korakuen's run February 6 to 28, 2027, according to the Tokyo Metropolitan Government. My{" "}
                   <Link to="/blog/tokyo-in-february" className="text-accent hover:underline">Tokyo in February guide</Link>
                   {" "}has the rest of the month.
                 </p>
@@ -265,7 +265,7 @@ const TokyoInJanuary = () => {
           "@type": "BlogPosting",
           headline: "Tokyo in January 2027: Weather, Events and What's Open",
           datePublished: "2026-12-16",
-          dateModified: "2026-12-16",
+          dateModified: "2026-12-19",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-in-january" },

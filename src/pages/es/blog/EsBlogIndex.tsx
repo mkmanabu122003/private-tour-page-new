@@ -593,6 +593,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/night-asakusa-lanterns.jpg",
   },
   {
+    slug: "tokio-en-febrero",
+    title: "Tokio en Febrero 2027: Clima, Eventos y Qué Ver",
+    description:
+      "Clima y nieve, puesta de sol, los dos feriados, el Setsubun, los ciruelos en flor y el saludo del Cumpleaños del Emperador, con fechas oficiales de 2027.",
+    date: "19 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/shrine-chozuya-dragon-purification.webp",
+  },
+  {
     slug: "tokio-en-enero",
     title: "Tokio en Enero 2027: Clima, Eventos y Qué Abre",
     description:
