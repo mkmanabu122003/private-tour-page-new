@@ -30,6 +30,18 @@ describe("Tokyo plum blossoms article", () => {
     expect(es).toContain("del 6 al 28 de febrero de 2027");
   });
 
+  it("gives the announced 2027 dates for the two Metropolitan gardens in both languages", () => {
+    const { html } = render("/blog/tokyo-plum-blossoms");
+    expect(html).toContain("Feb 6 – 28, 2027");
+    expect(html).toContain("Feb 8 – Mar 8 (2026)");
+    expect(html).not.toContain("The 2027 festivals hadn&#x27;t been announced yet");
+    const es = render("/es/blog/ciruelos-en-flor-tokio").html;
+    expect(es).toContain("6 – 28 feb 2027");
+    expect(es).not.toContain("Los festivales de 2027 todavía no se habían anunciado");
+    const feb = render("/blog/tokyo-in-february").html;
+    expect(feb).toContain("Mukojima Hyakkaen and Koishikawa Korakuen Feb 6–28");
+  });
+
   it("is listed in the blog index and the sitemap", () => {
     const root = path.resolve(__dirname, "../../..");
     const index = readFileSync(path.join(root, "src/pages/blog/BlogIndex.tsx"), "utf8");
