@@ -197,7 +197,8 @@ const EsTokioEnEnero = () => {
                   Si tu viaje se alarga a principios de febrero, hay dos eventos de temporada que empiezan poco después de que termina enero. El{" "}
                   <Link to="/es/blog/setsubun-tokio" className="text-accent hover:underline">Setsubun</Link>, la fiesta en la que se lanzan granos de soya para alejar la mala suerte, es el 3 de febrero de 2027. Los festivales de los{" "}
                   <Link to="/es/blog/ciruelos-en-flor-tokio" className="text-accent hover:underline">ciruelos en flor</Link>
-                  {" "}de Tokio empezaron a principios de febrero en 2026; las fechas de 2027 suelen anunciarse en enero.
+                  {" "}empiezan a principios de febrero: los de Mukojima Hyakkaen y Koishikawa Korakuen van del 6 al 28 de febrero de 2027, según el Gobierno Metropolitano de Tokio. Para todo el mes, mira mi guía de{" "}
+                  <Link to="/es/blog/tokio-en-febrero" className="text-accent hover:underline">Tokio en febrero</Link>.
                 </p>
 
                 {/* Sección 04 */}
@@ -264,7 +265,7 @@ const EsTokioEnEnero = () => {
           "@type": "BlogPosting",
           headline: "Tokio en Enero 2027: Clima, Eventos y Qué Está Abierto",
           datePublished: "2026-12-17",
-          dateModified: "2026-12-17",
+          dateModified: "2026-12-19",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es",

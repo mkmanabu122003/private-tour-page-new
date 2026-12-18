@@ -39,6 +39,7 @@ const TokyoInFebruary = () => {
         canonicalPath="/blog/tokyo-in-february"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-in-february" },
+          { lang: "es", path: "/es/blog/tokio-en-febrero" },
           { lang: "x-default", path: "/blog/tokyo-in-february" },
         ]}
         breadcrumbs={[
