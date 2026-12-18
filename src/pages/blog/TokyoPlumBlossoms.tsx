@@ -10,7 +10,7 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 const faqs = [
   {
     q: "When do plum blossoms bloom in Tokyo?",
-    a: "Plum (ume) trees flower in late winter, well before the cherry blossoms. Tokyo's plum festivals run from early February to early March: in 2026, Yushima Tenjin's ran from February 8 to March 8, and Koishikawa Korakuen, Mukojima Hyakkaen and Hanegi Park each held theirs from February 7 to March 1. The 2027 dates hadn't been announced when I checked in December 2026, so look at each official page from January.",
+    a: "Plum (ume) trees flower in late winter, well before the cherry blossoms. Tokyo's plum festivals run from early February to early March: for 2027, the Tokyo Metropolitan Government has announced February 6 to 28 for both Koishikawa Korakuen and Mukojima Hyakkaen. Yushima Tenjin's and Hanegi Park's 2027 dates hadn't been announced when I checked on December 19, 2026; in 2026 they ran from February 8 to March 8 and from February 7 to March 1, so look at their official pages from January.",
   },
   {
     q: "Is it free to see plum blossoms in Tokyo?",
@@ -82,7 +82,7 @@ const TokyoPlumBlossoms = () => {
                     <span className="hl-gold">For one easy visit, go to Yushima Tenjin near Ueno: about 300 trees, free to enter and 2 minutes from Yushima Station.</span>
                   </p>
                   <p>
-                    The 2027 festival dates weren't announced yet when I checked the official pages in December 2026. The dates below are the 2026 festivals, which give you a good idea of the usual window. Check each official page from January before you plan around a date.
+                    Two of the four have announced their 2027 dates: Koishikawa Korakuen and Mukojima Hyakkaen both run February 6 to 28, 2027. Yushima Tenjin and Hanegi Park hadn't announced theirs when I checked on December 19, 2026, so for those two I give the 2026 dates, which show the usual window. Check their official pages from January before you plan around a date.
                   </p>
                 </div>
 
@@ -103,20 +103,20 @@ const TokyoPlumBlossoms = () => {
                     <thead>
                       <tr>
                         <th>Spot</th>
-                        <th>2026 festival</th>
+                        <th>Festival dates</th>
                         <th>Entry</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr><td className="scenario">Yushima Tenjin</td><td className="bar-cell win">Feb 8 – Mar 8</td><td>Free</td></tr>
-                      <tr><td className="scenario">Koishikawa Korakuen</td><td>Feb 7 – Mar 1</td><td>¥300</td></tr>
-                      <tr><td className="scenario">Mukojima Hyakkaen</td><td>Feb 7 – Mar 1</td><td>¥150</td></tr>
-                      <tr><td className="scenario">Hanegi Park</td><td>Feb 7 – Mar 1</td><td>Free</td></tr>
+                      <tr><td className="scenario">Yushima Tenjin</td><td className="bar-cell win">Feb 8 – Mar 8 (2026)</td><td>Free</td></tr>
+                      <tr><td className="scenario">Koishikawa Korakuen</td><td>Feb 6 – 28, 2027</td><td>¥300</td></tr>
+                      <tr><td className="scenario">Mukojima Hyakkaen</td><td>Feb 6 – 28, 2027</td><td>¥150</td></tr>
+                      <tr><td className="scenario">Hanegi Park</td><td>Feb 7 – Mar 1 (2026)</td><td>Free</td></tr>
                     </tbody>
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Adult prices. Sources: Bunkyo City, the Tokyo Metropolitan Government, Setagaya City and GO TOKYO, Tokyo's official travel site, checked in December 2026. The 2027 festivals hadn't been announced yet.
+                  Adult prices. Sources: Bunkyo City, the Tokyo Metropolitan Government, Setagaya City and GO TOKYO, Tokyo's official travel site, checked in December 2026. The 2027 dates for Koishikawa Korakuen and Mukojima Hyakkaen are from the Tokyo Metropolitan Government's announcements of December 9 and 16, 2026.
                 </p>
 
                 {/* Section 02 */}
@@ -151,7 +151,7 @@ const TokyoPlumBlossoms = () => {
                   Koishikawa Korakuen: A Plum Grove in an Edo-Period Garden
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) is one of Tokyo's nine Metropolitan gardens, a landscape garden begun in 1629 by Tokugawa Yorifusa, the first lord of the Mito domain, and continued by his successor, Mitsukuni. Its plum grove has about 150 trees of around 45 varieties, so you'll see whites, pinks and reds side by side. In 2026 the garden held its plum event, "Baika Kaoru Teien e" (梅香る庭園へ), from February 7 to March 1.
+                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) is one of Tokyo's nine Metropolitan gardens, a landscape garden begun in 1629 by Tokugawa Yorifusa, the first lord of the Mito domain, and continued by his successor, Mitsukuni. Its plum grove has about 150 trees of around 45 varieties, so you'll see whites, pinks and reds side by side. Its plum event, "Baika Kaoru Teien e" (梅香る庭園へ), runs from Saturday, February 6 to Sunday, February 28, 2027, according to the Tokyo Metropolitan Government, with Kanda festival music and a lion dance on February 11 and a koto concert on February 23.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Hours:</strong> 9:00 AM to 5:00 PM, last entry 4:30 PM. Closed for the New Year holidays</li>
@@ -168,7 +168,7 @@ const TokyoPlumBlossoms = () => {
                   Mukojima Hyakkaen: A Flower Garden from the Late Edo Period
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Mukojima Hyakkaen</strong> (向島百花園) is a small garden across the Sumida River from Asakusa. It opened in the late Edo period, when about 360 plum trees were planted, and today it grows more than 20 plum varieties. Its plum festival ran from February 7 to March 1 in 2026, with events such as a tea ceremony and Edo-style street performance.
+                  <strong className="text-foreground">Mukojima Hyakkaen</strong> (向島百花園) is a small garden across the Sumida River from Asakusa. It opened in the late Edo period, when about 360 plum trees were planted, and today it grows more than 20 plum varieties. Its 2027 plum festival runs from Saturday, February 6 to Sunday, February 28, according to the Tokyo Metropolitan Government, with Edo-style street performance on February 6 and 28 and a tea ceremony on February 13 and 14 (¥1,500 a seat, plus garden entry).
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Hours:</strong> 9:00 AM to 5:00 PM, last entry 4:30 PM. Closed December 29 to January 3</li>
@@ -263,7 +263,7 @@ const TokyoPlumBlossoms = () => {
           "@type": "BlogPosting",
           headline: "Plum Blossoms in Tokyo 2027: Where and When to See Ume",
           datePublished: "2026-12-10",
-          dateModified: "2026-12-14",
+          dateModified: "2026-12-19",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-plum-blossoms" },

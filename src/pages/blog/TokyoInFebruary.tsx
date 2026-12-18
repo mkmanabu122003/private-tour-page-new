@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "Where can I see plum blossoms in Tokyo in February?",
-    a: "Yushima Tenjin near Ueno, Koishikawa Korakuen, Mukojima Hyakkaen and Hanegi Park all hold plum festivals. Mukojima Hyakkaen's 2027 festival runs February 6 to 28, according to the Tokyo Metropolitan Government. The others ran from early February to early March in 2026, and their 2027 dates weren't announced when I checked in December 2026, so look at each official page from January.",
+    a: "Yushima Tenjin near Ueno, Koishikawa Korakuen, Mukojima Hyakkaen and Hanegi Park all hold plum festivals. Mukojima Hyakkaen's and Koishikawa Korakuen's 2027 plum events both run February 6 to 28, according to the Tokyo Metropolitan Government. Yushima Tenjin and Hanegi Park ran theirs from early February to early March in 2026, and their 2027 dates weren't announced when I checked on December 19, 2026, so look at their official pages from January.",
   },
 ];
 
@@ -155,7 +155,7 @@ const TokyoInFebruary = () => {
                     </thead>
                     <tbody>
                       <tr><td className="scenario">Wed Feb 3</td><td>Setsubun bean-throwing at temples and shrines</td></tr>
-                      <tr><td className="scenario">Early Feb – early Mar</td><td>Plum blossom festivals (Mukojima Hyakkaen Feb 6–28; other 2027 dates not yet announced)</td></tr>
+                      <tr><td className="scenario">Early Feb – early Mar</td><td>Plum blossom festivals (Mukojima Hyakkaen and Koishikawa Korakuen Feb 6–28; Yushima Tenjin and Hanegi Park not yet announced)</td></tr>
                       <tr><td className="scenario">Thu Feb 11</td><td>National Foundation Day (public holiday)</td></tr>
                       <tr><td className="scenario">Until Feb 14</td><td>Marunouchi Illumination near Tokyo Station</td></tr>
                       <tr><td className="scenario">Until Feb 20</td><td>Spring Festival lanterns in Yokohama Chinatown</td></tr>
@@ -173,7 +173,7 @@ const TokyoInFebruary = () => {
 
                 <h3>Plum blossoms (early February to early March)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The plum trees flower in the coldest weeks of the year, and Tokyo's shrines and gardens hold <strong className="text-foreground">ume matsuri</strong>, plum festivals, while they do. For 2027, the Tokyo Metropolitan Government has announced Mukojima Hyakkaen's plum festival for Saturday, February 6 to Sunday, February 28. The other 2027 dates weren't announced when I checked in December 2026. In 2026, Yushima Tenjin's festival ran from February 8 to March 8, and Koishikawa Korakuen and Hanegi Park held theirs from February 7 to March 1. My{" "}
+                  The plum trees flower in the coldest weeks of the year, and Tokyo's shrines and gardens hold <strong className="text-foreground">ume matsuri</strong>, plum festivals, while they do. For 2027, the Tokyo Metropolitan Government has announced Saturday, February 6 to Sunday, February 28 for both Mukojima Hyakkaen's plum festival and Koishikawa Korakuen's plum event. Yushima Tenjin's and Hanegi Park's 2027 dates weren't announced when I checked on December 19, 2026. In 2026, Yushima Tenjin's festival ran from February 8 to March 8, and Hanegi Park's from February 7 to March 1. My{" "}
                   <Link to="/blog/tokyo-plum-blossoms" className="text-accent hover:underline">plum blossom guide</Link>
                   {" "}covers each place, with entry fees and how to get there.
                 </p>
@@ -243,7 +243,7 @@ const TokyoInFebruary = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Sources, checked December 17–18, 2026: Japan Meteorological Agency, Tokyo climate normals (1991–2020); National Astronomical Observatory of Japan, sunrise and sunset for Tokyo, February 2027; Cabinet Office, national holidays for 2027; Imperial Household Agency, Emperor's Birthday public greeting (2026 arrangements); Tokyo Metropolitan Government, Mukojima Hyakkaen plum festival 2027; Yokohama official visitors' guide, 2027 Spring Festival lanterns. Setsubun, plum festival, illumination and sumo dates are from the official pages cited in my guides to each, checked December 2026.
+                  Sources, checked December 17–18, 2026: Japan Meteorological Agency, Tokyo climate normals (1991–2020); National Astronomical Observatory of Japan, sunrise and sunset for Tokyo, February 2027; Cabinet Office, national holidays for 2027; Imperial Household Agency, Emperor's Birthday public greeting (2026 arrangements); Tokyo Metropolitan Government, Mukojima Hyakkaen plum festival 2027 and Koishikawa Korakuen plum event 2027 (checked December 19, 2026); Yokohama official visitors' guide, 2027 Spring Festival lanterns. Setsubun, plum festival, illumination and sumo dates are from the official pages cited in my guides to each, checked December 2026.
                 </p>
 
                 <div className="mt-12">
@@ -268,7 +268,7 @@ const TokyoInFebruary = () => {
           "@type": "BlogPosting",
           headline: "Tokyo in February 2027: Weather, Events and What's On",
           datePublished: "2026-12-18",
-          dateModified: "2026-12-18",
+          dateModified: "2026-12-19",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-in-february" },

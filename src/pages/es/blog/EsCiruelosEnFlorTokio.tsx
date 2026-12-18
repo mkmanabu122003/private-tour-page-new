@@ -10,7 +10,7 @@ import { getTourContactHref } from "@/components/tours/stickyCta";
 const faqs = [
   {
     q: "¿Cuándo florecen los ciruelos en Tokio?",
-    a: "Los ciruelos (ume) florecen a finales del invierno, bastante antes que los cerezos. Los festivales del ciruelo de Tokio van de principios de febrero a principios de marzo: en 2026, el de Yushima Tenjin fue del 8 de febrero al 8 de marzo, y los de Koishikawa Korakuen, Mukojima Hyakkaen y el parque Hanegi, del 7 de febrero al 1 de marzo. Cuando lo revisé en diciembre de 2026 aún no se habían anunciado las fechas de 2027, así que consulta la página oficial de cada lugar a partir de enero.",
+    a: "Los ciruelos (ume) florecen a finales del invierno, bastante antes que los cerezos. Los festivales del ciruelo de Tokio van de principios de febrero a principios de marzo: para 2027, el Gobierno Metropolitano de Tokio ya anunció del 6 al 28 de febrero tanto en Koishikawa Korakuen como en Mukojima Hyakkaen. Las fechas de 2027 de Yushima Tenjin y del parque Hanegi aún no se habían anunciado cuando lo revisé el 19 de diciembre de 2026; en 2026 fueron del 8 de febrero al 8 de marzo y del 7 de febrero al 1 de marzo, así que consulta sus páginas oficiales a partir de enero.",
   },
   {
     q: "¿Es gratis ver los ciruelos en flor en Tokio?",
@@ -82,7 +82,7 @@ const EsCiruelosEnFlorTokio = () => {
                     <span className="hl-gold">Si solo vas a visitar un lugar, elige Yushima Tenjin, junto a Ueno: unos 300 ciruelos, entrada gratuita y a 2 minutos de la estación de Yushima.</span>
                   </p>
                   <p>
-                    Cuando revisé las páginas oficiales en diciembre de 2026, aún no se habían anunciado las fechas de los festivales de 2027. Las fechas de abajo son las de 2026 y te dan una buena idea de la temporada habitual. Antes de fijar un día, consulta la página oficial de cada lugar a partir de enero.
+                    Dos de los cuatro lugares ya anunciaron sus fechas de 2027: Koishikawa Korakuen y Mukojima Hyakkaen, ambos del 6 al 28 de febrero de 2027. Yushima Tenjin y el parque Hanegi aún no las habían anunciado cuando lo revisé el 19 de diciembre de 2026, así que para esos dos doy las fechas de 2026, que muestran la temporada habitual. Consulta sus páginas oficiales a partir de enero antes de fijar un día.
                   </p>
                 </div>
 
@@ -103,20 +103,20 @@ const EsCiruelosEnFlorTokio = () => {
                     <thead>
                       <tr>
                         <th>Lugar</th>
-                        <th>Festival de 2026</th>
+                        <th>Fechas del festival</th>
                         <th>Entrada</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr><td className="scenario">Yushima Tenjin</td><td className="bar-cell win">8 feb – 8 mar</td><td>Gratis</td></tr>
-                      <tr><td className="scenario">Koishikawa Korakuen</td><td>7 feb – 1 mar</td><td>300 yenes</td></tr>
-                      <tr><td className="scenario">Mukojima Hyakkaen</td><td>7 feb – 1 mar</td><td>150 yenes</td></tr>
-                      <tr><td className="scenario">Parque Hanegi</td><td>7 feb – 1 mar</td><td>Gratis</td></tr>
+                      <tr><td className="scenario">Yushima Tenjin</td><td className="bar-cell win">8 feb – 8 mar (2026)</td><td>Gratis</td></tr>
+                      <tr><td className="scenario">Koishikawa Korakuen</td><td>6 – 28 feb 2027</td><td>300 yenes</td></tr>
+                      <tr><td className="scenario">Mukojima Hyakkaen</td><td>6 – 28 feb 2027</td><td>150 yenes</td></tr>
+                      <tr><td className="scenario">Parque Hanegi</td><td>7 feb – 1 mar (2026)</td><td>Gratis</td></tr>
                     </tbody>
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Precios para adultos. Fuentes: el distrito de Bunkyo, el Gobierno Metropolitano de Tokio, el distrito de Setagaya y GO TOKYO, la web oficial de turismo de Tokio, consultadas en diciembre de 2026. Los festivales de 2027 todavía no se habían anunciado.
+                  Precios para adultos. Fuentes: el distrito de Bunkyo, el Gobierno Metropolitano de Tokio, el distrito de Setagaya y GO TOKYO, la web oficial de turismo de Tokio, consultadas en diciembre de 2026. Las fechas de 2027 de Koishikawa Korakuen y Mukojima Hyakkaen son de los anuncios del Gobierno Metropolitano de Tokio del 9 y el 16 de diciembre de 2026.
                 </p>
 
                 {/* Section 02 */}
@@ -151,7 +151,7 @@ const EsCiruelosEnFlorTokio = () => {
                   Koishikawa Korakuen: ciruelos en un jardín de la época Edo
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) es uno de los nueve jardines metropolitanos de Tokio, un jardín paisajista que empezó a construir en 1629 Tokugawa Yorifusa, fundador de la rama de Mito del clan Tokugawa, y que continuó su sucesor, Mitsukuni. Su arboleda de ciruelos tiene unos 150 árboles de unas 45 variedades, así que verás flores blancas, rosas y rojas una junto a otra. En 2026 el jardín celebró su evento del ciruelo, "Baika Kaoru Teien e" (梅香る庭園へ), del 7 de febrero al 1 de marzo.
+                  <strong className="text-foreground">Koishikawa Korakuen</strong> (小石川後楽園) es uno de los nueve jardines metropolitanos de Tokio, un jardín paisajista que empezó a construir en 1629 Tokugawa Yorifusa, fundador de la rama de Mito del clan Tokugawa, y que continuó su sucesor, Mitsukuni. Su arboleda de ciruelos tiene unos 150 árboles de unas 45 variedades, así que verás flores blancas, rosas y rojas una junto a otra. Su evento del ciruelo, "Baika Kaoru Teien e" (梅香る庭園へ), va del sábado 6 al domingo 28 de febrero de 2027, según el Gobierno Metropolitano de Tokio, con música de festival de Kanda y danza del león el 11 de febrero y un concierto de koto el 23 de febrero.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Horario:</strong> de 9:00 a 17:00, última entrada a las 16:30. Cerrado en las fiestas de Año Nuevo</li>
@@ -168,7 +168,7 @@ const EsCiruelosEnFlorTokio = () => {
                   Mukojima Hyakkaen: un jardín de flores de finales de la época Edo
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Mukojima Hyakkaen</strong> (向島百花園) es un pequeño jardín al otro lado del río Sumida, frente a Asakusa. Abrió a finales de la época Edo con unos 360 ciruelos plantados, y hoy tiene más de 20 variedades. Su festival del ciruelo fue del 7 de febrero al 1 de marzo de 2026, con actividades como una ceremonia del té y espectáculos callejeros al estilo de Edo.
+                  <strong className="text-foreground">Mukojima Hyakkaen</strong> (向島百花園) es un pequeño jardín al otro lado del río Sumida, frente a Asakusa. Abrió a finales de la época Edo con unos 360 ciruelos plantados, y hoy tiene más de 20 variedades. Su festival del ciruelo de 2027 va del sábado 6 al domingo 28 de febrero, según el Gobierno Metropolitano de Tokio, con espectáculos callejeros al estilo de Edo el 6 y el 28 de febrero y una ceremonia del té el 13 y el 14 de febrero (1.500 yenes por persona, además de la entrada al jardín).
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Horario:</strong> de 9:00 a 17:00, última entrada a las 16:30. Cerrado del 29 de diciembre al 3 de enero</li>
@@ -262,7 +262,7 @@ const EsCiruelosEnFlorTokio = () => {
           "@type": "BlogPosting",
           headline: "Ciruelos en Flor en Tokio 2027: Dónde y Cuándo Ver el Ume",
           datePublished: "2026-12-11",
-          dateModified: "2026-12-14",
+          dateModified: "2026-12-19",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es",
