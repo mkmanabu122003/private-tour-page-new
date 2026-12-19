@@ -150,7 +150,9 @@ const RainyDayTokyo = () => {
                   <strong className="text-foreground"><GygLink query="Shibuya Sky" campaign="rainy-day-tokyo">Shibuya Sky</GygLink>.</strong> Indoor lower level remains open even when the outdoor roof closes for weather. Worth visiting for the Shibuya Crossing aerial view alone.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Tokyo Tower Top Deck.</strong> Smaller and less visited than Skytree. Indoor views over Tokyo. Worth it as a quieter alternative.
+                  <strong className="text-foreground">Tokyo Tower Top Deck.</strong> Smaller and less visited than Skytree. Indoor views over Tokyo. Worth it as a quieter alternative. If you're choosing between the two, my{" "}
+                  <Link to="/blog/tokyo-skytree-vs-tokyo-tower" className="text-accent hover:underline">Skytree vs Tokyo Tower comparison</Link>
+                  {" "}has the prices and hours side by side.
                 </p>
 
                 {/* Section 05 */}

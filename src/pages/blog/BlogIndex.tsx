@@ -749,6 +749,16 @@ const blogPosts: BlogPost[] = [
     category: "Plan Your Trip",
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
   },
+  {
+    slug: "tokyo-skytree-vs-tokyo-tower",
+    title: "Tokyo Skytree vs Tokyo Tower 2027: Which One to Pick?",
+    description:
+      "Tokyo Skytree vs Tokyo Tower: deck heights, official ticket prices, hours, booking and how to get there, with a licensed guide's take on which to pick.",
+    date: "December 20, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Decision Helpers",
+    image: "/images/blog/night-tokyo-tower.jpg",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
