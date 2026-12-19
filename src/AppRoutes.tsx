@@ -187,6 +187,7 @@ import SumoInTokyo from "./pages/blog/SumoInTokyo";
 import StayNearShibamata from "./pages/blog/StayNearShibamata";
 import TokyoInJanuary from "./pages/blog/TokyoInJanuary";
 import TokyoInFebruary from "./pages/blog/TokyoInFebruary";
+import TokyoSkytreeVsTokyoTower from "./pages/blog/TokyoSkytreeVsTokyoTower";
 // 2026-07-20 batch: Autumn Leaves around Tokyo (Tier 1 data-driven)
 import AutumnLeavesAroundTokyo from "./pages/blog/AutumnLeavesAroundTokyo";
 import EsHojasOtonoCercaTokio from "./pages/es/blog/EsHojasOtonoCercaTokio";
@@ -386,6 +387,7 @@ const AppRoutes = () => (
         <Route path="/blog/stay-near-shibamata" element={<StayNearShibamata />} />
         <Route path="/blog/tokyo-in-january" element={<TokyoInJanuary />} />
         <Route path="/blog/tokyo-in-february" element={<TokyoInFebruary />} />
+        <Route path="/blog/tokyo-skytree-vs-tokyo-tower" element={<TokyoSkytreeVsTokyoTower />} />
         <Route path="/es/blog/hojas-otono-cerca-tokio" element={<EsHojasOtonoCercaTokio />} />
         <Route path="/es/cancellation-policy" element={<EsCancellationPolicy />} />
         <Route path="/es/affiliate-disclosure" element={<EsAffiliateDisclosure />} />

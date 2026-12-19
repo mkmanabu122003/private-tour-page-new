@@ -110,7 +110,9 @@ const Tokyo3DayItinerary = () => {
               From Asakusa, take a scenic walk along the Sumida River toward Tokyo Skytree. The riverside promenade is one of Tokyo's most photogenic walks, with the traditional temple pagoda on one side and the futuristic Skytree tower on the other. In spring (late March to early April), this area is lined with cherry blossoms, and it's one of the best viewing spots in the city.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              You don't need to go up the Skytree (long queues and expensive), but the views from the base and the surrounding Solamachi shopping complex are worth the 15-minute walk. The complex also has some excellent food options if you're getting hungry.
+              You don't need to go up the Skytree (long queues and expensive), but the views from the base and the surrounding Solamachi shopping complex are worth the 15-minute walk. The complex also has some excellent food options if you're getting hungry. If you do want a view, my{" "}
+              <Link to="/blog/tokyo-skytree-vs-tokyo-tower" className="text-accent hover:underline">Skytree vs Tokyo Tower comparison</Link>
+              {" "}shows what each costs.
             </p>
             <figure className="my-8">
               <img
