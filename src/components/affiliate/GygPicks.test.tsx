@@ -39,6 +39,18 @@ describe("GygPicks", () => {
     expect(screen.getByRole("link", { name: "Cómo funciona" })).toHaveAttribute("href", "/es/affiliate-disclosure");
   });
 
+  it("keeps the partner's name out of the box's text, in English and Spanish", () => {
+    for (const lang of ["en", "es"] as const) {
+      const { container, unmount } = render(
+        <MemoryRouter>
+          <GygPicks items={items} campaign="x" lang={lang} />
+        </MemoryRouter>,
+      );
+      expect(container.textContent).not.toMatch(/getyourguide/i);
+      unmount();
+    }
+  });
+
   it("renders nothing without items", () => {
     const { container } = render(
       <MemoryRouter>

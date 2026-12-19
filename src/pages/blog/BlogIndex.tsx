@@ -132,7 +132,7 @@ const blogPosts: BlogPost[] = [
     slug: "private-mount-fuji-tour-2026",
     title: "Private Mt. Fuji Tour from Tokyo 2026: A Licensed Guide's Guide",
     description:
-      "Compare private Mt. Fuji tours from Tokyo in 2026. Licensed guide breaks down 3 routes, real costs (¥30,000–¥120,000), what's included, and Viator vs private alternatives.",
+      "Private Mt. Fuji tours from Tokyo in 2026: a licensed guide compares 3 routes, real costs (¥30,000–¥120,000), what's included and platform bus tours.",
     date: "May 18, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
@@ -142,7 +142,7 @@ const blogPosts: BlogPost[] = [
     slug: "best-tokyo-night-tour-2026",
     title: "Best Tokyo Night Tour 2026: A Licensed Guide's Honest Pick",
     description:
-      "Compare private Tokyo night tours in 2026. Licensed guide breaks down 4 routes (Shinjuku, Shibuya, Asakusa, Roppongi), real costs, and Viator vs licensed alternatives.",
+      "Private Tokyo night tours in 2026: a licensed guide compares 4 routes (Shinjuku, Shibuya, Asakusa, Roppongi), real costs and platform group tours.",
     date: "May 18, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",

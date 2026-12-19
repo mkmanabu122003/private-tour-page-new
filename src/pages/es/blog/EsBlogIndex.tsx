@@ -182,7 +182,7 @@ const blogPosts: BlogPost[] = [
     slug: "tour-privado-monte-fuji-2026",
     title: "Tour Privado al Monte Fuji desde Tokio 2026: Guía de un Guía Oficial",
     description:
-      "Compara tours privados al Monte Fuji desde Tokio en 2026. Guía oficial explica 3 rutas, costes reales (¥30.000–¥120.000), qué incluye y Viator vs privado.",
+      "Tours privados al Monte Fuji desde Tokio en 2026: un guía oficial compara 3 rutas, costes reales (¥30.000–¥120.000) y los autobuses de plataformas.",
     date: "18 de mayo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",
@@ -192,7 +192,7 @@ const blogPosts: BlogPost[] = [
     slug: "mejor-tour-nocturno-tokio-2026",
     title: "Mejor Tour Nocturno por Tokio 2026: Una Recomendación Honesta de un Guía Oficial",
     description:
-      "Compara tours nocturnos privados por Tokio en 2026. Guía oficial explica 4 rutas (Shinjuku, Shibuya, Asakusa, Roppongi), costes reales y Viator vs privado.",
+      "Tours nocturnos privados en Tokio 2026: un guía oficial compara 4 rutas (Shinjuku, Shibuya, Asakusa, Roppongi), costes reales y tours de plataformas.",
     date: "18 de mayo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",

@@ -25,7 +25,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
     <Layout>
       <SEO
         title="Mejor Tour Nocturno por Tokio 2026: Guía Oficial Honesto"
-        description="Compara tours nocturnos privados por Tokio en 2026. Guía oficial explica 4 rutas (Shinjuku, Shibuya, Asakusa, Roppongi), costes reales y Viator vs privado."
+        description="Tours nocturnos privados en Tokio 2026: un guía oficial compara 4 rutas (Shinjuku, Shibuya, Asakusa, Roppongi), costes reales y tours de plataformas."
         canonicalPath="/es/blog/mejor-tour-nocturno-tokio-2026"
         hreflang={[
           { lang: "en", path: "/blog/best-tokyo-night-tour-2026" },
@@ -60,7 +60,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   { num: "02", label: "Costes reales en 2026", href: "#section-02-costes" },
                   { num: "03", label: "Los 4 barrios", href: "#section-03-barrios" },
                   { num: "04", label: "Bares vs tour cultural", href: "#section-04-bares-cultura" },
-                  { num: "05", label: "Guía oficial vs Viator", href: "#section-05-vs-viator" },
+                  { num: "05", label: "Guía oficial vs tours de plataformas", href: "#section-05-vs-viator" },
                   { num: "06", label: "Cuándo reservar + último tren", href: "#section-06-cuando" },
                   { num: "07", label: "Cómo organizo mi tour", href: "#section-07-como" },
                   { num: "08", label: "FAQ", href: "#section-08-faq" },
@@ -388,9 +388,9 @@ const EsMejorTourNocturnoTokio2026 = () => {
                 </p>
 
                 {/* SECCIÓN 05 */}
-                <div className="section-eyebrow"><span>Sección 05 · vs Viator</span></div>
+                <div className="section-eyebrow"><span>Sección 05 · vs Plataformas</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Guía oficial vs tours grupales tipo Viator
+                  Guía oficial vs tours grupales de las grandes plataformas de reserva
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   La comparación es similar a la de un tour privado diurno por Tokio, pero con dos diferencias específicas del horario nocturno: los tours grupales de bares tienen un límite duro de cuántos bares pueden caber con un grupo de 20, y la profundidad del inglés del guía importa todavía más cuando intentas seguir una conversación en un ruidoso izakaya de Kabukicho.
@@ -441,7 +441,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   </table>
                 </div>
 
-                <h3>Cuándo los tours estilo Viator están bien</h3>
+                <h3>Cuándo los tours nocturnos grupales de plataformas están bien</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Viajeros solos que buscan específicamente conocer a otros viajeros tomando algo. El formato grupal es genuinamente útil aquí — consigues una noche social con gente que no conocías por la mañana. Para parejas o familias, el privado es casi siempre la mejor opción.
                 </p>
@@ -472,7 +472,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
 
                 <GuideInsiderNoteEs date="abril de 2026">
                   <p>
-                    La semana pasada una familia de cuatro me pidió la experiencia de "Tokio de noche" pero dijo que no quería un tour de bares. Empezamos en Asakusa a las 19:00 con Senso-ji iluminado (casi vacío después de las 18:30), caminamos hasta la calle Hoppy para cenar en una cervecería estilo Showa, tomamos el tren hasta Ginza para el ambiente de cierre de tiendas, y terminamos en la pasarela peatonal de Yurakucho viendo entrar el Shinkansen a la estación de Tokio. Sin bares, sin Kabukicho, sin Golden Gai — y me escribieron un correo de agradecimiento diciendo que fue la mejor noche de su viaje. Ese tipo de itinerario no existe en Viator.
+                    La semana pasada una familia de cuatro me pidió la experiencia de "Tokio de noche" pero dijo que no quería un tour de bares. Empezamos en Asakusa a las 19:00 con Senso-ji iluminado (casi vacío después de las 18:30), caminamos hasta la calle Hoppy para cenar en una cervecería estilo Showa, tomamos el tren hasta Ginza para el ambiente de cierre de tiendas, y terminamos en la pasarela peatonal de Yurakucho viendo entrar el Shinkansen a la estación de Tokio. Sin bares, sin Kabukicho, sin Golden Gai — y me escribieron un correo de agradecimiento diciendo que fue la mejor noche de su viaje. Ese tipo de itinerario no lo encuentras en las grandes plataformas de reserva.
                   </p>
                 </GuideInsiderNoteEs>
 

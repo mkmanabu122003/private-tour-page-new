@@ -26,22 +26,22 @@ const COPY = {
   en: {
     title: "Prefer a group tour or a ticket?",
     intro:
-      "If a private guide isn't the right fit, these are the GetYourGuide searches I'd start with.",
+      "If a private guide isn't the right fit, these are the searches I'd start with on one of the big booking platforms.",
     badge: "Affiliate links",
     disclosure: "We may earn a commission at no extra cost to you.",
     disclosureLink: "How this works",
     disclosurePath: "/affiliate-disclosure",
-    newTab: "(opens GetYourGuide in a new tab)",
+    newTab: "(opens a booking platform in a new tab)",
   },
   es: {
     title: "¿Prefieres un tour en grupo o una entrada?",
     intro:
-      "Si un guía privado no es lo que buscas, estas son las búsquedas de GetYourGuide con las que yo empezaría.",
+      "Si un guía privado no es lo que buscas, estas son las búsquedas con las que yo empezaría en una de las grandes plataformas de reserva.",
     badge: "Enlaces de afiliado",
     disclosure: "Podemos recibir una comisión sin coste adicional para ti.",
     disclosureLink: "Cómo funciona",
     disclosurePath: "/es/affiliate-disclosure",
-    newTab: "(abre GetYourGuide en una pestaña nueva)",
+    newTab: "(abre una plataforma de reserva en una pestaña nueva)",
   },
 } as const;
 
