@@ -14,7 +14,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
     <Layout>
       <SEO
         title="Tour Privado al Monte Fuji desde Tokio 2026: Guía Oficial"
-        description="Compara tours privados al Monte Fuji desde Tokio en 2026. Guía oficial explica 3 rutas, costes reales (¥30.000–¥120.000), qué incluye y Viator vs privado."
+        description="Tours privados al Monte Fuji desde Tokio en 2026: un guía oficial compara 3 rutas, costes reales (¥30.000–¥120.000) y los autobuses de plataformas."
         canonicalPath="/es/blog/tour-privado-monte-fuji-2026"
         hreflang={[
           { lang: "en", path: "/blog/private-mount-fuji-tour-2026" },
@@ -49,7 +49,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   { num: "02", label: "Costes reales en 2026", href: "#section-02-costes" },
                   { num: "03", label: "Qué incluye realmente", href: "#section-03-incluye" },
                   { num: "04", label: "Las 3 mejores rutas", href: "#section-04-rutas" },
-                  { num: "05", label: "Guía oficial vs Viator", href: "#section-05-vs-viator" },
+                  { num: "05", label: "Guía oficial vs tours de plataformas", href: "#section-05-vs-viator" },
                   { num: "06", label: "Cuándo reservar y el clima", href: "#section-06-cuando" },
                   { num: "07", label: "Cómo organizo mi tour", href: "#section-07-como" },
                   { num: "08", label: "FAQ", href: "#section-08-faq" },
@@ -76,7 +76,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   . Aquélla responde a <em>dónde</em> se ve el Fuji. Ésta responde a <em>qué tour reservar</em> en 2026.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El Monte Fuji es la razón principal por la que mis clientes internacionales añaden un día a su itinerario de Tokio. También es el día sobre el que reciben los consejos más contradictorios. ¿Autobús o tren? ¿Hakone o Kawaguchiko? ¿Por qué el mismo tour cuesta ¥10.000 en Viator y ¥80.000 en la web de un operador privado? He hecho este día con cientos de viajeros y, una vez entiendes los compromisos, la decisión es más simple de lo que parece.
+                  El Monte Fuji es la razón principal por la que mis clientes internacionales añaden un día a su itinerario de Tokio. También es el día sobre el que reciben los consejos más contradictorios. ¿Autobús o tren? ¿Hakone o Kawaguchiko? ¿Por qué el mismo tour cuesta ¥10.000 en una gran plataforma de reserva y ¥80.000 en la web de un operador privado? He hecho este día con cientos de viajeros y, una vez entiendes los compromisos, la decisión es más simple de lo que parece.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   Todo lo que sigue refleja precios de 2026, la nueva tasa de ascenso de ¥4.000 que entró en vigor en 2025, el sistema actual de autobuses lanzadera de la Fuji Subaru Line, y los precios reales de las OTA con los que mis clientes me comparan.
@@ -91,7 +91,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                     <p className="gn-label">La visión de Manabu</p>
                     <h3>Con dos personas, el tour privado se gana su precio. Con cuatro, simplemente tiene sentido económico.</h3>
                     <p>
-                      No trato de vender un tour privado a cada visitante. El mismo día que le digo a un mochilero solo con presupuesto ajustado que coja el tren Fuji Excursion y se salte el guía, también le digo a una familia de cinco que el tour privado les saldrá más barato por persona que tres asientos de Viator — y les dará una vía de escape si las nubes aparecen a mediodía.
+                      No trato de vender un tour privado a cada visitante. El mismo día que le digo a un mochilero solo con presupuesto ajustado que coja el tren Fuji Excursion y se salte el guía, también le digo a una familia de cinco que el tour privado les saldrá más barato por persona que tres asientos de un autobús reservado en una plataforma — y les dará una vía de escape si las nubes aparecen a mediodía.
                     </p>
                   </div>
                 </div>
@@ -108,7 +108,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   Por qué reservar un tour privado al Monte Fuji (y cuándo no)
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  La mayoría de viajeros se queda con una de dos opciones cuando busca "Monte Fuji desde Tokio": un autobús de grupo tipo Viator o un viaje por libre con el tren Fuji Excursion. Ambos son válidos. Un tour privado resuelve un problema concreto que ninguna de las otras dos resuelve — el problema de <strong className="text-foreground">una sola oportunidad, mal tiempo, y un grupo cuyo ritmo no puedes controlar</strong>.
+                  La mayoría de viajeros se queda con una de dos opciones cuando busca "Monte Fuji desde Tokio": un autobús de grupo reservado en una de las grandes plataformas o un viaje por libre con el tren Fuji Excursion. Ambos son válidos. Un tour privado resuelve un problema concreto que ninguna de las otras dos resuelve — el problema de <strong className="text-foreground">una sola oportunidad, mal tiempo, y un grupo cuyo ritmo no puedes controlar</strong>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   El Monte Fuji es famosamente visible <span className="hl-gold">solo el 40–60% de los días de invierno, bajando al 10–20% en verano</span>. En un autobús de grupo, estás atrapado en una ruta y unas paradas fotográficas fijas. Si las nubes se asientan sobre la cumbre en el mirador previsto, te llevas a casa la foto de una montaña que no aparece. Con un guía privado, la comprobación matinal del clima cambia la ruta — Hakone en lugar de Kawaguchiko, un mirador interior en lugar de uno junto al lago, o un giro limpio hacia el onsen y un pueblo a pie si el día está perdido.
@@ -199,7 +199,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 </div>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  La cuenta que sorprende: con 4 personas, un tour privado con guía oficial a ¥22.500 por cabeza es menos del doble que un asiento de grupo Viator (¥12.000 por cabeza). Por ese 1,9× de prima cambias el grupo de 30+ desconocidos, el horario fijo y los comentarios superficiales por tu propio vehículo, una ruta a medida, comentarios completos en inglés (o español si el guía lo habla) y la capacidad de cambiar el plan si el clima no acompaña.
+                  La cuenta que sorprende: con 4 personas, un tour privado con guía oficial a ¥22.500 por cabeza es menos del doble que un asiento de autobús de grupo reservado en una plataforma (¥12.000 por cabeza). Por ese 1,9× de prima cambias el grupo de 30+ desconocidos, el horario fijo y los comentarios superficiales por tu propio vehículo, una ruta a medida, comentarios completos en inglés (o español si el guía lo habla) y la capacidad de cambiar el plan si el clima no acompaña.
                 </p>
 
                 <blockquote className="pull-quote">
@@ -239,7 +239,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 </ul>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El encuadre honesto: una cotización de ¥80.000 que excluye transporte y entradas para una familia de 4 que va a Hakone probablemente acabará en ¥95.000–¥105.000 todo incluido una vez sumadas las entradas. Una cotización de ¥10.000 por persona en Viator que incluye comida y entradas se acerca más al precio real todo incluido. Compara siempre manzanas con manzanas.
+                  El encuadre honesto: una cotización de ¥80.000 que excluye transporte y entradas para una familia de 4 que va a Hakone probablemente acabará en ¥95.000–¥105.000 todo incluido una vez sumadas las entradas. Una cotización de ¥10.000 por persona en una plataforma que incluye comida y entradas se acerca más al precio real todo incluido. Compara siempre manzanas con manzanas.
                 </p>
 
                 <GuideInsiderNoteEs date="abril de 2026">
@@ -377,9 +377,9 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 />
 
                 {/* ---------- SECCIÓN 05 ---------- */}
-                <div className="section-eyebrow"><span>Sección 05 · vs Viator</span></div>
+                <div className="section-eyebrow"><span>Sección 05 · vs Plataformas</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Guía oficial vs tours grupales tipo Viator
+                  Guía oficial vs tours grupales de las grandes plataformas de reserva
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Es la comparación que los clientes piden con más frecuencia. Un tour en autobús de grupo de las grandes plataformas de reserva aparece en torno a <strong className="text-foreground">¥10.000–¥18.000 por persona</strong>, y el precio anunciado siempre vencerá al de un tour privado con guía oficial. La pregunta es qué estás comprando realmente.
@@ -435,7 +435,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   </table>
                 </div>
 
-                <h3>Dónde los tours tipo Viator están perfectamente bien</h3>
+                <h3>Dónde los tours grupales de plataformas están perfectamente bien</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Se lo digo directamente a los viajeros solos y a las parejas con presupuesto justo: para una o dos personas con presupuesto fijo, un autobús de grupo es la respuesta correcta. Verás el Fuji (si el clima lo permite), harás las paradas estándar y gastarás un tercio de lo que cuesta un privado. El compromiso es real — grupo de autobús, horario fijo, comentarios superficiales — pero la matemática no miente.
                 </p>
@@ -476,7 +476,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   Tours privados con guía oficial: <strong className="text-foreground">reserva con 4–8 semanas de antelación</strong> en temporadas altas (cerezos en flor, hojas otoñales de mediados de noviembre, fines de semana de temporada de ascenso, semana de Año Nuevo). Para días de semana en invierno suele bastar con 2 semanas. La mayoría de mis reservas para Fuji entran 4–6 semanas antes.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Los autobuses de grupo tienen más flexibilidad — los operadores listados en Viator suelen tener disponibilidad para la misma semana — pero los mejores operadores con guías angloparlantes se llenan primero.
+                  Los autobuses de grupo tienen más flexibilidad — los operadores listados en las grandes plataformas suelen tener disponibilidad para la misma semana — pero los mejores operadores con guías angloparlantes se llenan primero.
                 </p>
 
                 <h3>El plan B climático que realmente uso</h3>

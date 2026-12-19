@@ -22,7 +22,7 @@ const BestTokyoNightTour2026 = () => {
     <Layout>
       <SEO
         title="Best Tokyo Night Tour 2026: A Licensed Guide's Honest Pick"
-        description="Compare private Tokyo night tours in 2026. Licensed guide breaks down 4 routes (Shinjuku, Shibuya, Asakusa, Roppongi), real costs, and Viator vs licensed alternatives."
+        description="Private Tokyo night tours in 2026: a licensed guide compares 4 routes (Shinjuku, Shibuya, Asakusa, Roppongi), real costs and platform group tours."
         canonicalPath="/blog/best-tokyo-night-tour-2026"
         hreflang={[
           { lang: "en", path: "/blog/best-tokyo-night-tour-2026" },
@@ -57,7 +57,7 @@ const BestTokyoNightTour2026 = () => {
                   { num: "02", label: "Real 2026 cost breakdown", href: "#section-02-cost" },
                   { num: "03", label: "The 4 districts worth a night tour", href: "#section-03-districts" },
                   { num: "04", label: "Bar hopping vs cultural night tour", href: "#section-04-bar-vs-culture" },
-                  { num: "05", label: "Licensed guide vs Viator", href: "#section-05-vs-viator" },
+                  { num: "05", label: "Licensed guide vs platform group tours", href: "#section-05-vs-viator" },
                   { num: "06", label: "When to book + last train", href: "#section-06-when" },
                   { num: "07", label: "How I run my night tour", href: "#section-07-how-i-run" },
                   { num: "08", label: "FAQ", href: "#section-08-faq" },
@@ -385,9 +385,9 @@ const BestTokyoNightTour2026 = () => {
                 </p>
 
                 {/* SECTION 05 */}
-                <div className="section-eyebrow"><span>Section 05 · vs Viator</span></div>
+                <div className="section-eyebrow"><span>Section 05 · vs Platform Tours</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Licensed guide vs Viator-style group tours
+                  Licensed guide vs group tours on the big booking platforms
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   The comparison is similar to a daytime Tokyo private tour, but with two night-specific differences: group bar-hopping tours have a hard cap on how many bars they can fit a group of 20 into, and the guide's English-language depth matters even more when you're trying to follow a conversation in a noisy Kabukicho izakaya.
@@ -438,7 +438,7 @@ const BestTokyoNightTour2026 = () => {
                   </table>
                 </div>
 
-                <h3>When Viator-style night tours are fine</h3>
+                <h3>When platform group night tours are fine</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Solo travelers who specifically want to meet other travelers over drinks. The group tour format is genuinely useful here — you get a social night with people you didn't know in the morning. For couples or families, private is almost always the better fit.
                 </p>
@@ -469,7 +469,7 @@ const BestTokyoNightTour2026 = () => {
 
                 <GuideInsiderNote date="April 2026">
                   <p>
-                    Last week a family of four asked me for the "Tokyo at night" experience but said they didn't want a bar tour. We started in Asakusa at 19:00 with Senso-ji lit up (almost empty after 18:30), walked to Hoppy Street for a Showa-era beer hall dinner, took the train to Ginza for the after-shops window-shopping crowd, and ended on the pedestrian deck at Yurakucho watching the Shinkansen come into Tokyo Station. No bars, no Kabukicho, no Golden Gai — and they sent me a thank-you email saying it was the best night of their trip. That's the kind of itinerary that doesn't exist on Viator.
+                    Last week a family of four asked me for the "Tokyo at night" experience but said they didn't want a bar tour. We started in Asakusa at 19:00 with Senso-ji lit up (almost empty after 18:30), walked to Hoppy Street for a Showa-era beer hall dinner, took the train to Ginza for the after-shops window-shopping crowd, and ended on the pedestrian deck at Yurakucho watching the Shinkansen come into Tokyo Station. No bars, no Kabukicho, no Golden Gai — and they sent me a thank-you email saying it was the best night of their trip. That's the kind of itinerary you won't find on the big booking platforms.
                   </p>
                 </GuideInsiderNote>
 

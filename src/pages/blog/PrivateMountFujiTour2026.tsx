@@ -13,7 +13,7 @@ const PrivateMountFujiTour2026 = () => {
     <Layout>
       <SEO
         title="Private Mt. Fuji Tour from Tokyo 2026: A Licensed Guide's Guide"
-        description="Compare private Mt. Fuji tours from Tokyo in 2026. Licensed guide breaks down 3 routes, real costs (¥30,000–¥120,000), what's included, and Viator vs private alternatives."
+        description="Private Mt. Fuji tours from Tokyo in 2026: a licensed guide compares 3 routes, real costs (¥30,000–¥120,000), what's included and platform bus tours."
         canonicalPath="/blog/private-mount-fuji-tour-2026"
         hreflang={[
           { lang: "en", path: "/blog/private-mount-fuji-tour-2026" },
@@ -48,7 +48,7 @@ const PrivateMountFujiTour2026 = () => {
                   { num: "02", label: "Real 2026 cost breakdown", href: "#section-02-cost" },
                   { num: "03", label: "What's actually included", href: "#section-03-included" },
                   { num: "04", label: "The 3 best routes", href: "#section-04-routes" },
-                  { num: "05", label: "Licensed guide vs Viator", href: "#section-05-vs-viator" },
+                  { num: "05", label: "Licensed guide vs platform group tours", href: "#section-05-vs-viator" },
                   { num: "06", label: "When to book + weather", href: "#section-06-when" },
                   { num: "07", label: "How I run my tour", href: "#section-07-how-i-run" },
                   { num: "08", label: "FAQ", href: "#section-08-faq" },
@@ -75,7 +75,7 @@ const PrivateMountFujiTour2026 = () => {
                   . That one answers <em>where</em> Fuji is visible. This one answers <em>which tour to book</em> in 2026.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Mt. Fuji is the single biggest reason my international clients add a day to their Tokyo itinerary. It's also the day they get the most conflicting advice on. Bus tour or train? Hakone or Kawaguchiko? Why does the same tour cost ¥10,000 on Viator and ¥80,000 on a private operator's website? I've run this day with hundreds of travelers, and the calculus is simpler than it looks once you know the trade-offs.
+                  Mt. Fuji is the single biggest reason my international clients add a day to their Tokyo itinerary. It's also the day they get the most conflicting advice on. Bus tour or train? Hakone or Kawaguchiko? Why does the same tour cost ¥10,000 on a big booking platform and ¥80,000 on a private operator's website? I've run this day with hundreds of travelers, and the calculus is simpler than it looks once you know the trade-offs.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   Everything below reflects 2026 prices, the new ¥4,000 climbing fee that took effect in 2025, the current Fuji Subaru Line shuttle setup, and the real OTA pricing I see clients comparing me against.
@@ -90,7 +90,7 @@ const PrivateMountFujiTour2026 = () => {
                     <p className="gn-label">Manabu's take</p>
                     <h3>The two-person trip is where private earns its premium; the four-person trip is where it just makes sense.</h3>
                     <p>
-                      I don't try to sell every visitor a private tour. The day I tell a solo backpacker on a tight budget to take the Fuji Excursion train and skip the guide entirely is the same day I tell a family of five that going private will cost them less per head than three Viator seats — and give them an exit route if the clouds roll in at lunchtime.
+                      I don't try to sell every visitor a private tour. The day I tell a solo backpacker on a tight budget to take the Fuji Excursion train and skip the guide entirely is the same day I tell a family of five that going private will cost them less per head than three seats on a platform bus tour — and give them an exit route if the clouds roll in at lunchtime.
                     </p>
                   </div>
                 </div>
@@ -107,7 +107,7 @@ const PrivateMountFujiTour2026 = () => {
                   Why book a private Mt. Fuji tour (and when not to)
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Most travelers default to one of two options when they search "Mt. Fuji from Tokyo": a Viator-style group bus tour, or a DIY day trip on the Fuji Excursion train. Both are valid. A private tour solves a specific problem those two don't — the problem of <strong className="text-foreground">one chance, bad weather, and a group whose pace you can't control</strong>.
+                  Most travelers default to one of two options when they search "Mt. Fuji from Tokyo": a group bus tour booked on one of the big booking platforms, or a DIY day trip on the Fuji Excursion train. Both are valid. A private tour solves a specific problem those two don't — the problem of <strong className="text-foreground">one chance, bad weather, and a group whose pace you can't control</strong>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Mt. Fuji is famously visible <span className="hl-gold">only about 40–60% of winter days, dropping to 10–20% in summer</span>. On a group bus tour, you're locked into one route and one set of photo stops. If the cloud cover sits on the summit at the planned viewpoint, you get the photo of a missing mountain. With a private guide, the morning weather check changes the route — Hakone instead of Kawaguchiko, an inland viewpoint instead of a lake stop, or a clean pivot to onsen and town walking if the day is a wash.
@@ -198,7 +198,7 @@ const PrivateMountFujiTour2026 = () => {
                 </div>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The math that surprises people: at 4 people, a licensed-guide private tour at ¥22,500/head is less than 2× a Viator group seat (¥12,000/head). For that 1.9× premium you trade group of 30+ strangers, fixed schedule, and surface commentary for your own vehicle, custom route, full English depth, and the ability to pivot if the weather doesn't cooperate.
+                  The math that surprises people: at 4 people, a licensed-guide private tour at ¥22,500/head is less than 2× a group bus seat booked on a platform (¥12,000/head). For that 1.9× premium you trade group of 30+ strangers, fixed schedule, and surface commentary for your own vehicle, custom route, full English depth, and the ability to pivot if the weather doesn't cooperate.
                 </p>
 
                 <blockquote className="pull-quote">
@@ -238,7 +238,7 @@ const PrivateMountFujiTour2026 = () => {
                 </ul>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The honest framing: a ¥80,000 quote that excludes transport and admissions for a family of 4 going to Hakone will probably land at ¥95,000–¥105,000 all-in once tickets are added. A ¥10,000/person Viator quote that includes lunch and admissions is closer to true all-in. Always compare apples to apples.
+                  The honest framing: a ¥80,000 quote that excludes transport and admissions for a family of 4 going to Hakone will probably land at ¥95,000–¥105,000 all-in once tickets are added. A ¥10,000/person platform quote that includes lunch and admissions is closer to true all-in. Always compare apples to apples.
                 </p>
 
                 <GuideInsiderNote date="April 2026">
@@ -376,9 +376,9 @@ const PrivateMountFujiTour2026 = () => {
                 />
 
                 {/* ---------- SECTION 05 ---------- */}
-                <div className="section-eyebrow"><span>Section 05 · vs Viator</span></div>
+                <div className="section-eyebrow"><span>Section 05 · vs Platform Tours</span></div>
                 <h2 id="section-05-vs-viator" className="scroll-mt-20">
-                  Licensed guide vs Viator-style group tours
+                  Licensed guide vs group tours on the big booking platforms
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   This is the comparison clients ask about most often. A group bus tour on the big booking platforms shows up at around <strong className="text-foreground">¥10,000–¥18,000 per person</strong>, and the headline price will always beat a licensed-guide private tour. The question is what you're actually buying.
@@ -434,7 +434,7 @@ const PrivateMountFujiTour2026 = () => {
                   </table>
                 </div>
 
-                <h3>Where Viator-style tours are actually fine</h3>
+                <h3>Where platform group tours are actually fine</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   I tell solo travelers and budget couples this directly: for one or two people on a fixed budget, a group bus tour is the right answer. You'll see Fuji (weather permitting), you'll get the standard stops, and you'll spend a third of what a private tour costs. The trade-off is real — bus group, fixed schedule, surface commentary — but the math doesn't lie.
                 </p>
@@ -475,7 +475,7 @@ const PrivateMountFujiTour2026 = () => {
                   Private licensed-guide tours: <strong className="text-foreground">book 4–8 weeks ahead</strong> for peak seasons (cherry blossom, mid-November autumn leaves, climbing season weekends, New Year week). For winter weekdays, 2 weeks ahead is usually enough. I get most of my Fuji bookings 4–6 weeks out.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Group bus tours have more flexibility — Viator-listed operators often have same-week availability — but the best operators with English-speaking guides book up first.
+                  Group bus tours have more flexibility — operators listed on the big booking platforms often have same-week availability — but the best operators with English-speaking guides book up first.
                 </p>
 
                 <h3>The weather contingency I actually use</h3>
