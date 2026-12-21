@@ -218,7 +218,9 @@ const ShibuyaHarajukuGuide = () => {
               Meiji Shrine: A Peaceful Contrast
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Just a five-minute walk from the neon chaos of Takeshita Street, Meiji Shrine (Meiji Jingu) sits inside a 170-acre forested park that feels like an entirely different world. Dedicated to Emperor Meiji and Empress Shoken, the shrine is one of Tokyo's most important Shinto sites. The transition from Harajuku's pop culture excess to the shrine's towering torii gates and gravel paths is one of the most dramatic contrasts in all of Tokyo, and it perfectly captures what makes this city so endlessly fascinating. Arrive early in the morning for the most serene experience, and keep an eye out for traditional wedding processions on weekends.
+              Just a five-minute walk from the neon chaos of Takeshita Street, Meiji Shrine (Meiji Jingu) sits inside a 170-acre forested park that feels like an entirely different world. Dedicated to Emperor Meiji and Empress Shoken, the shrine is one of Tokyo's most important Shinto sites. The transition from Harajuku's pop culture excess to the shrine's towering torii gates and gravel paths is one of the most dramatic contrasts in all of Tokyo, and it perfectly captures what makes this city so endlessly fascinating. Arrive early in the morning for the most serene experience, and keep an eye out for traditional wedding processions on weekends. My{" "}
+              <Link to="/blog/meiji-jingu-shrine-guide" className="text-accent hover:underline">Meiji Jingu shrine guide</Link>
+              {" "}has the official opening hours by month, the fees and the shrine's etiquette.
             </p>
 
             <h3>
