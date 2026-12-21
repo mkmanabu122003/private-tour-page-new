@@ -91,14 +91,14 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                   <div className="p-4">Qué incluye</div>
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
-                  <div className="p-4 border-r border-border">Free walking tours (GuruWalk, etc.)</div>
+                  <div className="p-4 border-r border-border">Free walking tours</div>
                   <div className="p-4 border-r border-border">Gratis (propina)</div>
                   <div className="p-4 border-r border-border">Gratis</div>
                   <div className="p-4 border-r border-border">10-30 personas</div>
                   <div className="p-4">Ruta fija, 2-3 horas, sin personalización</div>
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border bg-secondary/20">
-                  <div className="p-4 border-r border-border">Tours grupales via Civitatis/Viator</div>
+                  <div className="p-4 border-r border-border">Tours grupales en las grandes plataformas de reserva</div>
                   {/* <!-- VERIFIED: Group tour prices ¥5,000-15,000/person — confirmed via Viator/Civitatis. Checked: 2026-03-14 --> */}
                   <div className="p-4 border-r border-border">¥5,000-15,000/persona</div>
                   <div className="p-4 border-r border-border">~30-80 EUR/persona</div>
@@ -336,7 +336,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
               Cuidado con las Plataformas
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Las plataformas tipo Viator o Civitatis son cómodas, pero recuerda que cobran una comisión importante al guía. Eso puede significar que el guía gana menos (y posiblemente se esfuerza menos) o que el precio que ves ya incluye ese sobrecargo. Reservar directamente con un guía independiente suele ofrecer mejor valor.
+              Las grandes plataformas de reserva son cómodas, pero recuerda que cobran una comisión importante al guía. Eso puede significar que el guía gana menos (y posiblemente se esfuerza menos) o que el precio que ves ya incluye ese sobrecargo. Reservar directamente con un guía independiente suele ofrecer mejor valor.
             </p>
 
             {/* Mis tarifas */}
