@@ -143,7 +143,9 @@ const NewYearInTokyo = () => {
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   On normal days the shrine is open from sunrise to sunset (6:40 AM to 4:20 PM in January), so if you'd rather not queue, a visit from January 4 onward is far calmer. Pair it with a walk around{" "}
-                  <Link to="/blog/shibuya-harajuku-guide" className="text-accent hover:underline">Harajuku and Shibuya</Link>.
+                  <Link to="/blog/shibuya-harajuku-guide" className="text-accent hover:underline">Harajuku and Shibuya</Link>. My{" "}
+                  <Link to="/blog/meiji-jingu-shrine-guide" className="text-accent hover:underline">Meiji Jingu shrine guide</Link>
+                  {" "}has the gate times for every month and what to see on a normal day.
                 </p>
 
                 <h3>Senso-ji (浅草寺) — the temple bell and Asakusa's New Year</h3>

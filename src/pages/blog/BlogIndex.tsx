@@ -759,6 +759,16 @@ const blogPosts: BlogPost[] = [
     category: "Decision Helpers",
     image: "/images/blog/night-tokyo-tower.jpg",
   },
+  {
+    slug: "meiji-jingu-shrine-guide",
+    title: "Meiji Jingu Shrine Guide 2027: Hours, Tips & What to See",
+    description:
+      "Meiji Jingu shrine guide: official opening hours by month, free entry, museum and Inner Garden fees, etiquette, photo rules and the best station to use.",
+    date: "December 22, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Tokyo Neighborhoods",
+    image: "/images/tours/meiji-shrine-torii-gate.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),
