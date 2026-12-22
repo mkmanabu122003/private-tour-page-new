@@ -461,7 +461,7 @@ const JapanRailPass = () => {
                 <a href="https://www.jreast.co.jp/multi/en/pass/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR East passes</a>{" "}
                 (Nagano/Niigata, Tohoku), the{" "}
                 <a href="https://www.westjr.co.jp/global/en/ticket/pass/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR West passes</a>{" "}
-                (Kansai Area, Kansai-Hiroshima), and JR Central passes are all significantly less than the nationwide pass and perfect for focused regional travel.
+                (Kansai Mini Pass, Kansai-Hiroshima), and JR Central passes are all significantly less than the nationwide pass and perfect for focused regional travel. Note that the paper JR Kansai Area Pass stopped selling on September 30, 2026; JR West now sells it as the WEST QR Kansai Area Pass, a smartphone pass bought through online booking platforms.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">IC Cards (Suica/Pasmo):</strong> For travel within Tokyo and short trips to places like Kamakura or Yokohama, an IC card is all you need. Tap on, tap off, pay only for what you ride. No commitment, no calculation needed. I tell all my clients to get one regardless of whether they also buy a JR Pass.
@@ -569,7 +569,7 @@ const JapanRailPass = () => {
                 <div>
                   <h3>What are the cheapest ways to travel Japan without the JR Pass?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    For budget travelers, the best alternatives are: (1) a Suica IC card for all local and metro travel, (2) individual Shinkansen tickets booked via SmartEX for long-distance trips — early bookings can include discounts, (3) overnight highway buses between Tokyo and Osaka/Kyoto for ¥3,000–6,000, and (4) regional JR passes (like the JR Kansai Area Pass from ¥2,800) if your trip is concentrated in one region. A{" "}
+                    For budget travelers, the best alternatives are: (1) a Suica IC card for all local and metro travel, (2) individual Shinkansen tickets booked via SmartEX for long-distance trips — early bookings can include discounts, (3) overnight highway buses between Tokyo and Osaka/Kyoto for ¥3,000–6,000, and (4) regional JR passes (like the 3-day Kansai Mini Pass for ¥3,000) if your trip is concentrated in one region. A{" "}
                     <Link to="/tours" className="text-accent hover:underline">private guided tour</Link>{" "}
                     removes the logistics entirely — transportation planning is handled as part of the experience.
                   </p>
@@ -590,7 +590,7 @@ const JapanRailPass = () => {
         headline: "Japan Rail Pass in 2026: Is It Actually Worth It? (With Real Numbers)",
         description: "The JR Pass price went up significantly. Is it still worth buying? A licensed guide does the math for common itineraries.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-12-09",
+        datePublished: "2026-03-07", dateModified: "2026-12-23",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/japan-rail-pass-worth-it" }
       })}} />
@@ -603,7 +603,7 @@ const JapanRailPass = () => {
           { "@type": "Question", name: "Does the JR Pass cover the Nozomi Shinkansen?", acceptedAnswer: { "@type": "Answer", text: "Not by default. Since October 2023, JR Pass holders can purchase a supplementary Nozomi/Mizuho Ticket (about ¥4,960 for Tokyo–Kyoto). Without the supplement, use the Hikari, which is only about 5 minutes slower." }},
           { "@type": "Question", name: "Did the JR Pass price increase again in 2026?", acceptedAnswer: { "@type": "Answer", text: "Yes, for overseas agency purchases. Since October 1, 2026, the 7-day Ordinary pass costs ¥53,000 through overseas JR-designated agencies, while the official JR Pass website still sells it for ¥50,000 for a limited time." }},
           { "@type": "Question", name: "Is the JR Pass still worth buying after the 2023 price increase?", acceptedAnswer: { "@type": "Answer", text: "Yes, but only for the right itinerary. For multi-city routes covering Tokyo, Kyoto, Osaka, and Hiroshima in 7 days, the math still works. For Tokyo-focused trips with one or two Shinkansen legs, individual tickets or regional passes are usually cheaper." }},
-          { "@type": "Question", name: "What are the cheapest ways to travel Japan without the JR Pass?", acceptedAnswer: { "@type": "Answer", text: "Best budget alternatives: a Suica IC card for local travel, individual Shinkansen tickets via SmartEX for long-distance trips, overnight highway buses for ¥3,000–6,000, and regional JR passes like the JR Kansai Area Pass from ¥2,400." }}
+          { "@type": "Question", name: "What are the cheapest ways to travel Japan without the JR Pass?", acceptedAnswer: { "@type": "Answer", text: "Best budget alternatives: a Suica IC card for local travel, individual Shinkansen tickets via SmartEX for long-distance trips, overnight highway buses for ¥3,000–6,000, and regional JR passes like the 3-day Kansai Mini Pass for ¥3,000." }}
         ]
       })}} />
     </Layout>

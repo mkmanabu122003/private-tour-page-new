@@ -467,7 +467,7 @@ const EsJapanRailPass = () => {
               Pases regionales (Kansai, Hokkaido, etc.)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Esta es la alternativa que más recomiendo. JR ofrece pases regionales mucho más económicos que cubren zonas específicas. Algunos ejemplos: el <strong className="text-foreground"><a href="https://www.westjr.co.jp/global/en/ticket/pass/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR Kansai Area Pass</a></strong> (1-4 días, desde 2.800 yenes) cubre trenes entre Osaka, Kioto, Nara y Kobe. El <strong className="text-foreground">JR Hokkaido Rail Pass</strong> es perfecto si exploras el norte. El <strong className="text-foreground">JR Kyushu Rail Pass</strong> cubre toda la isla de Kyushu. Estos pases regionales no sufrieron la misma subida de precios que el pase nacional y ofrecen una relación calidad-precio excelente si tu viaje se concentra en una región.
+              Esta es la alternativa que más recomiendo. JR ofrece pases regionales mucho más económicos que cubren zonas específicas. Algunos ejemplos: en Kansai, el <strong className="text-foreground"><a href="https://www.westjr.co.jp/global/en/ticket/westqr/kansaimini/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Kansai Mini Pass</a></strong> (3 días, 3.000 yenes) cubre los trenes JR locales y rápidos entre Osaka, Kioto, Kobe y Nara (no incluye el Shinkansen ni el expreso Haruka). Ojo: el JR Kansai Area Pass en papel dejó de venderse el 30 de septiembre de 2026; ahora <a href="https://www.westjr.co.jp/global/en/ticket/westqr/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">JR West</a> lo ofrece como WEST QR Kansai Area Pass, un pase digital que llevas en el móvil y que se compra en las plataformas de reserva online. El <strong className="text-foreground">JR Hokkaido Rail Pass</strong> es perfecto si exploras el norte. El <strong className="text-foreground">JR Kyushu Rail Pass</strong> cubre toda la isla de Kyushu. Estos pases regionales no sufrieron la misma subida de precios que el pase nacional y ofrecen una relación calidad-precio excelente si tu viaje se concentra en una región.
             </p>
 
             <h3>
@@ -623,7 +623,7 @@ const EsJapanRailPass = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-23",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
