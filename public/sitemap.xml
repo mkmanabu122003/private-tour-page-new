@@ -384,7 +384,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/narita-vs-haneda</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -862,4 +862,5 @@
   <url><loc>https://tanuki-tabi-travel.com/blog/tokyo-skytree-vs-tokyo-tower</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/meiji-jingu-shrine-guide</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/es/blog/tokio-en-febrero</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tanuki-tabi-travel.com/es/blog/narita-vs-haneda</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

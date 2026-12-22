@@ -125,6 +125,7 @@ import EsSetsubunTokio from "./pages/es/blog/EsSetsubunTokio";
 import EsSumoTokio from "./pages/es/blog/EsSumoTokio";
 import EsTokioEnEnero from "./pages/es/blog/EsTokioEnEnero";
 import EsTokioEnFebrero from "./pages/es/blog/EsTokioEnFebrero";
+import EsNaritaVsHaneda from "./pages/es/blog/EsNaritaVsHaneda";
 import EsTesorosOcultosTokio from "./pages/es/blog/EsTesorosOcultosTokio";
 import EsRutaGastronomicaTsukijiGinza from "./pages/es/blog/EsRutaGastronomicaTsukijiGinza";
 import EsDeGinzaATsukijiAPie from "./pages/es/blog/EsDeGinzaATsukijiAPie";
@@ -329,6 +330,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/sumo-tokio" element={<EsSumoTokio />} />
         <Route path="/es/blog/tokio-en-enero" element={<EsTokioEnEnero />} />
         <Route path="/es/blog/tokio-en-febrero" element={<EsTokioEnFebrero />} />
+        <Route path="/es/blog/narita-vs-haneda" element={<EsNaritaVsHaneda />} />
         <Route path="/es/blog/tesoros-ocultos-tokio" element={<EsTesorosOcultosTokio />} />
         <Route path="/es/blog/ruta-gastronomica-tsukiji-ginza" element={<EsRutaGastronomicaTsukijiGinza />} />
         <Route path="/es/blog/de-ginza-a-tsukiji-a-pie" element={<EsDeGinzaATsukijiAPie />} />
