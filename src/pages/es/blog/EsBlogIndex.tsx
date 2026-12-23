@@ -593,6 +593,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/night-asakusa-lanterns.jpg",
   },
   {
+    slug: "narita-vs-haneda",
+    title: "Narita o Haneda: ¿Qué Aeropuerto de Tokio Elegir?",
+    description:
+      "Tarifas oficiales y tiempos al centro de Tokio en tren, Skyliner, N'EX y autobús, y cuál conviene según tu hotel.",
+    date: "23 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/tokyo-airport-terminal.webp",
+  },
+  {
     slug: "tokio-en-febrero",
     title: "Tokio en Febrero 2027: Clima, Eventos y Qué Ver",
     description:

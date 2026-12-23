@@ -16,6 +16,7 @@ const NaritaVsHaneda = () => {
         canonicalPath="/blog/narita-vs-haneda"
         hreflang={[
           { lang: "en", path: "/blog/narita-vs-haneda" },
+          { lang: "es", path: "/es/blog/narita-vs-haneda" },
           { lang: "x-default", path: "/blog/narita-vs-haneda" },
         ]}
         breadcrumbs={[
@@ -111,7 +112,7 @@ const NaritaVsHaneda = () => {
               <p className="qd-eyebrow">Quick decision</p>
               <h2>If your flight lets you choose, pick Haneda.</h2>
               <p>
-                <span className="hl-gold">It's 20 km from central Tokyo vs 60-70 km for Narita.</span> The cheapest train is just ¥519 (Monorail to Hamamatsucho, 13-20 minutes), and the Limousine Bus to Shinjuku is ¥1,400 vs ¥3,200 from Narita.
+                <span className="hl-gold">It's 20 km from central Tokyo vs 60-70 km for Narita.</span> The cheapest train is just ¥519 (Monorail to Hamamatsucho, 13-20 minutes), and the Limousine Bus to Shinjuku is ¥1,400 vs ¥3,600 from Narita.
               </p>
               <p>
                 The catch: Narita handles more LCCs (Jetstar, Peach, ZIPAIR) and the lowest fares from North America and Europe. For Narita-only flights, the Skyliner reaches central Tokyo in 36-41 minutes — the time penalty is smaller than most travelers expect.
@@ -186,7 +187,7 @@ const NaritaVsHaneda = () => {
               The geographical difference is larger than most first-time visitors realize:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-              <li><strong className="text-foreground">Haneda:</strong> ~20 km south of central Tokyo, inside Tokyo Bay. Train access runs 15-45 minutes depending on mode. Three terminals: T1 (JAL domestic), T2 (ANA domestic), and T3 (international, where you'll arrive).</li>
+              <li><strong className="text-foreground">Haneda:</strong> ~20 km south of central Tokyo, inside Tokyo Bay. Train access runs 15-45 minutes depending on mode. Three terminals: T1 (JAL domestic), T2 (ANA domestic), and T3 (international, where most international flights arrive; some ANA international flights use T2).</li>
               <li><strong className="text-foreground">Narita:</strong> ~60-70 km east of central Tokyo, in neighboring Chiba Prefecture. Train access runs 36 minutes to over 2 hours depending on mode. Three terminals: T1 (Star Alliance + SkyTeam), T2 (mostly oneworld + some Star Alliance), and T3 (low-cost carriers).</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
@@ -213,14 +214,14 @@ const NaritaVsHaneda = () => {
               2. Narita Express / N'EX (best for west-side hotels)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The JR Narita Express goes directly to Tokyo, Shinagawa, Shibuya, Shinjuku, Ikebukuro, and Yokohama without transfers. Ordinary class to Shinjuku is <strong className="text-foreground">¥3,250</strong>; Green Car (first class with wider seats) is <strong className="text-foreground">¥4,020</strong>. Travel time is <strong className="text-foreground">60-98 minutes</strong> depending on the stop. All seats are reserved; departures are every 30-60 minutes. Worth knowing: the <strong className="text-foreground">N'EX Tokyo Round Trip Ticket</strong> is ¥5,000 for non-Japanese passport holders, saving about ¥1,500 over two separate one-way tickets if you're flying in and out of Narita.
+              The JR Narita Express goes directly to Tokyo, Shinagawa, Shibuya, Shinjuku, Ikebukuro, and Yokohama without transfers. Ordinary class to Shinjuku is <strong className="text-foreground">¥3,330</strong>; Green Car (first class with wider seats) is <strong className="text-foreground">¥4,100</strong>. Travel time is <strong className="text-foreground">60-98 minutes</strong> depending on the stop. All seats are reserved; departures are every 30-60 minutes. Worth knowing: the <strong className="text-foreground">N'EX Tokyo Round Trip Ticket</strong> is ¥5,200 for non-Japanese passport holders, saving about ¥1,460 over two separate one-way tickets to Shinjuku if you're flying in and out of Narita.
             </p>
 
             <h3>
               3. Airport Limousine Bus (the hotel-door option)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The Limousine Bus drops you directly at your hotel's front door — no transfers, no dragging suitcases through Shinjuku Station. Fare to Shinjuku-area hotels is typically <strong className="text-foreground">¥3,200</strong>, with 2-4 buses per hour between 7 AM and 10 PM. Journey time is <strong className="text-foreground">90-120 minutes</strong> depending on traffic. This is the option I recommend for elderly travelers, families with small children, or anyone who hates navigating unfamiliar train systems on arrival day. Book online in advance during peak season.
+              The Limousine Bus drops you directly at your hotel's front door — no transfers, no dragging suitcases through Shinjuku Station. Fare to Shinjuku-area hotels is <strong className="text-foreground">¥3,600</strong>, with 2-4 buses per hour between 7 AM and 10 PM. Journey time is <strong className="text-foreground">90-120 minutes</strong> depending on traffic. This is the option I recommend for elderly travelers, families with small children, or anyone who hates navigating unfamiliar train systems on arrival day. Book online in advance during peak season.
             </p>
 
             <h3>
@@ -364,15 +365,15 @@ const NaritaVsHaneda = () => {
                   </tr>
                   <tr>
                     <td className="scenario">N'EX Round Trip<span className="tag">Tourist deal</span></td>
-                    <td className="bar-cell">¥10,000<span className="meta">(N'EX RTT×2)</span><span className="bar"><i style={{ width: '100%' }} /></span></td>
+                    <td className="bar-cell">¥10,400<span className="meta">(N'EX RTT×2)</span><span className="bar"><i style={{ width: '100%' }} /></span></td>
                     <td className="bar-cell muted">—</td>
                     <td className="muted">—</td>
                   </tr>
                   <tr>
                     <td className="scenario">Limousine Bus<span className="tag">Hotel-door</span></td>
-                    <td className="bar-cell">¥12,800<span className="bar"><i style={{ width: '100%' }} /></span></td>
+                    <td className="bar-cell">¥14,400<span className="bar"><i style={{ width: '100%' }} /></span></td>
                     <td className="bar-cell win">¥5,600<span className="bar"><i style={{ width: '44%' }} /></span></td>
-                    <td className="savings">¥7,200</td>
+                    <td className="savings">¥8,800</td>
                   </tr>
                   <tr>
                     <td className="scenario">Taxi<span className="tag">One-way only</span></td>
@@ -406,7 +407,7 @@ const NaritaVsHaneda = () => {
                   Which airport is better for low-cost carriers (LCCs)?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Narita, by a wide margin. Jetstar Japan, Peach, ZIPAIR, AirAsia, Scoot, and most Asian LCCs operate out of Narita Terminal 3. Haneda has occasional LCC service but the international LCC ecosystem is concentrated at Narita. If you're flying an LCC from Bangkok, Singapore, Seoul, or Taipei for under $200, odds are it lands at Narita T3 — plan transit costs accordingly.
+                  Narita, by a wide margin. Jetstar Japan flies from Narita Terminal 3, Peach from Narita Terminal 1, and most other Asian LCCs also use Narita. Haneda has occasional LCC service but the international LCC ecosystem is concentrated at Narita. If you're flying an LCC from Bangkok, Singapore, Seoul, or Taipei for under $200, odds are it lands at Narita — plan transit costs accordingly.
                 </p>
               </div>
 
@@ -538,6 +539,7 @@ const NaritaVsHaneda = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-24",
+            "dateModified": "2026-12-23",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -564,7 +566,7 @@ const NaritaVsHaneda = () => {
                 name: "Which Tokyo airport is better for low-cost carriers (LCCs)?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Narita by a wide margin. Jetstar Japan, Peach, ZIPAIR, AirAsia, and Scoot all operate out of Narita Terminal 3. Haneda has limited LCC service.",
+                  text: "Narita by a wide margin. Jetstar Japan flies from Narita Terminal 3, Peach from Narita Terminal 1, and most other Asian LCCs also use Narita. Haneda has limited LCC service.",
                 },
               },
               {
