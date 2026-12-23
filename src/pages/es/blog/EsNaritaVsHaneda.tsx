@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "¿Qué debo hacer antes de aterrizar en Japón?",
-    a: "Registra tus datos en Visit Japan Web, el servicio oficial de la Agencia Digital de Japón. Completas en línea los trámites de inmigración y la declaración de aduanas antes del viaje, y al llegar muestras el código QR que genera la web en el control de inmigración y en aduanas.",
+    a: "Registra tus datos en Visit Japan Web, el servicio oficial de la Agencia Digital de Japón. Completas en línea los trámites de inmigración y la declaración de aduanas antes del viaje, y al llegar usas el código QR que genera la web tanto en inmigración como en aduanas.",
   },
 ];
 
@@ -90,7 +90,7 @@ const EsNaritaVsHaneda = () => {
                 {/* Aviso temporal: quitarlo cuando Keisei, Toei y Keikyu informen de servicio normal. */}
                 <div className="bg-secondary/50 rounded-lg p-5 mb-8" role="note">
                   <p className="text-muted-foreground leading-relaxed">
-                    <strong className="text-foreground">Trenes con cambios, revisado el 24 de diciembre de 2026:</strong> tras un descarrilamiento en la línea Keisei Oshiage el 23 de diciembre, la línea Toei Asakusa no circula entre Asakusabashi y Oshiage (el tramo incluye la estación de Asakusa) y no hay trenes directos entre las líneas Keisei, Asakusa y Keikyu. Keisei informa que el Access Express solo llega hasta Shin-Kamagaya o Keisei Takasago, y que el Skyliner puede tener retrasos o cancelaciones. Todavía no hay fecha de reapertura. Consulta el estado del servicio de cada operador antes de viajar.
+                    <strong className="text-foreground">Alteraciones en los trenes, revisado el 24 de diciembre de 2026:</strong> tras un descarrilamiento en la línea Keisei Oshiage el 23 de diciembre, la línea Toei Asakusa no circula entre Asakusabashi y Oshiage (el tramo incluye la estación de Asakusa) y no hay trenes directos entre las líneas Keisei, Asakusa y Keikyu. Keisei informa que el Access Express solo llega hasta Shin-Kamagaya o Keisei Takasago, y que el Skyliner puede tener retrasos o cancelaciones. Los trenes de Keikyu desde y hacia Haneda también pueden sufrir retrasos o cancelaciones. Todavía no hay fecha de reapertura. Consulta el estado del servicio de cada operador antes de viajar.
                   </p>
                 </div>
 
@@ -145,7 +145,7 @@ const EsNaritaVsHaneda = () => {
                 </p>
                 <h3>Línea Keikyu: lo más barato hasta Shinagawa</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  La línea Keikyu llega a Shinagawa en unos <strong className="text-foreground">14 minutos</strong> y cuesta <strong className="text-foreground">327 yenes con tarjeta IC</strong>. En Shinagawa conectas con la Yamanote y con el Shinkansen, así que también sirve si sigues el viaje hacia Kioto u Osaka.
+                  La línea Keikyu llega de la Terminal 3 a Shinagawa <strong className="text-foreground">desde 11 minutos</strong> (unos 20 en los trenes más lentos) y cuesta <strong className="text-foreground">327 yenes con tarjeta IC</strong>. En Shinagawa conectas con la Yamanote y con el Shinkansen, así que también sirve si sigues el viaje hacia Kioto u Osaka.
                 </p>
                 <h3>Autobús Airport Limousine: de la puerta del aeropuerto a tu hotel</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
@@ -215,7 +215,7 @@ const EsNaritaVsHaneda = () => {
                 </h2>
                 <h3>Registra Visit Japan Web antes de volar</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Visit Japan Web es el servicio oficial de la Agencia Digital de Japón para hacer en línea los trámites de inmigración y la declaración de aduanas antes del viaje. Al llegar muestras el código QR que genera la web en el control de inmigración y en aduanas. Hazlo con calma en casa, con el pasaporte a mano.
+                  Visit Japan Web es el servicio oficial de la Agencia Digital de Japón para hacer en línea los trámites de inmigración y la declaración de aduanas antes del viaje. Al llegar usas el código QR que genera la web tanto en inmigración como en aduanas. En las terminales 2 y 3 de Haneda y en las tres de Narita hay quioscos conjuntos: escaneas el código y el pasaporte una sola vez y pasas a un mostrador de inmigración para quienes usaron el quiosco. Hazlo con calma en casa, con el pasaporte a mano.
                 </p>
                 <h3>Consigue una tarjeta IC</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">

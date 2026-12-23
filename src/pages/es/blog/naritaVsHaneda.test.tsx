@@ -37,7 +37,7 @@ describe("Narita o Haneda (ES)", () => {
     expect(page).toContain("12:08 AM Keikyu");
     expect(page).toContain("12:10 AM Monorail");
     expect(page).toContain("¥31,500–32,500");
-    expect(page).toContain("¥2,410 from Haneda");
+    expect(page).toContain("joint kiosks");
     // Removed: unsourced averages, wrong last trains, a stop the N'EX doesn't serve, old taxi ranges.
     for (const old of ["48 minutes", "under 5 minutes", "express lane", "23:44", "23:48", "Shinjuku, Ikebukuro, and Yokohama", "¥28,770", "¥6,000", "AirAsia"]) {
       expect(page).not.toContain(old);

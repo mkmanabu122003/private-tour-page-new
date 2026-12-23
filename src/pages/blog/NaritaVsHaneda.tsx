@@ -28,11 +28,11 @@ const faqs = [
   },
   {
     q: "Does Visit Japan Web shorten the immigration line?",
-    a: "Not directly. Visit Japan Web is the Digital Agency's official service for entering your immigration and customs information online before you fly. You then show its QR code at the immigration counter and at customs instead of filling in paper forms, but you still wait in the immigration line. Narita Airport's website shows the current estimated waits.",
+    a: "It can help, but don't count on a fixed time. You enter your immigration and customs information online before you fly, and use the QR code on arrival instead of paper forms. At Haneda Terminals 2 and 3 and at Narita, you can scan it with your passport at a joint kiosk and then use the immigration booth for kiosk users. You still see an immigration officer, and the wait depends on the hour. Narita Airport's website shows the current estimated waits.",
   },
   {
     q: "What's the best option with heavy luggage?",
-    a: "The Airport Limousine Bus from either airport: your bags go in the underside compartment, and it stops at Shinjuku Station and several big hotels. Or send your suitcases ahead: Yamato Transport's airport counters deliver to Tokyo hotels, and for a large suitcase (160 size) the standard rate is ¥2,410 from Haneda and ¥3,580 from Narita. You travel light on the train.",
+    a: "The Airport Limousine Bus from either airport: your bags go in the underside compartment, and it stops at Shinjuku Station and several big hotels. Or send your suitcases ahead: Yamato Transport's airport counters deliver to Tokyo hotels, and for a large suitcase (160 size) its airport-delivery page shows about ¥2,400 to ¥3,000 from Haneda and ¥3,580 from Narita. You travel light on the train.",
   },
   {
     q: "When is a taxi actually worth it?",
@@ -159,7 +159,7 @@ const NaritaVsHaneda = () => {
             {/* Temporary service notice: remove once Keisei, Toei and Keikyu report normal through service. */}
             <div className="bg-secondary/50 rounded-lg p-5 mb-8" role="note">
               <p className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Train disruption, checked December 24, 2026:</strong> after a derailment on the Keisei Oshiage Line on December 23, the Toei Asakusa Line isn't running between Asakusabashi and Oshiage (this includes Asakusa Station), and through trains between the Keisei, Asakusa and Keikyu lines are suspended. Keisei says Access Express trains are turning back at Shin-Kamagaya or Keisei Takasago, and that Skyliner trains may be delayed or cancelled. No reopening date was given. Check the operators' service pages before you travel.
+                <strong className="text-foreground">Train disruption, checked December 24, 2026:</strong> after a derailment on the Keisei Oshiage Line on December 23, the Toei Asakusa Line isn't running between Asakusabashi and Oshiage (this includes Asakusa Station), and through trains between the Keisei, Asakusa and Keikyu lines are suspended. Keisei says Access Express trains are turning back at Shin-Kamagaya or Keisei Takasago, and that Skyliner trains may be delayed or cancelled. Keikyu trains to and from Haneda may also be delayed or cancelled. No reopening date was given. Check the operators' service pages before you travel.
               </p>
             </div>
 
@@ -309,7 +309,7 @@ const NaritaVsHaneda = () => {
               4. Taxi (actually reasonable from Haneda)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Haneda taxi to central Tokyo is the only scenario where I don't flinch at recommending an airport cab. Tokyo taxi companies charge flat fares between Haneda and most of the city, revised in April 2026: <strong className="text-foreground">¥7,600 for Chiyoda, ¥8,500 for Shibuya, ¥9,000 for Shinjuku and ¥9,100 for Taito (Ueno, Asakusa)</strong>. Between 10 PM and 5 AM they rise to between ¥9,000 and ¥10,800, and expressway tolls are extra. Ask for the flat fare at the terminal's taxi stand. For a family of four arriving jet-lagged, splitting that is easy to justify.
+              Haneda taxi to central Tokyo is the only scenario where I don't flinch at recommending an airport cab. Tokyo taxi companies charge flat fares between Haneda and many of the city's wards, revised in April 2026: <strong className="text-foreground">¥7,600 for Chiyoda, ¥8,500 for Shibuya, ¥9,000 for Shinjuku and ¥9,100 for Taito (Ueno, Asakusa)</strong>. Between 10 PM and 5 AM they rise to between ¥9,000 and ¥10,800, and expressway tolls are extra. Closer wards such as Chuo (Ginza), Minato and Shinagawa aren't on the flat-fare list, so those rides run on the meter. Ask for the flat fare at the terminal's taxi stand. For a family of four arriving jet-lagged, splitting that is easy to justify.
             </p>
 
             {/* Hidden Factors */}
@@ -325,11 +325,11 @@ const NaritaVsHaneda = () => {
               Immigration waits change by the hour and by terminal, so I don't trust any single average. <strong className="text-foreground">Narita Airport's website shows the current estimated wait</strong> at each immigration hall. On the morning of December 24, 2026, for foreign passports, it read 0 to 20 minutes in Terminal 1 and 20 to 40 minutes in Terminal 2.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              What you can control is the paperwork. <strong className="text-foreground">Visit Japan Web</strong>, the Digital Agency's official service, lets you enter your immigration and customs information online before you fly. On arrival, <span className="hl-gold">you show its QR code at the immigration counter and again at customs</span>, instead of filling in paper forms on the plane or at the counter. It doesn't let you skip the immigration line, so still leave slack in your arrival-day plan.
+              What you can control is the paperwork. <strong className="text-foreground">Visit Japan Web</strong>, the Digital Agency's official service, lets you enter your immigration and customs information online before you fly. On arrival, <span className="hl-gold">you use its QR code for both immigration and customs</span> instead of filling in paper forms. Haneda Terminals 2 and 3 and all three Narita terminals now have joint kiosks: you scan the QR code and your passport once, then go to an immigration booth set aside for kiosk users. You still see an immigration officer, so leave slack in your arrival-day plan.
             </p>
 
             <blockquote className="pull-quote">
-              Visit Japan Web won't skip the line for you. It just takes the paper forms out of your arrival.
+              Visit Japan Web won't make immigration disappear. It takes the paper forms out of your arrival.
             </blockquote>
 
             <h3>
@@ -464,7 +464,7 @@ const NaritaVsHaneda = () => {
               {" "}with your flight details and we'll figure out the right shape for your first day.
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed mb-8">
-              Sources, checked December 22–24, 2026: Tokyo Monorail (fares and the Haneda Terminal 3 timetable); Keikyu (IC fares, last trains); Keisei (Skyliner and Access Express fares and times, December 23 service notices); JR East (Narita Express); Airport Limousine (Haneda and Narita timetables, late-night bus); Narita Airport (fixed taxi fares, immigration waits); Haneda Airport (terminal hours, buses, hotels); Tokyo taxi companies' published Haneda flat fares (revised April 20, 2026); Yamato Transport (airport delivery); Digital Agency (Visit Japan Web); GO TOKYO (distances and terminals); Toei Transportation (service status). Fares and times can change, so check the operator before you travel.
+              Sources, checked December 22–24, 2026: Tokyo Monorail (fares and the Haneda Terminal 3 timetable); Keikyu (IC fares, last trains); Keisei (Skyliner and Access Express fares and times, December 23 service notices); JR East (Narita Express); Airport Limousine (Haneda and Narita timetables, late-night bus); Narita Airport (fixed taxi fares, immigration waits); Haneda Airport (terminal hours, buses, hotels); Tokyo taxi companies' published Haneda flat fares (revised April 20, 2026); Yamato Transport (airport delivery); Digital Agency (Visit Japan Web); Japan Customs and the Immigration Services Agency (joint kiosks); GO TOKYO (distances and terminals); Toei Transportation (service status). Fares and times can change, so check the operator before you travel.
             </p>
             </div>
 
