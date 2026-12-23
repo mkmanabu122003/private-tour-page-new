@@ -7,12 +7,49 @@ import { InlineCTA } from "@/components/blog/InlineCTA";
 import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
 
+// Fares, times and rules from each operator's official pages, checked December 22–24, 2026
+// (see the sources note at the end of the article). Used for the visible FAQ and the JSON-LD.
+const faqs = [
+  {
+    q: "Which Tokyo airport is better for low-cost airlines?",
+    a: "Narita. Jetstar Japan uses Narita Terminal 3, and Peach and ZIPAIR use Terminal 1. Some low-cost flights also use Haneda, so check the airport code on your ticket: NRT is Narita and HND is Haneda.",
+  },
+  {
+    q: "Can I fly into Haneda and out of Narita?",
+    a: "Yes, and it's often smart. A popular combination is to fly into Haneda, for a smooth arrival with jet lag, and out of Narita on a cheaper flight home. Compare the total ticket price, and allow more time to get to Narita on your last day.",
+  },
+  {
+    q: "What's the fastest way from Narita to central Tokyo?",
+    a: "The Keisei Skyliner. It reaches Nippori in as little as 36 minutes and Keisei Ueno in 41 for ¥2,470, with three trains an hour. For Tokyo Station, the Narita Express takes 53 minutes at its fastest, with no transfer.",
+  },
+  {
+    q: "What's the cheapest way from Haneda to central Tokyo?",
+    a: "The Keikyu Line to Shinagawa, ¥327 with an IC card, where you change to the JR Yamanote Line. With luggage, the Airport Limousine Bus to Shinjuku Station is ¥1,400 with no transfer, and the timetable allows 40 to 55 minutes from Terminal 3.",
+  },
+  {
+    q: "Does Visit Japan Web shorten the immigration line?",
+    a: "Not directly. Visit Japan Web is the Digital Agency's official service for entering your immigration and customs information online before you fly. You then show its QR code at the immigration counter and at customs instead of filling in paper forms, but you still wait in the immigration line. Narita Airport's website shows the current estimated waits.",
+  },
+  {
+    q: "What's the best option with heavy luggage?",
+    a: "The Airport Limousine Bus from either airport: your bags go in the underside compartment, and it stops at Shinjuku Station and several big hotels. Or send your suitcases ahead: Yamato Transport's airport counters deliver to Tokyo hotels, and for a large suitcase (160 size) the standard rate is ¥2,410 from Haneda and ¥3,580 from Narita. You travel light on the train.",
+  },
+  {
+    q: "When is a taxi actually worth it?",
+    a: "From Haneda, often: the flat fare is ¥9,000 to Shinjuku or ¥7,600 to Chiyoda, plus tolls, and it's higher between 10 PM and 5 AM. From Narita, rarely: the fixed fare to Shinjuku is ¥31,500 to ¥32,500 plus tolls, so it only starts to make sense for a full car going to one hotel.",
+  },
+  {
+    q: "Is Haneda Airport open 24 hours?",
+    a: "Terminal 3, the international terminal, is generally open 24 hours, and passengers who have used or are about to use an international flight can stay inside overnight. Terminals 1 and 2 close at night. If you'd rather sleep in a bed, there's a hotel inside Terminal 3.",
+  },
+];
+
 const NaritaVsHaneda = () => {
   return (
     <Layout>
       <SEO
-        title="Narita vs Haneda: Which Tokyo Airport Is Better in 2026?"
-        description="Haneda is closer and cheaper to reach. Narita has more flights and LCCs. A licensed Tokyo guide compares both by cost, time, and arrival-day practicality."
+        title="Narita vs Haneda: Which Tokyo Airport Is Better in 2027?"
+        description="Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics."
         canonicalPath="/blog/narita-vs-haneda"
         hreflang={[
           { lang: "en", path: "/blog/narita-vs-haneda" },
@@ -66,10 +103,10 @@ const NaritaVsHaneda = () => {
               className="text-white"
               style={{ textShadow: "0 2px 32px rgba(0,0,0,0.45)" }}
             >
-              Narita vs Haneda: Which Tokyo Airport Is Actually Better in 2026?
+              Narita vs Haneda: Which Tokyo Airport Is Actually Better in 2027?
             </h1>
             <p className="mt-6 text-xl text-white/85 leading-relaxed max-w-2xl">
-              Haneda is closer and cheaper to reach. Narita has more flights and LCCs. A licensed Tokyo guide compares both by cost, time, and arrival-day practicality.
+              Haneda is closer and cheaper to reach. Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics.
             </p>
             <div className="mt-7 flex items-center flex-wrap gap-x-1 gap-y-2 text-sm text-white/75">
               <span className="flex items-center gap-2">
@@ -100,7 +137,7 @@ const NaritaVsHaneda = () => {
               <a href="#section-narita-access"><span className="toc-num">03</span><span>Narita access</span></a>
               <a href="#section-haneda-access"><span className="toc-num">04</span><span>Haneda access</span></a>
               <a href="#section-hidden"><span className="toc-num">05</span><span>Hidden factors</span></a>
-              <a href="#section-exception"><span className="toc-num">06</span><span>When Narita wins</span></a>
+              <a href="#section-exception"><span className="toc-num">06</span><span>When Narita works</span></a>
               <a href="#section-cost"><span className="toc-num">07</span><span>The real cost</span></a>
               <a href="#section-faq"><span className="toc-num">08</span><span>FAQ</span></a>
             </aside>
@@ -112,10 +149,17 @@ const NaritaVsHaneda = () => {
               <p className="qd-eyebrow">Quick decision</p>
               <h2>If your flight lets you choose, pick Haneda.</h2>
               <p>
-                <span className="hl-gold">It's 20 km from central Tokyo vs 60-70 km for Narita.</span> The cheapest train is just ¥519 (Monorail to Hamamatsucho, 13-20 minutes), and the Limousine Bus to Shinjuku is ¥1,400 vs ¥3,600 from Narita.
+                <span className="hl-gold">It's roughly 15 km from central Tokyo, against 50 to 60 km for Narita.</span> The train to Shinagawa costs ¥327 with an IC card, the Monorail to Hamamatsucho ¥519, and the Limousine Bus to Shinjuku ¥1,400, against ¥3,600 from Narita.
               </p>
               <p>
-                The catch: Narita handles more LCCs (Jetstar, Peach, ZIPAIR) and the lowest fares from North America and Europe. For Narita-only flights, the Skyliner reaches central Tokyo in 36-41 minutes — the time penalty is smaller than most travelers expect.
+                The catch: Narita is the base for low-cost airlines like Jetstar Japan, Peach and ZIPAIR, so the cheapest ticket often lands there. If yours does, the Skyliner reaches Nippori in as little as 36 minutes and Ueno in 41, so the time penalty is smaller than most travelers expect.
+              </p>
+            </div>
+
+            {/* Temporary service notice: remove once Keisei, Toei and Keikyu report normal through service. */}
+            <div className="bg-secondary/50 rounded-lg p-5 mb-8" role="note">
+              <p className="text-muted-foreground leading-relaxed">
+                <strong className="text-foreground">Train disruption, checked December 24, 2026:</strong> after a derailment on the Keisei Oshiage Line on December 23, the Toei Asakusa Line isn't running between Asakusabashi and Oshiage (this includes Asakusa Station), and through trains between the Keisei, Asakusa and Keikyu lines are suspended. Keisei says Access Express trains are turning back at Shin-Kamagaya or Keisei Takasago, and that Skyliner trains may be delayed or cancelled. No reopening date was given. Check the operators' service pages before you travel.
               </p>
             </div>
 
@@ -123,10 +167,10 @@ const NaritaVsHaneda = () => {
               "Should I fly into Narita or Haneda?" I get this question from almost every client before their Tokyo trip — usually along with screenshots of two flight options that differ by ¥15,000. The answer isn't just about the airport. It's about <strong className="text-foreground">what happens in the first three hours after your plane lands.</strong>
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              I've met clients at arrivals gates at both airports for years, and I can tell you the arrival-day mistake is almost always the same: people optimize for flight price and ignore transit cost, jet lag, and what Tokyo's rail system does after 11:48 PM. This article fixes that.
+              I've met clients at arrivals gates at both airports for years, and I can tell you the arrival-day mistake is almost always the same: people optimize for flight price and ignore transit cost, jet lag, and what Tokyo's rail system does around midnight. This article fixes that.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Below are real 2026 fares, travel times, and the tradeoffs that actually matter when you're tired and dragging two suitcases through a foreign train station.
+              Below are the operators' own fares and times, checked in December 2026, and the tradeoffs that actually matter when you're tired and dragging two suitcases through a foreign train station.
             </p>
 
             {/* Manabu's take — guide-note callout */}
@@ -139,7 +183,7 @@ const NaritaVsHaneda = () => {
                 <p className="gn-label">Manabu's take</p>
                 <h3>Pick the airport that fits your first three hours, not your flight price.</h3>
                 <p>
-                  A ¥10,000 cheaper flight that lands at Narita past midnight is rarely actually cheaper. By the time you've added a taxi, a night-bus stress, and a half-functional first morning, you've spent your savings.
+                  A ¥10,000 cheaper flight that lands at Narita late at night is rarely actually cheaper. By the time you've added a taxi, a night-bus stress, and a half-functional first morning, you've spent your savings.
                 </p>
               </div>
             </div>
@@ -163,8 +207,8 @@ const NaritaVsHaneda = () => {
                 <ul>
                   <li>Flights are similar in price.</li>
                   <li>You're arriving jet-lagged with heavy luggage.</li>
-                  <li>Your flight lands after 11:00 PM.</li>
-                  <li>You're planning to take a taxi (¥6,000-10,000 vs ¥25,000+).</li>
+                  <li>Your flight lands late in the evening.</li>
+                  <li>You're planning to take a taxi (to Shinjuku, a flat ¥9,000 vs ¥31,500 or more, plus tolls).</li>
                 </ul>
               </div>
               <div className="choice-card">
@@ -172,8 +216,8 @@ const NaritaVsHaneda = () => {
                 <h3>Choose Narita if…</h3>
                 <ul>
                   <li>Narita saves you ¥15,000+ per ticket.</li>
-                  <li>You're flying an LCC (Jetstar, Peach, ZIPAIR, AirAsia).</li>
-                  <li>You're staying in Ueno, Asakusa, or northeast Tokyo (Skyliner can actually be faster).</li>
+                  <li>You're flying a low-cost airline based there (Jetstar Japan, Peach, ZIPAIR).</li>
+                  <li>You're staying in Ueno, Asakusa, or northeast Tokyo, where the Skyliner drops you close by.</li>
                 </ul>
               </div>
             </div>
@@ -187,85 +231,85 @@ const NaritaVsHaneda = () => {
               The geographical difference is larger than most first-time visitors realize:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-              <li><strong className="text-foreground">Haneda:</strong> ~20 km south of central Tokyo, inside Tokyo Bay. Train access runs 15-45 minutes depending on mode. Three terminals: T1 (JAL domestic), T2 (ANA domestic), and T3 (international, where most international flights arrive; some ANA international flights use T2).</li>
-              <li><strong className="text-foreground">Narita:</strong> ~60-70 km east of central Tokyo, in neighboring Chiba Prefecture. Train access runs 36 minutes to over 2 hours depending on mode. Three terminals: T1 (Star Alliance + SkyTeam), T2 (mostly oneworld + some Star Alliance), and T3 (low-cost carriers).</li>
+              <li><strong className="text-foreground">Haneda:</strong> roughly 15 km from the heart of Tokyo, on the bay inside the city. Terminal 3 is the main international terminal; some ANA international flights use Terminal 2. Domestic flights use Terminal 1 (Japan Airlines) and Terminal 2 (ANA).</li>
+              <li><strong className="text-foreground">Narita:</strong> about 50 to 60 km from central Tokyo, in neighboring Chiba Prefecture. Star Alliance and SkyTeam airlines generally use Terminal 1, oneworld airlines Terminal 2, and Terminal 3 is mainly for low-cost carriers.</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              The time and cost gap isn't abstract. For a party of two, the airport choice typically changes your arrival-day transit spend by ¥2,000-6,000 and your door-to-hotel time by 30-60 minutes. Across an entire Tokyo trip, those are meaningful numbers.
+              The gap isn't abstract. For a party of two, getting into the city from Narita costs roughly ¥4,000 more each way than from Haneda, by train or by bus, and the ride itself is longer. The table further down has the numbers.
             </p>
 
             {/* Narita Access */}
             <div className="section-eyebrow"><span>Section 03 · Narita Access</span></div>
             <h2 id="section-narita-access" className="text-foreground mb-6">
-              Narita Access in 2026: Four Ways to Central Tokyo
+              Narita Access: Four Ways to Central Tokyo
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Narita has four realistic transit options, and each makes sense for a different scenario. Exact 2026 fares and times below.
+              Narita has four realistic transit options, and each makes sense for a different scenario. Fares are per adult, one way.
             </p>
 
             <h3>
               1. Keisei Skyliner (the fastest, best value)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The Skyliner runs directly to <strong className="text-foreground">Nippori in 36 minutes</strong> and <strong className="text-foreground">Ueno in 41 minutes</strong> for <strong className="text-foreground">¥2,470</strong>. Trains depart every 20 minutes. At Nippori, you transfer to the JR Yamanote Line, which connects to Shinjuku, Shibuya, and everywhere else in central Tokyo in under 25 minutes. This is my default recommendation for clients staying anywhere on the Yamanote loop, particularly the east and north sides. It's nearly always the fastest option and the cheapest premium service.
+              The Skyliner reaches <strong className="text-foreground">Nippori in as little as 36 minutes</strong> (from the Terminal 2 station) and <strong className="text-foreground">Keisei Ueno in 41</strong> for <strong className="text-foreground">¥2,470</strong>, with three trains an hour. At Nippori, you transfer to the JR Yamanote Line, which loops around to Shinjuku, Shibuya and Tokyo Station. This is my default recommendation for clients staying on the east and north sides of the city. All seats are reserved, there's luggage space in every car, and it costs less than the N'EX.
             </p>
 
             <h3>
               2. Narita Express / N'EX (best for west-side hotels)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The JR Narita Express goes directly to Tokyo, Shinagawa, Shibuya, Shinjuku, Ikebukuro, and Yokohama without transfers. Ordinary class to Shinjuku is <strong className="text-foreground">¥3,330</strong>; Green Car (first class with wider seats) is <strong className="text-foreground">¥4,100</strong>. Travel time is <strong className="text-foreground">60-98 minutes</strong> depending on the stop. All seats are reserved; departures are every 30-60 minutes. Worth knowing: the <strong className="text-foreground">N'EX Tokyo Round Trip Ticket</strong> is ¥5,200 for non-Japanese passport holders, saving about ¥1,460 over two separate one-way tickets to Shinjuku if you're flying in and out of Narita.
+              The JR Narita Express goes directly to Tokyo Station, Shinagawa, Shibuya and Shinjuku without transfers, and some trains run to Yokohama and Ofuna instead. Ordinary class to Shinjuku is <strong className="text-foreground">¥3,330</strong>; Green Car (first class with wider seats) is <strong className="text-foreground">¥4,100</strong>. The fastest train takes <strong className="text-foreground">53 minutes to Tokyo Station</strong>; Shinjuku is further along the line, so allow up to about 90 minutes. All seats are reserved. Worth knowing: the <strong className="text-foreground">N'EX Tokyo Round Trip Ticket</strong> is ¥5,200 for non-Japanese passport holders, saving about ¥1,460 over two separate one-way tickets to Shinjuku if you're flying in and out of Narita.
             </p>
 
             <h3>
               3. Airport Limousine Bus (the hotel-door option)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The Limousine Bus drops you directly at your hotel's front door — no transfers, no dragging suitcases through Shinjuku Station. Fare to Shinjuku-area hotels is <strong className="text-foreground">¥3,600</strong>, with 2-4 buses per hour between 7 AM and 10 PM. Journey time is <strong className="text-foreground">90-120 minutes</strong> depending on traffic. This is the option I recommend for elderly travelers, families with small children, or anyone who hates navigating unfamiliar train systems on arrival day. Book online in advance during peak season.
+              The Limousine Bus takes you to Shinjuku Station or straight to one of several big hotels, with no transfers and no dragging suitcases through Shinjuku Station. The fare to the Shinjuku area is <strong className="text-foreground">¥3,600</strong>, and daytime buses mostly leave every 15 to 30 minutes. The timetable allows about <strong className="text-foreground">1 hour 45 minutes</strong> from Terminal 1 to Shinjuku Station, and traffic can add to that. This is the option I recommend for elderly travelers, families with small children, or anyone who hates navigating unfamiliar train systems on arrival day. Check the timetable for your hotel's stop, and book online in advance during peak season.
             </p>
 
             <h3>
               4. Fixed-Rate Taxi (only if you must)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Narita offers fixed-rate taxi service to Tokyo's 23 wards — the exact fare depends on your destination zone. As a representative example, Narita to Adachi-ku is around <strong className="text-foreground">¥28,770</strong>, plus expressway tolls (~¥2,000-3,000) and a <strong className="text-foreground">20% late-night surcharge between 22:00 and 5:00</strong>. A typical arrival-day taxi to central Tokyo runs <strong className="text-foreground">¥25,000-32,000 including tolls</strong>. Rarely worth it unless you're traveling with four people, heavy luggage, and special circumstances.
+              Narita Airport publishes fixed taxi fares by zone. To <strong className="text-foreground">Chiyoda, Chuo, Taito (Ueno, Asakusa) and Bunkyo</strong> it's <strong className="text-foreground">¥29,000 to ¥31,000</strong>, and to <strong className="text-foreground">Shinjuku, Shibuya, Minato and Shinagawa</strong> it's <strong className="text-foreground">¥31,500 to ¥32,500</strong> (Odaiba is cheaper), depending on the expressway route. Tolls are extra, and a surcharge applies between 10 PM and 5 AM. Rarely worth it unless you're traveling with four people, heavy luggage, and special circumstances.
             </p>
 
             {/* Haneda Access */}
             <div className="section-eyebrow"><span>Section 04 · Haneda Access</span></div>
             <h2 id="section-haneda-access" className="text-foreground mb-6">
-              Haneda Access in 2026: Four Ways (All Cheaper)
+              Haneda Access: Four Ways (All Cheaper)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Every single transit option from Haneda costs less and takes less time than its Narita equivalent. Here's the full picture.
+              Every option from Haneda costs less than its Narita equivalent. Here's the full picture.
             </p>
 
             <h3>
               1. Keikyu Airport Line (fastest to Shinagawa and beyond)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The Keikyu Line reaches <strong className="text-foreground">Shinagawa in 11-13 minutes</strong> for around ¥330. From Shinagawa, transfer to the JR Yamanote Line or Shinkansen as needed. Trains run every few minutes, and many continue through as Toei Asakusa Line trains reaching Shimbashi, Nihonbashi, and Asakusa without a transfer — a useful quirk if you know your hotel is on that line.
+              The Keikyu Line reaches <strong className="text-foreground">Shinagawa in as little as 11 minutes</strong> (about 20 on slower trains) for <strong className="text-foreground">¥327</strong> with an IC card. From Shinagawa, transfer to the JR Yamanote Line or the Shinkansen. In normal service, many trains continue onto the Toei Asakusa Line, reaching Shimbashi, Nihombashi and Asakusa without a transfer, which is a useful quirk if your hotel is on that line. See the notice at the top of this page for the current suspension.
             </p>
 
             <h3>
               2. Tokyo Monorail (scenic, Yamanote transfer)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The Monorail runs from Haneda T3 to <strong className="text-foreground">Hamamatsucho in 13-20 minutes</strong> for <strong className="text-foreground">¥519</strong> (IC card). The Haneda Express variant does it in 13 minutes. Hamamatsucho connects to the JR Yamanote Line (Tokyo, Shinjuku, Shibuya all within 10-20 minutes). The elevated rails give surprisingly nice views of Tokyo Bay. This is my default for clients staying on the Yamanote Line west side — cheaper than Keikyu + Yamanote combined in many cases.
+              The Monorail runs from Haneda T3 to <strong className="text-foreground">Hamamatsucho in as little as 13 minutes</strong> for <strong className="text-foreground">¥519</strong> (IC card). At Hamamatsucho you change to the JR Yamanote Line, and Tokyo Station is 7 minutes further on. The elevated rails give surprisingly nice views of Tokyo Bay. It's an easy choice if you're staying around Tokyo Station or Ueno; for Shibuya and Shinjuku, Keikyu with a change at Shinagawa costs less.
             </p>
 
             <h3>
               3. Airport Limousine Bus (the sleeper deal)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Haneda's Limousine Bus to <span className="hl-gold">Shinjuku Station West Exit is ¥1,400 one way</span>, takes about 45 minutes, and runs every 20 minutes. At less than half the price of Narita's Limousine Bus and less than a third of Narita's N'EX, this is one of the best-value transit options in all of Tokyo. For anyone staying in Shinjuku with luggage, this is usually my top recommendation from Haneda.
+              Haneda's Limousine Bus to <span className="hl-gold">Shinjuku Station is ¥1,400 one way</span>. The timetable allows 40 to 55 minutes from Terminal 3, and daytime buses leave every 10 to 30 minutes. At well under half the price of either the bus or the N'EX from Narita, this is one of the best-value transit options in all of Tokyo. For anyone staying in Shinjuku with luggage, this is usually my top recommendation from Haneda.
             </p>
 
             <h3>
               4. Taxi (actually reasonable from Haneda)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Haneda taxi to central Tokyo is the only scenario where I don't flinch at recommending an airport cab. Expect <strong className="text-foreground">¥6,000-10,000</strong> depending on destination and traffic, plus the 20% late-night surcharge (22:00-5:00). For a family of four arriving jet-lagged, that's competitive with four train tickets once you add IC-card fiddling and the luggage headache. Trip time 20-40 minutes.
+              Haneda taxi to central Tokyo is the only scenario where I don't flinch at recommending an airport cab. Tokyo taxi companies charge flat fares between Haneda and most of the city, revised in April 2026: <strong className="text-foreground">¥7,600 for Chiyoda, ¥8,500 for Shibuya, ¥9,000 for Shinjuku and ¥9,100 for Taito (Ueno, Asakusa)</strong>. Between 10 PM and 5 AM they rise to between ¥9,000 and ¥10,800, and expressway tolls are extra. Ask for the flat fare at the terminal's taxi stand. For a family of four arriving jet-lagged, splitting that is easy to justify.
             </p>
 
             {/* Hidden Factors */}
@@ -275,54 +319,53 @@ const NaritaVsHaneda = () => {
             </h2>
 
             <h3>
-              Immigration: Visit Japan Web changes everything
+              Immigration: fill in Visit Japan Web before you fly
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Immigration wait times in 2026 average <strong className="text-foreground">48 minutes at Haneda</strong> and <strong className="text-foreground">41 minutes at Narita</strong>. That's before you even reach a train. The single best productivity hack is <strong className="text-foreground">Visit Japan Web</strong> (vjw-lp.digital.go.jp): fill out your immigration and customs declarations online before you fly, and you'll get a QR code that routes you through an express lane where <span className="hl-gold">processing takes under 5 minutes</span>. Paper-form travelers wait 30-70 minutes. Do this on the plane or during layover; it's the cheapest hour of your trip.
+              Immigration waits change by the hour and by terminal, so I don't trust any single average. <strong className="text-foreground">Narita Airport's website shows the current estimated wait</strong> at each immigration hall. On the morning of December 24, 2026, for foreign passports, it read 0 to 20 minutes in Terminal 1 and 20 to 40 minutes in Terminal 2.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              What you can control is the paperwork. <strong className="text-foreground">Visit Japan Web</strong>, the Digital Agency's official service, lets you enter your immigration and customs information online before you fly. On arrival, <span className="hl-gold">you show its QR code at the immigration counter and again at customs</span>, instead of filling in paper forms on the plane or at the counter. It doesn't let you skip the immigration line, so still leave slack in your arrival-day plan.
             </p>
 
             <blockquote className="pull-quote">
-              Visit Japan Web cuts immigration from 48 minutes to under 5. It's the cheapest hour of your trip.
+              Visit Japan Web won't skip the line for you. It just takes the paper forms out of your arrival.
             </blockquote>
 
             <h3>
-              Late-night arrivals: Haneda wins, but only barely
+              Late-night arrivals: Haneda wins
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Tokyo's rail network shuts down roughly midnight to 5 AM. At Haneda, the last Monorail departs <strong className="text-foreground">23:44</strong> and the last Keikyu train <strong className="text-foreground">23:48</strong>. Miss them, and you have three options: night bus (four departures at <strong className="text-foreground">00:20, 01:00, 01:40, and 02:20 — to Shinjuku and Ikebukuro only</strong>), a taxi, or sleeping at the airport (First Cabin Haneda in T1 is a capsule hotel option). Narita has similar timing but fewer fallback buses, which is why I flatly recommend against landing at Narita after 11:00 PM if you have any flight flexibility.
+              Tokyo's trains stop from around midnight to 5 AM. From Haneda Terminal 3, the last trains into the city in the regular timetable are the <strong className="text-foreground">12:08 AM Keikyu</strong> to Shinagawa and the <strong className="text-foreground">12:10 AM Monorail</strong> to Hamamatsucho, and by the time you get there your connecting line may have finished. Miss them, and the late-night Limousine Bus leaves Terminal 3 at <strong className="text-foreground">12:20, 1:00, 1:40 and 2:20 AM</strong> for Shinjuku and Ikebukuro (¥2,800). Otherwise it's a taxi, or a hotel at the airport: the Royal Park Hotel is inside Terminal 3.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Narita is much further out, so a missed last train means a long, expensive taxi ride or a night near the airport. That's why I recommend against landing at Narita late in the evening if you have any flight flexibility.
             </p>
 
             <h3>
               Luggage volume matters more than people think
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you're traveling with a large suitcase per person plus carry-ons, the "cheapest option" breaks down fast. Keikyu and Monorail trains have luggage racks but they fill up, and moving through Shinagawa or Hamamatsucho with three bags is genuinely unpleasant. The Limousine Bus stores your bags in the underside compartment and drops you at the hotel door. My rule of thumb: 2+ large suitcases per person → Limousine Bus or taxi, regardless of airport. If that's you, a pre-booked fixed-fare car is worth comparing too — I lay out when a car beats the train in my{" "}
+              If you're traveling with a large suitcase per person plus carry-ons, the "cheapest option" breaks down fast. Keikyu and Monorail trains have luggage racks but they fill up, and moving through Shinagawa or Hamamatsucho with three bags is genuinely unpleasant. The Limousine Bus stores your bags in the underside compartment and stops at Shinjuku Station and several big hotels. My rule of thumb: 2+ large suitcases per person → Limousine Bus or taxi, regardless of airport. If that's you, a pre-booked fixed-fare car is worth comparing too — I lay out when a car beats the train in my{" "}
               <Link to="/logistics#train-vs-car" className="text-accent hover:underline">trip logistics guide</Link>.
-            </p>
-
-            <h3>
-              Peak-hour warnings
-            </h3>
-            <p className="text-muted-foreground leading-relaxed mb-8">
-              Narita's peak arrival windows are <strong className="text-foreground">5-8 AM and 4-7 PM on weekdays</strong>, plus Friday afternoons and Sunday evenings. Immigration waits balloon 30-50% during these. Haneda sees similar Tuesday/Wednesday lulls. If you have flight flexibility, a Tuesday or Wednesday mid-morning arrival at either airport gives you the smoothest ride in.
             </p>
 
             {/* Surprise: Narita Wins Sometimes */}
             <div className="section-eyebrow"><span>Section 06 · The Exception</span></div>
             <h2 id="section-exception" className="text-foreground mb-6">
-              When Narita Is Actually Faster (Yes, Really)
+              When Narita Is Almost as Convenient
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Every Tokyo guide writes "Haneda is closer, so always Haneda." That's wrong for one specific scenario: if you're staying in the northeast corner of central Tokyo.
+              "Haneda is closer, so always Haneda" is good advice with one real exception: when you're staying in the northeast corner of central Tokyo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Staying in Ueno, Nippori, Asakusa, or anywhere along the JR Yamanote east arc?</strong> Keisei Skyliner to Nippori is 36 minutes. From Nippori, Ueno is 2 minutes (¥140), Asakusa is 15 minutes (Yamanote to Tawaramachi area). Total airport-to-hotel: about 40-50 minutes.
+              <strong className="text-foreground">Staying in Ueno, Nippori or Asakusa?</strong> The Skyliner runs straight to Nippori and Ueno, with a reserved seat, a place for your suitcase and no change of trains. Asakusa is a few minutes from Ueno on the Ginza Line, and in normal service Keisei's slower Access Express goes direct to Asakusa for ¥1,290.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Haneda to Ueno requires Monorail (13-20 min) plus Yamanote transfer at Hamamatsucho (3 minute wait + 17 min train), totaling <strong className="text-foreground">~45-55 minutes</strong> including transfer friction. The time difference is wash, and Narita (Skyliner at ¥2,470) is cheaper than Haneda (Monorail ¥519 + Yamanote ~¥200 = ¥719, but only if you want to drag luggage through a transfer at 2 PM).
+              From Haneda to Ueno, you take the Monorail and change to the Yamanote or Keihin-Tohoku Line at Hamamatsucho. It's still shorter and much cheaper (<strong className="text-foreground">¥519 plus a short JR ride, against ¥2,470</strong>), but you'll be moving your bags between trains.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              <span className="hl-gold">The practical point: don't automatically pick Haneda if you're staying east-northeast.</span> Do the math for your specific hotel's nearest station.
+              <span className="hl-gold">The practical point: if you're staying in the northeast and the Narita flight is clearly cheaper, take it.</span> The gap on the ground is smaller here than anywhere else in Tokyo.
             </p>
 
             <GuideInsiderNote date="April 2026">
@@ -358,9 +401,9 @@ const NaritaVsHaneda = () => {
                 </thead>
                 <tbody>
                   <tr>
-                    <td className="scenario">Train<span className="tag">Cheapest</span></td>
-                    <td className="bar-cell">¥9,880<span className="meta">(Skyliner×4)</span><span className="bar"><i style={{ width: '100%' }} /></span></td>
-                    <td className="bar-cell win">¥2,076<span className="meta">(Monorail×4)</span><span className="bar"><i style={{ width: '21%' }} /></span></td>
+                    <td className="scenario">Train<span className="tag">Skyliner vs Monorail</span></td>
+                    <td className="bar-cell">¥9,880<span className="meta">(¥2,470×4)</span><span className="bar"><i style={{ width: '100%' }} /></span></td>
+                    <td className="bar-cell win">¥2,076<span className="meta">(¥519×4)</span><span className="bar"><i style={{ width: '21%' }} /></span></td>
                     <td className="savings">¥7,800</td>
                   </tr>
                   <tr>
@@ -372,20 +415,20 @@ const NaritaVsHaneda = () => {
                   <tr>
                     <td className="scenario">Limousine Bus<span className="tag">Hotel-door</span></td>
                     <td className="bar-cell">¥14,400<span className="bar"><i style={{ width: '100%' }} /></span></td>
-                    <td className="bar-cell win">¥5,600<span className="bar"><i style={{ width: '44%' }} /></span></td>
+                    <td className="bar-cell win">¥5,600<span className="bar"><i style={{ width: '39%' }} /></span></td>
                     <td className="savings">¥8,800</td>
                   </tr>
                   <tr>
-                    <td className="scenario">Taxi<span className="tag">One-way only</span></td>
-                    <td className="bar-cell">¥25,000–32,000<span className="bar"><i style={{ width: '100%' }} /></span></td>
-                    <td className="bar-cell win">¥6,000–10,000<span className="bar"><i style={{ width: '28%' }} /></span></td>
-                    <td className="savings">¥19,000–22,000</td>
+                    <td className="scenario">Taxi to Shinjuku<span className="tag">One way, tolls extra</span></td>
+                    <td className="bar-cell">¥31,500–32,500<span className="bar"><i style={{ width: '100%' }} /></span></td>
+                    <td className="bar-cell win">¥9,000<span className="bar"><i style={{ width: '28%' }} /></span></td>
+                    <td className="savings">¥22,500–23,500</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              For most travelers, the round-trip difference is <strong className="text-foreground">¥5,000-8,000 per couple</strong>. If your Narita flight saves you more than that, book it without second-guessing. If it saves less, Haneda is the better choice once you factor in the time cost.
+              By train or bus, the round-trip difference is about <strong className="text-foreground">¥8,000 to ¥9,000 per couple</strong>. If your Narita flight saves you more than that, book it without second-guessing. If it saves less, Haneda is the better choice once you factor in the time cost.
             </p>
 
             <InlineCTA
@@ -401,78 +444,28 @@ const NaritaVsHaneda = () => {
               Frequently Asked Questions
             </h2>
 
-            <div className="faq-block space-y-6 mb-8">
-              <div>
-                <h3 className="text-foreground">
-                  Which airport is better for low-cost carriers (LCCs)?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Narita, by a wide margin. Jetstar Japan flies from Narita Terminal 3, Peach from Narita Terminal 1, and most other Asian LCCs also use Narita. Haneda has occasional LCC service but the international LCC ecosystem is concentrated at Narita. If you're flying an LCC from Bangkok, Singapore, Seoul, or Taipei for under $200, odds are it lands at Narita — plan transit costs accordingly.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-foreground">
-                  Can I fly into one airport and out of the other?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Yes, and it's often smart. A popular combination: fly into Haneda (smooth arrival with jet lag), fly out of Narita (LCC return ticket, or a cheaper flight home). The two airports don't charge any penalty for mixed bookings — it's purely a matter of total flight cost. The only caveat is luggage: you handle it yourself between airports, so plan accordingly.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-foreground">
-                  Is Narita fully English-friendly for first-timers?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Yes. Both airports have excellent English signage, immigration counters with English-speaking staff, and the trains (Skyliner, N'EX, Keikyu, Monorail) all have English announcements and electronic displays. Narita feels slightly larger and more walk-intensive between terminals, but navigation-wise it's on par with Haneda. The Visit Japan Web QR lane is clearly signposted in English at both airports.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-foreground">
-                  What's the best option with heavy luggage?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Airport Limousine Bus at either airport — bags go in the underside compartment, and you step off at your hotel's front door. Haneda's Limousine Bus at ¥1,400 to Shinjuku is one of Tokyo's best travel values. Alternative for long stays: <strong className="text-foreground">Yamato Takkyubin</strong> (bag forwarding) — ship your bags from the airport to your hotel for around ¥2,500 per large suitcase, and travel light on the train. Bags arrive the next day.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-foreground">
-                  When is a taxi actually worth it?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  From Haneda: almost always reasonable for 2+ travelers with luggage, especially at night. ¥6,000-10,000 for a door-to-door ride is competitive with four train tickets plus stress. From Narita: only if you have four travelers going to the same hotel, or if you're arriving past midnight with no late-night bus option to your stay area.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-foreground">
-                  Is Haneda open 24 hours?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Terminal 3 (international) is open 24 hours for transit passengers and arrivals. Food, shops, and most services close around 22:00-23:00, but convenience stores and seating areas stay open. You can legally sleep in the terminal if needed, though First Cabin Haneda in T1 (capsule hotel) is more comfortable if you have a few hours before the first morning train.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-foreground">
-                  Do you offer arrival-day tours or pickup?
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  Yes. For clients who want a low-effort first day, I offer{" "}
-                  <Link to="/tours/custom" className="text-accent hover:underline">
-                    custom tours
-                  </Link>
-                  {" "}built around your arrival time — typically a short neighborhood walk, an early dinner, and an easy evening that keeps you moving without overwhelming jet-lagged senses.{" "}
-                  <Link to="/contact" className="text-accent hover:underline">
-                    Message me
-                  </Link>
-                  {" "}with your flight details and we'll figure out the right shape for your first day.
-                </p>
-              </div>
+            <div className="faq-block space-y-8 mb-8">
+              {faqs.map((f) => (
+                <div key={f.q}>
+                  <h3>{f.q}</h3>
+                  <p className="text-muted-foreground leading-relaxed">{f.a}</p>
+                </div>
+              ))}
             </div>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              Planning a low-effort first day? I offer{" "}
+              <Link to="/tours/custom" className="text-accent hover:underline">
+                custom tours
+              </Link>
+              {" "}built around your arrival time, typically a short neighborhood walk and an early dinner.{" "}
+              <Link to="/contact" className="text-accent hover:underline">
+                Message me
+              </Link>
+              {" "}with your flight details and we'll figure out the right shape for your first day.
+            </p>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-8">
+              Sources, checked December 22–24, 2026: Tokyo Monorail (fares and the Haneda Terminal 3 timetable); Keikyu (IC fares, last trains); Keisei (Skyliner and Access Express fares and times, December 23 service notices); JR East (Narita Express); Airport Limousine (Haneda and Narita timetables, late-night bus); Narita Airport (fixed taxi fares, immigration waits); Haneda Airport (terminal hours, buses, hotels); Tokyo taxi companies' published Haneda flat fares (revised April 20, 2026); Yamato Transport (airport delivery); Digital Agency (Visit Japan Web); GO TOKYO (distances and terminals); Toei Transportation (service status). Fares and times can change, so check the operator before you travel.
+            </p>
             </div>
 
             {/* CTA */}
@@ -510,11 +503,11 @@ const NaritaVsHaneda = () => {
               <div className="sidebar-card">
                 <p className="sb-label">At a Glance</p>
                 <div className="fact-list">
-                  <div><strong>Cheapest transit</strong>Haneda Monorail ¥519</div>
-                  <div><strong>Most LCCs</strong>Narita Terminal 3</div>
-                  <div><strong>Late-night safe</strong>Haneda</div>
+                  <div><strong>Cheapest train</strong>Haneda, Keikyu ¥327 (IC)</div>
+                  <div><strong>Most low-cost airlines</strong>Narita</div>
+                  <div><strong>Late arrivals</strong>Haneda</div>
                   <div><strong>NE Tokyo hotels</strong>Narita Skyliner</div>
-                  <div><strong>Pre-arrival hack</strong>Visit Japan Web</div>
+                  <div><strong>Before you fly</strong>Visit Japan Web</div>
                 </div>
               </div>
             </aside>
@@ -532,14 +525,14 @@ const NaritaVsHaneda = () => {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "BlogPosting",
-            "headline": "Narita vs Haneda: Which Tokyo Airport Is Actually Better in 2026?",
-            "description": "Haneda is closer and cheaper to reach. Narita has more flights and LCCs. A licensed Tokyo guide compares both by cost, time, and arrival-day practicality.",
+            "headline": "Narita vs Haneda: Which Tokyo Airport Is Actually Better in 2027?",
+            "description": "Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics.",
             "author": {
               "@type": "Person",
               "name": "Manabu",
             },
             "datePublished": "2026-04-24",
-            "dateModified": "2026-12-23",
+            "dateModified": "2026-12-24",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -560,56 +553,11 @@ const NaritaVsHaneda = () => {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "Which Tokyo airport is better for low-cost carriers (LCCs)?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Narita by a wide margin. Jetstar Japan flies from Narita Terminal 3, Peach from Narita Terminal 1, and most other Asian LCCs also use Narita. Haneda has limited LCC service.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "Can I fly into Haneda and out of Narita?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Yes. A popular combination is Haneda in (smooth arrival) and Narita out (cheaper LCC return). Airlines don't penalize mixed bookings — it's purely a matter of total flight cost.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "What's the fastest way from Narita to central Tokyo in 2026?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Keisei Skyliner reaches Nippori in 36 minutes and Ueno in 41 minutes for ¥2,470, with departures every 20 minutes. From Nippori, Yamanote Line connects to all central stations within 25 minutes.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "What's the cheapest way from Haneda to Shinjuku?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "The Airport Limousine Bus at ¥1,400 one way, 45 minutes, every 20 minutes — delivering you directly to Shinjuku Station West Exit. Monorail to Hamamatsucho is ¥519 but requires a Yamanote Line transfer.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "How can I cut Japan immigration wait time from 48 minutes to under 5?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Use Visit Japan Web (vjw-lp.digital.go.jp) before your flight to complete immigration and customs declarations online. You'll get a QR code that routes you through an express lane processing in under 5 minutes.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "Is Haneda Airport open 24 hours?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Terminal 3 (international) stays open 24 hours for transit passengers and arrivals. Most shops close around 22:00-23:00, but convenience stores and seating areas remain open. First Cabin Haneda in Terminal 1 offers capsule-hotel accommodation.",
-                },
-              },
-            ],
+            mainEntity: faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
           }),
         }}
       />

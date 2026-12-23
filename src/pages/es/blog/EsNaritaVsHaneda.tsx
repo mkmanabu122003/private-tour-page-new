@@ -87,6 +87,13 @@ const EsNaritaVsHaneda = () => {
                   </p>
                 </div>
 
+                {/* Aviso temporal: quitarlo cuando Keisei, Toei y Keikyu informen de servicio normal. */}
+                <div className="bg-secondary/50 rounded-lg p-5 mb-8" role="note">
+                  <p className="text-muted-foreground leading-relaxed">
+                    <strong className="text-foreground">Trenes con cambios, revisado el 24 de diciembre de 2026:</strong> tras un descarrilamiento en la línea Keisei Oshiage el 23 de diciembre, la línea Toei Asakusa no circula entre Asakusabashi y Oshiage (el tramo incluye la estación de Asakusa) y no hay trenes directos entre las líneas Keisei, Asakusa y Keikyu. Keisei informa que el Access Express solo llega hasta Shin-Kamagaya o Keisei Takasago, y que el Skyliner puede tener retrasos o cancelaciones. Todavía no hay fecha de reapertura. Consulta el estado del servicio de cada operador antes de viajar.
+                  </p>
+                </div>
+
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   Tokio tiene dos aeropuertos internacionales: <strong className="text-foreground">Haneda</strong> (código HND), dentro de la ciudad y junto a la bahía, y <strong className="text-foreground">Narita</strong> (código NRT), en la prefectura vecina de Chiba. Si tu boleto dice solo "Tokio", mira el código: ahí sabrás a cuál llegas.
                 </p>
@@ -262,7 +269,7 @@ const EsNaritaVsHaneda = () => {
           "@type": "BlogPosting",
           headline: "Narita o Haneda: ¿Qué Aeropuerto de Tokio Elegir?",
           datePublished: "2026-12-23",
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es",

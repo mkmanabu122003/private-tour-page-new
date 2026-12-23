@@ -29,4 +29,40 @@ describe("Narita o Haneda (ES)", () => {
     expect(page).not.toContain("¥3,200");
     expect(page).not.toContain("Peach, ZIPAIR, AirAsia, Scoot");
   });
+
+  it("English article has the verified last trains and taxi fares, and none of the old unverified claims", () => {
+    const page = html("/blog/narita-vs-haneda");
+    for (const marker of NOT_FOUND) expect(page).not.toContain(marker);
+    // Operators' pages, December 24, 2026.
+    expect(page).toContain("12:08 AM Keikyu");
+    expect(page).toContain("12:10 AM Monorail");
+    expect(page).toContain("¥31,500–32,500");
+    expect(page).toContain("¥2,410 from Haneda");
+    // Removed: unsourced averages, wrong last trains, a stop the N'EX doesn't serve, old taxi ranges.
+    for (const old of ["48 minutes", "under 5 minutes", "express lane", "23:44", "23:48", "Shinjuku, Ikebukuro, and Yokohama", "¥28,770", "¥6,000", "AirAsia"]) {
+      expect(page).not.toContain(old);
+    }
+  });
+
+  it("English FAQ text and its JSON-LD are the same", () => {
+    const page = html("/blog/narita-vs-haneda");
+    const ld = [...page.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)]
+      .map((m) => JSON.parse(m[1]))
+      .find((d) => d["@type"] === "FAQPage");
+    expect(ld.mainEntity).toHaveLength(8);
+    const text = page
+      .replace(/<script.*?<\/script>/gs, "")
+      .replace(/&#x27;/g, "'")
+      .replace(/&quot;/g, '"')
+      .replace(/&amp;/g, "&");
+    for (const item of ld.mainEntity) {
+      expect(text).toContain(item.name);
+      expect(text).toContain(item.acceptedAnswer.text);
+    }
+  });
+
+  it("both articles carry the dated train disruption notice", () => {
+    expect(html("/blog/narita-vs-haneda")).toContain("checked December 24, 2026");
+    expect(html("/es/blog/narita-vs-haneda")).toContain("revisado el 24 de diciembre de 2026");
+  });
 });
