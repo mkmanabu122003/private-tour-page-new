@@ -162,7 +162,7 @@ const blogPosts: BlogPost[] = [
     slug: "narita-vs-haneda",
     title: "Narita vs Haneda: Which Tokyo Airport Is Better in 2027?",
     description:
-      "Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics.",
+      "Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival logistics.",
     date: "April 24, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",

@@ -49,7 +49,7 @@ const NaritaVsHaneda = () => {
     <Layout>
       <SEO
         title="Narita vs Haneda: Which Tokyo Airport Is Better in 2027?"
-        description="Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics."
+        description="Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival logistics."
         canonicalPath="/blog/narita-vs-haneda"
         hreflang={[
           { lang: "en", path: "/blog/narita-vs-haneda" },
@@ -106,7 +106,7 @@ const NaritaVsHaneda = () => {
               Narita vs Haneda: Which Tokyo Airport Is Actually Better in 2027?
             </h1>
             <p className="mt-6 text-xl text-white/85 leading-relaxed max-w-2xl">
-              Haneda is closer and cheaper to reach. Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics.
+              Haneda is closer and cheaper to reach. Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival logistics.
             </p>
             <div className="mt-7 flex items-center flex-wrap gap-x-1 gap-y-2 text-sm text-white/75">
               <span className="flex items-center gap-2">
@@ -526,7 +526,7 @@ const NaritaVsHaneda = () => {
             "@context": "https://schema.org",
             "@type": "BlogPosting",
             "headline": "Narita vs Haneda: Which Tokyo Airport Is Actually Better in 2027?",
-            "description": "Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival-day logistics.",
+            "description": "Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival logistics.",
             "author": {
               "@type": "Person",
               "name": "Manabu",
