@@ -170,6 +170,7 @@ import EsDondeAlojarseEnTokio from "./pages/es/blog/EsDondeAlojarseEnTokio";
 import EsTokioConPadresMayores from "./pages/es/blog/EsTokioConPadresMayores";
 import EsTokioParaNoAnglohablantes from "./pages/es/blog/EsTokioParaNoAnglohablantes";
 import EsDiaDeLluviaEnTokio from "./pages/es/blog/EsDiaDeLluviaEnTokio";
+import EsTokyoSkytreeVsTorreDeTokio from "./pages/es/blog/EsTokyoSkytreeVsTorreDeTokio";
 // 2026-05-23 batch: Is Hakone Worth Visiting? (from daily brief Routine)
 import IsHakoneWorthVisiting from "./pages/blog/IsHakoneWorthVisiting";
 import EsValelapenaVisitarHakone from "./pages/es/blog/EsValelapenaVisitarHakone";
@@ -373,6 +374,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/tokio-con-padres-mayores" element={<EsTokioConPadresMayores />} />
         <Route path="/es/blog/tokio-para-no-anglohablantes" element={<EsTokioParaNoAnglohablantes />} />
         <Route path="/es/blog/dia-de-lluvia-en-tokio" element={<EsDiaDeLluviaEnTokio />} />
+        <Route path="/es/blog/tokyo-skytree-vs-torre-de-tokio" element={<EsTokyoSkytreeVsTorreDeTokio />} />
         {/* 2026-05-23 batch */}
         <Route path="/blog/is-hakone-worth-visiting" element={<IsHakoneWorthVisiting />} />
         <Route path="/es/blog/vale-la-pena-visitar-hakone" element={<EsValelapenaVisitarHakone />} />

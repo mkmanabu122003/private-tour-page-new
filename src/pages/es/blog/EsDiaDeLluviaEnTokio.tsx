@@ -136,7 +136,8 @@ const EsDiaDeLluviaEnTokio = () => {
                   Miradores (Niveles Interiores)
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground"><GygLink query="Tokyo Skytree" campaign="es-dia-de-lluvia-en-tokio" lang="es">Tokyo Skytree</GygLink>.</strong> Dos niveles de observación (350m y 450m), ambos totalmente cerrados. Incluso con lluvia, las nubes dinámicas crean vistas dramáticas.
+                  <strong className="text-foreground"><GygLink query="Tokyo Skytree" campaign="es-dia-de-lluvia-en-tokio" lang="es">Tokyo Skytree</GygLink>.</strong> Dos niveles de observación (350m y 450m), ambos totalmente cerrados. Incluso con lluvia, las nubes dinámicas crean vistas dramáticas. Si dudas entre las dos torres, mira mi comparación{" "}
+                  <Link to="/es/blog/tokyo-skytree-vs-torre-de-tokio" className="text-accent hover:underline">Tokyo Skytree o Torre de Tokio</Link>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground"><GygLink query="Shibuya Sky" campaign="es-dia-de-lluvia-en-tokio" lang="es">Shibuya Sky</GygLink>.</strong> El nivel inferior interior permanece abierto incluso cuando el techo exterior cierra por clima.
