@@ -13,7 +13,7 @@ const TokyoCherryBlossomGuide = () => {
     <Layout>
       <SEO
         title="Tokyo Cherry Blossoms 2027: When to Go & Best Spots"
-        description="Planning Tokyo cherry blossoms in 2027? Typical bloom dates, when forecasts come out, and a licensed guide's 7 best spots with fees and booking rules."
+        description="Tokyo cherry blossoms 2027: the first forecast, average bloom dates, and a licensed guide's 7 best spots with fees and booking rules."
         canonicalPath="/blog/tokyo-cherry-blossom-guide"
         breadcrumbs={[
           { name: "Home", path: "/" },
@@ -67,7 +67,7 @@ const TokyoCherryBlossomGuide = () => {
               When Will Cherry Blossoms Bloom in Tokyo in 2027?
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              No one can give you exact 2027 dates yet. The private weather companies publish their first forecasts in winter: in the 2026 season, Japan Meteorological Corporation released its first one in mid-December 2025, Weathernews followed in early January, and the Japan Weather Association (tenki.jp) in late January. Until then, the best planning tool is the Japan Meteorological Agency's long-term average and the last few years.
+              The first 2027 forecast is out. On December 17, 2026, Japan Meteorological Corporation, a private weather company, predicted <strong className="text-foreground">first bloom around March 19 and full bloom around March 27</strong> for Tokyo, a few days earlier than average. Its next update is due on January 5, 2027, and other companies usually publish theirs in January. A forecast this early can still move by several days, so compare it with the Japan Meteorological Agency's long-term average and the last few years:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
               <li><strong>Average first bloom (開花):</strong> March 24 (JMA normal, 1991–2020, measured on the sample tree at Yasukuni Shrine)</li>
@@ -78,7 +78,7 @@ const TokyoCherryBlossomGuide = () => {
               <li><strong>2023:</strong> first bloom March 14, full bloom March 22</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              As you can see, full bloom has landed anywhere from March 22 to April 4 in recent years. If you're booking flights now, <strong>a stay that covers roughly March 25 to April 5</strong> gives you the best odds of seeing the trees at or near their peak. Arrive later and you'll likely catch the petal fall, which is still beautiful, especially with petals floating on rivers and ponds.
+              As you can see, full bloom has landed anywhere from March 22 to April 4 in recent years. If you're booking flights now, <strong>a stay that covers roughly March 25 to April 5</strong> gives you the best odds of seeing the trees at or near their peak, whether the bloom follows the early forecast or the average. Arrive later and you'll likely catch the petal fall, which is still beautiful, especially with petals floating on rivers and ponds. For the rest of the month's weather and events, see my <Link to="/blog/tokyo-in-march" className="text-accent hover:underline">Tokyo in March guide</Link>.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong>Important:</strong> Different tree varieties bloom at different times. Shinjuku Gyoen, for example, has double-flowered varieties that bloom from early to late April, so you can still see cherry blossoms there after the main season.
@@ -292,7 +292,7 @@ const TokyoCherryBlossomGuide = () => {
               <div>
                 <h3>When is the best time to see cherry blossoms in Tokyo in 2027?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  The 2027 forecasts aren't out yet; the first ones usually appear between mid-December and late January. On average, Tokyo's trees start blooming around March 24 and reach full bloom around March 31, and in recent years full bloom has fallen between March 22 and April 4. A stay covering about March 25 to April 5 gives you the best odds.
+                  The first 2027 forecast, published by Japan Meteorological Corporation on December 17, 2026, expects first bloom around March 19 and full bloom around March 27. The averages are March 24 and March 31, and in recent years full bloom has fallen between March 22 and April 4. Until the forecasts settle, a stay covering about March 25 to April 5 gives you the best odds.
                 </p>
               </div>
               <div>
@@ -332,14 +332,14 @@ const TokyoCherryBlossomGuide = () => {
         "@context": "https://schema.org", "@type": "BlogPosting",
         headline: "Tokyo Cherry Blossoms 2027: When to Go and a Local Guide's Ranking of the Best Spots",
         datePublished: "2026-03-22",
-        dateModified: "2026-12-04",
+        dateModified: "2026-12-24",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" }
       })}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
-          { "@type": "Question", name: "When is the best time to see cherry blossoms in Tokyo in 2027?", acceptedAnswer: { "@type": "Answer", text: "The 2027 forecasts aren't out yet; the first ones usually appear between mid-December and late January. On average, Tokyo's trees start blooming around March 24 and reach full bloom around March 31, and in recent years full bloom has fallen between March 22 and April 4. A stay covering about March 25 to April 5 gives you the best odds." }},
+          { "@type": "Question", name: "When is the best time to see cherry blossoms in Tokyo in 2027?", acceptedAnswer: { "@type": "Answer", text: "The first 2027 forecast, published by Japan Meteorological Corporation on December 17, 2026, expects first bloom around March 19 and full bloom around March 27. The averages are March 24 and March 31, and in recent years full bloom has fallen between March 22 and April 4. Until the forecasts settle, a stay covering about March 25 to April 5 gives you the best odds." }},
           { "@type": "Question", name: "Are cherry blossoms free to see in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Most spots are free, including Meguro River, Chidorigafuchi, Ueno Park, Sumida River, and Yanaka Cemetery. Shinjuku Gyoen charges ¥500 for adults and Rikugien ¥300 by day; Rikugien's spring night viewing needs a separate ticket." }},
           { "@type": "Question", name: "What if I miss peak bloom?", acceptedAnswer: { "@type": "Answer", text: "The petal fall right after full bloom is arguably more photogenic. Shinjuku Gyoen has late-blooming varieties that peak around mid-April." }},
           { "@type": "Question", name: "Where is the least crowded cherry blossom spot in Tokyo?", acceptedAnswer: { "@type": "Answer", text: "Yanaka Cemetery is the best-kept secret. The main path has magnificent old trees with far fewer crowds than Ueno or Meguro." }}

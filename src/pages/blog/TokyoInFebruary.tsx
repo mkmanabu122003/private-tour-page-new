@@ -222,6 +222,12 @@ const TokyoInFebruary = () => {
                   <Link to="/blog/sumo-in-tokyo" className="text-accent hover:underline">sumo in Tokyo guide</Link>
                   {" "}explains tickets and what else you can see in Ryogoku.
                 </p>
+                <h3>Staying into March?</h3>
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  My{" "}
+                  <Link to="/blog/tokyo-in-march" className="text-accent hover:underline">Tokyo in March guide</Link>
+                  {" "}has the first 2027 cherry blossom forecast and the month's festival dates.
+                </p>
 
                 <InlineCTA
                   message="Visiting Tokyo in February? It's outside my cherry blossom and autumn leaves peak seasons, so the regular tour prices apply."
@@ -269,7 +275,7 @@ const TokyoInFebruary = () => {
           "@type": "BlogPosting",
           headline: "Tokyo in February 2027: Weather, Events and What's On",
           datePublished: "2026-12-18",
-          dateModified: "2026-12-19",
+          dateModified: "2026-12-24",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-in-february" },

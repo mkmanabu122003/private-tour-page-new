@@ -102,7 +102,7 @@ const blogPosts: BlogPost[] = [
     slug: "tokyo-cherry-blossom-guide",
     title: "Tokyo Cherry Blossoms 2027: When to Go & Best Spots",
     description:
-      "Planning Tokyo cherry blossoms in 2027? Typical bloom dates, when forecasts come out, and a licensed guide's 7 best spots with fees and booking rules.",
+      "Tokyo cherry blossoms 2027: the first forecast, average bloom dates, and a licensed guide's 7 best spots with fees and booking rules.",
     date: "March 22, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
@@ -748,6 +748,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
+  },
+  {
+    slug: "tokyo-in-march",
+    title: "Tokyo in March 2027: Weather, Cherry Blossoms & Events",
+    description:
+      "Average weather, the first 2027 cherry blossom forecast, the three-day weekend, the Tokyo Marathon and festival dates, with a licensed guide's advice on which week to pick.",
+    date: "December 24, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
   },
   {
     slug: "tokyo-skytree-vs-tokyo-tower",

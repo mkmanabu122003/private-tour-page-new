@@ -13,7 +13,7 @@ const EsCerezosEnFlorTokio = () => {
     <Layout>
       <SEO
         title="Cerezos en Flor en Tokio 2027: Cuándo Ir y Mejores Lugares"
-        description="¿Planeas ver los cerezos de Tokio en 2027? Fechas habituales de floración, cuándo salen los pronósticos y los 7 mejores lugares con precios y reservas."
+        description="Cerezos en Tokio 2027: el primer pronóstico, las fechas promedio de floración y los 7 mejores lugares según un guía, con precios y reservas."
         canonicalPath="/es/blog/cerezos-en-flor-tokio"
         breadcrumbs={[
           { name: "Inicio", path: "/es" },
@@ -66,7 +66,7 @@ const EsCerezosEnFlorTokio = () => {
               ¿Cuándo Florecerán los Cerezos en Tokio en 2027?
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Todavía nadie puede darte fechas exactas para 2027. Las empresas privadas de meteorología publican sus primeros pronósticos en invierno: en la temporada 2026, Japan Meteorological Corporation sacó el primero a mediados de diciembre de 2025, Weathernews a principios de enero y la Japan Weather Association (tenki.jp) a finales de enero. Mientras tanto, la mejor herramienta para planificar es el promedio de la Agencia Meteorológica de Japón (JMA) y lo que pasó en los últimos años.
+              Ya salió el primer pronóstico de 2027. El 17 de diciembre de 2026, la empresa privada Japan Meteorological Corporation anunció para Tokio <strong className="text-foreground">la primera floración hacia el 19 de marzo y la plena floración hacia el 27 de marzo</strong>, unos días antes del promedio. Su próxima actualización está prevista para el 5 de enero de 2027, y otras empresas suelen publicar la suya en enero. Con tanta anticipación, las fechas todavía pueden moverse varios días, así que compáralas con el promedio de la Agencia Meteorológica de Japón (JMA) y con lo que pasó en los últimos años:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
               <li><strong>Primera floración promedio (開花):</strong> 24 de marzo (valor normal de la JMA, 1991–2020, medido en el árbol de referencia del santuario Yasukuni)</li>
@@ -237,7 +237,7 @@ const EsCerezosEnFlorTokio = () => {
               <div>
                 <h3>¿Cuándo es la mejor época para ver cerezos en flor en Tokio en 2027?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Los pronósticos de 2027 todavía no han salido; los primeros suelen aparecer entre mediados de diciembre y finales de enero. En promedio, los cerezos de Tokio empiezan a florecer hacia el 24 de marzo y llegan a plena floración hacia el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Una estadía del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades.
+                  El primer pronóstico de 2027, que Japan Meteorological Corporation publicó el 17 de diciembre de 2026, espera la primera floración hacia el 19 de marzo y la plena floración hacia el 27 de marzo. Los promedios son el 24 y el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Mientras los pronósticos se afinan, una estadía del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades.
                 </p>
               </div>
               <div>
@@ -277,7 +277,7 @@ const EsCerezosEnFlorTokio = () => {
         "@context": "https://schema.org", "@type": "BlogPosting",
         headline: "Cerezos en Flor en Tokio 2027: Cuándo Ir y los Mejores Lugares Según un Guía Local",
         datePublished: "2026-03-22",
-        dateModified: "2026-12-04",
+        dateModified: "2026-12-24",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
         inLanguage: "es"
@@ -285,7 +285,7 @@ const EsCerezosEnFlorTokio = () => {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "FAQPage",
         mainEntity: [
-          { "@type": "Question", name: "¿Cuándo es la mejor época para ver cerezos en flor en Tokio en 2027?", acceptedAnswer: { "@type": "Answer", text: "Los pronósticos de 2027 todavía no han salido; los primeros suelen aparecer entre mediados de diciembre y finales de enero. En promedio, los cerezos de Tokio empiezan a florecer hacia el 24 de marzo y llegan a plena floración hacia el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Una estadía del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades." }},
+          { "@type": "Question", name: "¿Cuándo es la mejor época para ver cerezos en flor en Tokio en 2027?", acceptedAnswer: { "@type": "Answer", text: "El primer pronóstico de 2027, que Japan Meteorological Corporation publicó el 17 de diciembre de 2026, espera la primera floración hacia el 19 de marzo y la plena floración hacia el 27 de marzo. Los promedios son el 24 y el 31 de marzo, y en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Mientras los pronósticos se afinan, una estadía del 25 de marzo al 5 de abril aproximadamente te da las mejores probabilidades." }},
           { "@type": "Question", name: "¿Es gratis ver los cerezos en flor en Tokio?", acceptedAnswer: { "@type": "Answer", text: "La mayoría de los lugares son gratuitos, incluidos el río Meguro, Chidorigafuchi, el parque Ueno, el río Sumida y el cementerio de Yanaka. Shinjuku Gyoen cobra ¥500 a los adultos y Rikugien ¥300 de día; la visita nocturna de primavera de Rikugien requiere una entrada aparte." }},
           { "@type": "Question", name: "¿Y si no llego a la plena floración?", acceptedAnswer: { "@type": "Answer", text: "La caída de pétalos justo después de la plena floración es igual de fotogénica. Shinjuku Gyoen tiene variedades tardías que florecen hacia mediados de abril." }},
           { "@type": "Question", name: "¿Cuál es el lugar menos masificado para ver cerezos en Tokio?", acceptedAnswer: { "@type": "Answer", text: "El cementerio de Yanaka es el secreto mejor guardado. El camino principal tiene cerezos magníficos con mucha menos gente que Ueno o Meguro." }}
