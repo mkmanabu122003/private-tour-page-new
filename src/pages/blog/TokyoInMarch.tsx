@@ -91,7 +91,7 @@ const TokyoInMarch = () => {
                   March changes more than any other month in Tokyo. In the first week the last <strong className="text-foreground">plum blossoms</strong> are still out and evenings are cold. By the last week, people are laying picnic sheets under the cherry trees.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  I've used official sources for the weather, daylight and holidays, and each organizer's own pages for events. Where a 2027 date wasn't published when I checked in December 2026, I say so.
+                  I've used official sources for the weather, daylight and holidays, and the organizers' own pages or official city and tourism sites for events. Where a 2027 date wasn't published when I checked in December 2026, I say so.
                 </p>
 
                 {/* Section 01 */}
@@ -108,7 +108,7 @@ const TokyoInMarch = () => {
                   {" "}has ideas. Snow is rare but not impossible: the normals count 1.4 days with snowfall.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The days get about 65 minutes longer between the start and end of the month. These are the National Astronomical Observatory of Japan's times for Tokyo in 2027:
+                  The days get more than an hour longer between the start and end of the month. These are the National Astronomical Observatory of Japan's times for Tokyo in 2027:
                 </p>
                 <div className="overflow-x-auto mb-4">
                   <table className="cost-table">
@@ -225,12 +225,12 @@ const TokyoInMarch = () => {
 
                 <h3>Fire-walking at Mt. Takao (second Sunday of March)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Takaosan Yakuoin, the temple on Mt. Takao, holds its <strong className="text-foreground">Hiwatari-sai</strong> (火渡り祭) on the second Sunday of March every year, which is March 14 in 2027. Mountain monks pray around a large bonfire, then walk barefoot over the embers, and the public can follow them. In 2026 it began at 1:00 PM in the open square at the foot of the mountain, about 5 minutes on foot from Takaosanguchi Station on the Keio Line. The temple asks people who walk not to wear synthetic fabrics such as polyester, because sparks can burn holes in them.
+                  Takaosan Yakuoin, the temple on Mt. Takao, holds its <strong className="text-foreground">Hiwatari-sai</strong> (火渡り祭) on the second Sunday of March every year, which is March 14 in 2027. Mountain monks pray around a large bonfire, then walk barefoot over the embers, and the public can follow them. In 2026 the temple handed out wristbands from 9:00 AM to the first 1,000 people who wanted to walk, and the ceremony began at 1:00 PM in the open square at the foot of the mountain, about 5 minutes on foot from Takaosanguchi Station on the Keio Line. The temple asks people who walk not to wear synthetic fabrics such as polyester, because sparks can burn holes in them.
                 </p>
 
                 <h3>Golden Dragon Dance at Senso-ji (March 18)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Senso-ji traces its founding to March 18, 628, when two fishermen are said to have pulled a statue of Kannon from the Sumida River. Every March 18 the temple marks the day with a procession of monks along Nakamise and a service at 2:00 PM, and the <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), the Golden Dragon Dance, is performed in the temple grounds. The dragon is 18 meters long. Performance times for 2027 weren't posted yet when I checked. My{" "}
+                  Senso-ji traces its founding to March 18, 628, when two fishermen are said to have pulled a statue of Kannon from the Sumida River. Every March 18 the temple marks the day, normally with a procession of monks along Nakamise and a service at 2:00 PM, and the <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), the Golden Dragon Dance, is performed in the temple grounds. The dragon is 18 meters long. Performance times for 2027 weren't posted yet when I checked. My{" "}
                   <Link to="/blog/asakusa-guide" className="text-accent hover:underline">Asakusa guide</Link>
                   {" "}helps you fill the rest of the day.
                 </p>
