@@ -33,7 +33,7 @@ const EsValelapenaVisitarHakone = () => {
           eyebrow="Ayuda en la Decisión"
           title="¿Vale la pena visitar Hakone? La respuesta honesta de un guía oficial"
           subtitle="Después de más de 50 tours en Hakone, te digo cuándo merece el día y cuándo es mejor elegir otro destino."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -285,7 +285,7 @@ const EsValelapenaVisitarHakone = () => {
 
                 <h3>Usa el Hakone Free Pass</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El Hakone Free Pass de Odakyu (alrededor de ¥6.100 desde Shinjuku por 2 días) cubre ida y vuelta del Romancecar, el ferrocarril Hakone Tozan completo, el teleférico, el barco pirata y la mayoría de autobuses locales. Si haces más de uno o dos desplazamientos internos, se paga solo.
+                  El Hakone Free Pass de Odakyu (¥7.100 por adulto desde Shinjuku por 2 días) cubre la ida y vuelta en los trenes regulares de Odakyu, el tren y el funicular Hakone Tozan, el teleférico, el barco pirata y los autobuses locales designados. No cubre el suplemento del expreso Romancecar, que cuesta ¥1.200 más por trayecto (¥1.150 en línea). Para el circuito completo de abajo, el pase sale más barato que comprar cada billete por separado.
                 </p>
 
                 <h3>La ruta óptima (sentido antihorario desde Hakone-Yumoto)</h3>
@@ -370,7 +370,7 @@ const EsValelapenaVisitarHakone = () => {
               description: "Un guía oficial de Tokio comparte la perspectiva de más de 50 tours en Hakone: cuándo merece la excursión y cuándo elegir Kawaguchiko, Kamakura o Nikko en su lugar.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-23",
-              dateModified: "2026-05-23",
+              dateModified: "2026-12-25",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/vale-la-pena-visitar-hakone" },
             }),
