@@ -30,7 +30,7 @@ const EsItinerarioTokio5Dias = () => {
         imageAlt="Cruce de Shibuya, itinerario de 5 días por Tokio"
         eyebrow="Planifica tu Viaje"
         title="Itinerario Tokio 5 Días: La Ruta Que Yo Haría Como Guía"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -215,7 +215,7 @@ const EsItinerarioTokio5Dias = () => {
               Opción B: Hakone (Monte Fuji y aguas termales)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si quieres ver el Monte Fuji y relajarte en aguas termales, Hakone es tu excursión. El <strong className="text-foreground">Hakone Free Pass</strong> (unos 6.100 yenes) incluye el tren desde Shinjuku y todos los transportes dentro de Hakone: teleférico, barco pirata por el lago Ashi y autobús. En un día claro, las vistas del Fuji desde Owakudani son espectaculares. Para una guía detallada de esta excursión, lee mi artículo sobre{" "}
+              Si quieres ver el Monte Fuji y relajarte en aguas termales, Hakone es tu excursión. El <strong className="text-foreground">Hakone Free Pass</strong> (7.100 yenes por adulto, 2 días) incluye la ida y vuelta desde Shinjuku en tren regular y los principales transportes dentro de Hakone: teleférico, barco pirata por el lago Ashi y autobuses designados. En un día claro, las vistas del Fuji desde Owakudani son espectaculares. Para una guía detallada de esta excursión, lee mi artículo sobre{" "}
               <Link to="/es/blog/monte-fuji-se-ve-desde-tokio" className="text-accent hover:underline">
                 cómo ver el Monte Fuji desde Tokio
               </Link>.
@@ -357,6 +357,7 @@ const EsItinerarioTokio5Dias = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
+            "dateModified": "2026-12-25",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
