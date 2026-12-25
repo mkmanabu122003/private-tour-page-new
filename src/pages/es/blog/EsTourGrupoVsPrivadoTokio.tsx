@@ -12,7 +12,7 @@ const EsTourGrupoVsPrivadoTokio = () => {
     <Layout>
       <SEO
         title="Tour en Grupo vs Privado en Tokio: ¿Cuál Ahorra Tiempo, Dinero o Estrés?"
-        description="Tour en grupo ¥3.000–5.000/persona, privado ¥40.000–80.000/grupo. Un guía oficial de Tokio explica cuándo el grupo gana — y los 4 viajes donde solo el privado funciona."
+        description="Tour en grupo ¥3.000–5.000/persona, privado ¥45.000–90.000/grupo. Un guía oficial de Tokio explica cuándo el grupo gana — y los 4 viajes donde solo el privado funciona."
         canonicalPath="/es/blog/tour-grupo-vs-privado-tokio"
         hreflang={[
           { lang: "en", path: "/blog/group-vs-private-tour-tokyo" },
@@ -33,7 +33,7 @@ const EsTourGrupoVsPrivadoTokio = () => {
           eyebrow="Ayuda en la Decisión"
           title="Tour en Grupo vs Privado en Tokio: La Comparación Honesta"
           subtitle="Un guía oficial de Tokio que opera ambos formatos explica dónde gana cada uno y los 4 viajes donde el privado es la única opción real."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -55,7 +55,7 @@ const EsTourGrupoVsPrivadoTokio = () => {
                   <p className="qd-eyebrow">Veredicto rápido</p>
                   <h2>Si son 3 o más personas, el privado casi siempre tiene más sentido del que sugiere la matemática.</h2>
                   <p>
-                    <span className="hl-gold">Los tours en grupo parecen más baratos por persona, pero cuestan flexibilidad, ritmo y profundidad.</span> Los tours privados parecen caros, pero divididos entre 3-4 personas a menudo quedan a ¥1.000–2.000/persona de un tour en grupo — para una experiencia completamente distinta.
+                    <span className="hl-gold">Los tours en grupo parecen más baratos por persona, pero cuestan flexibilidad, ritmo y profundidad.</span> Los tours privados parecen caros, pero con 4 personas un tour de medio día sale a unos ¥11.250–13.750 por persona — para una experiencia completamente distinta.
                   </p>
                   <p>
                     Abajo: la matemática real, lo que cedes en cada formato y las cuatro situaciones donde el privado es la única opción realista.
@@ -105,10 +105,10 @@ const EsTourGrupoVsPrivadoTokio = () => {
                   Los precios típicos de tours en grupo en Tokio son <strong className="text-foreground">¥3.000–5.000 por persona</strong> para medio día (3-4 horas) y <strong className="text-foreground">¥6.000–12.000 por persona</strong> para experiencias de día completo en grupo.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Los precios de tour privado en Tokio son <strong className="text-foreground">¥40.000–50.000 por grupo</strong> para medio día y <strong className="text-foreground">¥60.000–80.000 por grupo</strong> para día completo. Ver mi <Link to="/es/blog/cuanto-cuesta-guia-privado-tokio" className="text-accent hover:underline">desglose completo del costo de guía privado en Tokio</Link>.
+                  Los precios de tour privado en Tokio son <strong className="text-foreground">¥45.000–55.000 por grupo</strong> para medio día y <strong className="text-foreground">¥70.000–90.000 por grupo</strong> para día completo. Ver mi <Link to="/es/blog/cuanto-cuesta-guia-privado-tokio" className="text-accent hover:underline">desglose completo del costo de guía privado en Tokio</Link>.
                 </p>
                 <blockquote className="pull-quote">
-                  Con 4 personas, el privado cuesta aproximadamente 2,5 veces más por persona — pero obtienes el doble de tiempo en cada lugar y cero desconocidos.
+                  Con 4 personas, el privado cuesta aproximadamente el triple por persona — pero obtienes el doble de tiempo en cada lugar y cero desconocidos.
                 </blockquote>
 
                 {/* Sección 03 */}
@@ -190,7 +190,7 @@ const EsTourGrupoVsPrivadoTokio = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuál es el tour privado más barato en Tokio?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Los tours privados de medio día arrancan en ¥40.000 por grupo. Con 4 personas son ¥10.000 cada uno — competitivo con un tour en grupo de día completo.
+                      Los tours privados de medio día arrancan en ¥45.000 por grupo. Con 4 personas son ¥11.250 cada uno — competitivo con un tour en grupo de día completo.
                     </p>
                   </div>
                   <div>
@@ -238,7 +238,7 @@ const EsTourGrupoVsPrivadoTokio = () => {
               description: "Un guía oficial de Tokio compara tours en grupo y privados: precio real, qué pierdes en el grupo y los 4 viajes donde el privado es la única opción real.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-26",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/tour-grupo-vs-privado-tokio" },
             }),

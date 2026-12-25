@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
+import { customTokyoRates } from "@/data/bookingRules";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
@@ -11,8 +12,8 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
   return (
     <Layout>
       <SEO
-        title="Guía Privado en Tokio: Precios ¥40,000–¥80,000 (2026)"
-        description="Medio día ¥40,000–50,000, día completo ¥60,000–80,000 por grupo. Un guía con licencia oficial explica qué incluye y cómo elegir bien."
+        title="Guía Privado en Tokio: Precios ¥45,000–¥90,000 (2026)"
+        description="Medio día ¥45,000–55,000, día completo ¥70,000–90,000 por grupo. Un guía con licencia oficial explica qué incluye y cómo elegir bien."
         canonicalPath="/es/blog/cuanto-cuesta-guia-privado-tokio"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-private-tour-guide-cost" },
@@ -55,11 +56,11 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
 
             {/* Respuesta directa */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Un guía privado en Tokio cuesta entre ¥40,000 y ¥50,000 por grupo para un tour de medio día, y entre ¥50,000 y ¥80,000 para un día completo. Son precios por grupo, no por persona. Una familia de cuatro paga lo mismo que una pareja.
+              Un guía privado en español en Tokio cuesta entre ¥45,000 y ¥55,000 por grupo para un tour de medio día, y entre ¥70,000 y ¥90,000 para un día completo, incluidas las excursiones fuera de la ciudad. Son precios por grupo, no por persona. Una familia de cuatro paga lo mismo que una pareja.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               {/* <!-- VERIFIED: 1 EUR ≈ 182 JPY, 1 USD ≈ 160 JPY as of March 2026. Checked: 2026-03-14 --> */}
-              En euros, eso equivale aproximadamente a entre 220 y 275 euros por grupo (medio día) y entre 330 y 440 euros por grupo (día completo). En dólares, entre 250 y 315 USD (medio día).
+              En euros, eso equivale aproximadamente a entre 245 y 300 euros por grupo (medio día) y entre 385 y 495 euros por grupo (día completo). En dólares, entre 280 y 345 USD (medio día).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Escribo esto como guía que hace este trabajo cada día en Tokio, no como alguien que te redirige a una plataforma de reservas para llevarse una comisión. Voy a ser completamente transparente con los números, incluyendo mis propias tarifas, para que puedas tomar una decisión informada.
@@ -115,9 +116,9 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border bg-secondary/20">
                   <div className="p-4 border-r border-border">Guía independiente con licencia</div>
-                  <div className="p-4 border-r border-border">¥40,000-80,000/grupo</div>
-                  <div className="p-4 border-r border-border">~220-440 EUR/grupo</div>
-                  <div className="p-4 border-r border-border">1-8 personas</div>
+                  <div className="p-4 border-r border-border">¥45,000-90,000/grupo</div>
+                  <div className="p-4 border-r border-border">~245-495 EUR/grupo</div>
+                  <div className="p-4 border-r border-border">1-6 personas</div>
                   <div className="p-4">Itinerario personalizado, profundidad cultural, planificación previa</div>
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
@@ -216,14 +217,14 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
               Tamaño del Grupo (Tarifa Plana)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La mayoría de guías privados cobramos por grupo, no por persona. Para un grupo de cuatro pagando ¥45,000 por un tour, son ¥11,250 por persona. Para una pareja, ¥22,500 cada uno. Cuanto más grande el grupo, más rentable resulta.
+              La mayoría de guías privados cobramos por grupo, no por persona. Para un grupo de cuatro pagando ¥50,000 por un tour, son ¥12,500 por persona. Para una pareja, ¥25,000 cada uno. Cuanto más grande el grupo, más rentable resulta.
             </p>
 
             <h3>
               Duración
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Tours de medio día (3-4 horas) en Tokio central: ¥40,000-50,000 por grupo. Día completo (6-8 horas): ¥60,000-80,000. Excursiones a{" "}
+              Tours de medio día (3-4 horas) en Tokio central: ¥45,000-55,000 por grupo. Día completo (6-8 horas): ¥70,000-80,000. Excursiones a{" "}
               <Link to="/es/tours/hakone-day-trip" className="text-accent hover:underline">
                 Hakone
               </Link>
@@ -235,7 +236,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
               <Link to="/es/tours/nikko-day-trip" className="text-accent hover:underline">
                 Nikko
               </Link>
-              : ¥70,000-80,000 por las horas extra y la logística de transporte.
+              : ¥90,000 por las horas extra y la logística de transporte.
             </p>
 
             <h3>
@@ -276,7 +277,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 <strong className="text-foreground">Primer viaje a Japón con pocos días:</strong> Si tienes 3-5 días en Tokio, cada hora cuenta. Un guía elimina el tiempo que pasarías descifrando el mapa del metro, caminando en la dirección equivocada y esperando en sitios turísticos que no merecen tanto tiempo.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Grupos de 3+ personas:</strong> A ¥45,000 por grupo, una familia de cuatro paga ¥11,250 cada uno (unos 62 EUR). Comparable a un tour grupal pero con experiencia totalmente personalizada.
+                <strong className="text-foreground">Grupos de 3+ personas:</strong> A ¥50,000 por grupo, una familia de cuatro paga ¥12,500 cada uno (unos 69 EUR). Comparable a un tour grupal pero con experiencia totalmente personalizada.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Amantes de la gastronomía:</strong> La mejor comida de Tokio está en sitios sin carta en inglés, en sótanos y callejones estrechos. Un guía te abre puertas que son genuinamente difíciles de encontrar solo.
@@ -294,7 +295,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 <strong className="text-foreground">Te defiendes bien en inglés:</strong> Si el idioma no es una barrera, tendrás más opciones y precios algo menores
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Presupuesto ajustado:</strong> Esos ¥40,000-80,000 pueden financiar varios días de comida, transporte y alojamiento. No voy a intentar convencerte de algo que no necesitas
+                <strong className="text-foreground">Presupuesto ajustado:</strong> Esos ¥45,000-90,000 pueden financiar varios días de comida, transporte y alojamiento. No voy a intentar convencerte de algo que no necesitas
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Disfrutas perderte:</strong> Si tu estilo de viaje es improvisar y descubrir por tu cuenta, un tour guiado puede sentirse restrictivo
@@ -379,11 +380,11 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 .
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Tours personalizados:</strong> Desde{" "}
+                <strong className="text-foreground">Tours personalizados por Tokio:</strong>{" "}
                 <Link to="/es/tours/custom" className="text-accent hover:underline">
-                  ¥10,000~ por hora
+                  {customTokyoRates("es")}
                 </Link>
-                . Tú diseñas el día, yo me encargo de la ejecución.
+                {" "}por grupo. Tú diseñas el día, yo me encargo de la ejecución.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Temporada alta:</strong> en fechas de cerezos (20 mar – 10 abr) y hojas de otoño (15 nov – 5 dic) los precios suben un 15%.
@@ -470,7 +471,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                     ¿Los guías privados en Tokio ofrecen paquetes cerrados?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Algunos sí, pero la mayoría de guías independientes con licencia como yo ofrecemos tours privados flexibles en lugar de paquetes fijos. Tú me dices tus intereses, duración y presupuesto, y yo diseño un itinerario a medida. Los "paquetes turísticos de Tokio" que ves anunciados online suelen ser combinaciones de varias paradas como Asakusa + Tsukiji (¥50,000), una excursión de un día a Kamakura (¥90,000), o un tour de día completo por los puntos clave de Tokio (¥60,000-80,000). Con un guía independiente puedes combinarlos libremente.
+                    Algunos sí, pero la mayoría de guías independientes con licencia como yo ofrecemos tours privados flexibles en lugar de paquetes fijos. Tú me dices tus intereses, duración y presupuesto, y yo diseño un itinerario a medida. Los "paquetes turísticos de Tokio" que ves anunciados online suelen ser combinaciones de varias paradas como Asakusa + Tsukiji (¥50,000), una excursión de un día a Kamakura (¥90,000), o un tour de día completo por los puntos clave de Tokio (¥70,000-80,000). Con un guía independiente puedes combinarlos libremente.
                   </p>
                 </div>
                 <div>
@@ -478,7 +479,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                     ¿Sale más rentable un tour de medio día o de día completo en Tokio?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    La tarifa por hora baja en los tours de día completo. Medio día (3-4 horas) a ¥40,000-50,000 equivale a unos ¥10,000-13,000/hora. Día completo (7-8 horas) a ¥60,000-80,000 se acerca a ¥7,500-10,000/hora. Para quienes visitan Tokio por primera vez, suelo recomendar el día completo: cubres más terreno y la ciudad cobra más sentido cuando has visto varios barrios en contexto. Los tours de medio día funcionan mejor cuando tienes un objetivo concreto (una zona, una experiencia) o tiempo limitado.
+                    La tarifa por hora baja en los tours de día completo. Medio día (3-4 horas) a ¥50,000-55,000 equivale a unos ¥13,800-16,700/hora. Día completo (6-8 horas) a ¥70,000-80,000 baja a unos ¥10,000-11,700/hora. Para quienes visitan Tokio por primera vez, suelo recomendar el día completo: cubres más terreno y la ciudad cobra más sentido cuando has visto varios barrios en contexto. Los tours de medio día funcionan mejor cuando tienes un objetivo concreto (una zona, una experiencia) o tiempo limitado.
                   </p>
                 </div>
                 <div>
@@ -486,7 +487,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                     ¿Cuál es la diferencia entre un tour privado estándar y un tour de lujo en Tokio?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Los tours privados estándar con guía licenciado (¥40,000-80,000 por grupo) cubren todo lo que la mayoría de viajeros realmente necesita: un guía hispanohablante con conocimiento profundo, rutas personalizadas, contexto cultural y planificación previa al viaje. Los servicios de concierge de lujo (¥80,000+ por grupo, a menudo ¥150,000+) suelen añadir un coche con chófer, reservas en restaurantes exclusivos y acceso privado a museos. Para la mayoría de visitantes, el nivel estándar ofrece el 90% de la experiencia a la mitad del precio. El nivel de lujo tiene sentido sobre todo si quieres cero logística o tienes peticiones muy específicas de alta gama.
+                    Los tours privados estándar con guía licenciado (¥45,000-90,000 por grupo) cubren todo lo que la mayoría de viajeros realmente necesita: un guía hispanohablante con conocimiento profundo, rutas personalizadas, contexto cultural y planificación previa al viaje. Los servicios de concierge de lujo (¥80,000+ por grupo, a menudo ¥150,000+) suelen añadir un coche con chófer, reservas en restaurantes exclusivos y acceso privado a museos. Para la mayoría de visitantes, el nivel estándar ofrece el 90% de la experiencia a la mitad del precio. El nivel de lujo tiene sentido sobre todo si quieres cero logística o tienes peticiones muy específicas de alta gama.
                   </p>
                 </div>
                 <div>
@@ -502,7 +503,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                     ¿Merece la pena un guía privado para una primera visita a Tokio?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Para quienes visitan Tokio por primera vez, el valor es mayor en el día 1 o 2 del viaje. Un tour de 4-6 horas (¥45,000-60,000) te ahorra horas de planificación, te ayuda a entender cómo está estructurada la ciudad y te da el contexto cultural que hace más significativo el resto de tu viaje. Muchos clientes me dicen que les "desbloquea" Tokio. Si tu viaje son solo 2-3 días en total, la matemática mejora aún más: estás protegiendo el resto de tu tiempo limitado de perderte o visitar las cosas equivocadas.
+                    Para quienes visitan Tokio por primera vez, el valor es mayor en el día 1 o 2 del viaje. Un tour de 4-6 horas (¥55,000-70,000) te ahorra horas de planificación, te ayuda a entender cómo está estructurada la ciudad y te da el contexto cultural que hace más significativo el resto de tu viaje. Muchos clientes me dicen que les "desbloquea" Tokio. Si tu viaje son solo 2-3 días en total, la matemática mejora aún más: estás protegiendo el resto de tu tiempo limitado de perderte o visitar las cosas equivocadas.
                   </p>
                 </div>
               </div>
@@ -527,7 +528,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
             headline:
               "¿Cuánto Cuesta un Guía Privado en Tokio? Precios Reales 2026",
             description:
-              "Un guía local con licencia oficial te explica los precios reales: desde ¥40,000 hasta ¥80,000. Sin comisiones de agencia. Qué incluye y cómo elegir.",
+              "Un guía local con licencia oficial te explica los precios reales: desde ¥45,000 hasta ¥90,000. Sin comisiones de agencia. Qué incluye y cómo elegir.",
             author: {
               "@type": "Person",
               name: "Manabu",
@@ -535,7 +536,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-09",
+            dateModified: "2026-12-26",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -595,7 +596,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 name: "¿Los guías privados en Tokio ofrecen paquetes cerrados?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "La mayoría de guías independientes con licencia ofrecemos tours privados flexibles en lugar de paquetes fijos. Los multi-paradas típicos incluyen Asakusa + Tsukiji (¥50,000), excursión a Kamakura (¥90,000) y tour de día completo por Tokio (¥60,000-80,000).",
+                  text: "La mayoría de guías independientes con licencia ofrecemos tours privados flexibles en lugar de paquetes fijos. Los multi-paradas típicos incluyen Asakusa + Tsukiji (¥50,000), excursión a Kamakura (¥90,000) y tour de día completo por Tokio (¥70,000-80,000).",
                 },
               },
               {
@@ -603,7 +604,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 name: "¿Sale más rentable un tour de medio día o de día completo en Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Los tours de día completo ofrecen mejor valor por hora: ¥7,500-10,000/hora frente a ¥10,000-13,000/hora del medio día. Medio día (¥40,000-50,000) funciona mejor para objetivos concretos o tiempo limitado. Día completo (¥60,000-80,000) se recomienda para primera visita.",
+                  text: "Los tours de día completo ofrecen mejor valor por hora: ¥10,000-11,700/hora frente a ¥13,800-16,700/hora del medio día. Medio día (¥50,000-55,000) funciona mejor para objetivos concretos o tiempo limitado. Día completo (¥70,000-80,000) se recomienda para primera visita.",
                 },
               },
               {
@@ -611,7 +612,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 name: "¿Cuál es la diferencia entre un tour privado estándar y un tour de lujo en Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Los tours estándar con guía licenciado (¥40,000-80,000/grupo) incluyen guía con conocimiento profundo y rutas personalizadas. Los servicios de concierge de lujo (¥80,000+, a menudo ¥150,000+) añaden coche con chófer, reservas exclusivas y acceso privado a museos.",
+                  text: "Los tours estándar con guía licenciado (¥45,000-90,000/grupo) incluyen guía con conocimiento profundo y rutas personalizadas. Los servicios de concierge de lujo (¥80,000+, a menudo ¥150,000+) añaden coche con chófer, reservas exclusivas y acceso privado a museos.",
                 },
               },
               {
@@ -627,7 +628,7 @@ const EsCuantoCuestaGuiaPrivadoTokio = () => {
                 name: "¿Merece la pena un guía privado para una primera visita a Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Para una primera visita, un tour de 4-6 horas (¥45,000-60,000) en el día 1 o 2 es lo más valioso. Te ahorra tiempo de planificación, da contexto cultural y te ayuda a entender la estructura de la ciudad para el resto del viaje.",
+                  text: "Para una primera visita, un tour de 4-6 horas (¥55,000-70,000) en el día 1 o 2 es lo más valioso. Te ahorra tiempo de planificación, da contexto cultural y te ayuda a entender la estructura de la ciudad para el resto del viaje.",
                 },
               },
             ],

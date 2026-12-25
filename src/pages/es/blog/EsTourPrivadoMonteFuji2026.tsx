@@ -61,7 +61,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   <p className="qd-eyebrow">Decisión rápida</p>
                   <h2>Para la mayoría de viajeros, un tour privado al Monte Fuji desde Tokio cuesta entre <span className="hl-gold">¥30.000 y ¥120.000 para todo el grupo</span> en un día completo.</h2>
                   <p>
-                    Con 2 personas es caro por cabeza. Con 4 personas se acerca a lo que cuesta un autobús de grupo por persona — con flexibilidad total, una ruta adaptada al clima y un guía oficial que lee el pronóstico de la mañana.
+                    Con 2 personas es caro por cabeza. Con 4 personas cuesta menos del doble por persona que un autobús de grupo — con flexibilidad total, una ruta adaptada al clima y un guía oficial que lee el pronóstico de la mañana.
                   </p>
                   <p>
                     Si te basta con sentarte en un autobús con desconocidos y hacer una foto estándar, los tours de grupo OTA están bien. Si has venido a Japón con una sola oportunidad de ver el Fuji y no quieres jugártela, quieres un guía privado.
@@ -91,7 +91,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                     <p className="gn-label">La visión de Manabu</p>
                     <h3>Con dos personas, el tour privado se gana su precio. Con cuatro, simplemente tiene sentido económico.</h3>
                     <p>
-                      No trato de vender un tour privado a cada visitante. El mismo día que le digo a un mochilero solo con presupuesto ajustado que coja el tren Fuji Excursion y se salte el guía, también le digo a una familia de cinco que el tour privado les saldrá más barato por persona que tres asientos de un autobús reservado en una plataforma — y les dará una vía de escape si las nubes aparecen a mediodía.
+                      No trato de vender un tour privado a cada visitante. El mismo día que le digo a un mochilero solo con presupuesto ajustado que coja el tren Fuji Excursion y se salte el guía, también le digo a una familia de cinco que el tour privado les sale a unos ¥18.000 por persona, algo más que un asiento de autobús reservado en una plataforma — y les da una vía de escape si las nubes aparecen a mediodía.
                     </p>
                   </div>
                 </div>
@@ -184,7 +184,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                       </tr>
                       <tr>
                         <td className="scenario">Privado con guía oficial<span className="tag">Recomendado con 4+</span></td>
-                        <td className="bar-cell win">¥70.000<span className="bar"><i style={{ width: '58%' }} /></span></td>
+                        <td className="bar-cell win">¥90.000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="bar-cell win">¥90.000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="savings">¥22.500</td>
                       </tr>
@@ -549,7 +549,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuánto cuesta un tour privado al Monte Fuji desde Tokio en 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Un tour privado de día completo con guía oficial cuesta aproximadamente ¥70.000–¥120.000 por grupo según el tamaño, el vehículo y la ruta. Los servicios de solo chófer salen por ¥50.000–¥60.000. El concierge premium empieza en torno a ¥120.000 y sube. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona.
+                      Un tour privado de día completo con guía oficial cuesta aproximadamente ¥90.000–¥120.000 por grupo según el tamaño, el vehículo y la ruta. Los servicios de solo chófer salen por ¥50.000–¥60.000. El concierge premium empieza en torno a ¥120.000 y sube. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona.
                     </p>
                   </div>
                   <div>
