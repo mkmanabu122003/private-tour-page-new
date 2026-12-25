@@ -234,7 +234,8 @@ const WhereToStayInTokyoAreaGuide = () => {
                 </p>
                 <h3>Ueno</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Ueno has the best museum density in Tokyo (Tokyo National Museum, Nature & Science, Western Art), a large park, and is a major train hub for trips north (Nikko, Tohoku Shinkansen). Hotels are 20-30% cheaper than Shibuya/Shinjuku.
+                  Ueno has the best museum density in Tokyo (Tokyo National Museum, Nature & Science, Western Art), a large park, and is a major train hub for trips north (Nikko, Tohoku Shinkansen). Hotels are 20-30% cheaper than Shibuya/Shinjuku. Torn between the two east-side bases? See{" "}
+                  <Link to="/blog/asakusa-vs-ueno" className="text-accent hover:underline">Asakusa vs Ueno</Link>.
                 </p>
                 <h3>Akihabara</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">

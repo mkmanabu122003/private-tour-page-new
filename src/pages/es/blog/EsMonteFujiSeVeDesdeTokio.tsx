@@ -251,7 +251,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
                   <div className="p-4 border-r border-border">Tour privado con guía licenciado</div>
-                  <div className="p-4 border-r border-border">¥70.000/grupo (~$470)</div>
+                  <div className="p-4 border-r border-border">¥90.000/grupo</div>
                   <div className="p-4 border-r border-border">1-6 personas</div>
                   <div className="p-4 border-r border-border">Máxima</div>
                   <div className="p-4">Comodidad + profundidad cultural</div>
@@ -332,7 +332,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 <strong className="text-foreground">Solo conductor (~$80-100/persona en grupo de 4):</strong> Conductor hispanohablante, sin guía licenciado. Comodidad puerta a puerta, profundidad cultural limitada.
               </li>
               <li>
-                <strong className="text-foreground">Privado con guía licenciado (¥70.000-100.000/grupo):</strong> Guía con licencia gubernamental, itinerario personalizado, adaptable al clima. Mejor valor por persona con 4-6 personas. Este es el nivel en el que opero a través de mi{" "}
+                <strong className="text-foreground">Privado con guía licenciado (¥90.000-100.000/grupo):</strong> Guía con licencia gubernamental, itinerario personalizado, adaptable al clima. Mejor valor por persona con 4-6 personas. Este es el nivel en el que opero a través de mi{" "}
                 <Link to="/es/tours/hakone-day-trip" className="text-accent hover:underline">
                   excursión a Hakone
                 </Link>
@@ -350,7 +350,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               El privado realmente merece la pena cuando:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-              <li>Tu grupo es de 3+ personas — el coste por persona se acerca al del autobús grupal</li>
+              <li>Tu grupo es de 4 a 6 personas — el coste por persona se acerca al del autobús grupal</li>
               <li>Quieres flexibilidad (pivotar por clima, ritmo personalizado, necesidades dietéticas)</li>
               <li>Quieres contexto cultural, no solo una parada para fotos</li>
               <li>No quieres lidiar con señalización japonesa o transbordos</li>
@@ -517,7 +517,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   <Link to="/es/tours/hakone-day-trip" className="text-accent hover:underline">
                     excursión a Hakone
                   </Link>
-                  {" "}es ¥70.000/grupo plano (1-6 personas). Los servicios de concierge premium empiezan en ¥150.000+/grupo. El mejor valor por persona se obtiene con 3-6 personas y un guía privado.
+                  {" "}cuesta ¥90.000/grupo, precio fijo (1-6 personas). Los servicios de concierge premium empiezan en ¥150.000+/grupo. El mejor valor por persona se obtiene con 4-6 personas y un guía privado.
                 </p>
               </div>
 
@@ -526,7 +526,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   ¿Merece la pena un tour privado al Monte Fuji desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Depende del tamaño de tu grupo. Para 1-2 personas, un tour grupal en autobús o un viaje DIY con el tren Fuji Excursion (¥4.130 por trayecto) suele dar mejor valor. Para 3+ personas, un tour privado con guía licenciado iguala el coste por persona del autobús grupal pero añade flexibilidad climática, profundidad cultural y rutas personalizadas — más un guía que lee el pronóstico matutino y pivota si el Fuji está oculto. Para quienes visitan por primera vez y quieren comodidad sin pensar en logística, el privado gana sin importar el tamaño del grupo.
+                  Depende del tamaño de tu grupo. Para 1-3 personas, un tour grupal en autobús o un viaje DIY con el tren Fuji Excursion (¥4.130 por trayecto) suele dar mejor valor. Con 4-6 personas, el coste por persona de un tour privado con guía licenciado se acerca al del autobús grupal y añade flexibilidad climática, profundidad cultural y rutas personalizadas — más un guía que lee el pronóstico matutino y pivota si el Fuji está oculto. Para quienes visitan por primera vez y quieren comodidad sin pensar en logística, el privado gana sin importar el tamaño del grupo.
                 </p>
               </div>
 
@@ -544,7 +544,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   Tour al Monte Fuji en autobús vs tour privado — ¿cuál elegir?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Tour grupal en autobús ($66-150/persona, 20-45 personas): coste mínimo, itinerario fijo, profundidad lingüística limitada, paradas fotográficas rápidas. Mejor para viajeros solos o parejas con presupuesto. Tour privado (¥70.000+/grupo, 1-6 personas): rutas personalizadas, adaptable al clima, contexto cultural, sin barrera idiomática. El coste por persona iguala al autobús grupal con 4-6 personas. Elige autobús si el presupuesto manda y la profundidad lingüística no es crítica. Elige privado si tienes grupo pequeño, quieres flexibilidad, o valoras la experiencia con guía licenciado.
+                  Tour grupal en autobús ($66-150/persona, 20-45 personas): coste mínimo, itinerario fijo, profundidad lingüística limitada, paradas fotográficas rápidas. Mejor para viajeros solos o parejas con presupuesto. Tour privado (¥90.000+/grupo, 1-6 personas): rutas personalizadas, adaptable al clima, contexto cultural, sin barrera idiomática. El coste por persona se acerca al del autobús grupal con 4-6 personas. Elige autobús si el presupuesto manda y la profundidad lingüística no es crítica. Elige privado si tienes grupo pequeño, quieres flexibilidad, o valoras la experiencia con guía licenciado.
                 </p>
               </div>
             </div>
@@ -590,7 +590,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-26",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -714,7 +714,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 name: "¿Cuánto cuesta un tour al Monte Fuji desde Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Tours grupales en autobús: $66-150/persona. Experiencias en grupo pequeño: $76-168/persona. Tours solo conductor: $80-100/persona en grupo de 4. Tour privado con guía licenciado vía excursión a Hakone: ¥70.000/grupo (1-6 personas). Concierge premium: ¥150.000+/grupo.",
+                  text: "Tours grupales en autobús: $66-150/persona. Experiencias en grupo pequeño: $76-168/persona. Tours solo conductor: $80-100/persona en grupo de 4. Tour privado con guía licenciado vía excursión a Hakone: ¥90.000/grupo (1-6 personas). Concierge premium: ¥150.000+/grupo.",
                 },
               },
               {
@@ -722,7 +722,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 name: "¿Merece la pena un tour privado al Monte Fuji desde Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Para 1-2 personas, un tour grupal en autobús o el tren Fuji Excursion DIY suele dar mejor valor. Para 3+ personas, un tour privado con guía licenciado iguala el coste por persona del autobús grupal añadiendo flexibilidad climática, profundidad cultural y rutas personalizadas.",
+                  text: "Para 1-3 personas, un tour grupal en autobús o el tren Fuji Excursion DIY suele dar mejor valor. Con 4-6 personas, el coste por persona de un tour privado con guía licenciado se acerca al del autobús grupal y añade flexibilidad climática, profundidad cultural y rutas personalizadas.",
                 },
               },
               {
@@ -738,7 +738,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 name: "Tour al Monte Fuji en autobús vs tour privado — ¿cuál elegir?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Tour grupal en autobús ($66-150/persona, 20-45 personas): coste mínimo, itinerario fijo. Tour privado (¥70.000+/grupo, 1-6 personas): rutas personalizadas, adaptable al clima, contexto cultural. El coste por persona iguala al autobús con 4-6 personas.",
+                  text: "Tour grupal en autobús ($66-150/persona, 20-45 personas): coste mínimo, itinerario fijo. Tour privado (¥90.000+/grupo, 1-6 personas): rutas personalizadas, adaptable al clima, contexto cultural. El coste por persona se acerca al del autobús con 4-6 personas.",
                 },
               },
             ],

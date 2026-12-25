@@ -769,6 +769,16 @@ const blogPosts: BlogPost[] = [
     category: "Tokyo Neighborhoods",
     image: "/images/tours/meiji-shrine-torii-gate.webp",
   },
+  {
+    slug: "asakusa-vs-ueno",
+    title: "Asakusa vs Ueno 2027: Which to Visit First, or Both?",
+    description:
+      "Asakusa vs Ueno: what each area does best, official hours and prices, the 5-minute train between them and a one-day plan from a licensed Tokyo guide.",
+    date: "December 26, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Tokyo Neighborhoods",
+    image: "/images/blog/asakusa-sensoji-pagoda.webp",
+  },
 ];
 
 // Order = funnel stage. Decision-stage first (highest CV per inventory data),

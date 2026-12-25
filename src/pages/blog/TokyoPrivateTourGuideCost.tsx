@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
+import { customTokyoRates } from "@/data/bookingRules";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
@@ -54,7 +55,7 @@ const TokyoPrivateTourGuideCost = () => {
 
             {/* Direct Answer */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              A private tour guide in Tokyo costs between ¥40,000 and ¥50,000 per group for a half-day walking tour, and ¥60,000 to ¥80,000 for a full-day experience. Those are per-group prices, not per person, so a family of four pays the same as a couple.
+              A private tour guide in Tokyo costs between ¥40,000 and ¥50,000 per group for a half-day walking tour, and ¥60,000 to ¥80,000 for a full day, including day trips out of the city. Those are per-group prices, not per person, so a family of four pays the same as a couple.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               I'm Manabu, a licensed guide who runs private tours in Tokyo every week. I'm going to break down exactly what determines the price, what you get at each level, and when hiring a guide is genuinely worth the money. I'll also tell you when it isn't.
@@ -111,7 +112,7 @@ const TokyoPrivateTourGuideCost = () => {
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border bg-secondary/20">
                   <div className="p-4 border-r border-border">Independent licensed guides</div>
                   <div className="p-4 border-r border-border">¥40,000-80,000/group</div>
-                  <div className="p-4 border-r border-border">1-8 people</div>
+                  <div className="p-4 border-r border-border">1-6 people</div>
                   <div className="p-4 border-r border-border">Full</div>
                   <div className="p-4">Personalized itinerary, cultural depth, pre-trip planning</div>
                 </div>
@@ -151,7 +152,7 @@ const TokyoPrivateTourGuideCost = () => {
               Duration
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Half-day tours (3-4 hours) in central Tokyo typically cost ¥40,000-50,000 per group. Full-day tours (6-8 hours) run ¥60,000-80,000. Day trips to places like{" "}
+              Half-day tours (3-4 hours) in central Tokyo typically cost ¥40,000-50,000 per group. Full-day tours (6-8 hours) run ¥60,000-70,000. Day trips to places like{" "}
               <Link to="/tours/hakone-day-trip" className="text-accent hover:underline">
                 Hakone
               </Link>
@@ -163,7 +164,7 @@ const TokyoPrivateTourGuideCost = () => {
               <Link to="/tours/nikko-day-trip" className="text-accent hover:underline">
                 Nikko
               </Link>
-              {" "}cost more (¥70,000-80,000) because they involve longer hours, complex transport logistics, and travel time.
+              {" "}cost more (¥80,000) because they involve longer hours, complex transport logistics, and travel time.
             </p>
 
             <h3>
@@ -390,11 +391,11 @@ const TokyoPrivateTourGuideCost = () => {
                 .
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Custom tours:</strong> From{" "}
+                <strong className="text-foreground">Custom Tokyo tours:</strong>{" "}
                 <Link to="/tours/custom" className="text-accent hover:underline">
-                  ¥10,000~ per hour
+                  {customTokyoRates("en")}
                 </Link>
-                . You design the day, I handle the execution.
+                {" "}per group. You design the day, I handle the execution.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Peak dates:</strong> cherry blossom (Mar 20 – Apr 10) and autumn leaves (Nov 15 – Dec 5) are 15% higher. Tours with a Spanish-speaking guide also cost a little more.
@@ -436,7 +437,7 @@ const TokyoPrivateTourGuideCost = () => {
                     How much does a private tour guide cost in Tokyo per day?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    A private tour guide in Tokyo typically costs ¥40,000-¥50,000 per group for half-day walking tours (3-4 hours), and ¥60,000-¥80,000 for full-day tours (6-8 hours). Day trips to Hakone, Kamakura, or Nikko range from ¥70,000-¥80,000 per group. These are flat rates per group, not per person, so larger groups get more value.
+                    A private tour guide in Tokyo typically costs ¥40,000-¥50,000 per group for half-day walking tours (3-4 hours), and ¥60,000-¥70,000 for full-day tours (6-8 hours). Day trips to Hakone, Kamakura, or Nikko cost ¥80,000 per group. These are flat rates per group, not per person, so larger groups get more value.
                   </p>
                 </div>
                 <div>
@@ -476,7 +477,7 @@ const TokyoPrivateTourGuideCost = () => {
                     Do private tour guides in Tokyo offer set packages?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Some do, but most independent licensed guides like myself offer flexible private tours rather than fixed packages. You tell me your interests, duration, and budget, and I design a custom itinerary. The "Tokyo tour packages" you see advertised online are usually multi-stop combinations like Asakusa + Tsukiji (¥45,000), a Kamakura day trip (¥80,000), or a full-day Tokyo highlights tour (¥60,000-80,000). With an independent guide, you can mix and match these freely.
+                    Some do, but most independent licensed guides like myself offer flexible private tours rather than fixed packages. You tell me your interests, duration, and budget, and I design a custom itinerary. The "Tokyo tour packages" you see advertised online are usually multi-stop combinations like Asakusa + Tsukiji (¥45,000), a Kamakura day trip (¥80,000), or a full-day Tokyo highlights tour (¥60,000-70,000). With an independent guide, you can mix and match these freely.
                   </p>
                 </div>
                 <div>
@@ -484,7 +485,7 @@ const TokyoPrivateTourGuideCost = () => {
                     Is a half day or full day Tokyo private tour better value?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    The hourly rate drops on full-day tours. A half day (3-4 hours) at ¥40,000-50,000 works out to roughly ¥10,000-13,000/hour. A full day (7-8 hours) at ¥60,000-80,000 is closer to ¥7,500-10,000/hour. For first-time visitors I usually recommend a full day — you cover more ground, and the city makes more sense once you've seen multiple neighborhoods in context. Half-day tours work best when you have a specific goal (one area, one experience) or limited time.
+                    The hourly rate drops on full-day tours. A half day (3-4 hours) at ¥45,000-50,000 works out to roughly ¥12,500-15,000/hour. A full day (6-8 hours) at ¥60,000-70,000 is closer to ¥8,750-10,000/hour. For first-time visitors I usually recommend a full day — you cover more ground, and the city makes more sense once you've seen multiple neighborhoods in context. Half-day tours work best when you have a specific goal (one area, one experience) or limited time.
                   </p>
                 </div>
                 <div>
@@ -508,7 +509,7 @@ const TokyoPrivateTourGuideCost = () => {
                     Is a private tour guide worth the cost for first-time visitors to Tokyo?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    For first-time visitors I think the value is highest on day 1 or 2 of the trip. A 4-6 hour tour (¥45,000-60,000) saves hours of planning, helps you understand how the city is laid out, and gives you cultural context that makes the rest of your trip more meaningful. Many of my clients tell me it "unlocks" Tokyo for them. If your trip is only 2-3 days total, the math gets even better — you're protecting the rest of your scarce time from getting lost or visiting the wrong things.
+                    For first-time visitors I think the value is highest on day 1 or 2 of the trip. A 4-6 hour tour (¥50,000-60,000) saves hours of planning, helps you understand how the city is laid out, and gives you cultural context that makes the rest of your trip more meaningful. Many of my clients tell me it "unlocks" Tokyo for them. If your trip is only 2-3 days total, the math gets even better — you're protecting the rest of your scarce time from getting lost or visiting the wrong things.
                   </p>
                 </div>
               </div>
@@ -541,7 +542,7 @@ const TokyoPrivateTourGuideCost = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-09",
+            dateModified: "2026-12-26",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -569,7 +570,7 @@ const TokyoPrivateTourGuideCost = () => {
                 name: "How much does a private tour guide cost in Tokyo per day?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "A private tour guide in Tokyo typically costs ¥40,000-¥50,000 per group for half-day walking tours (3-4 hours), and ¥60,000-¥80,000 for full-day tours. Day trips range from ¥70,000-¥80,000 per group. These are flat rates per group, not per person.",
+                  text: "A private tour guide in Tokyo typically costs ¥40,000-¥50,000 per group for half-day walking tours (3-4 hours), and ¥60,000-¥70,000 for full-day tours (6-8 hours). Day trips to Hakone, Kamakura, or Nikko cost ¥80,000 per group. These are flat rates per group, not per person.",
                 },
               },
               {
@@ -601,7 +602,7 @@ const TokyoPrivateTourGuideCost = () => {
                 name: "Do private tour guides in Tokyo offer set packages?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Most independent licensed guides offer flexible private tours rather than fixed packages. Typical multi-stop tours include Asakusa + Tsukiji (¥45,000), Kamakura day trips (¥80,000), and full-day Tokyo highlights tours (¥60,000-80,000).",
+                  text: "Most independent licensed guides offer flexible private tours rather than fixed packages. Typical multi-stop tours include Asakusa + Tsukiji (¥45,000), Kamakura day trips (¥80,000), and full-day Tokyo highlights tours (¥60,000-70,000).",
                 },
               },
               {
@@ -609,7 +610,7 @@ const TokyoPrivateTourGuideCost = () => {
                 name: "Is a half day or full day Tokyo private tour better value?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Full-day tours offer better hourly value: ¥7,500-10,000/hour vs ¥10,000-13,000/hour for half-day. Half-day tours (¥40,000-50,000) work best for specific goals or limited time. Full-day tours (¥60,000-80,000) are recommended for first-time visitors.",
+                  text: "Full-day tours offer better hourly value: ¥8,750-10,000/hour vs ¥12,500-15,000/hour for half-day. Half-day tours (¥45,000-50,000) work best for specific goals or limited time. Full-day tours (¥60,000-70,000) are recommended for first-time visitors.",
                 },
               },
               {
@@ -633,7 +634,7 @@ const TokyoPrivateTourGuideCost = () => {
                 name: "Is a private tour guide worth it for first-time visitors to Tokyo?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "For first-time visitors, a 4-6 hour tour (¥45,000-60,000) on day 1 or 2 is most valuable. It saves planning time, provides cultural context, and helps you understand the city's structure for the rest of your trip.",
+                  text: "For first-time visitors, a 4-6 hour tour (¥50,000-60,000) on day 1 or 2 is most valuable. It saves planning time, provides cultural context, and helps you understand the city's structure for the rest of your trip.",
                 },
               },
             ],
