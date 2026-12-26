@@ -13,7 +13,7 @@ const EsKamakuraConGuiaVsSolo = () => {
     <Layout>
       <SEO
         title="Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real"
-        description="Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía."
+        description="Kamakura en un día: unos ¥3,200 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía."
         canonicalPath="/es/blog/kamakura-con-guia-vs-solo"
         hreflang={[
           { lang: "en", path: "/blog/kamakura-day-trip-guide-vs-solo" },
@@ -36,7 +36,7 @@ const EsKamakuraConGuiaVsSolo = () => {
         eyebrow="Excursiones de un Día"
         title="Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real"
         subtitle="Escrito por Manabu, Guía-Intérprete con Licencia Nacional (全国通訳案内士) que lleva regularmente excursiones a Kamakura desde Tokio."
-        date="20 de abril de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -59,7 +59,7 @@ const EsKamakuraConGuiaVsSolo = () => {
             <article>
 
             <QuickAnswerEs
-              answer="Por tu cuenta gana en puro coste — unos ¥4,000 por persona para la ruta clásica (Gran Buda, Hasedera, Tsurugaoka Hachimangu) desde Tokio. Con guía son ¥90,000 por tour (hasta 4 personas) y compensa de verdad en tres situaciones: la temporada de hortensias de junio en Hasedera (cuando las entradas con hora son casi imposibles de conseguir sin japonés), combinar Kamakura con Enoshima en un solo día, o cuando quieres los templos escondidos que casi ningún viajero solo visita."
+              answer="Por tu cuenta gana en puro coste — unos ¥3,200 por persona para la ruta clásica (Gran Buda, Hasedera, Tsurugaoka Hachimangu) desde Tokio. Con guía son ¥90,000 por tour (hasta 4 personas) y compensa de verdad en tres situaciones: la temporada de hortensias de junio en Hasedera (cuando el camino funciona con entradas limitadas por franja horaria), combinar Kamakura con Enoshima en un solo día, o cuando quieres los templos escondidos que casi ningún viajero solo visita."
               hook="Abajo el desglose real de coste — más las 3 partes de Kamakura que casi todos los viajeros se pierden por no saber que existen, y la pieza de reserva moderna que ha vuelto junio el mes más difícil para ir solo."
             />
 
@@ -105,7 +105,7 @@ const EsKamakuraConGuiaVsSolo = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Coste por persona (3 sitios)</td>
-                    <td className="py-3 pr-4">~¥3,800</td>
+                    <td className="py-3 pr-4">~¥3,200</td>
                     <td className="py-3">¥90,000 por tour (hasta 4 pax)</td>
                   </tr>
                   <tr className="border-b border-border/50">
@@ -130,7 +130,7 @@ const EsKamakuraConGuiaVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Hortensias en Hasedera (junio)</td>
-                    <td className="py-3 pr-4">Solo reserva online, franjas horarias, interfaz en japonés</td>
+                    <td className="py-3 pr-4">Franjas horarias con reserva online semanal; las entradas del día pueden agotarse</td>
                     <td className="py-3">Gestionado por el guía</td>
                   </tr>
                   <tr className="border-b border-border/50">
@@ -157,7 +157,7 @@ const EsKamakuraConGuiaVsSolo = () => {
             </h3>
             <ul className="space-y-3 mb-6">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">JR Yokosuka Line desde Tokyo Station.</strong> Directo a Kamakura en unos 60 minutos. Tarifa IC alrededor de ¥945 por trayecto (unos ¥1,900 ida y vuelta). Es la ruta más habitual.
+                <strong className="text-foreground">JR Yokosuka Line desde Tokyo Station.</strong> Directo a Kamakura en unos 60 minutos. ¥1,040 por trayecto, o ¥1,034 con tarjeta IC (unos ¥2,080 ida y vuelta). Es la ruta más habitual.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">JR Shonan-Shinjuku Line desde Shinjuku.</strong> 57–61 minutos directo, misma tarifa base. Buena opción si te alojas por Shinjuku o el lado oeste de Tokio.
@@ -171,7 +171,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               Cómo moverte una vez allí
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Una vez en Kamakura, el pase local más útil es el <strong className="text-foreground">"Noriorikun"</strong> del Enoden, pase de 1 día (¥800 adulto / ¥400 niño). Permite subir y bajar sin límite del tren Enoden, que conecta la estación de Kamakura → Hase (para Hasedera y el Gran Buda) → hasta Enoshima. Para un día "Buda + Hasedera + Enoshima", se amortiza en uno o dos trayectos.
+              Una vez en Kamakura, el pase local más útil es el <strong className="text-foreground">"Noriorikun"</strong> del Enoden, pase de 1 día (¥800 adulto / ¥400 niño). Permite subir y bajar sin límite del tren Enoden, que conecta la estación de Kamakura → Hase (para Hasedera y el Gran Buda) → hasta Enoshima. Haz la cuenta antes de comprarlo: de Kamakura a Hase son ¥200, y de Hase o Kamakura a Enoshima, ¥260, así que Kamakura → Hase → Enoshima → Kamakura cuesta ¥720 en billetes sencillos. El pase compensa si añades otra parada en la línea. Para ver solo el Gran Buda y Hasedera, los billetes sencillos (¥400 ida y vuelta) salen más baratos.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               El Enoden de Kamakura a Hase (Hasedera y Gran Buda) son unos 4–5 minutos. De Kamakura a Enoshima, unos 23 minutos por barrios costeros — un pequeño atractivo en sí.
@@ -196,7 +196,7 @@ const EsKamakuraConGuiaVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Hasedera — entrada del camino de hortensias (junio)</td>
-                    <td className="py-2 text-right">+¥500 (separada, reserva online)</td>
+                    <td className="py-2 text-right">+¥500 (separada, con franja horaria)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Tsurugaoka Hachimangu — santuario principal</td>
@@ -222,11 +222,11 @@ const EsKamakuraConGuiaVsSolo = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">JR ida y vuelta (Tokio ⇄ Kamakura)</td>
-                    <td className="py-2 text-right">~¥1,900</td>
+                    <td className="py-2 text-right">~¥2,080</td>
                   </tr>
                   <tr className="border-b border-border/50">
-                    <td className="py-2 pr-4">Pase Enoden Noriorikun</td>
-                    <td className="py-2 text-right">¥800</td>
+                    <td className="py-2 pr-4">Billetes sencillos del Enoden (Kamakura ⇄ Hase)</td>
+                    <td className="py-2 text-right">¥400</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Gran Buda</td>
@@ -242,13 +242,13 @@ const EsKamakuraConGuiaVsSolo = () => {
                   </tr>
                   <tr>
                     <td className="py-2 pr-4 font-medium text-foreground">Subtotal (sin comida, fuera de temporada)</td>
-                    <td className="py-2 text-right font-medium text-foreground">~¥3,400</td>
+                    <td className="py-2 text-right font-medium text-foreground">~¥3,200</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Añadiendo Hokokuji (¥400) y la entrada de hortensias (¥500 en junio) se queda en ~¥4,000–¥4,300 por persona. Comer en Kamakura suele sumar ¥1,500–¥3,000.
+              Añadiendo Hokokuji (¥400) y la entrada de hortensias (¥500 en junio) se queda en ~¥3,600–¥4,100 por persona. Comer en Kamakura suele sumar ¥1,500–¥3,000.
             </p>
 
             <h3>
@@ -259,7 +259,7 @@ const EsKamakuraConGuiaVsSolo = () => {
                 <strong className="text-foreground">El grupo de templos del este (Hokokuji + Sugimotodera).</strong> Al estar a 5–10 minutos en bus al este de la estación de Kamakura —no sobre la línea del Enoden—, la mayoría con agenda ajustada los omite. El bosque de bambú de Hokokuji rivaliza con Arashiyama en Kioto y casi siempre con mucha menos gente. Es el "escondido a plena vista" más desperdiciado de un día solo en Kamakura.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Horarios de hortensias en Hasedera (solo junio).</strong> Desde 2021, Hasedera gestiona el camino de hortensias con entradas en franja horaria que se venden online el jueves de cada semana. La interfaz está en japonés, las entradas se agotan en minutos, y en los fines de semana pico son casi imposibles sin alguien local que lo gestione. Los viajeros por su cuenta llegan sin entrada, se encuentran la cola cerrada, y acaban saltándose la razón principal por la que habían ido en junio.
+                <strong className="text-foreground">Horarios de hortensias en Hasedera (solo junio).</strong> Mientras las flores están en su mejor momento, Hasedera gestiona el camino de hortensias con entradas por franja horaria. En 2026 la reserva online se abría cada martes a las 10:00 (hora de Japón) para los siete días a partir de ese fin de semana. En la entrada del camino se venden entradas para el mismo día, pero pueden agotarse. Quien llega sin reserva en un día de mucho público se arriesga a perderse la razón principal por la que fue en junio.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Las rutas a pie que conectan todo.</strong> El verdadero encanto de Kamakura está en las calles residenciales tranquilas, las escaleras de piedra con hortensias y los pequeños santuarios laterales entre los grandes sitios. Google Maps traza el camino más corto; no te lleva por el bonito. Un guía elige la ruta lenta, y eso cambia la sensación del día.
@@ -307,10 +307,10 @@ const EsKamakuraConGuiaVsSolo = () => {
               <li className="text-muted-foreground leading-relaxed">1 persona: ¥90,000 — rara vez tiene sentido frente a ir solo</li>
               <li className="text-muted-foreground leading-relaxed">2 personas: ¥45,000 cada una</li>
               <li className="text-muted-foreground leading-relaxed">3 personas: ¥30,000 cada una</li>
-              <li className="text-muted-foreground leading-relaxed">4 personas: ¥22,500 cada una — más de 5× el coste solo</li>
+              <li className="text-muted-foreground leading-relaxed">4 personas: ¥22,500 cada una — unas 7 veces el coste de ir solo</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              A diferencia de Nikko (donde el transporte puerta a puerta y las condiciones de carretera en invierno compensan el coste casi al 100% con 4 personas), la opción solo en Kamakura es genuinamente barata y se maneja bien en inglés. Así que el caso con guía no es "sale más barato con 4 personas", sino "vale pagar 4× el coste solo por lo que vas a ver y por cómo va a sentirse el día". Es un argumento distinto, y conviene ser honesto con uno mismo sobre si encaja con lo que buscas.
+              A diferencia de Nikko (donde el transporte puerta a puerta y las condiciones de carretera en invierno compensan el coste casi al 100% con 4 personas), la opción solo en Kamakura es genuinamente barata y se maneja bien en inglés. Así que el caso con guía no es "sale más barato con 4 personas", sino "vale la pena pagar unas 7 veces más por lo que vas a ver y por cómo va a sentirse el día". Es un argumento distinto, y conviene ser honesto con uno mismo sobre si encaja con lo que buscas.
             </p>
 
             {/* Marco de decisión */}
@@ -329,11 +329,11 @@ const EsKamakuraConGuiaVsSolo = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">Objetivo principal el Gran Buda; presupuesto ajustado</td>
-                    <td className="py-3">Solo con el pase Noriorikun del Enoden</td>
+                    <td className="py-3">Solo, con billetes sencillos del Enoden (¥200 por trayecto hasta Hase)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">Viaje en junio (hortensias)</td>
-                    <td className="py-3">Con guía — la reserva con franja horaria de Hasedera es la pieza más difícil de Kamakura para quien no habla japonés</td>
+                    <td className="py-3">Con guía — la reserva con franja horaria de Hasedera es la parte más complicada de organizar en Kamakura</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">Quieres Kamakura + Enoshima en un día</td>
@@ -365,7 +365,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               Nota sobre la temporada de hortensias (junio)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El camino de hortensias de Hasedera (unos 2.500 plantones) es una de las experiencias marca de junio en Japón. Desde que el templo pasó a un sistema de entrada con hora, sin embargo, la logística se ha apretado. Las entradas de cada semana se venden online el jueves anterior a las 10:00 (hora de Japón), y los turnos de fin de semana se agotan literalmente en minutos. La web está en japonés y la entrada es aparte de la entrada normal de ¥400 — se paga ¥500 adicionales por el camino de hortensias.
+              El camino de hortensias de Hasedera (unos 2.500 plantones) es una de las experiencias marca de junio en Japón. Desde que el templo pasó a un sistema de entrada con hora, sin embargo, la logística se ha apretado. En 2026, la reserva online se abría cada martes a las 10:00 (hora de Japón) para los siete días a partir de ese fin de semana, en franjas de entrada de 60 minutos. En la entrada del camino también se venden entradas para el mismo día, pero pueden agotarse. Esta entrada es aparte de la normal de ¥400: se pagan ¥500 adicionales por el camino de hortensias.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Para viajeros por su cuenta, este es el punto de fallo nº1 que veo. Gente que planifica todo su día de Kamakura alrededor de las hortensias y llega para descubrir que su turno está agotado. La alternativa es ir entre semana, muy temprano (el templo abre 8:00 en junio) y tener un plan B listo.
@@ -424,13 +424,13 @@ const EsKamakuraConGuiaVsSolo = () => {
                 <div>
                   <h3>¿Compensa el pase del Enoden?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Para un día clásico (Gran Buda + Hasedera + Enoshima opcional), sí — el Noriorikun de ¥800 se amortiza en dos o tres trayectos. Para solo los santuarios cercanos a la estación de Kamakura, sale más barato el billete por trayecto.
+                    Solo si vas a usarlo mucho. De Kamakura a Hase son ¥200, y de Hase o Kamakura a Enoshima, ¥260, así que el recorrido Kamakura → Hase → Enoshima → Kamakura cuesta ¥720 en billetes sencillos, menos que los ¥800 del Noriorikun. El pase compensa si añades otra parada. Para ver solo el Gran Buda y Hasedera, compra billetes sencillos.
                   </p>
                 </div>
                 <div>
                   <h3>¿Compensa el Japan Rail Pass para Kamakura?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Tanto la JR Yokosuka Line como la Shonan-Shinjuku Line están cubiertas por el JR Pass, así que si ya tienes uno, úsalo. Si no, el billete ida y vuelta cuesta ~¥1,900 — lo suficientemente barato para no justificar comprar un JR Pass solo por Kamakura.
+                    Tanto la JR Yokosuka Line como la Shonan-Shinjuku Line están cubiertas por el JR Pass, así que si ya tienes uno, úsalo. Si no, el billete ida y vuelta cuesta ~¥2,080 — lo suficientemente barato para no justificar comprar un JR Pass solo por Kamakura.
                   </p>
                 </div>
                 <div>
@@ -471,7 +471,7 @@ const EsKamakuraConGuiaVsSolo = () => {
             "@type": "BlogPosting",
             headline: "Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
             description:
-              "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
+              "Kamakura en un día: unos ¥3,200 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
             inLanguage: "es",
             author: {
               "@type": "Person",
@@ -480,7 +480,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-12-02",
+            dateModified: "2026-12-27",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

@@ -408,7 +408,7 @@ const tourData = {
       "Cultural context and historical explanations at each site",
     ],
     notIncluded: [
-      "Train fares (approx. ¥1,500-2,000 round trip per person)",
+      "Train fares (approx. ¥2,100 round trip per person)",
       "Lunch and snacks",
       "Temple admission fees (approx. ¥200-400 per site)",
     ],

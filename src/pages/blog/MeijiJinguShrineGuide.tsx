@@ -55,6 +55,7 @@ const MeijiJinguShrineGuide = () => {
         canonicalPath="/blog/meiji-jingu-shrine-guide"
         hreflang={[
           { lang: "en", path: "/blog/meiji-jingu-shrine-guide" },
+          { lang: "es", path: "/es/blog/santuario-meiji-jingu-tokio" },
           { lang: "x-default", path: "/blog/meiji-jingu-shrine-guide" },
         ]}
         breadcrumbs={[
@@ -189,7 +190,7 @@ const MeijiJinguShrineGuide = () => {
 
                 <h3>The Inner Garden (Gyoen) and Kiyomasa's Well</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  The Inner Garden predates the shrine: in the Edo period it belonged to the lords of the Kumamoto domain, and later it became an imperial garden. Empress Shoken loved its iris garden, which blooms in June. At the far end is Kiyomasa's Well, a spring that many visitors come to see. Entry is a ¥500 maintenance contribution, and the garden keeps its own seasonal hours, which can be shorter than the shrine gates.
+                  The Inner Garden predates the shrine: in the Edo period it belonged to the lords of the Kumamoto domain, and later it became an imperial garden. Empress Shoken loved its iris garden, which blooms in June. At the far end is Kiyomasa's Well, a spring that many visitors come to see. Entry is a ¥500 maintenance contribution. The garden is open 9:00 AM to 4:30 PM from March to October and 9:00 AM to 4:00 PM from November to February, with longer hours in June (8:00 AM to 5:00 PM, until 6:00 PM on weekends).
                 </p>
 
                 <h3>Meiji Jingu Museum</h3>
@@ -294,7 +295,7 @@ const MeijiJinguShrineGuide = () => {
           "@type": "BlogPosting",
           headline: "Meiji Jingu Shrine Guide 2027: Hours, Etiquette and What to See",
           datePublished: "2026-12-22",
-          dateModified: "2026-12-22",
+          dateModified: "2026-12-27",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/meiji-jingu-shrine-guide" },

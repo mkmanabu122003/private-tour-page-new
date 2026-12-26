@@ -30,7 +30,7 @@ const EsKamakuraDesdeTokio = () => {
         imageAlt="Gran Buda de Kamakura: excursión desde Tokio"
         eyebrow="Guías de Excursiones"
         title="Kamakura desde Tokio: Lo Que Nadie Te Cuenta Antes de Ir"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -116,7 +116,7 @@ const EsKamakuraDesdeTokio = () => {
               Precios y tiempos reales 2026
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Para que puedas planificar tu presupuesto con datos actuales: el trayecto JR Yokosuka Line desde Tokio Station cuesta unos 950 yenes por trayecto (tarifa actualizada tras la subida de marzo de 2026, incluido en el JR Pass). El Enoden cuesta 200-310 yenes por trayecto individual o 800 yenes el pase de día. El tren Shonan-Shinjuku Line desde Shinjuku es otra opción, con un tiempo similar y precio comparable. En total, el transporte de ida y vuelta te costará entre 1.900 y 2.500 yenes sin JR Pass. Con JR Pass, solo pagarás el Enoden local.
+              Para que puedas planificar tu presupuesto con datos actuales: el trayecto JR Yokosuka Line desde Tokio Station cuesta 1.040 yenes por trayecto (tarifa vigente desde la subida de marzo de 2026; incluido en el JR Pass). El Enoden cuesta 200-310 yenes por trayecto individual o 800 yenes el pase de día. El tren Shonan-Shinjuku Line desde Shinjuku es otra opción, con un tiempo similar y precio comparable. En total, el transporte de ida y vuelta te costará entre 2.500 y 2.900 yenes sin JR Pass, contando el Enoden. Con JR Pass, solo pagarás el Enoden local.
             </p>
 
             <InlineCTAEs href="/es/tours/kamakura-day-trip" />
@@ -247,7 +247,7 @@ const EsKamakuraDesdeTokio = () => {
                   ¿Cuánto cuesta la excursión Kamakura desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  El presupuesto total para un día en Kamakura, incluyendo transporte, entradas y comida, ronda los 5.000-8.000 yenes por persona. Transporte ida y vuelta: 1.900-2.500 yenes (gratis con JR Pass hasta Kamakura). Entradas: entre 700 y 1.000 yenes para los templos principales. Comida: 2.000-4.000 yenes dependiendo de dónde comas. Es una de las excursiones más asequibles desde Tokio.
+                  El presupuesto total para un día en Kamakura, incluyendo transporte, entradas y comida, ronda los 5.000-8.000 yenes por persona. Transporte ida y vuelta, con el Enoden: 2.500-2.900 yenes (gratis con JR Pass hasta Kamakura). Entradas: entre 700 y 1.000 yenes para los templos principales. Comida: 2.000-4.000 yenes dependiendo de dónde comas. Es una de las excursiones más asequibles desde Tokio.
                 </p>
               </div>
 
@@ -320,6 +320,7 @@ const EsKamakuraDesdeTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
+            "dateModified": "2026-12-27",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

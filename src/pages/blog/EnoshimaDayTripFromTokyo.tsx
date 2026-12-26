@@ -32,7 +32,7 @@ const EnoshimaDayTripFromTokyo = () => {
           eyebrow="Day Trips"
           title="Enoshima Day Trip from Tokyo: Beach, Shrines, and Sunset Views"
           subtitle="A small island, a sacred cave, a beach sunset, and Mt Fuji on a clear day — all within an hour of Tokyo. Plus how to combine it with Kamakura."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -84,7 +84,7 @@ const EnoshimaDayTripFromTokyo = () => {
                   If you're reading this with limited patience, here's the plan I'd give you: take the 10 AM Odakyu Romancecar from Shinjuku, arrive at Katase-Enoshima around 11:15 AM, walk across the bridge, climb the island to Iwaya Cave, then ride the Enoden line to Kamakura for the afternoon. End the day with sunset at Yuigahama Beach and dinner in Kamakura before heading back to Tokyo.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Total cost: roughly ¥3,500-4,500 in transport, plus food and a few small attractions. Total time: about 8 hours door-to-door from Tokyo.
+                  Total cost: about ¥2,700 in transport (Romancecar ¥1,400, Enoden to Kamakura ¥260, JR back to Tokyo ¥1,040), plus food and a few small attractions. Total time: about 8 hours door-to-door from Tokyo.
                 </p>
 
                 {/* Section 02 */}
@@ -137,13 +137,13 @@ const EnoshimaDayTripFromTokyo = () => {
                   <strong className="text-foreground">From Shinjuku (recommended):</strong> Odakyu Romancecar to Katase-Enoshima, ~65–70 minutes, about ¥1,400 one-way (¥650 base fare + ¥750 limited-express surcharge). This is the fastest, most comfortable option.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">From Shinjuku (cheaper):</strong> Odakyu local line to Fujisawa, transfer to the Enoden line to Enoshima Station. Around 90 minutes total, ~¥640 one-way. Slower but considerably cheaper.
+                  <strong className="text-foreground">From Shinjuku (cheaper):</strong> Odakyu rapid express to Fujisawa, then the Odakyu local train to Katase-Enoshima. About 70 minutes, ¥650 one-way. You change trains once, but you skip the limited-express surcharge.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">From Kamakura:</strong> Enoden line, 25 minutes, ¥260. This is what makes the Kamakura + Enoshima combo so efficient — the train ride itself runs along the coast and is part of the experience.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  If you're doing both, consider the <strong className="text-foreground">Enoshima Kamakura Free Pass</strong> from Odakyu (~¥1,640 from Shinjuku) which covers round-trip transport plus unlimited Enoden rides.
+                  If you're doing both, consider the <strong className="text-foreground">Enoshima Kamakura Free Pass</strong> from Odakyu (¥1,640 from Shinjuku, valid one day), which covers the round trip on regular Odakyu trains plus unlimited Enoden rides. The Romancecar surcharge is extra.
                 </p>
 
                 {/* Section 04 */}
@@ -155,7 +155,7 @@ const EnoshimaDayTripFromTokyo = () => {
                   <strong>1.</strong> Cross Benten Bridge from the mainland (10 minutes on foot). The view back at the bridge with Mt Fuji in the distance is a classic photo. <strong>2.</strong> Walk up Nakamise-dori, the shop-lined street leading to the first shrine. Stop for <em>shirasu</em> (whitebait) snacks. <strong>3.</strong> Hetsunomiya Shrine, the first of three. <strong>4.</strong> Sea Candle observation tower for the panoramic view. <strong>5.</strong> Nakatsunomiya and Okutsunomiya Shrines. <strong>6.</strong> Down the back side of the island to Iwaya Cave. <strong>7.</strong> Return via the same path or take the boat back to the main bridge (¥400, weather-dependent).
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Total walking time: 2.5-3 hours including stops. The island has stairs and slopes — the Escar escalator (¥360) saves your legs on the steepest section.
+                  Total walking time: 2.5-3 hours including stops. The island has stairs and slopes — the Escar escalator (¥500 for all three sections) saves your legs on the steepest section.
                 </p>
 
                 {/* Section 05 */}
@@ -250,7 +250,7 @@ const EnoshimaDayTripFromTokyo = () => {
               description: "Enoshima is 1h from Tokyo: shrine cave, beach, sunset views, Mt Fuji on clear days. A licensed guide on combining with Kamakura, what to eat, and avoiding tourist traps.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-27",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/enoshima-day-trip-from-tokyo" },
             }),

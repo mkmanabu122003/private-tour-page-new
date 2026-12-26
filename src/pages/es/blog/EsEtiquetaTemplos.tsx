@@ -353,7 +353,8 @@ const EsEtiquetaTemplos = () => {
                 <Link to="/es/tours/shibuya-harajuku" className="text-accent hover:underline">
                   tour por Shibuya y Harajuku
                 </Link>
-                , combinando la experiencia del santuario con la energía eléctrica de la calle Takeshita y el cruce de Shibuya.
+                , combinando la experiencia del santuario con la energía eléctrica de la calle Takeshita y el cruce de Shibuya. Los horarios y las reglas están en mi{" "}
+                <Link to="/es/blog/santuario-meiji-jingu-tokio" className="text-accent hover:underline">guía de Meiji Jingu</Link>.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Tsurugaoka Hachimangu, Kamakura:</strong> El santuario más importante de Kamakura, establecido originalmente en 1063. Un espectacular camino de acceso bordeado de árboles conduce desde la costa hasta el santuario en la ladera, pasando a través de enormes puertas torii. El santuario está dedicado a Hachiman, la deidad patrona de los guerreros, y su historia está profundamente entrelazada con la cultura samurái del Japón medieval. Explóralo en nuestro{" "}

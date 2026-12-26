@@ -30,7 +30,7 @@ const KamakuraDayTrip = () => {
         eyebrow="Day Trip Guides"
         title="Kamakura Day Trip from Tokyo: With or Without a Guide?"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who has guided hundreds of Kamakura day trips."
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -79,10 +79,10 @@ const KamakuraDayTrip = () => {
             </p>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">JR Yokosuka Line from Tokyo or Shinagawa Station:</strong> Direct, about 55–60 minutes, around ¥950 one-way. This is the simplest option and covered by JR Pass. Arrives at Kamakura Station in the center of town.
+                <strong className="text-foreground">JR Yokosuka Line from Tokyo or Shinagawa Station:</strong> Direct, about 55–60 minutes, ¥1,040 one-way from Tokyo Station (a little less from Shinagawa). This is the simplest option and covered by JR Pass. Arrives at Kamakura Station in the center of town.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">JR Shonan-Shinjuku Line from Shinjuku or Shibuya:</strong> Also direct, similar time, same price. More convenient if you're staying in western Tokyo.
+                <strong className="text-foreground">JR Shonan-Shinjuku Line from Shinjuku or Shibuya:</strong> Also direct on Zushi-bound trains, similar time, and ¥1,040 from Shinjuku. More convenient if you're staying in western Tokyo.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Enoden Railway (local):</strong> The charming local tram that runs from Kamakura Station to Enoshima along the coast. Not for getting TO Kamakura, but essential for getting around within the area. It passes through residential neighborhoods and runs right along the beach. A Kamakura day trip from Tokyo isn't complete without at least one Enoden ride.
@@ -230,7 +230,7 @@ const KamakuraDayTrip = () => {
         headline: "Kamakura Day Trip from Tokyo: With or Without a Guide?",
         description: "Kamakura is an easy day trip from Tokyo, but most visitors miss what makes it special. A licensed guide explains what to see and whether to hire a guide.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-27",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/kamakura-day-trip-from-tokyo" }
       })}} />

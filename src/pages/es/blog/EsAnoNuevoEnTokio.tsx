@@ -145,7 +145,9 @@ const EsAnoNuevoEnTokio = () => {
                   <li><strong>Omikuji:</strong> Cuestan ¥100. En lugar de "buena suerte" o "mala suerte", cada uno trae un poema waka del Emperador Meiji o de la Emperatriz Shoken, con traducción al inglés</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  En días normales el santuario abre del amanecer al atardecer (de 6:40 a 16:20 en enero), así que si no quieres hacer fila, a partir del 4 de enero estará mucho más tranquilo. Puedes combinarlo con un paseo por{" "}
+                  En días normales el santuario abre del amanecer al atardecer (de 6:40 a 16:20 en enero), así que si no quieres hacer fila, a partir del 4 de enero estará mucho más tranquilo. En mi{" "}
+                  <Link to="/es/blog/santuario-meiji-jingu-tokio" className="text-accent hover:underline">guía de Meiji Jingu</Link>
+                  {" "}están los horarios de cada mes y qué ver. Puedes combinarlo con un paseo por{" "}
                   <Link to="/es/blog/guia-shibuya-harajuku" className="text-accent hover:underline">Harajuku y Shibuya</Link>.
                 </p>
 
