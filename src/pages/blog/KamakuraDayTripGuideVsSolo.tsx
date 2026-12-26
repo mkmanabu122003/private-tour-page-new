@@ -66,7 +66,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               Kamakura is the one day trip from Tokyo where I'll tell you honestly: for many travelers, going solo works just fine. It's close (about an hour from Tokyo Station), the famous sights are clustered in a small area, and the main route is well-signposted in English. The Great Buddha, Hasedera, and Tsurugaoka Hachimangu are on every guidebook list and easy to find.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              But "works fine" isn't the same as "gets the best of Kamakura." And there are specific situations — hydrangea season especially — where the reservation logistics have quietly become a real barrier for solo travelers without Japanese.
+              But "works fine" isn't the same as "gets the best of Kamakura." And there are specific situations — hydrangea season especially — where timed tickets make a solo day harder to plan.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               I've led this trip regularly. Below is an honest comparison with real 2026 prices, so you can decide which version of Kamakura fits your trip.
@@ -207,7 +207,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Hokokuji (bamboo grove)</td>
-                    <td className="py-2 text-right">¥400 adult (+¥600 for matcha)</td>
+                    <td className="py-2 text-right">¥400 adult (+¥600 for matcha; the tea room is closed for renovation from January 18 to around mid-March 2027)</td>
                   </tr>
                 </tbody>
               </table>

@@ -205,7 +205,7 @@ const DayTripComparison = () => {
                 <strong className="text-foreground">Hasedera Temple:</strong> Hillside temple with sweeping ocean views and a famous 9-meter wooden Kannon statue. Admission ¥400 for adults. Open 8:00–17:00 (July–March) / 8:00–17:30 (April–June). A short walk from Hase Station.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Hokokuji Temple (Bamboo Grove):</strong> A small Zen temple with a quiet bamboo grove and a tea house where you can drink matcha while looking into the bamboo. Admission ¥400 (or ¥1,000 with matcha included). Open 9:00–16:00. Quieter than the headline spots — worth the extra walk if you want a contemplative pause.
+                <strong className="text-foreground">Hokokuji Temple (Bamboo Grove):</strong> A small Zen temple with a quiet bamboo grove and a tea house where you can drink matcha while looking into the bamboo. Admission ¥400 (or ¥1,000 with matcha included; the tea room is closed for renovation from January 18 to around mid-March 2027). Open 9:00–16:00. Quieter than the headline spots — worth the extra walk if you want a contemplative pause.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Yuigahama Beach:</strong> Free, open year-round. A 5–10 minute walk from Hase Station, this is where Kamakura locals come to surf, swim in summer, and walk in any season. A natural place to slow down between temples — especially with a shirasu (whitebait) rice bowl in hand.

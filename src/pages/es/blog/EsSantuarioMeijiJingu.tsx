@@ -155,6 +155,9 @@ const EsSantuarioMeijiJingu = () => {
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-4">
+                  <strong className="text-foreground">En Año Nuevo es distinto:</strong> el santuario no cierra en la noche del 31 de diciembre, y del 1 al 4 de enero cierra más tarde de lo normal.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-4">
                   Dentro del recinto, algunas instalaciones tienen un horario más corto, por lo general de 9:00 a 16:00. El mostrador del goshuin, el sello del santuario que se escribe en un cuaderno especial, atiende desde las 9:00 hasta que cierran las puertas.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
@@ -172,7 +175,7 @@ const EsSantuarioMeijiJingu = () => {
                   Parece un bosque natural, pero se plantó a mano. Según el santuario, unos 110.000 voluntarios plantaron árboles de 234 especies donados desde todo Japón, pensando en cómo se vería el bosque 100 o 200 años después. Como se considera sagrado, no se añade ni se retira nada: los árboles que caen se quedan allí y vuelven a la tierra. Por eso se pide a los visitantes que no se salgan de los caminos.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  En el camino pasas bajo el Ootorii, la gran puerta de madera, de 12 metros de alto y 17,1 de ancho. Un rayo destruyó la original de 1920 en 1966. La actual se terminó en 1975 con madera de un ciprés japonés de unos 1.500 años.
+                  En el camino pasas bajo el Ootorii, la gran puerta de madera, de 12 metros de alto y 17,1 de ancho. En 1966 un rayo dañó la original, de 1920. La actual se terminó en 1975 con madera de un ciprés de Taiwán de más de 1.500 años.
                 </p>
 
                 <h3>Los barriles de sake y de vino</h3>
@@ -190,7 +193,7 @@ const EsSantuarioMeijiJingu = () => {
 
                 <h3>El jardín interior (Gyoen) y el pozo de Kiyomasa</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El jardín es más antiguo que el santuario: en el período Edo era de los señores del dominio de Kumamoto y después pasó a la casa imperial. Tiene unos 1.500 lirios japoneses (hanashobu) de cerca de 150 variedades, que florecen en junio. Al fondo está el pozo de Kiyomasa, un manantial del que brotan en promedio 60 litros de agua por minuto, a unos 15 °C todo el año.
+                  El jardín es más antiguo que el santuario: en el período Edo perteneció a dos familias de señores feudales, los Kato y los Ii, y después pasó a la casa imperial. Tiene unos 1.500 lirios japoneses (hanashobu) de cerca de 150 variedades, que florecen en junio. Al fondo está el pozo de Kiyomasa, un manantial del que brotan en promedio 60 litros de agua por minuto, a unos 15 °C todo el año.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
                   <li><strong>De marzo a octubre:</strong> de 9:00 a 16:30</li>
@@ -201,7 +204,7 @@ const EsSantuarioMeijiJingu = () => {
 
                 <h3>El Museo de Meiji Jingu</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Muestra objetos del emperador y la emperatriz en exposiciones que van cambiando. Abre de 10:00 a 16:30, con última entrada a las 16:00. Cierra los jueves (salvo si es festivo) y entre una exposición y otra, así que revisa el calendario en la web del museo. Cuesta 1.000 yenes por adulto y 900 yenes para estudiantes hasta preparatoria (bachillerato); los niños que aún no van a la primaria entran gratis.
+                  Muestra objetos del emperador y la emperatriz en exposiciones que van cambiando. Abre de 10:00 a 16:30, con última entrada a las 16:00. Cierra casi todos los jueves (abre si es festivo y en alguna fecha especial) y entre una exposición y otra, así que revisa el calendario en la web del museo. Cuesta 1.000 yenes por adulto y 900 yenes para estudiantes hasta preparatoria (bachillerato); los niños que aún no van a la primaria entran gratis.
                 </p>
 
                 <InlineCTAEs
@@ -221,7 +224,7 @@ const EsSantuarioMeijiJingu = () => {
                 <ol className="list-decimal pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>En la fuente (temizuya):</strong> enjuágate las manos, luego la boca y otra vez las manos.</li>
                   <li><strong>Frente al santuario:</strong> deja tu ofrenda en la caja y ponte derecho.</li>
-                  <li><strong>Haz dos reverencias,</strong> junta las manos a la altura del pecho y <strong>da dos palmadas</strong> mientras pides tu deseo.</li>
+                  <li><strong>Haz dos reverencias,</strong> junta las manos a la altura del pecho, <strong>da dos palmadas</strong> y, con las manos juntas, haz tu oración.</li>
                   <li><strong>Termina con una reverencia</strong> profunda.</li>
                 </ol>
                 <p className="text-muted-foreground leading-relaxed mb-4">
@@ -253,7 +256,7 @@ const EsSantuarioMeijiJingu = () => {
                   <li><strong>Entrada de Sangubashi (oeste):</strong> cerca de la estación de Sangubashi, de la línea Odakyu.</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Si alguien del grupo usa silla de ruedas, GO TOKYO, la web oficial de turismo de Tokio, indica que hay sillas de ruedas para prestar, rampas, un elevador y baños accesibles.
+                  Si alguien del grupo usa silla de ruedas, GO TOKYO, la web oficial de turismo de Tokio, indica que el santuario presta sillas de ruedas y cuenta con rampas, un elevador y baños accesibles.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   El plan más fácil es entrar por Harajuku en la mañana, visitar el santuario, salir por el mismo lado y seguir a pie por la calle Takeshita hasta Shibuya. Esa segunda parte del día está en mi{" "}

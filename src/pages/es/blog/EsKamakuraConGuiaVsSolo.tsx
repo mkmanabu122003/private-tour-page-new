@@ -67,7 +67,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               Kamakura es la única excursión desde Tokio donde te digo con sinceridad: para muchos viajeros, ir por su cuenta funciona perfectamente. Está cerca (una hora de Tokio), los sitios famosos están concentrados en una zona pequeña y la ruta principal está bien señalizada en inglés. Gran Buda, Hasedera y Tsurugaoka Hachimangu aparecen en cualquier guía y son fáciles de encontrar.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Pero "funcionar" no es lo mismo que "aprovechar lo mejor de Kamakura". Y hay situaciones concretas —sobre todo la temporada de hortensias— donde la logística de reservas se ha convertido en una barrera real para los viajeros sin japonés.
+              Pero "funcionar" no es lo mismo que "aprovechar lo mejor de Kamakura". Y hay situaciones concretas —sobre todo la temporada de hortensias— donde las entradas por franja horaria complican el día a quien va por su cuenta.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               He guiado esta excursión muchas veces. Abajo tienes una comparativa honesta con precios reales de 2026 para que decidas qué versión de Kamakura encaja con tu viaje.
@@ -208,7 +208,7 @@ const EsKamakuraConGuiaVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Hokokuji (bosque de bambú)</td>
-                    <td className="py-2 text-right">¥400 adulto (+¥600 con matcha)</td>
+                    <td className="py-2 text-right">¥400 adulto (+¥600 con matcha; la sala de té cierra por obras del 18 de enero a mediados de marzo de 2027, aproximadamente)</td>
                   </tr>
                 </tbody>
               </table>
@@ -310,7 +310,7 @@ const EsKamakuraConGuiaVsSolo = () => {
               <li className="text-muted-foreground leading-relaxed">4 personas: ¥22,500 cada una — unas 7 veces el coste de ir solo</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              A diferencia de Nikko (donde el transporte puerta a puerta y las condiciones de carretera en invierno compensan el coste casi al 100% con 4 personas), la opción solo en Kamakura es genuinamente barata y se maneja bien en inglés. Así que el caso con guía no es "sale más barato con 4 personas", sino "vale la pena pagar unas 7 veces más por lo que vas a ver y por cómo va a sentirse el día". Es un argumento distinto, y conviene ser honesto con uno mismo sobre si encaja con lo que buscas.
+              A diferencia de Nikko (donde el transporte puerta a puerta y las condiciones de carretera en invierno compensan el coste casi al 100% con 4 personas), la opción solo en Kamakura es genuinamente barata y se maneja bien en inglés. Así que el caso con guía no es "sale más barato con 4 personas", sino "vale la pena pagar unas 7 veces lo que cuesta ir solo por lo que vas a ver y por cómo va a sentirse el día". Es un argumento distinto, y conviene ser honesto con uno mismo sobre si encaja con lo que buscas.
             </p>
 
             {/* Marco de decisión */}

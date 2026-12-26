@@ -102,7 +102,7 @@ const EsKamakuraDesdeTokio = () => {
               JR Yokosuka Line desde Tokio/Shinagawa
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La forma más directa y económica es la <strong className="text-foreground">JR Yokosuka Line</strong>, que sale de las estaciones de Tokio y Shinagawa. El trayecto dura aproximadamente una hora desde Tokio Station y unos 50 minutos desde Shinagawa. No necesitas reservar asiento, es un tren local con asientos libres. Si tienes el Japan Rail Pass, este trayecto está incluido, lo cual convierte esta <strong className="text-foreground">excursión Kamakura desde Tokio</strong> en básicamente gratuita en transporte. Sin JR Pass, el billete de ida cuesta alrededor de 950 yenes.
+              La forma más directa y económica es la <strong className="text-foreground">JR Yokosuka Line</strong>, que sale de las estaciones de Tokio y Shinagawa. El trayecto dura aproximadamente una hora desde Tokio Station y unos 50 minutos desde Shinagawa. No necesitas reservar asiento, es un tren local con asientos libres. Si tienes el Japan Rail Pass, este trayecto está incluido, lo cual convierte esta <strong className="text-foreground">excursión Kamakura desde Tokio</strong> en básicamente gratuita en transporte. Sin JR Pass, el billete de ida cuesta 1.040 yenes desde Tokio y 810 yenes desde Shinagawa.
             </p>
 
             <h3>
@@ -134,7 +134,7 @@ const EsKamakuraDesdeTokio = () => {
               El Gran Buda (Kotoku-in): la foto obligatoria
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El <strong className="text-foreground">Daibutsu</strong> (Gran Buda) de Kamakura es una estatua de bronce de 13,35 metros de altura que lleva aquí desde 1252. Originalmente estaba dentro de un gran templo de madera, pero un tsunami en el siglo XV destruyó el edificio y desde entonces el Buda ha permanecido al aire libre, expuesto a los elementos. Eso es parte de su magia: mientras que otros Budas gigantes de Japón están encerrados en salones oscuros, este te recibe a cielo abierto. La entrada cuesta 300 yenes, y por 20 yenes adicionales puedes entrar en el interior hueco de la estatua. Llega antes de las 10:00 para fotografiarlo sin doscientas cabezas de fondo. Es el emblema de cualquier <strong className="text-foreground">excursión Kamakura desde Tokio</strong> que se precie.
+              El <strong className="text-foreground">Daibutsu</strong> (Gran Buda) de Kamakura es una estatua de bronce de 13,35 metros de altura que lleva aquí desde 1252. Originalmente estaba dentro de un gran templo de madera, pero un tsunami en el siglo XV destruyó el edificio y desde entonces el Buda ha permanecido al aire libre, expuesto a los elementos. Eso es parte de su magia: mientras que otros Budas gigantes de Japón están encerrados en salones oscuros, este te recibe a cielo abierto. La entrada cuesta 300 yenes, y por 50 yenes adicionales puedes entrar en el interior hueco de la estatua. Llega antes de las 10:00 para fotografiarlo sin doscientas cabezas de fondo. Es el emblema de cualquier <strong className="text-foreground">excursión Kamakura desde Tokio</strong> que se precie.
             </p>
 
             <h3>
@@ -285,7 +285,7 @@ const EsKamakuraDesdeTokio = () => {
                 ¿Quieres hacer la excursión Kamakura desde Tokio con un guía local?
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                En nuestro tour de día a Kamakura, te llevo por la ruta que he afinado después de cientos de visitas. Te explico la historia de cada templo en español, te llevo a los restaurantes donde como yo cuando voy sin clientes y nos saltamos las colas y las trampas para turistas. Un día completo, sin prisas, con todo el contexto que transforma una excursión en una experiencia. Incluye transporte, entradas y recomendaciones gastronómicas personalizadas.
+                En nuestro tour de día a Kamakura, te llevo por la ruta que he afinado después de cientos de visitas. Te explico la historia de cada templo en español, te llevo a los restaurantes donde como yo cuando voy sin clientes y nos saltamos las colas y las trampas para turistas. Un día completo, sin prisas, con todo el contexto que transforma una excursión en una experiencia. Incluye el guía, la planificación de la ruta y recomendaciones gastronómicas personalizadas. Los billetes de tren, las entradas y la comida se pagan aparte.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/es/tours/kamakura-day-trip" className="btn-accent">

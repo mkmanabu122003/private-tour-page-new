@@ -132,7 +132,7 @@ const EsExcursionEnoshimaDesdeTokio = () => {
                   <strong className="text-foreground">Desde Shinjuku (recomendado):</strong> Odakyu Romancecar a Katase-Enoshima, ~65–70 minutos, aproximadamente ¥1.400 ida (¥650 tarifa base + ¥750 suplemento de expreso limitado).
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Desde Shinjuku (más barato):</strong> rápido expreso de Odakyu a Fujisawa y tren local de Odakyu a Katase-Enoshima. Unos 70 minutos, ¥650 ida. Haces un transbordo, pero te ahorras el suplemento del expreso limitado.
+                  <strong className="text-foreground">Desde Shinjuku (más barato):</strong> tren expreso rápido (Rapid Express) de Odakyu hasta Fujisawa y, desde ahí, tren local de Odakyu a Katase-Enoshima. Unos 70 minutos, ¥650 ida. Haces un transbordo, pero te ahorras el suplemento del expreso limitado.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Desde Kamakura:</strong> Línea Enoden, 25 minutos, ¥260.

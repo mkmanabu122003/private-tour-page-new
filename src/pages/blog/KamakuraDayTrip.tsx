@@ -79,7 +79,7 @@ const KamakuraDayTrip = () => {
             </p>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">JR Yokosuka Line from Tokyo or Shinagawa Station:</strong> Direct, about 55–60 minutes, ¥1,040 one-way from Tokyo Station (a little less from Shinagawa). This is the simplest option and covered by JR Pass. Arrives at Kamakura Station in the center of town.
+                <strong className="text-foreground">JR Yokosuka Line from Tokyo or Shinagawa Station:</strong> Direct, about 55–60 minutes, ¥1,040 one-way from Tokyo Station or ¥810 from Shinagawa. This is the simplest option and covered by JR Pass. Arrives at Kamakura Station in the center of town.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">JR Shonan-Shinjuku Line from Shinjuku or Shibuya:</strong> Also direct on Zushi-bound trains, similar time, and ¥1,040 from Shinjuku. More convenient if you're staying in western Tokyo.

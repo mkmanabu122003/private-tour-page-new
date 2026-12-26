@@ -139,7 +139,7 @@ const EsAnoNuevoEnTokio = () => {
                   Meiji Jingu, en el bosque entre Harajuku y Yoyogi, es el hatsumode clásico de Tokio. Según GO TOKYO, la web oficial de turismo de la ciudad, lo visitan varios millones de personas entre el 31 de diciembre y el 3 de enero, y el santuario permanece abierto toda la noche del 31 de diciembre de 2026.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong>Horario:</strong> El santuario aún no ha publicado los horarios de 2027. El año pasado abrió a las 6:40 del 31 de diciembre y siguió abierto toda la noche; cerró a las 18:30 el 1 de enero y a las 18:00 el 2 y el 3</li>
+                  <li><strong>Horario:</strong> Abre a las 6:40 del 31 de diciembre y no cierra en toda la noche. Cierra a las 18:30 el 1 de enero de 2027, a las 18:00 el 2 y el 3, y a las 17:30 el 4. El santuario avisa que puede haber cambios</li>
                   <li><strong>Horas de mayor afluencia:</strong> De las 22:00 del 31 de diciembre a las 3:00 del 1 de enero, y a partir de las 10:00 del 1 al 3 de enero</li>
                   <li><strong>Entradas:</strong> Harajuku (a 1 minuto de la estación de Harajuku, de JR, y de la estación Meiji-jingumae), Yoyogi (a 5 minutos de las estaciones de Yoyogi y Kita-sando) y Sangubashi (a 5 minutos de la estación Sangubashi, de la línea Odakyu)</li>
                   <li><strong>Omikuji:</strong> Cuestan ¥100. En lugar de "buena suerte" o "mala suerte", cada uno trae un poema waka del Emperador Meiji o de la Emperatriz Shoken, con traducción al inglés</li>
@@ -296,7 +296,7 @@ const EsAnoNuevoEnTokio = () => {
           "@type": "BlogPosting",
           headline: "Año Nuevo en Tokio 2027: Hatsumode, Trenes y Qué Está Abierto",
           datePublished: "2026-12-07",
-          dateModified: "2026-12-07",
+          dateModified: "2026-12-27",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es",
