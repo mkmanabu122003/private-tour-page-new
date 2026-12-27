@@ -4,6 +4,7 @@ import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 
@@ -99,6 +100,7 @@ const HakoneDayTripGuideVsSolo = () => {
             <p className="text-muted-foreground leading-relaxed mb-8">
               The entire loop takes about 7-8 hours including transit from Tokyo, which means timing every connection matters if you want to complete it in a single day.
             </p>
+            <HakoneRopewayNotice />
 
             {/* Going Solo */}
             <div className="section-eyebrow"><span>Section 02 · Going Solo</span></div>
@@ -132,7 +134,7 @@ const HakoneDayTripGuideVsSolo = () => {
                 <strong className="text-foreground">Timing is tighter than it looks.</strong> Each connection runs on a schedule, and frequencies vary (some run every 10 minutes, others every 30). Missing one connection can cascade into missing the last pirate ship or the last bus back.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Owakudani closures are unpredictable.</strong> The volcanic valley segment of the ropeway closes periodically due to volcanic gas levels. When this happens, you need to take a replacement bus, which changes the route and timing. Closures are announced the same day and there's no way to know in advance.
+                <strong className="text-foreground">Owakudani closures are unpredictable.</strong> The volcanic valley segment of the ropeway closes periodically due to volcanic gas levels. When this happens, you need to take a replacement bus, which changes the route and timing. Unlike planned maintenance, these closures are announced the same day, so there's no way to know in advance.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">The return Romancecar sells out.</strong> If you want the comfortable reserved-seat Romancecar back to Shinjuku (instead of standing on a crowded regular train for 2 hours), you need to book in advance. Popular departure times sell out days ahead during peak season.
@@ -263,7 +265,7 @@ const HakoneDayTripGuideVsSolo = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-03-14",
+            dateModified: "2026-12-28",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

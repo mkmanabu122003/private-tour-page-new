@@ -270,7 +270,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "kawaguchiko-vs-hakone-monte-fuji",
-    title: "Kawaguchiko vs Hakone para el Monte Fuji: Cuál Elegir (Guía Oficial 2026)",
+    title: "Kawaguchiko vs Hakone 2027: cuál elegir para ver el Fuji",
     description:
       "Kawaguchiko = vistas más cercanas, menos actividades. Hakone = onsen, arte, lago — pero la vista del Fuji depende del clima. Un guía oficial de Tokio compara ambos.",
     date: "22 de mayo de 2026",

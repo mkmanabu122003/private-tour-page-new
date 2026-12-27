@@ -160,6 +160,11 @@ const YokohamaDayTrip = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               There's no wrong answer here. I've guided clients to all three and seen each one become someone's favorite day of their trip. The key is matching the destination to what excites you, not just checking off the most popular option.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Down to the first two? My{" "}
+              <Link to="/blog/yokohama-vs-kamakura-day-trip" className="text-accent hover:underline">Yokohama vs Kamakura comparison</Link>
+              {" "}sets the current fares, opening hours and costs side by side.
+            </p>
             <div className="section-eyebrow"><span>Section 05 · How to Combine Yokohama with Other Destinations</span></div>
             <h2 id="section-05-how-to-combine-yokohama-with-other-destinations" className="scroll-mt-20">
               How to Combine Yokohama with Other Destinations

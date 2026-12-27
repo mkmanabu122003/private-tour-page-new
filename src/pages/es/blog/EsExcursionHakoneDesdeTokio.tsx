@@ -5,6 +5,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const EsExcursionHakoneDesdeTokio = () => {
@@ -103,6 +104,7 @@ const EsExcursionHakoneDesdeTokio = () => {
             <p className="text-muted-foreground leading-relaxed mb-8">
               El circuito completo dura unas 7-8 horas contando el trayecto desde Tokio, lo que significa que cada conexión importa si quieres completarlo en un solo día.
             </p>
+            <HakoneRopewayNotice lang="es" />
 
             {/* Ir por tu cuenta */}
             <div className="section-eyebrow"><span>Sección 02 · Ir por tu cuenta</span></div>
@@ -133,7 +135,7 @@ const EsExcursionHakoneDesdeTokio = () => {
                 <strong className="text-foreground">Los tiempos son más ajustados de lo que parece.</strong> Cada conexión funciona con un horario propio y las frecuencias varían (algunas cada 10 minutos, otras cada 30). Perder una conexión puede provocar un efecto dominó: te quedas sin el último barco pirata o sin el último autobús de vuelta.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Los cierres de Owakudani son impredecibles.</strong> El tramo del teleférico que pasa por el valle volcánico se cierra periódicamente por niveles elevados de gases volcánicos. Cuando esto sucede, hay que tomar un autobús sustitutivo, lo que cambia la ruta y los tiempos. Los cierres se anuncian el mismo día y no hay forma de saberlo con antelación.
+                <strong className="text-foreground">Los cierres de Owakudani son impredecibles.</strong> El tramo del teleférico que pasa por el valle volcánico se cierra periódicamente por niveles elevados de gases volcánicos. Cuando esto sucede, hay que tomar un autobús sustitutivo, lo que cambia la ruta y los tiempos. A diferencia del mantenimiento programado, estos cierres se anuncian el mismo día y no hay forma de saberlo con antelación.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">El Romancecar de vuelta se agota.</strong> Si quieres volver a Shinjuku en el cómodo Romancecar con asiento reservado (en vez de ir de pie 2 horas en un tren normal abarrotado), necesitas reservar con antelación. Las horas populares se agotan días antes en temporada alta. En primavera (cerezos en flor) y otoño (koyo), las plazas vuelan.
@@ -336,7 +338,7 @@ const EsExcursionHakoneDesdeTokio = () => {
               url: "https://tanuki-tabi-travel.com/es/about",
             },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-02",
+            dateModified: "2026-12-28",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

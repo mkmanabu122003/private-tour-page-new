@@ -39,6 +39,7 @@ import TsukijiMarketGuide from "./pages/blog/TsukijiMarketGuide";
 import YanakaWalkingRoute from "./pages/blog/YanakaWalkingRoute";
 import YanakaWalkingTourGuide from "./pages/blog/YanakaWalkingTourGuide";
 import YokohamaDayTrip from "./pages/blog/YokohamaDayTrip";
+import YokohamaVsKamakura from "./pages/blog/YokohamaVsKamakura";
 import VegetarianFoodTourTokyo from "./pages/blog/VegetarianFoodTourTokyo";
 import TokyoPrivateTourGuideCost from "./pages/blog/TokyoPrivateTourGuideCost";
 import FreeWalkingTourVsPrivate from "./pages/blog/FreeWalkingTourVsPrivate";
@@ -242,6 +243,7 @@ const AppRoutes = () => (
         <Route path="/blog/yanaka-tokyo-walking-route" element={<YanakaWalkingRoute />} />
         <Route path="/blog/yanaka-walking-tour-guide" element={<YanakaWalkingTourGuide />} />
         <Route path="/blog/yokohama-day-trip-from-tokyo" element={<YokohamaDayTrip />} />
+        <Route path="/blog/yokohama-vs-kamakura-day-trip" element={<YokohamaVsKamakura />} />
         <Route path="/blog/vegetarian-food-tour-tokyo" element={<VegetarianFoodTourTokyo />} />
         <Route path="/blog/tokyo-private-tour-guide-cost" element={<TokyoPrivateTourGuideCost />} />
         <Route path="/blog/free-walking-tour-vs-private-tokyo" element={<FreeWalkingTourVsPrivate />} />

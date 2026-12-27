@@ -5,6 +5,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const EsValelapenaVisitarHakone = () => {
@@ -295,6 +296,7 @@ const EsValelapenaVisitarHakone = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Este es el "circuito clásico de Hakone" — hecho en sentido antihorario, las multitudes son ligeramente más ligeras en cada transbordo. Tiempo total sobre el terreno: 7–8 horas.
                 </p>
+                <HakoneRopewayNotice lang="es" />
 
                 <h3>Excursión de un día vs noche en ryokan</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">

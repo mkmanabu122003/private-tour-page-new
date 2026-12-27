@@ -33,6 +33,11 @@ const extraFaqs: TourFaqItem[] = [
     answer:
       "El tour se basa principalmente en transporte con caminatas cortas, por lo que es manejable para la mayoría de los niveles de condición física. Podemos ajustar el ritmo y omitir los tramos más exigentes si es necesario.",
   },
+  {
+    question: "¿Funciona todo el teleférico de Hakone este invierno?",
+    answer:
+      "Del 12 de enero al 26 de febrero de 2027, no. El tramo Togendai–Ubako–Owakudani cierra por mantenimiento programado y lo sustituyen autobuses que salen más o menos cada 15 minutos. El tramo Sounzan–Owakudani funciona con normalidad, así que puedes visitar igual el valle volcánico. En esas fechas, tu guía organiza el día contando con el autobús.",
+  },
 ];
 
 const crumbs = esTourCrumbs("Excursión a Hakone", "hakone-day-trip");

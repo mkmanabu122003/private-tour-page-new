@@ -4,6 +4,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const IsHakoneWorthVisiting = () => {
@@ -294,6 +295,7 @@ const IsHakoneWorthVisiting = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   This is the standard "Hakone loop" — done counter-clockwise, the crowds are slightly lighter at each transfer. Total on-the-ground time: 7–8 hours.
                 </p>
+                <HakoneRopewayNotice />
 
                 <h3>Day trip vs overnight ryokan</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">

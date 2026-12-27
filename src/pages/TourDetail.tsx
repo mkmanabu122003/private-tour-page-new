@@ -579,6 +579,7 @@ const tourFAQs: Record<string, { question: string; answer: string }[]> = {
     { question: "What is the Hakone Free Pass?", answer: "The Hakone Free Pass (approx. ¥6,100) covers round-trip train from Shinjuku plus unlimited rides on ropeway, cruise ship, cable car, and buses within Hakone. It's not included in the guide fee but highly recommended." },
     { question: "Can we visit an onsen (hot spring) during the tour?", answer: "Yes! We can include a public foot bath (free) or a day-use onsen facility. Let your guide know your preference when booking." },
     { question: "Is the Hakone day trip too long for elderly travelers?", answer: "The tour is mostly transport-based with short walks, so it's manageable for most fitness levels. We can adjust the pace and skip more strenuous segments if needed." },
+    { question: "Is the whole Hakone Ropeway running this winter?", answer: "Not from January 12 to February 26, 2027. The Togendai–Ubako–Owakudani section is closed for scheduled maintenance, and replacement buses run about every 15 minutes. Sounzan–Owakudani runs as usual, so you can still visit the volcanic valley. On those dates your guide plans the day around the bus." },
   ],
   asakusa: [
     { question: "How long is the Asakusa walking tour?", answer: "The tour is approximately 3 hours. We cover Senso-ji Temple, Nakamise Street, hidden backstreets, and Sumida River views at a comfortable pace." },
