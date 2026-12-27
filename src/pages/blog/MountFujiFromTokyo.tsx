@@ -311,7 +311,7 @@ const MountFujiFromTokyo = () => {
               By train (the most direct DIY option)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The <strong>Fuji Excursion limited express</strong> runs from Shinjuku directly to Kawaguchiko in about 1 hour 55 minutes at best. One-way fare is ¥4,200 (¥2,580 base fare plus ¥1,620 limited express fee), with four round-trips a day plus seasonal extras. Every seat is reserved — there are no unreserved cars — so book in advance, especially on weekends and in cherry blossom or autumn leaf season. If you're traveling with a Japan Rail Pass, you can cover the JR section to Otsuki with the pass and pay only the Fujikyu Railway section (around ¥1,170) on top.
+              The <strong>Fuji Excursion limited express</strong> runs from Shinjuku directly to Kawaguchiko in just under 2 hours. One-way fare is ¥4,200 (¥2,580 base fare plus ¥1,620 limited express fee), with four round-trips a day plus seasonal extras. Every seat is reserved — there are no unreserved cars — so book in advance, especially on weekends and in cherry blossom or autumn leaf season. If you're traveling with a Japan Rail Pass, you can cover the JR section to Otsuki with the pass and pay only the Fujikyu Railway section on top: ¥1,770 (¥1,170 fare plus ¥600 express fee).
             </p>
 
             <h3>

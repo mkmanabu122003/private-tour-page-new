@@ -161,7 +161,7 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  La diferencia entre los dos se nota en los días intermedios: cuando el Fuji está parcialmente oculto, Kawaguchiko aún muestra la silueta. Desde Hakone, oculto parcial a menudo significa que no ves nada.
+                  La diferencia entre los dos se nota en los días intermedios: cuando el Fuji está parcialmente oculto, Kawaguchiko aún muestra la silueta. Desde Hakone, si está parcialmente oculto, a menudo no ves nada.
                 </p>
                 <blockquote className="pull-quote">
                   Si el clima está al límite, Kawaguchiko te da una oportunidad. Hakone es más todo o nada.
@@ -198,7 +198,7 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
                     </thead>
                     <tbody>
                       <tr><td className="scenario">Más rápido</td><td>~1h 45min (bus directo) o ~1h 55min (tren Fuji Excursion)</td><td>~80 min (Romancecar a Hakone-Yumoto)</td></tr>
-                      <tr><td className="scenario">Ida y vuelta (sin pase)</td><td>¥4.000–4.400 en bus, ¥8.400 en el Fuji Excursion</td><td>¥4.940 en Romancecar, ¥2.540 en tren normal</td></tr>
+                      <tr><td className="scenario">Ida y vuelta (sin pase)</td><td>¥4.400 en bus (¥4.000 si reservas en línea), ¥8.400 en el Fuji Excursion</td><td>¥4.940 en Romancecar, ¥2.540 en tren normal</td></tr>
                       <tr><td className="scenario">Pase regional</td><td>Uso limitado</td><td>Hakone Free Pass: ¥7.100 (2 días desde Shinjuku, 2026)</td></tr>
                       <tr><td className="scenario">Costo total típico</td><td>~¥8.000–10.000</td><td>~¥12.000–15.000</td></tr>
                     </tbody>
@@ -216,7 +216,7 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
                   Mejor Época para Visitar Cada Uno
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Kawaguchiko:</strong> Mejor de fines de noviembre a principios de marzo. Mañanas frías y despejadas antes de las 10:00 dan la mayor probabilidad de ver la montaña completa. Los cerezos de la pagoda Chureito (unos 650) suelen florecer en la primera quincena de abril, cuando las mañanas despejadas ya bajan a cerca del 30 %. Cuenta con colas: en 2026 la ciudad de Fujiyoshida canceló su festival de los cerezos por la masificación.
+                  <strong className="text-foreground">Kawaguchiko:</strong> Mejor de fines de noviembre a principios de marzo. Mañanas frías y despejadas antes de las 10:00 dan la mayor probabilidad de ver la montaña completa. Los cerezos de la pagoda Chureito (unos 650) suelen florecer en la primera quincena de abril, cuando las mañanas despejadas ya bajan a cerca del 30 %. Cuenta con colas: en 2026 la ciudad de Fujiyoshida canceló su festival de los cerezos por las aglomeraciones.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Hakone:</strong> Bueno durante todo el año porque las actividades no dependen de la vista del Fuji. Otoño (mediados de octubre a mediados de noviembre) es la temporada más popular.
@@ -233,7 +233,7 @@ const EsKawaguchikoVsHakoneMonteFuji = () => {
                 </p>
                 <h3>Hakone (recorrido completo)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong>8:00</strong> Romancecar. <strong>9:30</strong> Hakone-Yumoto. <strong>10:30</strong> Museo al Aire Libre. <strong>12:30</strong> Almuerzo en Gora. <strong>13:30</strong> Teleférico + funicular a Owakudani. <strong>15:00</strong> Barco pirata por el lago Ashi. <strong>16:00</strong> Santuario Hakone (foto del Fuji con suerte). <strong>17:00</strong> Bus + Romancecar a Tokio. En casa a las 20:00.
+                  <strong>8:00</strong> Romancecar. <strong>9:30</strong> Hakone-Yumoto. <strong>10:30</strong> Museo al Aire Libre. <strong>12:30</strong> Almuerzo en Gora. <strong>13:30</strong> Teleférico + funicular a Owakudani. <strong>15:00</strong> Barco pirata por el lago Ashi. <strong>16:00</strong> Santuario Hakone (foto del Fuji con suerte). <strong>17:00</strong> Bus + Romancecar a Tokio. En casa a las 20:00. Entre el 12 de enero y el 26 de febrero de 2027 irás en el autobús sustitutivo de Owakudani al barco en Togendai, así que acorta el almuerzo y sal de Gora un poco antes.
                 </p>
 
                 <InlineCTAEs

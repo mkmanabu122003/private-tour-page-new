@@ -146,7 +146,7 @@ const YokohamaVsKamakura = () => {
                   </figcaption>
                 </figure>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong>Great Buddha (Kotoku-in):</strong> a bronze statue and National Treasure, begun around 1252. Open from 8:00 AM to 5:00 PM from October to March and to 5:30 PM from April to September, with last entry 15 minutes before closing. ¥300, plus ¥50 to step inside the statue.</li>
+                  <li><strong>Great Buddha (Kotoku-in):</strong> a bronze statue and National Treasure, begun around 1252. Open from 8:00 AM to 5:00 PM from October to March and to 5:30 PM from April to September, with last entry 15 minutes before closing. ¥300, plus ¥50 to step inside the statue, which closes earlier, at 4:30 PM.</li>
                   <li><strong>Hasedera:</strong> a hillside temple known for its hydrangeas in June. Open from 8:00 AM, with last entry at 4:30 PM, or 5:00 PM from April to June. ¥400.</li>
                   <li><strong>Tsurugaoka Hachimangu:</strong> the city's main shrine, moved to this spot by Minamoto no Yoritomo, the founder of the samurai government. It's about a 10-minute walk from Kamakura Station, and the grounds are free.</li>
                 </ul>
@@ -165,7 +165,7 @@ const YokohamaVsKamakura = () => {
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>Yokohama Chinatown:</strong> more than 600 shops and restaurants, according to the official visitors' guide. Come hungry.</li>
                   <li><strong>Red Brick Warehouse:</strong> two customs warehouses finished in 1911 and 1913, now shops, cafes and event space. Building 1 is open from 10:00 AM to 7:00 PM and Building 2 from 11:00 AM to 8:00 PM.</li>
-                  <li><strong>Cup Noodles Museum:</strong> ¥500 for adults, free for high school students and younger. Designing your own cup costs another ¥500 and needs a numbered ticket. Open from 10:00 AM to 6:00 PM, closed on Tuesdays (or on Wednesday when Tuesday is a public holiday) and over New Year.</li>
+                  <li><strong>Cup Noodles Museum:</strong> ¥500 for adults, free for high school students and younger. Designing your own cup costs another ¥500 and needs a numbered ticket. Open from 10:00 AM to 6:00 PM (last entry 5:00 PM), closed on Tuesdays (or on Wednesday when Tuesday is a public holiday) and over New Year.</li>
                   <li><strong>Yokohama Air Cabin:</strong> a 5-minute gondola ride from Sakuragicho Station to the waterfront. ¥1,000 one way or ¥1,800 return.</li>
                   <li><strong>Sankeien Garden:</strong> a landscape garden with historic buildings moved here from other parts of Japan, including a three-story pagoda from Kyoto. ¥900, open from 9:00 AM to 5:00 PM, closed December 26 to 31. It's about 40 minutes by bus from Yokohama Station, so it needs its own half day.</li>
                 </ul>
@@ -235,7 +235,7 @@ const YokohamaVsKamakura = () => {
                   How to Do Both in One Day
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  It works if you accept a taste of each. <strong className="text-foreground">Kamakura in the morning, Yokohama from late afternoon</strong> is the order I'd choose, since it puts the places that close early first.
+                  It works if you accept a taste of each. <strong className="text-foreground">Kamakura in the morning, Yokohama from late afternoon</strong> is the order I'd choose, since it puts the places that close early first. The other way round also works if you reach Kamakura by 1:00 PM and go straight to Hase.
                 </p>
                 <ul className="space-y-3 mb-6">
                   <li className="text-muted-foreground leading-relaxed"><strong className="text-foreground">8:00 AM:</strong> JR Yokosuka Line from Tokyo Station</li>
@@ -247,7 +247,7 @@ const YokohamaVsKamakura = () => {
                   <li className="text-muted-foreground leading-relaxed"><strong className="text-foreground">6:00 PM:</strong> dinner in Chinatown, then a direct train from Motomachi-Chukagai to Shibuya</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  The trains for this route come to about ¥2,700 per person, going out from Tokyo Station and back to Shibuya. If you'd rather not rush, give each place its own day and spend the spare hours in Enoshima, which is further along the Enoden. My <Link to="/blog/enoshima-day-trip-from-tokyo" className="text-accent hover:underline">Enoshima guide</Link> shows how it fits with Kamakura.
+                  The trains for this route come to about ¥2,650 per person, going out from Tokyo Station and back to Shibuya. If you'd rather not rush, give each place its own day and spend the spare hours in Enoshima, which is further along the Enoden. My <Link to="/blog/enoshima-day-trip-from-tokyo" className="text-accent hover:underline">Enoshima guide</Link> shows how it fits with Kamakura.
                 </p>
 
                 {/* Section 06 */}

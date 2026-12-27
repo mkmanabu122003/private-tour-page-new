@@ -7,6 +7,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { dayTripFinderConfigEs } from "@/data/diagnostics/dayTripFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
@@ -254,6 +255,7 @@ const EsComparativaExcursiones = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               El punto culminante para la mayoría de los visitantes es la vista del Monte Fuji sobre el Lago Ashi. Cuando las condiciones son favorables (las mañanas despejadas de invierno son las mejores), la cima nevada reflejada en el lago es una de las imágenes más icónicas de Japón. El teleférico de Hakone te lleva por encima de Owakudani, un valle volcánico activo donde puedes ver vapor sulfuroso saliendo del suelo y probar los famosos huevos negros, huevos normales cocidos en las aguas termales volcánicas que tiñen la cáscara de negro. La leyenda dice que cada uno añade siete años a tu vida.
             </p>
+            <HakoneRopewayNotice lang="es" />
             <p className="text-muted-foreground leading-relaxed mb-4">
               El Santuario de Hakone, con su torii rojo situado en el lago, es uno de los lugares espirituales más fotografiados de Japón. El camino de acceso a través del antiguo bosque de cedros es atmosférico, y el torii junto al lago crea una composición impresionante. Más allá de las atracciones principales, Hakone ofrece el <GygLink query="Hakone Open-Air Museum" campaign="es-comparativa-excursiones" lang="es">Museo al Aire Libre</GygLink> (impresionante jardín de esculturas con pabellón de Picasso), posadas tradicionales ryokan y, por supuesto, onsen, los baños termales naturales que son fundamentales en la cultura japonesa de relajación.
             </p>

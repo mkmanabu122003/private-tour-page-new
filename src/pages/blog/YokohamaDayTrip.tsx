@@ -95,7 +95,7 @@ const YokohamaDayTrip = () => {
 
             <h3>Yokohama Chinatown</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Yokohama Chinatown is the largest Chinatown in Japan, and one of the largest in the world. Over 500 shops and restaurants fill a compact grid of streets framed by ornate gates (paifang) at each cardinal entrance. It's been here since the 1860s, when Chinese merchants arrived alongside Western traders, and it has evolved continuously ever since.
+              Yokohama Chinatown is the largest Chinatown in Japan, and one of the largest in the world. More than 600 shops and restaurants fill a compact grid of streets framed by ornate gates (paifang) at each cardinal entrance. It's been here since the 1860s, when Chinese merchants arrived alongside Western traders, and it has evolved continuously ever since.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               What I tell my clients: come hungry. The street food alone is worth the visit. Steamed buns (nikuman) the size of your fist, freshly fried sesame balls, xiaolongbao with scalding-hot soup inside, roasted chestnuts in winter. But beyond the food, take time to visit Kanteibyo, the ornate Guan Di temple at the heart of Chinatown. It's dedicated to Guan Yu, the Chinese deity of prosperity and loyalty, and its elaborate decoration rivals anything you'll see in a Chinese city. Most visitors walk right past it on the way to their next dumpling. Don't make that mistake.
@@ -114,7 +114,7 @@ const YokohamaDayTrip = () => {
               This is the Yokohama attraction that most day-trippers skip, and the one I think they shouldn't. Sankeien is a traditional Japanese landscape garden built in 1906 by Tomitaro Hara, a wealthy silk trader. What makes it exceptional isn't just its design (which is beautiful) but the historic buildings Hara collected and relocated here from across Japan: a three-story pagoda from Kyoto originally built in 1457, a farmhouse from the Gifu mountains, tea houses from Kamakura, a lord's residence from Wakayama. Walking through Sankeien is like visiting six different regions of Japan in one garden.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The catch? Sankeien is about 20 minutes by bus from central Yokohama, which puts some visitors off. But if you have a full day for your yokohama day trip from tokyo, I strongly recommend making the detour. In spring (cherry blossoms) or autumn (foliage), it's one of the most peaceful and photogenic spots in the entire Kanto region.
+              The catch? Sankeien is about 40 minutes by bus from Yokohama Station, or just under 30 from Sakuragicho, which puts some visitors off. But if you have a full day for your yokohama day trip from tokyo, I strongly recommend making the detour. In spring (cherry blossoms) or autumn (foliage), it's one of the most peaceful and photogenic spots in the entire Kanto region.
             </p>
             <div className="section-eyebrow"><span>Section 03 · How Long Do You Actually Need?</span></div>
             <h2 id="section-03-how-long-do-you-actually-need" className="scroll-mt-20">
@@ -183,7 +183,8 @@ const YokohamaDayTrip = () => {
               <li className="text-muted-foreground leading-relaxed"><strong className="text-foreground">5:00 PM:</strong> Return to Tokyo from Kamakura (60 minutes)</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              This is a long day, but it works well because the two cities offer such different experiences: Yokohama's international bustle in the morning, Kamakura's temple serenity in the afternoon.
+              This is a long day, but it works well because the two cities offer such different experiences: Yokohama's international bustle in the morning, Kamakura's temple serenity in the afternoon. In this order, go to Hase first when you reach Kamakura: from July to March Hasedera's last entry is at 4:30 PM, and in winter the Great Buddha's is at 4:45 PM. If you'd rather have dinner and the night view in Yokohama, turn the day around, as I do in my{" "}
+              <Link to="/blog/yokohama-vs-kamakura-day-trip" className="text-accent hover:underline">Yokohama vs Kamakura comparison</Link>.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Another option I love: a Yokohama evening visit. If you've spent the day exploring Tokyo, head to Yokohama in the late afternoon. Walk the waterfront as the sun sets over the bay, have dinner in Chinatown, and watch the harbor lights from the Akarenga warehouses. Yokohama at night is genuinely romantic in a way that few Japanese cities manage, and the 30-minute return train to Tokyo means you're not losing sleep over it.
@@ -266,7 +267,7 @@ const YokohamaDayTrip = () => {
         headline: "Yokohama Day Trip from Tokyo: What's Actually Worth the Journey",
         description: "Yokohama is 30 minutes from Tokyo. But is it worth a full day? A licensed guide gives an honest answer, and what to combine it with.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-28",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/yokohama-day-trip-from-tokyo" }
       })}} />

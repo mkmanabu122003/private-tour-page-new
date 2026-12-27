@@ -11,24 +11,26 @@ const EN = [
   "/blog/hakone-day-trip-guide-vs-solo",
   "/blog/hakone-vs-nikko-day-trip",
   "/blog/is-hakone-worth-visiting",
+  "/blog/kamakura-vs-hakone-vs-nikko-day-trip",
 ];
 const ES = [
   "/es/blog/kawaguchiko-vs-hakone-monte-fuji",
   "/es/blog/excursion-hakone-desde-tokio",
   "/es/blog/hakone-vs-nikko-excursion",
   "/es/blog/vale-la-pena-visitar-hakone",
+  "/es/blog/comparativa-excursiones",
 ];
 
 describe("Hakone Ropeway maintenance notice", () => {
   it.each(EN)("%s warns about the closed section", (url) => {
     const page = html(url);
-    expect(page.split("January 12 to February 26, 2027").length - 1).toBe(1);
+    expect(page).toContain("Ropeway works, January 12 to February 26, 2027");
     expect(page).toContain("Togendai–Ubako–Owakudani");
   });
 
   it.each(ES)("%s warns about the closed section", (url) => {
     const page = html(url);
-    expect(page.split("del 12 de enero al 26 de febrero de 2027").length - 1).toBe(1);
+    expect(page).toContain("Obras en el teleférico, del 12 de enero al 26 de febrero de 2027");
     expect(page).toContain("Togendai–Ubako–Owakudani");
   });
 });

@@ -1,5 +1,5 @@
 /**
- * Temporary service notice for every page that recommends the Hakone loop.
+ * Temporary service notice for the main articles that recommend the Hakone loop.
  * Source: Odakyu Hakone / Hakone Ropeway, inspection and maintenance notices
  * (July 2026 PDF and December 24, 2026 update on hakonenavi.jp), checked
  * December 28, 2026. Remove this component and its uses after February 26, 2027.

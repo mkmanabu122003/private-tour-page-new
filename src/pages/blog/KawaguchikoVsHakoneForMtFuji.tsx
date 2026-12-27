@@ -209,7 +209,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                       </tr>
                       <tr>
                         <td className="scenario">Round-trip cost (no pass)</td>
-                        <td>¥4,000–4,400 by bus, ¥8,400 by Fuji Excursion</td>
+                        <td>¥4,400 by bus (¥4,000 booked online), ¥8,400 by Fuji Excursion</td>
                         <td>¥4,940 by Romancecar, ¥2,540 by regular train</td>
                       </tr>
                       <tr>
@@ -254,7 +254,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                 </p>
                 <h3>Hakone Day Plan (full loop)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong>8:00 AM</strong> — Romancecar from Shinjuku. <strong>9:30 AM</strong> — Hakone-Yumoto Station, switch to the Hakone Tozan Railway. <strong>10:30 AM</strong> — Hakone Open-Air Museum (1.5 hours). <strong>12:30 PM</strong> — Lunch in Gora. <strong>1:30 PM</strong> — Cable car + ropeway to Owakudani for the black eggs and volcanic view. <strong>3:00 PM</strong> — Pirate ship across Lake Ashi to Motohakone. <strong>4:00 PM</strong> — Hakone Shrine torii on the lake (Fuji photo here if you're lucky). <strong>5:00 PM</strong> — Bus back to Hakone-Yumoto, Romancecar to Shinjuku, home by 8 PM.
+                  <strong>8:00 AM</strong> — Romancecar from Shinjuku. <strong>9:30 AM</strong> — Hakone-Yumoto Station, switch to the Hakone Tozan Railway. <strong>10:30 AM</strong> — Hakone Open-Air Museum (1.5 hours). <strong>12:30 PM</strong> — Lunch in Gora. <strong>1:30 PM</strong> — Cable car + ropeway to Owakudani for the black eggs and volcanic view. <strong>3:00 PM</strong> — Pirate ship across Lake Ashi to Motohakone. <strong>4:00 PM</strong> — Hakone Shrine torii on the lake (Fuji photo here if you're lucky). <strong>5:00 PM</strong> — Bus back to Hakone-Yumoto, Romancecar to Shinjuku, home by 8 PM. From January 12 to February 26, 2027, you'll take the replacement bus from Owakudani to the pirate ship at Togendai, so shorten lunch and leave Gora a little earlier.
                 </p>
 
                 <InlineCTA
