@@ -144,7 +144,7 @@ const TokyoItinerary5Days = () => {
                 <strong className="text-foreground">Nikko</strong> (2 hours from Tokyo): Lavish Tosho-gu Shrine, waterfalls, and cedar forests. Best for travelers who love ornate architecture and don't mind the longer commute.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground"><Link to="/blog/kawagoe-day-trip-from-tokyo" className="text-accent hover:underline">Kawagoe</Link></strong> (30 minutes from Tokyo): Edo-period warehouse district, sweet potato food culture, traditional candy street. Best for travelers who want an easy half-day trip or can't commit to a full day. Can be combined with a Shinjuku/Ikebukuro afternoon.
+                <strong className="text-foreground"><Link to="/blog/kawagoe-day-trip-from-tokyo" className="text-accent hover:underline">Kawagoe</Link></strong> (30 minutes from Tokyo): "Little Edo" warehouse district, sweet potato food culture, traditional candy street. Best for travelers who want an easy half-day trip or can't commit to a full day. Can be combined with a Shinjuku/Ikebukuro afternoon.
               </li>
             </ul>
             <div className="bg-secondary/30 rounded-lg p-4 mb-4">

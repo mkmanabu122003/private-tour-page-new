@@ -240,7 +240,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "excursion-kawagoe-desde-tokio",
-    title: "Kawagoe desde Tokio 2026: La Pequeña Edo a 30 min",
+    title: "Kawagoe desde Tokio 2027: La Pequeña Edo a 30 min",
     description:
       "Kawagoe, la Pequeña Edo, está a 30 minutos de Ikebukuro. Ruta completa, dulces de boniato, precios de transporte y cómo evitar las multitudes.",
     date: "7 de marzo de 2026",
@@ -611,6 +611,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Guía con Licencia",
     category: "Planifica tu Viaje",
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
+  },
+  {
+    slug: "tokio-en-abril",
+    title: "Tokio en Abril 2027: Clima, Flores y Golden Week",
+    description:
+      "Clima promedio, últimos cerezos, azaleas y glicinas, sumo de un día, festivales y las fechas de la Golden Week de 2027, con consejos de un guía con licencia.",
+    date: "29 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
   },
   {
     slug: "tokio-en-enero",
