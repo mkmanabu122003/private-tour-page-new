@@ -86,7 +86,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
               Treinta minutos. Eso es todo lo que necesitas para pasar del caos de la estación de Ikebukuro a una calle que parece sacada del Japón antiguo. Sin billete de tren bala, sin transbordos complicados, sin comprometer un día entero. Solo un tren directo en la línea Tobu Tojo y, de repente, estás frente a almacenes de paredes de arcilla que los comerciantes construyeron para proteger sus mercancías del fuego, y que hoy siguen siendo negocios.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La mayoría de quienes visitan Tokio por primera vez planean Kamakura o Nikko y nunca oyen hablar de Kawagoe. Si preparas un viaje a Tokio en 2027 y buscas algo fácil, esta es la excursión de un día que yo pondría en lo más alto de tu lista.
+              Muchos de quienes visitan Tokio por primera vez planean antes Kamakura o Nikko y dejan fuera Kawagoe. Si preparas un viaje a Tokio en 2027 y buscas algo fácil, esta es la excursión de un día que yo pondría en lo más alto de tu lista.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Aquí tienes todo lo que necesitas para planear una <strong className="text-foreground">excursión a Kawagoe desde Tokio</strong>, contado por un guía que lleva clientes aquí regularmente y sigue descubriendo nuevas razones para volver.

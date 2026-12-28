@@ -102,7 +102,7 @@ const EsMejorEpocaVisitarTokio = () => {
                     <td className="px-4 py-3 font-medium text-foreground">Abr</td>
                     <td className="px-4 py-3">Cálido</td>
                     <td className="px-4 py-3">ALTO</td>
-                    <td className="px-4 py-3">Cerezos en plena floración, comienza la Golden Week</td>
+                    <td className="px-4 py-3">Últimos cerezos, azaleas y glicinas; comienza la Golden Week</td>
                     <td className="px-4 py-3">★★★★★</td>
                   </tr>
                   <tr className="border-t border-border">

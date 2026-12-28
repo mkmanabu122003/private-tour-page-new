@@ -11,7 +11,7 @@ import { PEAK_SEASON } from "@/data/tourPrices";
 const faqs = [
   {
     q: "¿Abril es buena época para visitar Tokio?",
-    a: "Sí, es uno de los meses más agradables. Según los valores normales de la Agencia Meteorológica de Japón (1991–2020), abril en Tokio tiene una temperatura media de 14.3 °C, con máximas de unos 19.4 °C y mínimas de unos 9.8 °C. Llueve más que en invierno (133.7 mm en el mes), así que lleva paraguas. Los primeros días todavía son temporada de cerezos, y a finales de mes empieza la Golden Week; entre el 11 y el 28 de abril queda la parte más tranquila.",
+    a: "Sí, es uno de los meses más agradables. Según los valores normales de la Agencia Meteorológica de Japón (1991–2020), abril en Tokio tiene una temperatura media de 14.3 °C, con máximas de unos 19.4 °C y mínimas de unos 9.8 °C. Llueve más que en invierno (133.7 mm en el mes), así que lleva paraguas. Los primeros días todavía son temporada de cerezos, y a finales de mes empieza la Golden Week; entre el 11 y el 28 de abril queda la mejor ventana, con menos presión en hoteles y trenes.",
   },
   {
     q: "¿Todavía hay cerezos en flor en Tokio en abril?",
@@ -88,7 +88,7 @@ const EsTokioEnAbril = () => {
                 </div>
 
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                  En Japón, abril es el mes de los comienzos: empiezan el año escolar y el año fiscal, y la ciudad cambia de ritmo. Para quien viaja, son en realidad tres meses en uno: los <strong className="text-foreground">últimos cerezos</strong>, unas semanas tranquilas de primavera y la <strong className="text-foreground">Golden Week</strong>, una de las épocas en que más viajan los japoneses.
+                  En Japón, abril es el mes de los comienzos: empiezan el año escolar y el año fiscal, y la ciudad cambia de ritmo. Para quien viaja, son en realidad tres meses en uno: los <strong className="text-foreground">últimos cerezos</strong>, unas semanas de plena primavera y la <strong className="text-foreground">Golden Week</strong>, una de las épocas en que más viajan los japoneses.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
                   Armé esta guía con fuentes oficiales: la Agencia Meteorológica de Japón para el clima, el Observatorio Astronómico Nacional de Japón para las horas de sol, la Oficina del Gabinete para los feriados y el organizador, el distrito o la oficina de turismo de cada evento para lo demás.
@@ -148,7 +148,7 @@ const EsTokioEnAbril = () => {
 
                 <h3>Cerezos tardíos en Shinjuku Gyoen (mediados y finales de abril)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Si los cerezos más famosos ya terminaron, ve a <strong className="text-foreground">Shinjuku Gyoen</strong>. El jardín tiene unos 900 cerezos de unas 70 variedades, y los de flor doble (<em>yaezakura</em>) florecen después: según su página oficial, los Ichiyo, de principios a mediados de abril, y los Kanzan, de un rosa intenso, de mediados a finales de abril. La entrada cuesta 500 yenes. El jardín normalmente cierra los lunes, pero abre todos los días del 25 de marzo al 24 de abril.
+                  Si los cerezos más famosos ya terminaron, ve a <strong className="text-foreground">Shinjuku Gyoen</strong>. El jardín tiene unos 900 cerezos de unas 70 variedades, y los de flor doble (<em>yaezakura</em>) florecen después: según su página oficial, los Ichiyo, de principios a mediados de abril, y los Kanzan, de un rosa intenso, de mediados a finales de abril. La entrada cuesta 500 yenes. El jardín normalmente cierra los lunes, pero abre todos los días del 25 de marzo al 24 de abril. En los días de más gente de ese período puede pedir reserva previa, así que revisa su página antes de ir.
                 </p>
 
                 <h3>Azaleas en el santuario Nezu (abril)</h3>
@@ -256,7 +256,7 @@ const EsTokioEnAbril = () => {
                 </p>
                 <h3>Del 11 al 28 de abril: mi favorita</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Clima templado, cerezos tardíos en Shinjuku Gyoen, azaleas en Nezu y glicinas en Kameido, sin las multitudes de los cerezos ni las de la Golden Week. Un buen día sería Nezu y Yanaka por la mañana, y Kameido Tenjin al final de la tarde.
+                  Clima templado, cerezos tardíos en Shinjuku Gyoen, azaleas en Nezu y glicinas en Kameido, con menos presión en hoteles y trenes que durante los cerezos o la Golden Week. Eso sí, los dos santuarios se llenan cuando las flores están en su punto, sobre todo el fin de semana, así que ve entre semana y temprano. Un buen día sería Nezu a la hora de abrir, Yanaka después y Kameido Tenjin al anochecer, si ya anunciaron la iluminación.
                 </p>
                 <h3>Del 29 de abril en adelante: con todo reservado</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
@@ -298,7 +298,7 @@ const EsTokioEnAbril = () => {
                   { label: "Temperatura media", value: "14.3 °C" },
                   { label: "Lluvia", value: "133.7 mm" },
                   { label: "Feriado", value: "Jueves 29 de abril" },
-                  { label: "Semanas tranquilas", value: "11 – 28 de abril" },
+                  { label: "Mejor ventana", value: "11 – 28 de abril" },
                 ]}
               />
             </div>

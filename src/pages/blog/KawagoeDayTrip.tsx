@@ -80,7 +80,7 @@ const KawagoeDayTrip = () => {
               Thirty minutes. That's all it takes to get from the chaos of Ikebukuro Station to a street that looks like old Japan. No bullet train ticket, no complex transfers, no full-day commitment. Just a direct train on the Tobu Tojo Line, and suddenly you're standing in front of clay-walled warehouses that merchants built to protect their goods from fire, and that are still in business today.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Most first-time visitors plan Kamakura or Nikko and never hear about Kawagoe. If you're planning a Tokyo trip in 2027 and want something easy, this is the day trip I'd put at the top of your list.
+              Many first-time visitors plan Kamakura or Nikko first and leave Kawagoe out. If you're planning a Tokyo trip in 2027 and want something easy, this is the day trip I'd put at the top of your list.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Here's everything you need to know to plan a Kawagoe day trip from Tokyo, from a guide who brings clients here regularly and keeps discovering new reasons to come back.
