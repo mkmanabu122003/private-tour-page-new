@@ -12,7 +12,7 @@ const EsGuiaAsakusa = () => {
   return (
     <Layout>
       <SEO
-        title="Guía de Asakusa 2026: 12 Mejores Cosas que Hacer (Guía Local)"
+        title="Guía de Asakusa 2027: 12 Mejores Cosas que Hacer (Guía Local)"
         description="Lista de un guía oficial de Tokio con los mejores planes en Asakusa — del Templo Senso-ji a callejones secretos. Qué ver, qué evitar y mejores horarios."
         canonicalPath="/es/blog/asakusa-tokio-guia"
       />
@@ -25,7 +25,7 @@ const EsGuiaAsakusa = () => {
         imageAlt="Guía completa de Asakusa - más allá del Templo Senso-ji"
         eyebrow="Guías de Barrios de Tokio"
         title="Guía de Asakusa: Qué Ver Más Allá del Templo Senso-ji"
-        date="25 de febrero de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -73,14 +73,14 @@ const EsGuiaAsakusa = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Empecemos por la atracción principal, porque vas a visitar el Senso-ji pase lo que pase, y deberías hacerlo. Es el templo más antiguo de Tokio, fundado en el año 645 d.C. según la leyenda, y la historia que alberga es genuinamente extraordinaria. La clave está en saber cómo visitarlo correctamente para que realmente disfrutes la experiencia en lugar de simplemente sobrevivir a las multitudes.
+              Empecemos por la atracción principal, porque vas a visitar el Senso-ji pase lo que pase, y deberías hacerlo. Es el templo más antiguo de Tokio: su origen se remonta al año 628 y su primer salón, a 645, y la historia que alberga es genuinamente extraordinaria. La clave está en saber cómo visitarlo correctamente para que realmente disfrutes la experiencia en lugar de simplemente sobrevivir a las multitudes.
             </p>
 
             <h3>
               El Momento lo Es Todo
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">El mejor momento para visitar el Senso-ji es antes de las 8 AM o después de las 5 PM.</strong> El recinto del templo está abierto las 24 horas del día, los 365 días del año. El salón principal tiene horario limitado (generalmente de 6 AM a 5 PM, con variaciones estacionales), pero el recinto, la pagoda de cinco pisos y el atmosférico incensario son accesibles en todo momento. La primera hora de la mañana es mi favorita: la luz es suave, el humo del incienso se eleva en el aire silencioso y puedes escuchar los cantos de los monjes. Se siente como retroceder en el tiempo. Las visitas nocturnas son igualmente mágicas, con la puerta Kaminarimon y la pagoda iluminadas contra el cielo oscuro. Los faroles brillan en rojo y todo el complejo adquiere un carácter completamente diferente.
+              <strong className="text-foreground">El mejor momento para visitar el Senso-ji es antes de las 8 AM o después de las 5 PM.</strong> El recinto del templo está abierto las 24 horas del día, los 365 días del año. El salón principal tiene horario limitado (de 6 AM a 5 PM; de octubre a marzo abre a las 6:30), pero el recinto, la pagoda de cinco pisos y el atmosférico incensario son accesibles en todo momento. La primera hora de la mañana es mi favorita: la luz es suave, el humo del incienso se eleva en el aire silencioso y puedes escuchar los cantos de los monjes. Se siente como retroceder en el tiempo. Las visitas nocturnas son igualmente mágicas, con la puerta Kaminarimon y la pagoda iluminadas contra el cielo oscuro. Los faroles brillan en rojo y todo el complejo adquiere un carácter completamente diferente.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Si debes visitar durante las horas punta (10 AM a 4 PM), los días entre semana son significativamente menos concurridos que los fines de semana. Evita los festivos nacionales y los tres primeros días de enero (Hatsumode, la visita de Año Nuevo al templo) a menos que quieras vivir específicamente el ambiente festivo; en ese caso, abraza las multitudes y disfruta de la energía.
@@ -90,14 +90,14 @@ const EsGuiaAsakusa = () => {
               La Entrada Lateral Secreta
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Aquí va algo que la mayoría de visitantes nunca descubre: no tienes que entrar por Kaminarimon y abrirte paso por Nakamise-dori. Hay entradas laterales al recinto del templo tanto por el este como por el oeste. Mi acceso favorito es por el lado oeste, caminando por las calles residenciales más tranquilas. Entras por la Puerta Nitenmon, una entrada hermosa pero ampliamente ignorada que te coloca justo al lado de la pagoda de cinco pisos y el salón principal sin tocar jamás la concurrida calle comercial. Siempre puedes recorrer Nakamise-dori después; simplemente acércate desde el extremo del templo, caminando hacia el sur, lo que va en contra del flujo turístico principal y te da una perspectiva completamente diferente.
+              Aquí va algo que la mayoría de visitantes nunca descubre: no tienes que entrar por Kaminarimon y abrirte paso por Nakamise-dori. Hay entradas laterales al recinto del templo tanto por el este como por el oeste. Mi acceso favorito es por el lado este, por la Puerta Nitenmon, una entrada hermosa pero ampliamente ignorada, de 1649, que te lleva al salón principal, justo al lado del Santuario de Asakusa, sin tocar jamás la concurrida calle comercial. Siempre puedes recorrer Nakamise-dori después; simplemente acércate desde el extremo del templo, caminando hacia el sur, lo que va en contra del flujo turístico principal y te da una perspectiva completamente diferente.
             </p>
 
             <h3>
               Comprendiendo los Papeles de la Fortuna
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Los omikuji (papeles de la fortuna) del Senso-ji son famosos por dar una proporción desproporcionadamente alta de fortunas de "mala suerte": aproximadamente el 30% de las fortunas aquí son kyo (mala suerte), comparado con alrededor del 7% en la mayoría de los demás templos. Esto es históricamente auténtico y no ha sido ajustado para los turistas. Si sacas una mala fortuna, no te preocupes. La tradición es atarla al estante metálico cerca de la caja de fortunas, lo que simbólicamente deja la mala suerte atrás en el templo. Si sacas una buena fortuna, guárdala en tu cartera. Las fortunas están escritas en japonés clásico con traducciones al inglés, y cubren todo, desde la salud y los negocios hasta los viajes y las relaciones.
+              Los omikuji (papeles de la fortuna) del Senso-ji son famosos por la cantidad de fortunas de "mala suerte" (kyo) que reparten: se suele hablar de un 30%. El propio templo responde que simplemente conserva los omikuji tal como eran en la antigüedad. Si sacas una mala fortuna, no te preocupes. La tradición es atarla al estante metálico cerca de la caja de fortunas, lo que simbólicamente deja la mala suerte atrás en el templo. Si sacas una buena fortuna, guárdala en tu cartera. Las fortunas están escritas en japonés clásico con traducciones al inglés, y cubren todo, desde la salud y los negocios hasta los viajes y las relaciones.
             </p>
 
             <h3>
@@ -149,7 +149,7 @@ const EsGuiaAsakusa = () => {
               Jardín Denboin
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El Jardín Denboin es un paraíso oculto que la mayoría de visitantes de Asakusa nunca ve. Este jardín del período Edo pertenece a la residencia del abad del Senso-ji y cuenta con un estanque tranquilo, árboles cuidadosamente podados, una casa de té y vistas de la pagoda de cinco pisos reflejada en el agua. La pega es que solo abre estacionalmente, típicamente en primavera (marzo a mayo), y requiere una pequeña tarifa de entrada. Consulta las fechas de apertura actuales antes de tu visita, ya que el calendario cambia cada año. Cuando está abierto, el contraste entre la concurrida Nakamise-dori justo al otro lado de los muros y este sereno jardín casi secreto es una de las experiencias más impactantes de Tokio.
+              El Jardín Denboin es un paraíso oculto que la mayoría de visitantes de Asakusa nunca ve. Este jardín del período Edo pertenece a la residencia del abad del Senso-ji y cuenta con un estanque tranquilo, árboles cuidadosamente podados, una casa de té y vistas de la pagoda de cinco pisos reflejada en el agua. No suele estar abierto al público: el templo explica que solo abre en ocasiones especiales, sin fechas fijas. La más reciente fue del 30 de octubre al 3 de noviembre de 2026, con entrada para adultos a 2.300 yenes en venta anticipada, y a finales de diciembre de 2026 aún no se había anunciado ninguna apertura para 2027. Cuando está abierto, el contraste entre la concurrida Nakamise-dori justo al otro lado de los muros y este sereno jardín casi secreto es una de las experiencias más impactantes de Tokio.
             </p>
 
             <h3>
@@ -229,7 +229,7 @@ const EsGuiaAsakusa = () => {
               Las trampas para turistas en Nakamise suelen ser los puestos que venden aperitivos producidos en masa a precios inflados con carteles llamativos en varios idiomas. Evítalos. En su lugar, busca los puestos con largas filas de clientes japoneses: ese es siempre el indicador más fiable de calidad. Lo que genuinamente merece la pena probar en Nakamise y las calles circundantes incluye los <strong className="text-foreground">ningyo-yaki</strong>, pequeños pasteles con forma de Kaminarimon, los siete dioses de la suerte u otras figuras tradicionales, rellenos de pasta dulce de judías rojas y horneados frescos delante de ti. Se hacen aquí desde hace más de un siglo y están mejor recién hechos y calientes.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Los <strong className="text-foreground">kibi-dango</strong> son otro clásico de Asakusa: pequeñas bolas de masa de mijo, masticables, cubiertas de harina de soja dulce (kinako). Se sirven en un palillo con una taza de té frío o caliente, y cuestan casi nada. La tradición de vender kibi-dango aquí se remonta al período Edo, y un puesto en el camino principal lleva haciéndolos de la misma manera durante generaciones. El <strong className="text-foreground">melon-pan</strong> (pan de melón) es un clásico de la panadería japonesa, y las versiones que se venden cerca del Senso-ji son particularmente buenas: corteza crujiente de galleta por fuera, pan suave y esponjoso por dentro. Algunos puestos los ofrecen recién sacados del horno con una bola de helado dentro, que es una combinación indulgente y deliciosa.
+              Los <strong className="text-foreground">kibi-dango</strong> son otro clásico de Asakusa: pequeñas bolas de masa de mijo, masticables, cubiertas de harina de soja dulce (kinako). Se sirven en un palillo con una taza de té frío o caliente, y cuestan casi nada. La tradición de vender kibi-dango aquí se remonta al período Edo, y hoy un puesto en el camino principal recrea aquella receta. El <strong className="text-foreground">melon-pan</strong> (pan de melón) es un clásico de la panadería japonesa, y las versiones que se venden cerca del Senso-ji son particularmente buenas: corteza crujiente de galleta por fuera, pan suave y esponjoso por dentro. Algunos puestos los ofrecen recién sacados del horno con una bola de helado dentro, que es una combinación indulgente y deliciosa.
             </p>
 
             <h3>
@@ -248,13 +248,13 @@ const EsGuiaAsakusa = () => {
               Cuándo Visitar Asakusa
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Entre semana vs. fin de semana:</strong> Si tienes flexibilidad en tu agenda, visita Asakusa un día entre semana. La diferencia en el nivel de aglomeración entre un martes por la mañana y un sábado por la tarde es dramática: hablamos de una diferencia de cinco veces en el número de personas en Nakamise-dori. Miércoles y jueves suelen ser los días más tranquilos. Si solo puedes visitar un fin de semana, llega lo antes posible y empieza por el templo antes de que las tiendas abran a las 10 AM.
+              <strong className="text-foreground">Entre semana vs. fin de semana:</strong> Si tienes flexibilidad en tu agenda, visita Asakusa un día entre semana. La diferencia en el nivel de aglomeración entre un martes por la mañana y un sábado por la tarde es dramática: hablamos de una diferencia de cinco veces en el número de personas en Nakamise-dori. Miércoles y jueves suelen ser los días más tranquilos. Si solo puedes visitar un fin de semana, llega lo antes posible y empieza por el templo antes de que abran las tiendas.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Eventos estacionales:</strong> Asakusa acoge algunos de los festivales más espectaculares de Tokio. El <strong className="text-foreground">Sanja Matsuri</strong> a mediados de mayo es el más grande: tres días de procesiones con santuarios portátiles, música tradicional y un ambiente enérgico que atrae a casi dos millones de personas. Es caótico, ruidoso y absolutamente inolvidable. El <strong className="text-foreground">Festival de Fuegos Artificiales del Río Sumida</strong> a finales de julio es otro punto culminante, con más de 20.000 fuegos artificiales iluminando el cielo sobre el río. Los locales reservan sus puestos de observación con horas de antelación, así que planifica en consecuencia. En diciembre, el Hagoita-ichi (feria de raquetas) en el Senso-ji es un encantador mercado tradicional que vende palas de madera ornamentales, una forma estupenda de vivir un festival más tranquilo y local.
+              <strong className="text-foreground">Eventos estacionales:</strong> Asakusa acoge algunos de los festivales más espectaculares de Tokio. El <strong className="text-foreground">Sanja Matsuri</strong> a mediados de mayo (del 14 al 16 de mayo en 2027) es el más grande: tres días de procesiones con santuarios portátiles, música tradicional y un ambiente enérgico que atrae a alrededor de 1,8 millones de personas. Es caótico, ruidoso y absolutamente inolvidable. El <strong className="text-foreground">Festival de Fuegos Artificiales del Río Sumida</strong> a finales de julio es otro punto culminante, con unos 20.000 fuegos artificiales iluminando el cielo sobre el río. Los locales reservan sus puestos de observación con horas de antelación, así que planifica en consecuencia. En diciembre, el Hagoita-ichi (feria de raquetas) en el Senso-ji es un encantador mercado tradicional que vende palas de madera ornamentales, una forma estupenda de vivir un festival más tranquilo y local.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              <strong className="text-foreground">Estrategia para días lluviosos:</strong> No te saltes Asakusa solo porque llueva. Los días lluviosos significan significativamente menos turistas, y el Senso-ji tiene una atmósfera hermosa y evocadora bajo la lluvia: los caminos de piedra mojados reflejan los faroles, y el humo del incienso se queda suspendido en el aire húmedo. Lleva un paraguas y disfruta de tener el lugar casi para ti solo. Las secciones cubiertas de Nakamise-dori y las galerías comerciales circundantes (shotengai) te mantienen seco mientras exploras. Y si la lluvia arrecia, refúgiate en uno de los kissaten (cafeterías tradicionales) del barrio para un pausado café preparado a mano. Hay varios alrededor del lado oeste del templo que apenas han cambiado desde los años 60.
+              <strong className="text-foreground">Estrategia para días lluviosos:</strong> No te saltes Asakusa solo porque llueva. Los días lluviosos significan significativamente menos turistas, y el Senso-ji tiene una atmósfera hermosa y evocadora bajo la lluvia: los caminos de piedra mojados reflejan los faroles, y el humo del incienso se queda suspendido en el aire húmedo. Lleva un paraguas y disfruta de tener el lugar casi para ti solo. Nakamise-dori no tiene techo, pero la galería cubierta Shin-Nakamise, que la cruza, te mantiene seco mientras exploras. Y si la lluvia arrecia, refúgiate en uno de los kissaten (cafeterías tradicionales) del barrio para un pausado café preparado a mano. Hay varios alrededor del lado oeste del templo que apenas han cambiado desde los años 60.
             </p>
 
             {/* Combinar Con */}
@@ -267,17 +267,17 @@ const EsGuiaAsakusa = () => {
             </p>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Tokyo Skytree:</strong> A solo 10 minutos a pie cruzando el río Sumida. Los miradores ofrecen vistas panorámicas de toda la ciudad, y el centro comercial Solamachi en su base tiene excelentes restaurantes, un planetario y un acuario. Camina hasta allí por el paseo del río para el mejor acercamiento.
+                <strong className="text-foreground">Tokyo Skytree:</strong> A unos 20 minutos a pie cruzando el río Sumida, o a una parada en la línea Tobu Skytree. Los miradores ofrecen vistas panorámicas de toda la ciudad, y el centro comercial Solamachi en su base tiene excelentes restaurantes, un planetario y un acuario. Camina hasta allí por el paseo del río para el mejor acercamiento.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Yanaka:</strong> A unos 30 minutos en tren (toma el Tsukuba Express hasta Ueno, luego JR hasta Nippori). Yanaka es uno de los barrios antiguos mejor conservados de Tokio, con callejuelas estrechas, tiendas independientes, templos y una famosa escalera con vistas a la puesta de sol. Combina perfectamente con Asakusa para un día completo del Tokio tradicional. Nuestro{" "}
+                <strong className="text-foreground">Yanaka:</strong> A unos 30 minutos en tren (toma la línea Ginza hasta Ueno y luego JR hasta Nippori). Yanaka es uno de los barrios antiguos mejor conservados de Tokio, con callejuelas estrechas, tiendas independientes, templos y una famosa escalera con vistas a la puesta de sol. Combina perfectamente con Asakusa para un día completo del Tokio tradicional. Nuestro{" "}
                 <Link to="/es/tours/yanaka" className="text-accent hover:underline">
                   Tour a Pie por Yanaka
                 </Link>{" "}
                 cubre lo mejor de este barrio oculto.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Ueno:</strong> A solo 10 minutos en tren desde Asakusa. El Parque Ueno alberga varios museos de primer nivel (Museo Nacional de Tokio, Museo Nacional de Arte Occidental), un zoo, templos y la animada calle-mercado Ameyoko. Una mañana en Asakusa seguida de una tarde en Ueno hace un excelente itinerario de día completo por el lado histórico del este de Tokio.
+                <strong className="text-foreground">Ueno:</strong> A unos 5 minutos en la línea Ginza desde Asakusa. El Parque Ueno alberga varios museos de primer nivel (Museo Nacional de Tokio, Museo Nacional de Arte Occidental), un zoo, templos y la animada calle-mercado Ameyoko. Una mañana en Asakusa seguida de una tarde en Ueno hace un excelente itinerario de día completo por el lado histórico del este de Tokio.
               </li>
             </ul>
 
@@ -323,6 +323,7 @@ const EsGuiaAsakusa = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-02-25",
+            "dateModified": "2026-12-30",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

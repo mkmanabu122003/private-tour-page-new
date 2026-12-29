@@ -234,7 +234,8 @@ const SumoInTokyo = () => {
                   <Link to="/blog/old-tokyo-shitamachi" className="text-accent hover:underline">guide to old Tokyo</Link>
                   {" "}covers the neighborhoods around it, and my{" "}
                   <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun guide</Link>
-                  {" "}mentions a February temple ceremony where sumo wrestlers took part in 2026, if your trip doesn't match a tournament.
+                  {" "}mentions a February temple ceremony where sumo wrestlers took part in 2026, if your trip doesn't match a tournament. In April 2027 the spring tour also brings one-day exhibitions to Sumida (April 14) and Ariake (April 15); the details are in my{" "}
+                  <Link to="/blog/tokyo-in-april" className="text-accent hover:underline">Tokyo in April guide</Link>.
                 </p>
 
                 <InlineCTA
@@ -279,7 +280,7 @@ const SumoInTokyo = () => {
           "@type": "BlogPosting",
           headline: "Sumo in Tokyo 2027: Tournament Dates, Tickets and a Day at Ryogoku",
           datePublished: "2026-12-14",
-          dateModified: "2026-12-15",
+          dateModified: "2026-12-30",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/sumo-in-tokyo" },

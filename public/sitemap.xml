@@ -139,7 +139,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/best-time-to-visit-tokyo</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -151,7 +151,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/asakusa-guide</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -193,7 +193,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/senso-ji-most-visited-temple</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,6 +212,12 @@
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/tokyo-hidden-gems</loc>
     <lastmod>2026-03-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tanuki-tabi-travel.com/blog/tokyo-in-april</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -622,7 +628,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/asakusa-tokio-guia</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -768,7 +774,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/sensoji-templo-mas-visitado</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

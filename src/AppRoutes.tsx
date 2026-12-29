@@ -33,6 +33,7 @@ import SensojiMostVisited from "./pages/blog/SensojiMostVisited";
 import SushiGuideTokyo from "./pages/blog/SushiGuideTokyo";
 import TippingInJapan from "./pages/blog/TippingInJapan";
 import TokyoHiddenGems from "./pages/blog/TokyoHiddenGems";
+import TokyoInApril from "./pages/blog/TokyoInApril";
 import TokyoItinerary5Days from "./pages/blog/TokyoItinerary5Days";
 import TokyoOnABudget from "./pages/blog/TokyoOnABudget";
 import TsukijiMarketGuide from "./pages/blog/TsukijiMarketGuide";
@@ -236,6 +237,7 @@ const AppRoutes = () => (
         <Route path="/blog/sushi-guide-tokyo" element={<SushiGuideTokyo />} />
         <Route path="/blog/tipping-in-japan" element={<TippingInJapan />} />
         <Route path="/blog/tokyo-hidden-gems" element={<TokyoHiddenGems />} />
+        <Route path="/blog/tokyo-in-april" element={<TokyoInApril />} />
         <Route path="/blog/tokyo-itinerary-5-days" element={<TokyoItinerary5Days />} />
         <Route path="/blog/tokyo-on-a-budget" element={<TokyoOnABudget />} />
         <Route path="/blog/tsukiji-market-guide" element={<TsukijiMarketGuide />} />

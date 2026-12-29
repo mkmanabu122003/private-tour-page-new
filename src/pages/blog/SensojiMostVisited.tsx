@@ -3,7 +3,6 @@ import { ArrowLeft, Calendar, User } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
-import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { GygLink } from "@/components/affiliate/GygLink";
@@ -37,7 +36,7 @@ const SensojiMostVisited = () => {
         eyebrow="Tokyo Area Guides"
         title="Is Senso-ji Really the World's Most Visited Religious Site?"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter who leads tours through Senso-ji multiple times each week."
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -64,7 +63,7 @@ const SensojiMostVisited = () => {
             <div className="bg-accent/5 border-l-4 border-accent p-5 rounded-r-lg mb-8">
               <p className="font-semibold text-foreground mb-2">Quick Answer</p>
               <p className="text-foreground leading-relaxed">
-                Senso-ji Temple receives approximately <strong>30 million visitors per year</strong>, making it the most visited temple in Japan and one of the busiest religious sites on Earth. Founded in 645 AD, it is Tokyo's oldest temple.
+                Senso-ji Temple receives approximately <strong>30 million visitors per year</strong>, making it the most visited temple in Japan and one of the busiest religious sites on Earth. Tracing its origins to 628, with a first hall built in 645, it is Tokyo's oldest temple.
               </p>
               <p className="text-muted-foreground mt-3 text-sm italic">
                 But 90% of those visitors see only the main hall and leave. A guide who works here weekly shares 5 hidden spots inside the complex that most tourists walk right past.
@@ -112,7 +111,7 @@ const SensojiMostVisited = () => {
               <strong className="text-foreground">Early morning (before 8 AM):</strong> A completely different world. The Nakamise shops are shuttered, their metal gates creating an unusual corridor. The temple grounds are quiet, perhaps a few joggers, some elderly locals doing morning prayers, a photographer or two. The incense smoke drifts lazily. You can hear birds. The massive Hozomon gate and the main hall feel monumental in a way that is impossible to appreciate when they are swallowed by crowds. In my tours, I always offer an early morning option for guests who are willing to set an alarm, and every single person who has taken me up on it has said it was the highlight of their trip.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Seasonal variations:</strong> Spring (late March to mid-April) brings cherry blossom viewers who combine Senso-ji with hanami along the Sumida River. Golden Week (late April to early May) is the busiest period after New Year's. Summer sees slightly fewer visitors due to Tokyo's brutal humidity, though the Sumida River Fireworks Festival in late July creates a massive one-day spike. Autumn is popular with domestic tourists enjoying fall foliage. And January 1-3 brings the Hatsumode rush, with an estimated 2.8 million people visit Senso-ji in just those three days.
+              <strong className="text-foreground">Seasonal variations:</strong> Spring (late March to mid-April) brings cherry blossom viewers who combine Senso-ji with hanami along the Sumida River. Golden Week (late April to early May) is the busiest period after New Year's. Summer sees slightly fewer visitors due to Tokyo's brutal humidity, though the Sumida River Fireworks Festival in late July creates a massive one-day spike. Autumn is popular with domestic tourists enjoying fall foliage. And January 1-3 brings the Hatsumode rush, with close to three million people visiting Senso-ji in just those three days by common estimates.
             </p>
 
             {/* Section 3 */}
@@ -124,7 +123,7 @@ const SensojiMostVisited = () => {
               The sheer volume of Senso-ji visitors is not an accident. Several factors converge to make this particular temple a magnet in a country that has over 77,000 temples.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">History that reaches back to the beginning:</strong> Senso-ji's founding in 645 AD makes it the oldest temple in Tokyo, predating the city itself by nearly a thousand years. According to tradition, two fishermen pulled a golden statue of the bodhisattva Kannon from the Sumida River, and a temple was built to enshrine it. That statue, whether it exists or not (the temple says it does but it has never been publicly displayed), has been the spiritual heart of this location for nearly 1,400 years. There is something genuinely powerful about standing in a place where people have come to pray, hope, and find solace for that long. I feel it every time I walk through the grounds, and in my tours I try to convey that sense of continuity.
+              <strong className="text-foreground">History that reaches back to the beginning:</strong> Senso-ji is the oldest temple in Tokyo, predating the city itself by nearly a thousand years. According to tradition, two fishermen pulled a statue of the bodhisattva Kannon from the Sumida River in 628, and in 645 a hall was built to enshrine it. That statue, whether it exists or not (the temple says it does but it has never been publicly displayed), has been the spiritual heart of this location for nearly 1,400 years. There is something genuinely powerful about standing in a place where people have come to pray, hope, and find solace for that long. I feel it every time I walk through the grounds, and in my tours I try to convey that sense of continuity.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Asakusa's entertainment history:</strong> Senso-ji did not become popular in isolation. The temple's growth is inseparable from the story of Asakusa itself, which was Tokyo's premier entertainment district for centuries. During the Edo period (1603-1868), the area around the temple became a licensed entertainment zone with kabuki theaters, street performers, restaurants, and pleasure quarters. This tradition of combining the sacred and the secular (worship in the morning, entertainment in the afternoon) gave Senso-ji a cultural gravity that purely religious sites rarely achieve. To learn more about this layered history, I recommend reading my{" "}
@@ -136,7 +135,7 @@ const SensojiMostVisited = () => {
               <strong className="text-foreground">Accessibility:</strong> Senso-ji is absurdly easy to reach. Asakusa Station is served by the Ginza Line, the Asakusa Line, and the Tobu Skytree Line. The temple is a five-minute walk from the station. There is no admission fee, no ticket required, no reservation needed. You can visit for five minutes or five hours. This frictionless access is a huge factor. Compare it to, say, the Fushimi Inari Shrine in Kyoto, which requires a train ride to a less central station and a significant uphill hike to see the full trail.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The festival calendar:</strong> Senso-ji hosts or anchors dozens of annual events. Sanja Matsuri in May draws nearly two million people over three days. The Hozuki-ichi (ground cherry market) in July is a tradition dating back centuries. The Hagoita-ichi (battledore fair) in December fills the grounds with colorful stalls. Setsubun in February brings bean-throwing ceremonies (my{" "}
+              <strong className="text-foreground">The festival calendar:</strong> Senso-ji hosts or anchors dozens of annual events. Sanja Matsuri in May (May 14 to 16 in 2027) draws about 1.8 million people over three days. The Hozuki-ichi (ground cherry market) in July is a tradition dating back centuries. The Hagoita-ichi (battledore fair) in December fills the grounds with colorful stalls. Setsubun in February brings bean-throwing ceremonies (my{" "}
               <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun guide</Link>{" "}
               covers the dates and times). Each festival adds another wave of visitors and keeps the temple relevant in the cultural life of the city year-round.
             </p>
@@ -172,7 +171,7 @@ const SensojiMostVisited = () => {
               <strong className="text-foreground">Seasonal timing:</strong> If you are visiting Tokyo between mid-June and mid-July (the rainy season) or during the height of summer in August, Senso-ji will be noticeably less crowded than during the spring or autumn peak seasons. Rainy days are particularly good. The wet flagstones reflect the red lanterns, the incense smoke hangs low, and the atmosphere is genuinely beautiful. Bring an umbrella and enjoy what amounts to a private viewing.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Enter from the side:</strong> Most visitors approach through Kaminarimon and walk the full length of Nakamise-dori. Instead, enter from the west through the quieter residential streets and Nitenmon Gate, or from the east near Asakusa Shrine. You arrive at the main hall without fighting through the shopping street and can explore the less-visited corners first.
+              <strong className="text-foreground">Enter from the side:</strong> Most visitors approach through Kaminarimon and walk the full length of Nakamise-dori. Instead, come in from the east through Nitenmon Gate, beside Asakusa Shrine, or from the west through the quieter streets around Hoppy Street. You arrive at the main hall without fighting through the shopping street and can explore the less-visited corners first.
             </p>
 
             {/* Section 5 */}
@@ -191,7 +190,7 @@ const SensojiMostVisited = () => {
               , including the trips where it plainly is not.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The backstreet shrines:</strong> Within a five-minute walk of Senso-ji's main hall, there are over a dozen smaller shrines and temples that receive almost zero tourist traffic. Asakusa Shrine, immediately adjacent to Senso-ji's eastern wall, is criminally overlooked despite being designated an Important Cultural Property with original 1649 architecture. Bentendo, a small octagonal temple on a tiny island in the old Benten Pond (now a park), is beautiful and usually deserted. Imado Shrine, a short walk north, is famous among Japanese visitors for its maneki-neko (lucky cats) and matchmaking prayers but virtually unknown to international tourists.
+              <strong className="text-foreground">The backstreet shrines:</strong> Around Senso-ji's main hall there are smaller shrines and temple halls that receive almost no tourist traffic. Asakusa Shrine, immediately adjacent to Senso-ji's eastern wall, is criminally overlooked despite being designated an Important Cultural Property with original 1649 architecture. Bentendo, a small temple hall on a low hill southeast of the main hall that was once surrounded by a pond, is beautiful and usually deserted. Imado Shrine, about 15 minutes on foot from Asakusa Station, is famous among Japanese visitors for its maneki-neko (lucky cats) and matchmaking prayers but virtually unknown to international tourists.
             </p>
             <figure className="my-8">
               <img
@@ -207,10 +206,10 @@ const SensojiMostVisited = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The Five-Story Pagoda interior:</strong> Most visitors photograph the pagoda from outside and move on. But on certain occasions, particularly during temple festivals and the spring opening period, visitors can access the ground floor, which contains sacred relics from Sri Lanka and Myanmar. Even when the interior is closed, most tourists do not realize that the current pagoda, rebuilt in 1973, stands in a different location from the original destroyed in the 1945 air raids. The original foundation stones are still visible near the northwest corner of the grounds if you know where to look.
+              <strong className="text-foreground">The Five-Story Pagoda:</strong> Most visitors photograph the pagoda from outside and move on. Its top floor holds a relic of the Buddha from a temple in Sri Lanka, and the building around its base is not open to general visitors. Most tourists also do not realize that the current pagoda, completed in 1973, stands on the opposite side of the main hall from the earlier one, which was destroyed in the 1945 air raid. The old pagoda stood to the east of the hall, and its foundation stones are still there if you know where to look.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The Denboin Garden:</strong> This is perhaps the most beautiful hidden space in all of Asakusa. The Denboin Garden is a 17th-century Edo-period garden attached to the abbot's quarters of Senso-ji. It features a serene pond, carefully sculpted pine trees, stone lanterns, a tea house, and a stunning view of the pagoda reflected in still water. The garden opens only seasonally, typically in spring, and requires a small admission fee. Most Senso-ji visitors have no idea it exists. When I bring clients here during the opening period, the reaction is always the same: disbelief that something this peaceful could be hiding meters from one of the world's busiest tourist attractions.
+              <strong className="text-foreground">The Denboin Garden:</strong> This is perhaps the most beautiful hidden space in all of Asakusa. The Denboin Garden is a 17th-century Edo-period garden attached to the abbot's quarters of Senso-ji. It features a serene pond, carefully sculpted pine trees, stone lanterns, a tea house, and a stunning view of the pagoda reflected in still water. It is not normally open to the public: the temple says it opens only for special events, at irregular times. The most recent one ran from October 30 to November 3, 2026, with adult tickets at ¥2,300 in advance, and no 2027 opening had been announced when I checked in late December 2026. Most Senso-ji visitors have no idea it exists. When I bring clients here during an opening, the reaction is always the same: disbelief that something this peaceful could be hiding meters from one of the world's busiest tourist attractions.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               For a deeper look at the traditional neighborhoods surrounding Senso-ji and how they connect to the broader story of old Tokyo, my{" "}
@@ -251,13 +250,13 @@ const SensojiMostVisited = () => {
                 <div>
                   <h3>What is the best time of day to visit Senso-ji?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Before 8 AM is the best time by a wide margin. The grounds are open 24 hours, and the main hall opens at 6 AM (6:30 AM from October to March). At this hour, you will have the temple nearly to yourself. Evening visits after 5 PM are also excellent. The gates and pagoda are beautifully illuminated after dark.
+                    Before 8 AM is the best time by a wide margin. The grounds are open 24 hours, and the main hall opens at 6 AM (6:30 AM from October to March). At this hour, you will have the temple nearly to yourself. Evening visits are also excellent: the main hall closes at 5 PM, but the gates, hall and pagoda are illuminated from sunset to about 11 PM.
                   </p>
                 </div>
                 <div>
                   <h3>Does Senso-ji charge an entrance fee?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    No. Senso-ji is completely free to enter, including the main hall. This is one reason it attracts so many visitors. The only costs are optional: fortune slips (100 yen), incense, and amulets. The Denboin Garden, which is a separate area, charges a small admission fee during its limited seasonal opening.
+                    No. Senso-ji is completely free to enter, including the main hall. This is one reason it attracts so many visitors. The only costs are optional: fortune slips (100 yen), incense, and amulets. The Denboin Garden, which is a separate area, is normally closed and charges its own admission when it opens for special events.
                   </p>
                 </div>
                 <div>
@@ -268,10 +267,6 @@ const SensojiMostVisited = () => {
                 </div>
               </div>
             </div>
-            <GuideInsiderNote date="March 26, 2026">
-              <p>Crowds have been noticeably heavier this week due to cherry blossom season overlapping with school holidays. If you want the "empty temple" experience I always recommend, come before 7 AM — the grounds are open and you'll share the space with maybe 10 other people and the temple's resident pigeons.</p>
-              <p>The five-story pagoda (Gojunoto) is currently beautifully lit in the evenings as part of the spring illumination. It's worth coming back after dinner if your hotel is nearby — the nighttime atmosphere is completely different from the daytime chaos.</p>
-            </GuideInsiderNote>
 
           
             </article>
@@ -288,7 +283,7 @@ const SensojiMostVisited = () => {
         headline: "Senso-ji Temple: 30 Million Visitors a Year — What Makes It So Popular?",
         description: "Senso-ji Temple in Asakusa attracts roughly 30 million visitors annually, making it one of the most visited religious sites in the world. Here's why — and how to visit without the crowds.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-30",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/senso-ji-most-visited-temple" }
       })}} />
@@ -297,7 +292,7 @@ const SensojiMostVisited = () => {
         mainEntity: [
           { "@type": "Question", name: "How many visitors does Senso-ji Temple get per year?", acceptedAnswer: { "@type": "Answer", text: "Senso-ji receives an estimated 30 million visitors per year, making it the most visited temple in Japan and one of the busiest religious sites on Earth. It consistently ranks among the most visited religious sites globally." }},
           { "@type": "Question", name: "What is the best time of day to visit Senso-ji?", acceptedAnswer: { "@type": "Answer", text: "Before 8 AM is the best time. The grounds are open 24 hours, and the main hall opens at 6 AM (6:30 AM from October to March). Evening visits after 5 PM are also excellent with beautiful illumination." }},
-          { "@type": "Question", name: "Does Senso-ji charge an entrance fee?", acceptedAnswer: { "@type": "Answer", text: "No. Senso-ji is completely free to enter, including the main hall. Optional costs include fortune slips (100 yen), incense, and amulets. The Denboin Garden charges a small fee during its limited seasonal opening." }},
+          { "@type": "Question", name: "Does Senso-ji charge an entrance fee?", acceptedAnswer: { "@type": "Answer", text: "No. Senso-ji is completely free to enter, including the main hall. Optional costs include fortune slips (100 yen), incense, and amulets. The Denboin Garden is normally closed and charges its own admission when it opens for special events." }},
           { "@type": "Question", name: "How long should I spend at Senso-ji?", acceptedAnswer: { "@type": "Answer", text: "Most visitors spend 30-45 minutes, but 90 minutes to two hours is recommended. This gives time to explore the main hall, Asakusa Shrine, and the backstreets. Add 30 minutes if Denboin Garden is open." }}
         ]
       })}} />
