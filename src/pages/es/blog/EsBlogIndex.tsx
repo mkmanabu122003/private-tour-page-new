@@ -330,6 +330,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/shinjuku-guide-hero.webp",
   },
   {
+    slug: "harajuku-shibuya-shinjuku",
+    title: "Harajuku, Shibuya o Shinjuku: ¿Cuál Elegir?",
+    description:
+      "Compara los tres barrios por ambiente, tiempo, precios oficiales y vida nocturna, con un orden para 2 horas, 4 horas o un día completo.",
+    date: "31 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Guías de Barrios de Tokio",
+    image: "/images/tours/shibuya-scramble-crossing.webp",
+  },
+  {
     slug: "guia-tsukiji",
     title: "Guía del Mercado de Tsukiji 2026: Sí, Sigue Abierto (Horarios y Consejos)",
     description:

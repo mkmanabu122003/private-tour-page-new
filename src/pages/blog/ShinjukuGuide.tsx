@@ -13,8 +13,8 @@ const ShinjukuGuide = () => {
   return (
     <Layout>
       <SEO
-        title="Shinjuku Guide: Best Things to Do | Local Expert Tips"
-        description="Plan your Shinjuku visit with insider tips from a licensed Tokyo guide. Explore Golden Gai, Omoide Yokocho, Gyoen Garden, and more hidden spots most tourists miss."
+        title="Shinjuku Guide 2027: Best Things to Do | Local Tips"
+        description="Plan your Shinjuku visit with a licensed Tokyo guide: Golden Gai, Omoide Yokocho, Shinjuku Gyoen and the free observation deck, with current hours."
         canonicalPath="/blog/shinjuku-guide"
         hreflang={[
           { lang: "en", path: "/blog/shinjuku-guide" },
@@ -34,7 +34,7 @@ const ShinjukuGuide = () => {
         eyebrow="Tokyo Area Guides"
         title="Shinjuku Guide: What a Licensed Guide Actually Shows Clients"
         subtitle="Written by Manabu, a Tokyo-based National Government Licensed Guide Interpreter who has walked Shinjuku's streets with hundreds of international visitors."
-        date="February 25, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -96,9 +96,7 @@ const ShinjukuGuide = () => {
               its twin observation decks on the 45th floor offer free panoramic views of
               the city. On clear days, you can see Mt. Fuji in the distance. This is also
               where you'll find the Park Hyatt Tokyo, made famous by the film{" "}
-              <em>Lost in Translation</em>. The New York Bar on the 52nd floor is worth
-              a visit for the view alone, though drinks start around ¥2,500 and there is
-              a cover charge in the evening.
+              <em>Lost in Translation</em>. The New York Bar on the 52nd floor is worth a visit for the view alone. It opens at 5 PM, takes no reservations, and adds a ¥3,300 cover charge per person from 6:30 PM (guests must be 20 or older).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">East Shinjuku</strong> is where the
@@ -110,10 +108,7 @@ const ShinjukuGuide = () => {
               one evening in Shinjuku, spend it here.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Navigation tip:</strong> Don't try to
-              walk through the station to get from west to east. Use the south exit
-              concourse. It connects both sides at street level and is far less
-              confusing than the underground passages. Alternatively, the Southern
+              <strong className="text-foreground">Navigation tip:</strong> To get from one side to the other, use the East-West Free Passage, the wide corridor that has linked JR's east and west gates since 2020. If the underground signs confuse you, go up to the south exit instead and cross at street level. Alternatively, the Southern
               Terrace exit near Takashimaya Times Square gives you a clear orientation
               point on the south side.
             </p>
@@ -173,23 +168,20 @@ const ShinjukuGuide = () => {
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               One more thing: don't take photos inside without asking. Many bartenders
-              and regulars prefer privacy. The narrow alleys themselves are fair game
-              for photography, and they look spectacular at night with all the signs
-              glowing, but step inside and you should ask first. It's a small gesture
-              that goes a long way.
+              and regulars prefer privacy. The same goes for the alleys: they look spectacular at night with all the signs glowing, but Tokyo's official tourism site says photography here requires permission, and asks visitors not to smoke or drink in the street. Asking first is a small gesture that goes a long way.
             </p>
 
             <figure className="my-8">
               <img
                 src="/images/blog/shinjuku-omoide-yokocho.webp"
-                alt="Omoide Yokocho Memory Lane - yakitori under the train tracks"
+                alt="Omoide Yokocho Memory Lane - yakitori beside the train tracks"
                 className="w-full h-[400px] object-cover rounded-lg shadow-md"
                 loading="lazy"
                 width={800}
                 height={533}
               />
               <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Omoide Yokocho: smoke, yakitori, and cold beer under the tracks
+                Omoide Yokocho: smoke, yakitori, and cold beer beside the tracks
               </figcaption>
             </figure>
 
@@ -214,7 +206,7 @@ const ShinjukuGuide = () => {
               yakitori stalls and tiny eateries that has survived since the post-war
               black market era of the 1940s. The atmosphere is the real draw here: smoke
               rising from charcoal grills, lanterns swaying overhead, the clatter of
-              beer glasses, and the rumble of trains passing just meters above. At sunset,
+              beer glasses, and the rumble of trains passing just meters away. At sunset,
               when the golden light filters through the steam and smoke, Omoide Yokocho
               is one of the most photogenic spots in all of Tokyo.
             </p>
@@ -248,20 +240,6 @@ const ShinjukuGuide = () => {
               />
               <figcaption className="mt-2 text-sm text-muted-foreground text-center">
                 Omoide Yokocho by day: the same narrow alleys feel peaceful before the evening crowds arrive
-              </figcaption>
-            </figure>
-
-            <figure className="my-8">
-              <img
-                src="/images/blog/shinjuku-gyoen-garden.webp"
-                alt="Shinjuku Gyoen National Garden - peaceful escape in Tokyo"
-                className="w-full h-[400px] object-cover rounded-lg shadow-md"
-                loading="lazy"
-                width={800}
-                height={533}
-              />
-              <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Shinjuku Gyoen, a peaceful escape from the surrounding urban energy
               </figcaption>
             </figure>
 
@@ -306,12 +284,9 @@ const ShinjukuGuide = () => {
             </figure>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Entry is ¥500 for adults, and the park is closed on Mondays (or the
-              following day if Monday is a holiday). Hours vary by season but generally
-              run from 9 AM to 4:30 PM (last entry at 4 PM). Bring a bento from a
+              Entry is ¥500 for adults, and the park is closed on Mondays (or the next weekday if Monday is a holiday) and from December 29 to January 3. It opens at 9 AM all year and closes at 4:30 PM from October 1 to March 14, 6 PM from March 15 to September 30, and 7 PM from June 11 to July 31, with last entry 30 minutes before closing. From March 25 to April 24 it opens every day, but busy blossom weekends may need an advance reservation, so check the official site. Bring a bento from a
               nearby convenience store or depachika and have lunch on the great lawn.
-              It's the perfect midday break from Shinjuku's intensity. The greenhouse
-              near the main gate houses an impressive tropical plant collection if you
+              It's the perfect midday break from Shinjuku's intensity. The greenhouse holds an impressive tropical plant collection if you
               want to extend your visit.
             </p>
 
@@ -355,9 +330,7 @@ const ShinjukuGuide = () => {
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               For entertainment, the area has plenty of legitimate and fun options. The
-              Godzilla head perched atop Hotel Gracery is a must-see landmark. The best
-              view is from the street below or from the hotel's terrace cafe on the 8th
-              floor, where you can get remarkably close to the beast. Karaoke is also a
+              Godzilla head perched atop Hotel Gracery is a must-see landmark. The best view is from the street below. The 8th-floor terrace beside the head has been limited to hotel guests and customers of the hotel's cafe, and it closes at times, so check with the hotel if you want to get close. Karaoke is also a
               quintessential Kabukicho experience. Large chains like Big Echo and
               Karaoke Kan (the one from <em>Lost in Translation</em>) offer private rooms
               at reasonable rates, especially during daytime and early evening happy
@@ -394,8 +367,7 @@ const ShinjukuGuide = () => {
               Department Store Basement Food Halls (Depachika)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The basement floors of Isetan, Takashimaya, and Odakyu department stores
-              are culinary wonderlands that most tourists walk right past. Japanese
+              The basement floors of the Isetan and Takashimaya department stores are culinary wonderlands that most tourists walk right past. Japanese
               department store food halls, called{" "}
               <strong className="text-foreground">depachika</strong>, stock an
               extraordinary range of prepared foods, bento boxes, wagashi (traditional
@@ -526,9 +498,7 @@ const ShinjukuGuide = () => {
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Free observation deck:</strong> The
-                Tokyo Metropolitan Government Building observation decks are open until
-                11 PM (north tower) and 5:30 PM (south tower). No reservation needed,
-                no entry fee. The night view from the north tower is genuinely stunning
+                Tokyo Metropolitan Government Building observation decks open at 9:30 AM. The South Observation Room stays open until 10 PM (last entry 9:30 PM); the North Observation Room takes its last visitors at 5 PM. No entry fee. The night view from the south side is genuinely stunning
                 and rivals paid observation decks across the city.
               </li>
             </ul>
@@ -593,7 +563,7 @@ const ShinjukuGuide = () => {
                 <strong className="text-foreground">Hanazono Shrine at night.</strong> Tucked right behind Kabukicho's neon chaos, Hanazono Shrine is a pocket of serenity that most tourists walk right past. The shrine is illuminated at night with soft red lanterns, creating a surreal contrast with the entertainment district just meters away. Visit after 8 PM for the full effect. You'll go from sensory overload to peaceful contemplation in about 30 seconds. The shrine is also the site of a popular flea market on Sundays.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">The Tokyo Metropolitan Government Building South Observatory at sunset.</strong> Most visitors know about the free observation decks, but few realize the south tower closes at 5:30 PM while the north tower stays open until 11 PM. The strategic play is to visit the south tower around 4:30 PM for the west-facing sunset views (Mt. Fuji on clear days), then walk over to the north tower after dark for the night cityscape. Two observation decks, two completely different experiences, zero cost.
+                <strong className="text-foreground">The Tokyo Metropolitan Government Building South Observatory at sunset.</strong> Most visitors know about the free observation decks, but few realize the north room takes its last visitors at 5 PM while the south room stays open until 10 PM (last entry 9:30 PM). The strategic play is to be in the south room before sunset for the west-facing views (Mt. Fuji on clear days), then stay as the city lights come on. Check the closing days first: the south room closes on the first and third Tuesdays of the month and the north room on the second and fourth Mondays (or the next weekday if that's a holiday), and both close December 29-31 and January 2-3.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">The underground passage from Shinjuku-sanchome Station.</strong> Rather than navigating the chaos of Shinjuku Station, savvy locals use the Marunouchi Line's Shinjuku-sanchome Station, which has a direct underground connection to Isetan department store and emerges in a much calmer part of east Shinjuku. This single tip can save you 15 minutes of confused wandering through the main station.
@@ -602,7 +572,7 @@ const ShinjukuGuide = () => {
                 <strong className="text-foreground">The rooftop garden at Takashimaya Times Square.</strong> On the upper floors of Takashimaya, there's a small rooftop terrace that offers a completely different perspective of Shinjuku's skyline. Almost no tourists know about it. Take the elevator to the top floor, find the exit to the terrace, and enjoy a quiet moment above the chaos. Best visited in the late afternoon.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Nishi-Shinjuku's camera district.</strong> The streets immediately west of Shinjuku Station (before you reach the skyscraper area) are home to several second-hand camera shops like Kitamura Camera, Map Camera, and others. Even if you're not buying, browsing these shops is a uniquely Japanese experience, with pristine vintage cameras and lenses displayed like jewelry. Photographers on my tours always thank me for this detour.
+                <strong className="text-foreground">Nishi-Shinjuku's camera district.</strong> The streets immediately west of Shinjuku Station (before you reach the skyscraper area) are home to second-hand camera shops like Map Camera, and Kitamura Camera's flagship is on the east side of the station. Even if you're not buying, browsing these shops is a uniquely Japanese experience, with pristine vintage cameras and lenses displayed like jewelry. Photographers on my tours always thank me for this detour.
               </li>
             </ul>
 
@@ -633,7 +603,7 @@ const ShinjukuGuide = () => {
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">My recommendation if you're visiting both:</strong> Visit Shibuya and Harajuku during the day (they connect naturally), then head to Shinjuku in the late afternoon and spend the evening there. The two areas are only one stop apart on the JR Yamanote Line, making this combination easy and efficient.
+              <strong className="text-foreground">My recommendation if you're visiting both:</strong> Visit Shibuya and Harajuku during the day (they connect naturally), then head to Shinjuku in the late afternoon and spend the evening there. The two areas are three stops and about 7 minutes apart on the JR Yamanote Line (¥200, or ¥199 with an IC card), making this combination easy and efficient.
             </p>
 
             {/* What I Show Clients */}
@@ -798,7 +768,7 @@ const ShinjukuGuide = () => {
               "url": "https://tanuki-tabi-travel.com/about",
             },
             "datePublished": "2026-02-25",
-            "dateModified": "2026-03-07",
+            "dateModified": "2026-12-31",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

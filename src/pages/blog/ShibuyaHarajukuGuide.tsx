@@ -15,7 +15,7 @@ const ShibuyaHarajukuGuide = () => {
   return (
     <Layout>
       <SEO
-        title="Shibuya & Harajuku Guide 2026: Beyond the Crossing"
+        title="Shibuya & Harajuku Guide 2027: Beyond the Crossing"
         description="Shibuya Crossing is 5 minutes. Here's what to do with the rest of your day. Best photo spots, hidden streets, and a local guide's walking route."
         canonicalPath="/blog/shibuya-harajuku-guide"
         hreflang={[
@@ -35,7 +35,7 @@ const ShibuyaHarajukuGuide = () => {
         imageAlt="Guide to Shibuya and Harajuku - Tokyo's modern side"
         eyebrow="Tokyo Area Guides"
         title="Shibuya & Harajuku: A Local Guide to Tokyo's Modern Side"
-        date="February 25, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -68,10 +68,10 @@ const ShibuyaHarajukuGuide = () => {
               Shibuya Crossing: How to Actually Enjoy It
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Let's start with the obvious. Shibuya Crossing is the world's busiest pedestrian intersection, and yes, it lives up to the hype, but only if you experience it correctly. Too many visitors walk across once, take a selfie, and move on. That's missing the point entirely. The scramble crossing is a living piece of urban theater, and the best way to appreciate it is from above before you wade into it yourself.
+              Let's start with the obvious. Shibuya Crossing is often called the world's busiest pedestrian intersection, and yes, it lives up to the hype, but only if you experience it correctly. Too many visitors walk across once, take a selfie, and move on. That's missing the point entirely. The scramble crossing is a living piece of urban theater, and the best way to appreciate it is from above before you wade into it yourself.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">The best viewing spots:</strong> The most famous overlook is the Starbucks on the second floor of the Tsutaya building, directly facing the crossing. It's iconic, but expect to wait for a window seat during peak hours. A better option for many visitors is Mag's Park, the rooftop observation space atop the Magnet by Shibuya 109 building. It's free, less crowded than you'd expect, and gives you a wide-angle perspective that photographs beautifully. For the ultimate panorama, Shibuya Sky, the observation deck on top of the Shibuya Scramble Square building, offers a 360-degree view from 230 meters up. It's ticketed and popular, so <GygLink query="Shibuya Sky" campaign="shibuya-harajuku-guide">book online in advance</GygLink>, especially for sunset slots.
+              <strong className="text-foreground">The best viewing spots:</strong> The most famous overlook is the Starbucks on the second floor of the Tsutaya building, directly facing the crossing. It's iconic, but expect to wait for a window seat during peak hours. For a view from above, there's Crossing View, the rooftop deck and lounge of the MAGNET by SHIBUYA109 building. It costs ¥1,800 including one drink (10 AM to 10 PM, last entry 9:30 PM), and gives you a wide-angle perspective that photographs beautifully. For the ultimate panorama, Shibuya Sky, the observation deck on top of the Shibuya Scramble Square building, offers a 360-degree view from 229 meters up. Adult tickets cost ¥2,700 online for entry before 3 PM and ¥3,400 from 3 PM, and they go on sale two weeks ahead at midnight Japan time, so <GygLink query="Shibuya Sky" campaign="shibuya-harajuku-guide">book online in advance</GygLink>, especially for sunset slots.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">When to cross:</strong> If you want the full sensory overload, come on a Friday or Saturday evening between 7 and 9 PM. That's when foot traffic peaks and up to 3,000 people flood the intersection every signal change. The neon reflections on the pavement after rain make for especially dramatic photos. Weekday mornings, by contrast, are surprisingly calm. You can cross almost leisurely and see the intersection as the local commuters experience it.
@@ -158,20 +158,20 @@ const ShibuyaHarajukuGuide = () => {
               Takeshita Street: A Reality Check
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Takeshita-dori is the famous pedestrian street that runs from Harajuku Station south toward Meiji-dori. It's colorful, loud, and packed with crepe shops, bubble tea stands, costume stores, and kawaii merchandise. Here's my honest assessment: it's very crowded and very touristy, but it's still fun. The key is managing your expectations. This isn't an "authentic local secret." It's a spectacle, and spectacles have their own value. Visit on a weekday morning if you want to actually move freely, or brave the weekend crowds if you want the full experience. Either way, give yourself about 30 to 45 minutes. That's enough to soak it in without the sensory overload becoming exhausting.
+              Takeshita-dori is the famous 350-meter street that runs from Harajuku Station east to Meiji-dori, closed to cars every day from 11 AM to 6 PM. It's colorful, loud, and packed with crepe shops, bubble tea stands, costume stores, and kawaii merchandise. Here's my honest assessment: it's very crowded and very touristy, but it's still fun. The key is managing your expectations. This isn't an "authentic local secret." It's a spectacle, and spectacles have their own value. Visit on a weekday morning if you want to actually move freely, or brave the weekend crowds if you want the full experience. Either way, give yourself about 30 to 45 minutes. That's enough to soak it in without the sensory overload becoming exhausting.
             </p>
 
             <figure className="my-8">
               <img
                 src="/images/tours/harajuku-takeshita-street.webp"
-                alt="Cat Street Harajuku - the real fashion street"
+                alt="Entrance arch of Takeshita Street in Harajuku with crowds of visitors"
                 className="w-full h-[400px] object-cover rounded-lg shadow-md"
                 loading="lazy"
                 width={800}
                 height={533}
               />
               <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Cat Street, Harajuku's real fashion street, away from the Takeshita crowds
+                The entrance to Takeshita Street, across from Harajuku Station
               </figcaption>
             </figure>
             <h3>
@@ -191,14 +191,14 @@ const ShibuyaHarajukuGuide = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Running roughly parallel to Takeshita Street but one block south, Cat Street (Kyuushibuya-gawa Yuuhodou) is where Harajuku's fashion-conscious locals actually shop. Built along a former riverbed, it's a winding, tree-lined street with independent boutiques, designer flagship stores, vintage shops, and some of the best coffee in the area. The atmosphere is completely different from Takeshita: relaxed, curated, and genuinely stylish. This is where Japanese streetwear brands test new concepts, where up-and-coming designers open their first shops, and where you'll spot fashion-forward locals putting together outfits that wouldn't look out of place in a magazine. If you only have time for one Harajuku street, make it Cat Street.
+              Running from the Omotesando area toward Shibuya, one block off the main avenue, Cat Street (Kyu-Shibuyagawa Yuhodo) is where Harajuku's fashion-conscious locals actually shop. Built along a former riverbed, it's a winding, tree-lined street with independent boutiques, designer flagship stores, vintage shops, and some of the best coffee in the area. The atmosphere is completely different from Takeshita: relaxed, curated, and genuinely stylish. This is where Japanese streetwear brands test new concepts, where up-and-coming designers open their first shops, and where you'll spot fashion-forward locals putting together outfits that wouldn't look out of place in a magazine. If you only have time for one Harajuku street, make it Cat Street.
             </p>
 
             <h3>
               Omotesando: An Architecture Walk
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Omotesando is the tree-lined boulevard that runs from Harajuku toward Aoyama, and it's one of the most architecturally significant streets in the world. Nearly every major luxury brand has commissioned a world-class architect for their flagship store here. Tadao Ando designed the Omotesando Hills complex, with its signature spiraling concrete ramp. Shigeru Ban created the Nicolas G. Hayek Center with its glass-and-steel facade that opens entirely to the street. The Dior building by SANAA shimmers like a translucent curtain. Even if you have no interest in shopping, walking Omotesando as an open-air architecture gallery is a remarkable experience. I always tell visitors to look up. The building facades tell stories that the storefronts at ground level never reveal.
+              Omotesando is the tree-lined boulevard that runs from Harajuku toward Aoyama, and it's one of the most architecturally significant streets in the world. Nearly every major luxury brand has commissioned a world-class architect for their flagship store here. Tadao Ando designed the Omotesando Hills complex, with its signature spiraling concrete ramp. Toyo Ito wrapped one building, originally Tod's and now owned by Kering, in concrete branches that echo the avenue's zelkova trees. The Dior building by SANAA shimmers like a translucent curtain. Even if you have no interest in shopping, walking Omotesando as an open-air architecture gallery is a remarkable experience. I always tell visitors to look up. The building facades tell stories that the storefronts at ground level never reveal.
             </p>
 
             <figure className="my-8">
@@ -269,7 +269,7 @@ const ShibuyaHarajukuGuide = () => {
               Shibuya Ramen and Beyond
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Shibuya has some genuinely outstanding ramen shops, but the best ones are rarely the most visible. Look for the places with short lines of Japanese office workers at lunchtime. That's your signal. Fuunji, just north of the station, is legendary for its tsukemen (dipping noodles) with a rich, concentrated broth. For something different, the back streets behind Shibuya 109 hide excellent gyudon counters, standing soba shops, and hole-in-the-wall curry joints where a filling lunch costs under 1,000 yen. The Omotesando back streets, especially in the direction of Aoyama, are home to some of the most charming lunch cafes in Tokyo. These small, independently run spots serve beautiful set lunches (teishoku) with seasonal ingredients, often in spaces that feel more like someone's living room than a restaurant. Expect to pay 1,500 to 2,500 yen for a lunch that would cost three times as much in the main shopping areas.
+              Shibuya has some genuinely outstanding ramen shops, but the best ones are rarely the most visible. Look for the places with short lines of Japanese office workers at lunchtime. That's your signal. If you're heading to Shinjuku next, Fuunji, about five minutes on foot from Shinjuku Station's south exit, is legendary for its tsukemen (dipping noodles) with a rich, concentrated broth. For something different, the back streets behind Shibuya 109 hide excellent gyudon counters, standing soba shops, and hole-in-the-wall curry joints where a filling lunch costs under 1,000 yen. The Omotesando back streets, especially in the direction of Aoyama, are home to some of the most charming lunch cafes in Tokyo. These small, independently run spots serve beautiful set lunches (teishoku) with seasonal ingredients, often in spaces that feel more like someone's living room than a restaurant. Expect to pay 1,500 to 2,500 yen for a lunch that would cost three times as much in the main shopping areas.
             </p>
 
             {/* Evening Plans */}
@@ -285,14 +285,14 @@ const ShibuyaHarajukuGuide = () => {
               Shibuya Nightlife Starting Points
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              For a relaxed evening, start at Nonbei Yokocho (the alley I mentioned earlier) or one of the craft beer bars near the station. Shibuya has an excellent craft beer scene, with spots like Mikkeller Tokyo and Goodbeer Faucets offering Japanese and international microbrews in stylish settings. If you're looking for something livelier, the streets around Center-gai have dozens of izakayas where you can order rounds of drinks and small plates in the classic Japanese drinking style. For clubbing, Shibuya is home to some of Tokyo's most iconic venues, though the scene starts late, typically after midnight.
+              For a relaxed evening, start at Nonbei Yokocho (the alley I mentioned earlier) or one of the craft beer bars near the station. Shibuya has an excellent craft beer scene, with spots like Goodbeer Faucets offering Japanese and international microbrews in stylish settings. If you're looking for something livelier, the streets around Center-gai have dozens of izakayas where you can order rounds of drinks and small plates in the classic Japanese drinking style. For clubbing, Shibuya is home to some of Tokyo's most iconic venues, though the scene starts late, typically after midnight.
             </p>
 
             <h3>
               Safe Bar-Hopping Tips for Tourists
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Tokyo is one of the safest cities in the world for nightlife, but a few common-sense tips will improve your experience. Stick to places with visible menus and posted prices. This avoids any surprise charges. Be cautious of touts on the street who invite you to "special" bars; the legitimate places don't need to recruit customers from the sidewalk. Many smaller bars have a table charge (otoshi) of 300 to 500 yen per person, which typically includes a small appetizer. This is standard practice, not a scam. If you're unsure about a place, ask your hotel concierge or look for spots with reviews in English on Google Maps.
+              Tokyo is one of the safest cities in the world for nightlife, but a few common-sense tips will improve your experience. Keep your drinks inside the bars: drinking on the streets around Shibuya Station is banned every day from 6 PM to 5 AM. Stick to places with visible menus and posted prices. This avoids any surprise charges. Be cautious of touts on the street who invite you to "special" bars; the legitimate places don't need to recruit customers from the sidewalk. Many smaller bars have a table charge (otoshi) of 300 to 500 yen per person, which typically includes a small appetizer. This is standard practice, not a scam. If you're unsure about a place, ask your hotel concierge or look for spots with reviews in English on Google Maps.
             </p>
 
             <h3>
@@ -345,6 +345,7 @@ const ShibuyaHarajukuGuide = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-02-25",
+            "dateModified": "2026-12-31",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

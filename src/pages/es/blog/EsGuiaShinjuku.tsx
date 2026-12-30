@@ -14,8 +14,8 @@ const EsGuiaShinjuku = () => {
   return (
     <Layout>
       <SEO
-        title="Qué Ver en Shinjuku 2026: Guía Local de Barrio"
-        description="Shinjuku es mucho más que rascacielos y neón. Un guía oficial te lleva por Golden Gai, Omoide Yokocho, el mirador gratuito y rincones que no salen en las guías."
+        title="Qué Ver en Shinjuku 2027: Guía Local de Barrio"
+        description="Un guía oficial te lleva por Shinjuku: Golden Gai, Omoide Yokocho, Shinjuku Gyoen y el mirador gratuito, con horarios y precios actuales."
         canonicalPath="/es/blog/guia-shinjuku"
         hreflang={[
           { lang: "en", path: "/blog/shinjuku-guide" },
@@ -35,7 +35,7 @@ const EsGuiaShinjuku = () => {
         eyebrow="Guías de Barrios de Tokio"
         title="Guía de Shinjuku: El Corazón Iluminado de Neón de Tokio"
         subtitle="Escrito por Manabu, Guía Intérprete con Licencia del Gobierno Nacional residente en Tokio, que ha recorrido las calles de Shinjuku con cientos de visitantes internacionales."
-        date="25 de febrero de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -76,13 +76,13 @@ const EsGuiaShinjuku = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               La clave para entender Shinjuku es saber que las vías del tren lo dividen en dos mundos completamente diferentes.{" "}
               <strong className="text-foreground">Shinjuku Oeste</strong> es el distrito de negocios y gobierno, una cuadrícula de rascacielos imponentes, sedes corporativas y amplias avenidas que parecen casi americanas en su escala. El Edificio del Gobierno Metropolitano de Tokio domina el horizonte aquí, y sus dos miradores gemelos en el piso 45 ofrecen vistas panorámicas gratuitas de la ciudad. En días despejados, se puede ver el Monte Fuji a lo lejos. Aquí también encontrarás el Park Hyatt Tokyo, famoso por la película{" "}
-              <em>Lost in Translation</em>. El New York Bar en el piso 52 vale la pena solo por la vista, aunque las bebidas empiezan alrededor de ¥2.500 y hay un cargo de entrada por la noche.
+              <em>Lost in Translation</em>. El New York Bar en el piso 52 vale la pena solo por la vista. Abre a las 5 PM, no acepta reservas y desde las 6:30 PM cobra una entrada de ¥3.300 por persona (solo se admite a personas de 20 años o más).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Shinjuku Este</strong> es donde vive la energía. Sal por la salida este y te verás inmediatamente arrastrado por un río de personas que fluyen hacia Kabukicho, Golden Gai y los innumerables restaurantes, izakayas y locales de entretenimiento que hacen que este lado de Shinjuku se sienta vivo las 24 horas del día. El lado este es más ruidoso, más desordenado, más colorido y mucho más interesante para la mayoría de los visitantes. Si solo tienes una noche en Shinjuku, pásala aquí.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Consejo de navegación:</strong> No intentes cruzar la estación caminando para ir de oeste a este. Usa el vestíbulo de la salida sur, que conecta ambos lados a nivel de calle y es mucho menos confuso que los pasajes subterráneos. Alternativamente, la salida Southern Terrace cerca de Takashimaya Times Square te da un punto de orientación claro en el lado sur.
+              <strong className="text-foreground">Consejo de navegación:</strong> Para pasar de un lado a otro, usa el pasaje libre este-oeste, el corredor ancho que une las salidas este y oeste de JR desde 2020. Si los carteles subterráneos te confunden, sube a la salida sur y cruza a nivel de calle. Alternativamente, la salida Southern Terrace cerca de Takashimaya Times Square te da un punto de orientación claro en el lado sur.
             </p>
 
             <figure className="my-8">
@@ -114,20 +114,20 @@ const EsGuiaShinjuku = () => {
               <strong className="text-foreground">Mejor momento para visitar:</strong> Noches entre semana entre las 8 PM y las 10 PM. Esta franja te da la atmósfera auténtica sin las multitudes del fin de semana, y la mayoría de los bares estarán abiertos pero aún no llenos. Los viernes y sábados por la noche después de las 10 PM pueden estar extremadamente concurridos, con colas formándose fuera de los locales más populares. Presupuesta alrededor de ¥1.000-2.000 por bar (cargo de entrada más una o dos bebidas), y planea visitar dos o tres bares a lo largo de la noche. Ese es el ritmo de Golden Gai: no estás destinado a pasar toda la noche en un solo lugar. La alegría está en ir de un sitio a otro, en descubrir, en las conversaciones aleatorias con desconocidos en un espacio tan pequeño que tus codos se tocan.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Una cosa más: no tomes fotos dentro sin preguntar. Muchos bartenders y habituales prefieren la privacidad. Los estrechos callejones en sí son territorio libre para la fotografía, y lucen espectaculares de noche con todos los carteles iluminados, pero una vez dentro deberías preguntar primero. Es un pequeño gesto que marca una gran diferencia.
+              Una cosa más: no tomes fotos dentro sin preguntar. Muchos bartenders y habituales prefieren la privacidad. Lo mismo vale para los callejones: lucen espectaculares de noche con todos los carteles iluminados, pero la web oficial de turismo de Tokio dice que para tomar fotos aquí hace falta permiso, y pide no fumar ni beber en la calle. Preguntar primero es un pequeño gesto que marca una gran diferencia.
             </p>
 
             <figure className="my-8">
               <img
                 src="/images/blog/shinjuku-omoide-yokocho.webp"
-                alt="Omoide Yokocho Memory Lane - yakitori bajo las vías del tren"
+                alt="Omoide Yokocho Memory Lane - yakitori junto a las vías del tren"
                 className="w-full h-[400px] object-cover rounded-lg shadow-md"
                 loading="lazy"
                 width={800}
                 height={533}
               />
               <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Omoide Yokocho: humo, yakitori y cerveza fría bajo las vías
+                Omoide Yokocho: humo, yakitori y cerveza fría junto a las vías
               </figcaption>
             </figure>
 
@@ -139,7 +139,7 @@ const EsGuiaShinjuku = () => {
               Omoide Yokocho (Callejón de los Recuerdos)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Ubicado justo al lado de la salida oeste de la estación de Shinjuku, Omoide Yokocho, también conocido por su apodo menos elegante "Callejón del Pis", es una estrecha franja de puestos de yakitori y diminutos restaurantes que ha sobrevivido desde la era del mercado negro de posguerra de los años 1940. La atmósfera es el verdadero atractivo: humo elevándose de las parrillas de carbón, faroles balanceándose sobre las cabezas, el tintineo de los vasos de cerveza y el retumbar de los trenes pasando a apenas metros de altura. Al atardecer, cuando la luz dorada se filtra a través del vapor y el humo, Omoide Yokocho es uno de los lugares más fotogénicos de todo Tokio.
+              Ubicado justo al lado de la salida oeste de la estación de Shinjuku, Omoide Yokocho, también conocido por su apodo menos elegante "Callejón del Pis", es una estrecha franja de puestos de yakitori y diminutos restaurantes que ha sobrevivido desde la era del mercado negro de posguerra de los años 1940. La atmósfera es el verdadero atractivo: humo elevándose de las parrillas de carbón, faroles balanceándose sobre las cabezas, el tintineo de los vasos de cerveza y el retumbar de los trenes que pasan a pocos metros. Al atardecer, cuando la luz dorada se filtra a través del vapor y el humo, Omoide Yokocho es uno de los lugares más fotogénicos de todo Tokio.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Una evaluación honesta:</strong> La atmósfera es mucho mejor que la comida. El yakitori es decente pero no excepcional; puedes encontrar pollo a la parrilla superior en restaurantes especializados de yakitori en otras partes de Shinjuku a precios similares. Lo que estás pagando aquí es la experiencia de comer codo con codo con oficinistas en diminutos taburetes, bajo bombillas desnudas, en un entorno que parece un decorado de película de los años 1950. ¿Vale la pena? Absolutamente, solo ven con las expectativas adecuadas. Pide una cerveza, unas brochetas de piel de pollo y tsukune (albóndigas de pollo), y empápate del ambiente. Presupuesta alrededor de ¥1.500-2.500 por persona para unas brochetas y bebidas.
@@ -147,20 +147,6 @@ const EsGuiaShinjuku = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Horario:</strong> Visita alrededor de las 5-6 PM para conseguir asiento fácilmente y captar la luz del atardecer. A las 7 PM, los puestos más populares están llenos y puede que tengas que esperar. Tarde por la noche (después de las 10 PM), se vacía de nuevo y adquiere un encanto diferente, más tranquilo.
             </p>
-
-            <figure className="my-8">
-              <img
-                src="/images/blog/shinjuku-gyoen-garden.webp"
-                alt="Jardín Nacional Shinjuku Gyoen - un escape tranquilo en Tokio"
-                className="w-full h-[400px] object-cover rounded-lg shadow-md"
-                loading="lazy"
-                width={800}
-                height={533}
-              />
-              <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Shinjuku Gyoen, un escape tranquilo de la energía urbana circundante
-              </figcaption>
-            </figure>
 
             {/* Shinjuku Gyoen */}
             <div className="section-eyebrow"><span>Sección 04 · Shinjuku Gyoen</span></div>
@@ -174,8 +160,22 @@ const EsGuiaShinjuku = () => {
               <strong className="text-foreground">La temporada de cerezos en flor</strong> es cuando Shinjuku Gyoen realmente brilla. Mientras que el Parque Ueno atrae multitudes masivas que pueden parecer más un festival de música que una experiencia de hanami (contemplación de flores), Shinjuku Gyoen aplica una estricta política de prohibición de alcohol y limita la entrada cuando se alcanza la capacidad. El resultado es una experiencia de contemplación de cerezos mucho más tranquila. El parque también cuenta con más de una docena de variedades de cerezo que florecen en diferentes momentos desde mediados de marzo hasta finales de abril, ofreciéndote una ventana de contemplación más amplia que la mayoría de otros lugares de la ciudad.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La entrada cuesta ¥500 para adultos, y el parque está cerrado los lunes (o el día siguiente si el lunes es festivo). El horario varía según la temporada pero generalmente es de 9 AM a 4:30 PM (última entrada a las 4 PM). Trae un bento de un konbini cercano o un depachika y almuerza en la gran pradera. Es la pausa perfecta a mediodía de la intensidad de Shinjuku. El invernadero cerca de la entrada principal alberga una impresionante colección de plantas tropicales si quieres extender tu visita.
+              La entrada cuesta ¥500 para adultos, y el parque está cerrado los lunes (o el siguiente día laborable si el lunes es festivo) y del 29 de diciembre al 3 de enero. Abre a las 9 AM todo el año y cierra a las 4:30 PM del 1 de octubre al 14 de marzo, a las 6 PM del 15 de marzo al 30 de septiembre y a las 7 PM del 11 de junio al 31 de julio; la última entrada es 30 minutos antes del cierre. Del 25 de marzo al 24 de abril abre todos los días, pero los fines de semana de más cerezos puede pedir reserva previa, así que revisa la web oficial. Trae un bento de un konbini cercano o un depachika y almuerza en la gran pradera. Es la pausa perfecta a mediodía de la intensidad de Shinjuku. El invernadero alberga una impresionante colección de plantas tropicales si quieres extender tu visita.
             </p>
+
+            <figure className="my-8">
+              <img
+                src="/images/blog/shinjuku-gyoen-cherry-blossoms.webp"
+                alt="Visitantes frente a un cerezo llorón en flor en Shinjuku Gyoen"
+                className="w-full h-[400px] object-cover rounded-lg shadow-md"
+                loading="lazy"
+                width={1200}
+                height={904}
+              />
+              <figcaption className="mt-2 text-sm text-muted-foreground text-center">
+                Los cerezos llorones de Shinjuku Gyoen, en primavera
+              </figcaption>
+            </figure>
 
             {/* Kabukicho */}
             <div className="section-eyebrow"><span>Sección 05 · Kabukicho</span></div>
@@ -190,7 +190,7 @@ const EsGuiaShinjuku = () => {
               <strong className="text-foreground">Estafas a las que estar atento:</strong> El principal riesgo en Kabukicho viene de los captadores, personas en la calle intentando atraerte a bares o clubes. La regla es simple: si alguien te aborda en la calle, declina y sigue caminando. Los establecimientos legítimos no necesitan reclutar clientes desde la acera. Ten especial cuidado con cualquiera que ofrezca bebidas "gratis" o ofertas sospechosamente baratas, que casi siempre llevan a cuentas infladas. Quédate con los lugares que hayas investigado de antemano o que tengan precios claramente publicados, y estarás bien.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Para entretenimiento, la zona tiene muchas opciones legítimas y divertidas. La cabeza de Godzilla sobre el Hotel Gracery es un hito imprescindible. La mejor vista es desde la calle de abajo o desde la terraza-café del hotel en el 8.º piso, donde puedes acercarte notablemente a la bestia. El karaoke también es una experiencia quintaesencial de Kabukicho. Grandes cadenas como Big Echo y Karaoke Kan (el de <em>Lost in Translation</em>) ofrecen salas privadas a precios razonables, especialmente durante el día y las happy hours de la tarde. Si has oído hablar del Robot Restaurant, ten en cuenta que cerró permanentemente en 2021. El espacio ha sido reemplazado por otros locales de entretenimiento, pero nada iguala la absurdidad controlada del original.
+              Para entretenimiento, la zona tiene muchas opciones legítimas y divertidas. La cabeza de Godzilla sobre el Hotel Gracery es un hito imprescindible. La mejor vista es desde la calle de abajo. A la terraza del 8.º piso, junto a la cabeza, solo han podido entrar los huéspedes y los clientes de la cafetería del hotel, y a veces está cerrada, así que pregunta al hotel si quieres verla de cerca. El karaoke también es una experiencia quintaesencial de Kabukicho. Grandes cadenas como Big Echo y Karaoke Kan (el de <em>Lost in Translation</em>) ofrecen salas privadas a precios razonables, especialmente durante el día y las happy hours de la tarde. Si has oído hablar del Robot Restaurant, ten en cuenta que cerró permanentemente en 2021. El espacio ha sido reemplazado por otros locales de entretenimiento, pero nada iguala la absurdidad controlada del original.
             </p>
 
             {/* Dónde Comer */}
@@ -206,7 +206,7 @@ const EsGuiaShinjuku = () => {
               Mercados Gastronómicos en Sótanos de Grandes Almacenes (Depachika)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Los pisos del sótano de los grandes almacenes Isetan, Takashimaya y Odakyu son maravillas culinarias que la mayoría de los turistas pasan de largo. Los mercados gastronómicos de los grandes almacenes japoneses, llamados{" "}
+              Los pisos del sótano de los grandes almacenes Isetan y Takashimaya son maravillas culinarias que la mayoría de los turistas pasan de largo. Los mercados gastronómicos de los grandes almacenes japoneses, llamados{" "}
               <strong className="text-foreground">depachika</strong>, ofrecen una gama extraordinaria de comida preparada, cajas de bento, wagashi (dulces tradicionales), productos frescos y delicias gourmet, todo presentado con el tipo de cuidado y arte que te hace sentir culpable al comerlo. El sótano de Isetan en particular es legendario entre los amantes de la gastronomía. Los precios son razonables para la calidad: una caja de bento bellamente elaborada cuesta ¥800-1.500, y puedes armar un pícnic increíble para Shinjuku Gyoen sin gastar mucho. Visita alrededor de las 6-7 PM para artículos con descuento cuando los puestos rebajan la comida no vendida antes del cierre.
             </p>
 
@@ -259,7 +259,7 @@ const EsGuiaShinjuku = () => {
                 <strong className="text-foreground">Mejor momento del día:</strong> Visita Shinjuku Gyoen por la mañana, explora los grandes almacenes y los mercados gastronómicos por la tarde, ve a Omoide Yokocho al atardecer, y reserva Golden Gai y Kabukicho para después del anochecer. Esta secuencia sigue el ritmo natural del distrito.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Mirador gratuito:</strong> Los miradores del Edificio del Gobierno Metropolitano de Tokio están abiertos hasta las 11 PM (torre norte) y las 5:30 PM (torre sur). No se necesita reserva ni hay tarifa de entrada. La vista nocturna desde la torre norte es genuinamente impresionante y rivaliza con los miradores de pago de toda la ciudad.
+                <strong className="text-foreground">Mirador gratuito:</strong> Los miradores del Edificio del Gobierno Metropolitano de Tokio abren a las 9:30 AM. El mirador sur cierra a las 10 PM (última entrada a las 9:30 PM) y el norte admite visitantes hasta las 5 PM. La entrada es gratis. La vista nocturna desde el mirador sur es genuinamente impresionante y rivaliza con los miradores de pago de toda la ciudad.
               </li>
             </ul>
 
@@ -309,7 +309,7 @@ const EsGuiaShinjuku = () => {
                 <strong className="text-foreground">El Santuario Hanazono de noche.</strong> Escondido justo detrás del caos neón de Kabukicho, el Santuario Hanazono es un remanso de serenidad por el que la mayoría de los turistas pasan de largo. El santuario se ilumina por la noche con suaves faroles rojos, creando un contraste surrealista con el distrito de entretenimiento a escasos metros. Visítalo después de las 8 PM para experimentar el efecto completo; pasarás de la sobrecarga sensorial a la contemplación tranquila en unos 30 segundos. El santuario también alberga un popular mercadillo los domingos.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">El mirador sur del Edificio del Gobierno Metropolitano al atardecer.</strong> La mayoría de los visitantes conocen los miradores gratuitos, pero pocos saben que la torre sur cierra a las 5:30 PM mientras la torre norte permanece abierta hasta las 11 PM. La jugada estratégica es visitar la torre sur sobre las 4:30 PM para las vistas del atardecer hacia el oeste (Monte Fuji en días despejados), y luego caminar hasta la torre norte después del anochecer para el paisaje urbano nocturno. Dos miradores, dos experiencias completamente diferentes, cero coste.
+                <strong className="text-foreground">El mirador sur del Edificio del Gobierno Metropolitano al atardecer.</strong> La mayoría de los visitantes conocen los miradores gratuitos, pero pocos saben que el mirador norte admite visitantes solo hasta las 5 PM, mientras el sur sigue abierto hasta las 10 PM (última entrada a las 9:30 PM). La jugada estratégica es estar en el mirador sur antes de la puesta de sol para las vistas hacia el oeste (Monte Fuji en días despejados) y quedarte mientras se encienden las luces de la ciudad. Revisa antes los días de cierre: el sur cierra el primer y el tercer martes de cada mes y el norte, el segundo y el cuarto lunes (o el siguiente día laborable si es festivo); los dos cierran del 29 al 31 de diciembre y el 2 y 3 de enero.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">El pasaje subterráneo desde la estación Shinjuku-sanchome.</strong> En lugar de navegar el caos de la estación de Shinjuku, los locales expertos usan la estación Shinjuku-sanchome de la línea Marunouchi, que tiene una conexión subterránea directa con los grandes almacenes Isetan y sale a una zona mucho más tranquila del este de Shinjuku. Este simple consejo puede ahorrarte 15 minutos de deambular confundido por la estación principal.
@@ -318,7 +318,7 @@ const EsGuiaShinjuku = () => {
                 <strong className="text-foreground">La terraza del Takashimaya Times Square.</strong> En las plantas superiores de Takashimaya hay una pequeña terraza en la azotea que ofrece una perspectiva completamente diferente del horizonte de Shinjuku. Casi ningún turista la conoce. Toma el ascensor hasta la última planta, busca la salida a la terraza y disfruta de un momento de calma por encima del caos. Lo mejor es visitarla al final de la tarde.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">El distrito de cámaras de Nishi-Shinjuku.</strong> Las calles inmediatamente al oeste de la estación de Shinjuku (antes de llegar a la zona de rascacielos) albergan varias tiendas de cámaras de segunda mano: Kitamura Camera, Map Camera y otras. Aunque no vayas a comprar, curiosear por estas tiendas es una experiencia genuinamente japonesa, con cámaras y objetivos vintage impecables expuestos como joyas. Los fotógrafos en mis tours siempre me agradecen este desvío.
+                <strong className="text-foreground">El distrito de cámaras de Nishi-Shinjuku.</strong> Las calles inmediatamente al oeste de la estación de Shinjuku (antes de llegar a la zona de rascacielos) albergan tiendas de cámaras de segunda mano como Map Camera, y la tienda principal de Kitamura Camera está al este de la estación. Aunque no vayas a comprar, curiosear por estas tiendas es una experiencia genuinamente japonesa, con cámaras y objetivos vintage impecables expuestos como joyas. Los fotógrafos en mis tours siempre me agradecen este desvío.
               </li>
             </ul>
 
@@ -349,7 +349,10 @@ const EsGuiaShinjuku = () => {
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Mi recomendación si vas a visitar ambos:</strong> Visita Shibuya y Harajuku durante el día (conectan de forma natural), y luego dirígete a Shinjuku a última hora de la tarde para pasar allí la velada. Las dos zonas están separadas por una sola parada en la línea JR Yamanote, lo que hace esta combinación fácil y eficiente.
+              <strong className="text-foreground">Mi recomendación si vas a visitar ambos:</strong> Visita Shibuya y Harajuku durante el día (conectan de forma natural), y luego dirígete a Shinjuku a última hora de la tarde para pasar allí la velada. Las dos zonas están a tres paradas y unos 7 minutos en la línea JR Yamanote (¥200, o ¥199 con tarjeta IC), lo que hace esta combinación fácil y eficiente. Si también quieres sumar Harajuku, comparo los tres barrios en{" "}
+              <Link to="/es/blog/harajuku-shibuya-shinjuku" className="text-accent hover:underline">
+                Harajuku, Shibuya o Shinjuku: cuál elegir
+              </Link>.
             </p>
 
             {/* Guía de Supervivencia de la Estación */}
@@ -483,7 +486,7 @@ const EsGuiaShinjuku = () => {
               "url": "https://tanuki-tabi-travel.com/about",
             },
             "datePublished": "2026-02-25",
-            "dateModified": "2026-03-07",
+            "dateModified": "2026-12-31",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

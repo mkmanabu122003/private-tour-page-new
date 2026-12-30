@@ -87,6 +87,7 @@ import EsItinerarioTokio3Dias from "./pages/es/blog/EsItinerarioTokio3Dias";
 import EsGuiaAsakusa from "./pages/es/blog/EsGuiaAsakusa";
 import EsGuiaShibuyaHarajuku from "./pages/es/blog/EsGuiaShibuyaHarajuku";
 import EsGuiaShinjuku from "./pages/es/blog/EsGuiaShinjuku";
+import EsHarajukuShibuyaShinjuku from "./pages/es/blog/EsHarajukuShibuyaShinjuku";
 import EsGuiaTsukiji from "./pages/es/blog/EsGuiaTsukiji";
 import EsMejorEpocaVisitarTokio from "./pages/es/blog/EsMejorEpocaVisitarTokio";
 import EsEtiquetaTemplos from "./pages/es/blog/EsEtiquetaTemplos";
@@ -292,6 +293,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/guia-asakusa" element={<EsGuiaAsakusa />} />
         <Route path="/es/blog/guia-shibuya-harajuku" element={<EsGuiaShibuyaHarajuku />} />
         <Route path="/es/blog/guia-shinjuku" element={<EsGuiaShinjuku />} />
+        <Route path="/es/blog/harajuku-shibuya-shinjuku" element={<EsHarajukuShibuyaShinjuku />} />
         <Route path="/es/blog/guia-tsukiji" element={<EsGuiaTsukiji />} />
         <Route path="/es/blog/mejor-epoca-visitar-tokio" element={<EsMejorEpocaVisitarTokio />} />
         <Route path="/es/blog/etiqueta-templos-santuarios" element={<EsEtiquetaTemplos />} />
