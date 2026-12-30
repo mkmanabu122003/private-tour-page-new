@@ -33,9 +33,15 @@ describe("Tokyo in April article", () => {
       new Date(Date.UTC(2027, month - 1, day)).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" });
     const expected: Array<[number, number, string]> = [
       [4, 4, "Sun"], [4, 8, "Thu"], [4, 10, "Sat"], [4, 11, "Sun"], [4, 14, "Wed"],
-      [4, 15, "Thu"], [4, 20, "Tue"], [4, 29, "Thu"], [5, 3, "Mon"], [5, 5, "Wed"],
+      [4, 15, "Thu"], [4, 17, "Sat"], [4, 20, "Tue"], [4, 29, "Thu"],
     ];
-    for (const [m, d, name] of expected) expect(weekday(m, d)).toBe(name);
+    const page = html("/blog/tokyo-in-april");
+    for (const [m, d, name] of expected) {
+      expect(weekday(m, d)).toBe(name);
+      expect(page).toContain(`${name} Apr ${d}`);
+    }
+    expect(weekday(5, 3)).toBe("Mon");
+    expect(weekday(5, 5)).toBe("Wed");
   });
 
   it("states the cherry blossom surcharge exactly as peakSeason.json has it", () => {

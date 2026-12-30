@@ -12,7 +12,7 @@ const EsGuiaAsakusa = () => {
   return (
     <Layout>
       <SEO
-        title="Guía de Asakusa 2027: 12 Mejores Cosas que Hacer (Guía Local)"
+        title="Asakusa 2027: 12 Mejores Cosas que Hacer (Guía Local)"
         description="Lista de un guía oficial de Tokio con los mejores planes en Asakusa — del Templo Senso-ji a callejones secretos. Qué ver, qué evitar y mejores horarios."
         canonicalPath="/es/blog/asakusa-tokio-guia"
       />
@@ -90,7 +90,7 @@ const EsGuiaAsakusa = () => {
               La Entrada Lateral Secreta
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Aquí va algo que la mayoría de visitantes nunca descubre: no tienes que entrar por Kaminarimon y abrirte paso por Nakamise-dori. Hay entradas laterales al recinto del templo tanto por el este como por el oeste. Mi acceso favorito es por el lado este, por la Puerta Nitenmon, una entrada hermosa pero ampliamente ignorada, de 1649, que te lleva al salón principal, justo al lado del Santuario de Asakusa, sin tocar jamás la concurrida calle comercial. Siempre puedes recorrer Nakamise-dori después; simplemente acércate desde el extremo del templo, caminando hacia el sur, lo que va en contra del flujo turístico principal y te da una perspectiva completamente diferente.
+              Aquí va algo que la mayoría de visitantes nunca descubre: no tienes que entrar por Kaminarimon y abrirte paso por Nakamise-dori. Hay entradas laterales al recinto del templo tanto por el este como por el oeste. Una buena opción es el lado este, por la Puerta Nitenmon, una entrada hermosa pero ampliamente ignorada, de 1649, que te lleva al salón principal, justo al lado del Santuario de Asakusa, sin tocar jamás la concurrida calle comercial. Siempre puedes recorrer Nakamise-dori después; simplemente acércate desde el extremo del templo, caminando hacia el sur, lo que va en contra del flujo turístico principal y te da una perspectiva completamente diferente.
             </p>
 
             <h3>
@@ -183,7 +183,7 @@ const EsGuiaAsakusa = () => {
               Calle Kappabashi: Paraíso de Utensilios de Cocina
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A unos 10 minutos a pie al oeste del Senso-ji se encuentra Kappabashi-dori, también conocida como la Ciudad de las Cocinas. Esta calle de 800 metros está flanqueada por más de 170 tiendas especializadas que venden todo lo que una cocina profesional pueda necesitar: cuchillos japoneses forjados a mano, vajilla de cerámica, utensilios de bambú, lacados, menaje de calidad de restaurante y las increíblemente realistas muestras de comida de plástico (shokuhin sampuru) que ves en los escaparates de los restaurantes de todo Japón. Aunque no estés buscando utensilios de cocina, Kappabashi es fascinante para pasear. Solo las tiendas de cuchillos ya merecen el desvío: los cuchillos de cocina japoneses son famosos en todo el mundo, y los artesanos aquí pueden ayudarte a elegir la hoja adecuada para tu estilo de cocina. Varias tiendas ofrecen grabado de cuchillos, lo que lo convierte en un recuerdo verdaderamente único. Busca la estatua gigante de una cabeza de chef en el extremo sur de la calle, no tiene pérdida.
+              A unos 10 minutos a pie al oeste del Senso-ji se encuentra Kappabashi-dori, también conocida como la Ciudad de las Cocinas. Esta calle de 800 metros está flanqueada por más de 170 tiendas especializadas que venden todo lo que una cocina profesional pueda necesitar: cuchillos japoneses forjados a mano, vajilla de cerámica, utensilios de bambú, lacados, menaje de calidad de restaurante y las increíblemente realistas muestras de comida de plástico (shokuhin sampuru) que ves en los escaparates de los restaurantes de todo Japón. Aunque no estés buscando utensilios de cocina, Kappabashi es fascinante para pasear. Solo las tiendas de cuchillos ya merecen el desvío: los cuchillos de cocina japoneses son famosos en todo el mundo, y los artesanos aquí pueden ayudarte a elegir la hoja adecuada para tu estilo de cocina. Varias tiendas ofrecen grabado de cuchillos, lo que lo convierte en un recuerdo verdaderamente único. Muchas tiendas cierran los domingos y festivos, así que ve de lunes a sábado si puedes. Busca la estatua gigante de una cabeza de chef en el extremo sur de la calle, no tiene pérdida.
             </p>
 
             <figure className="my-8">
@@ -267,7 +267,7 @@ const EsGuiaAsakusa = () => {
             </p>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Tokyo Skytree:</strong> A unos 20 minutos a pie cruzando el río Sumida, o a una parada en la línea Tobu Skytree. Los miradores ofrecen vistas panorámicas de toda la ciudad, y el centro comercial Solamachi en su base tiene excelentes restaurantes, un planetario y un acuario. Camina hasta allí por el paseo del río para el mejor acercamiento.
+                <strong className="text-foreground">Tokyo Skytree:</strong> A unos 20 minutos a pie cruzando el río Sumida, o a una parada en la línea Tobu Skytree. Los miradores ofrecen vistas panorámicas de toda la ciudad, y el centro comercial Solamachi en su base tiene excelentes restaurantes, un planetario y un acuario. A pie, el camino más corto es la pasarela Sumida River Walk, abierta de 7:00 a 22:00.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Yanaka:</strong> A unos 30 minutos en tren (toma la línea Ginza hasta Ueno y luego JR hasta Nippori). Yanaka es uno de los barrios antiguos mejor conservados de Tokio, con callejuelas estrechas, tiendas independientes, templos y una famosa escalera con vistas a la puesta de sol. Combina perfectamente con Asakusa para un día completo del Tokio tradicional. Nuestro{" "}

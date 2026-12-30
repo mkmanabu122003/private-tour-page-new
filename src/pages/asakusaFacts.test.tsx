@@ -17,7 +17,7 @@ describe("Asakusa and Senso-ji articles", () => {
   it("do not repeat claims the official pages contradict", () => {
     const wrong = [
       /ten-minute walk across the Sumida/i,
-      /10 min(utos)? a pie/,
+      /Skytree(:<\/strong>)?[^.<]{0,20}\b10 min(utos)? a pie/,
       /right next to the five-story pagoda/,
       /justo al lado de la pagoda de cinco pisos/,
       /lantern was donated by/,

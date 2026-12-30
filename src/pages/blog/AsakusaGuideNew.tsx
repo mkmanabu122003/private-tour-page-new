@@ -473,7 +473,7 @@ const AsakusaGuideNew = () => {
                 "name": "Should I skip Asakusa if it is raining?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Do not skip it. Rainy days mean significantly fewer tourists, and Senso-ji takes on a moody, atmospheric beauty when it is wet. The covered Shin-Nakamise arcade keeps you dry, and traditional kissaten (old-style coffee shops) on the west side of the temple are perfect for a heavy-rain break.",
+                  "text": "Do not skip it. Rainy days mean significantly fewer tourists, and Senso-ji takes on a moody, atmospheric beauty when it is wet. Nakamise-dori itself has no roof, but the covered Shin-Nakamise arcade that crosses it keeps you dry, and traditional kissaten (old-style coffee shops) on the west side of the temple are perfect for a heavy-rain break.",
                 },
               },
             ],

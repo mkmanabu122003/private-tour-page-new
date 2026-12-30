@@ -206,7 +206,7 @@ const TokyoInApril = () => {
                       <tr><td className="scenario">Sun Apr 11*</td><td>White Heron Dance at Senso-ji, Asakusa</td></tr>
                       <tr><td className="scenario">Wed Apr 14</td><td>One-day sumo at Higashin Arena, Sumida</td></tr>
                       <tr><td className="scenario">Thu Apr 15</td><td>One-day sumo at Ariake Arena</td></tr>
-                      <tr><td className="scenario">Mid-April, date not set</td><td>Yabusame, archery on horseback, Asakusa</td></tr>
+                      <tr><td className="scenario">Sat Apr 17</td><td>Yabusame, archery on horseback, Sumida Park, Asakusa</td></tr>
                       <tr><td className="scenario">Tue Apr 20 – Jun 13</td><td>Miidera temple exhibition, Tokyo National Museum, Ueno</td></tr>
                       <tr><td className="scenario">Thu Apr 29</td><td>Showa Day: Golden Week begins</td></tr>
                     </tbody>
@@ -234,7 +234,7 @@ const TokyoInApril = () => {
                   On <strong className="text-foreground">April 8</strong>, Buddhist temples celebrate the birth of the Buddha with a flower festival, <em>Hana Matsuri</em> (花まつり), and Senso-ji holds a service in its main hall. On the second Sunday of April, the temple hosts the <strong className="text-foreground">White Heron Dance</strong> (<em>Shirasagi no Mai</em>, 白鷺の舞), a procession with dancers in white heron costumes. In 2026 there were two performances, at 11:30 AM and 2:40 PM, and it's cancelled if it rains.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  In the middle of the month, Sumida Park by the river holds <strong className="text-foreground">yabusame</strong> (流鏑馬), in which archers shoot at targets from a galloping horse. In 2026 it was on Saturday, April 18, and tickets were ¥4,000. I hadn't found a 2027 date when I checked. My{" "}
+                  On <strong className="text-foreground">Saturday, April 17</strong>, Sumida Park by the river holds <strong className="text-foreground">yabusame</strong> (流鏑馬), in which archers shoot at targets from a galloping horse. Taito City gives the time as 1:00 to 2:30 PM, with a free demonstration of standing archery nearby from 11:45 AM. The horseback archery needs a ticket; in 2026 it cost ¥4,000. My{" "}
                   <Link to="/blog/asakusa-guide" className="text-accent hover:underline">Asakusa guide</Link>
                   {" "}helps you fill the rest of the day.
                 </p>
@@ -246,7 +246,7 @@ const TokyoInApril = () => {
 
                 <h3>A rainy-day option in Ueno (from April 20)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  The Tokyo National Museum opens a special exhibition on <strong className="text-foreground">Miidera</strong>, a temple in Otsu, near Kyoto, on April 20. It runs until June 13. The hours are 9:30 AM to 5:00 PM, and until 8:00 PM on Fridays, Saturdays and May 2 to 4. The museum normally closes on Mondays but opens on April 26 and May 3. Ticket prices weren't announced when I checked.
+                  The Tokyo National Museum opens a special exhibition on <strong className="text-foreground">Miidera</strong>, a temple in Otsu, near Kyoto, on April 20. It runs until June 13. The hours are 9:30 AM to 5:00 PM, and until 8:00 PM on Fridays, Saturdays and May 2 to 4. The museum normally closes on Mondays, but this exhibition opens on April 26, May 3, May 31 and June 7. Ticket prices weren't announced when I checked.
                 </p>
 
                 {/* Section 04 */}
@@ -293,7 +293,7 @@ const TokyoInApril = () => {
                     <ul>
                       <li>You want mild days with less pressure on hotels and trains.</li>
                       <li>Azaleas, wisteria and late cherries sound just as good.</li>
-                      <li>You're planning day trips out of the city.</li>
+                      <li>You'd like to see sumo wrestlers or archers on horseback, April 14 to 17.</li>
                     </ul>
                   </div>
                 </div>
