@@ -230,7 +230,7 @@ const BestTokyoNightTour2026 = () => {
                   />
                 </figure>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Stops:</strong> Kabukicho (Godzilla Head, host clubs from the outside), Omoide Yokocho (yakitori under the train tracks, ~80 tiny shops), Golden Gai (200+ micro-bars in narrow alleys), Shinjuku 3-chome for cleaner izakayas.
+                  <strong className="text-foreground">Stops:</strong> Kabukicho (Godzilla Head, host clubs from the outside), Omoide Yokocho (yakitori beside the train tracks, ~80 tiny shops), Golden Gai (around 280 micro-bars in narrow alleys), Shinjuku 3-chome for cleaner izakayas.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Why pick it:</strong> Maximum density of "things to see" per square meter. If you've watched any Tokyo at night YouTube video, you've seen Shinjuku. Most reliable for first-time visitors who want the iconic neon shots.

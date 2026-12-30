@@ -233,7 +233,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   />
                 </figure>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Paradas:</strong> Kabukicho (la cabeza de Godzilla, host clubs desde la calle), Omoide Yokocho (yakitori bajo las vías del tren, ~80 locales diminutos), Golden Gai (más de 200 microbares en callejones estrechos), Shinjuku 3-chome para izakayas más limpios.
+                  <strong className="text-foreground">Paradas:</strong> Kabukicho (la cabeza de Godzilla, host clubs desde la calle), Omoide Yokocho (yakitori junto a las vías del tren, ~80 locales diminutos), Golden Gai (unos 280 microbares en callejones estrechos), Shinjuku 3-chome para izakayas más limpios.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Por qué elegirlo:</strong> Máxima densidad de "cosas que ver" por metro cuadrado. Si has visto algún vídeo de Tokio de noche en YouTube, has visto Shinjuku. El más fiable para quienes visitan por primera vez y quieren las fotos icónicas de neón.

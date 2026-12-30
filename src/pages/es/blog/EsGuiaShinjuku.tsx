@@ -76,7 +76,7 @@ const EsGuiaShinjuku = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               La clave para entender Shinjuku es saber que las vías del tren lo dividen en dos mundos completamente diferentes.{" "}
               <strong className="text-foreground">Shinjuku Oeste</strong> es el distrito de negocios y gobierno, una cuadrícula de rascacielos imponentes, sedes corporativas y amplias avenidas que parecen casi americanas en su escala. El Edificio del Gobierno Metropolitano de Tokio domina el horizonte aquí, y sus dos miradores gemelos en el piso 45 ofrecen vistas panorámicas gratuitas de la ciudad. En días despejados, se puede ver el Monte Fuji a lo lejos. Aquí también encontrarás el Park Hyatt Tokyo, famoso por la película{" "}
-              <em>Lost in Translation</em>. El New York Bar en el piso 52 vale la pena solo por la vista. Abre a las 5 PM, no acepta reservas y desde las 6:30 PM cobra una entrada de ¥3.300 por persona (solo se admite a personas de 20 años o más).
+              <em>Lost in Translation</em>. El New York Bar en el piso 52 vale la pena solo por la vista. Abre a las 5 PM, no acepta reservas y desde las 6:30 PM cobra un cargo (cover) de ¥3.300 por persona (solo se admite a personas de 20 años o más).
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Shinjuku Este</strong> es donde vive la energía. Sal por la salida este y te verás inmediatamente arrastrado por un río de personas que fluyen hacia Kabukicho, Golden Gai y los innumerables restaurantes, izakayas y locales de entretenimiento que hacen que este lado de Shinjuku se sienta vivo las 24 horas del día. El lado este es más ruidoso, más desordenado, más colorido y mucho más interesante para la mayoría de los visitantes. Si solo tienes una noche en Shinjuku, pásala aquí.
@@ -95,7 +95,7 @@ const EsGuiaShinjuku = () => {
                 height={533}
               />
               <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Los estrechos callejones de Golden Gai albergan más de 200 diminutos bares
+                Los estrechos callejones de Golden Gai albergan unos 280 bares diminutos
               </figcaption>
             </figure>
 
@@ -105,10 +105,10 @@ const EsGuiaShinjuku = () => {
               Golden Gai: El Distrito de Bares Más Íntimo del Mundo
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Golden Gai es diferente a todo lo que existe en la Tierra. Apiñados en seis estrechos callejones apenas lo suficientemente anchos para que pasen dos personas, encontrarás más de 200 diminutos bares, la mayoría con capacidad para no más de seis a ocho personas. No son elegantes coctelerías; son habitaciones estrechas, con carácter y aroma a humo, presididas por un único bartender-propietario, o "mama" o "master", que establece las reglas, la música y la atmósfera. Cada bar tiene su propia identidad: algunos se especializan en jazz, otros en películas de terror, punk rock, fotografía o simplemente en la conversación con el dueño.
+              Golden Gai es diferente a todo lo que existe en la Tierra. Apiñados en seis estrechos callejones apenas lo suficientemente anchos para que pasen dos personas, encontrarás unos 280 bares diminutos, muchos con sitio para solo cinco o seis personas. No son elegantes coctelerías; son habitaciones estrechas, con carácter y aroma a humo, presididas por un único bartender-propietario, o "mama" o "master", que establece las reglas, la música y la atmósfera. Cada bar tiene su propia identidad: algunos se especializan en jazz, otros en películas de terror, punk rock, fotografía o simplemente en la conversación con el dueño.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">La etiqueta importa aquí.</strong> La mayoría de los bares cobran una entrada (normalmente ¥500-1.500), que está claramente indicada en o cerca de la puerta. Esta es una práctica estándar, no una estafa. El cargo de entrada ayuda a estos diminutos negocios a sobrevivir con solo un puñado de clientes por noche. Siempre revisa el cartel antes de entrar. Algunos bares son solo para habituales donde el dueño atiende al mismo pequeño grupo de amigos noche tras noche. Estos a veces tendrán un cartel indicando que son solo para miembros o simplemente se sentirán poco acogedores. No insistas. Pasa a la puerta siguiente. Muchos bares ahora dan la bienvenida activamente a los turistas y muestran menús en inglés o carteles de "Welcome". Empieza con esos si es tu primera visita.
+              <strong className="text-foreground">La etiqueta importa aquí.</strong> La mayoría de los bares cobran una entrada (normalmente ¥500-1.000, a veces más), que está claramente indicada en o cerca de la puerta. Esta es una práctica estándar, no una estafa. El cargo de entrada ayuda a estos diminutos negocios a sobrevivir con solo un puñado de clientes por noche. Siempre revisa el cartel antes de entrar. Algunos bares son solo para habituales donde el dueño atiende al mismo pequeño grupo de amigos noche tras noche. Estos a veces tendrán un cartel indicando que son solo para miembros o simplemente se sentirán poco acogedores. No insistas. Pasa a la puerta siguiente. Muchos bares ahora dan la bienvenida activamente a los turistas y muestran menús en inglés o carteles de "Welcome". Empieza con esos si es tu primera visita.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Mejor momento para visitar:</strong> Noches entre semana entre las 8 PM y las 10 PM. Esta franja te da la atmósfera auténtica sin las multitudes del fin de semana, y la mayoría de los bares estarán abiertos pero aún no llenos. Los viernes y sábados por la noche después de las 10 PM pueden estar extremadamente concurridos, con colas formándose fuera de los locales más populares. Presupuesta alrededor de ¥1.000-2.000 por bar (cargo de entrada más una o dos bebidas), y planea visitar dos o tres bares a lo largo de la noche. Ese es el ritmo de Golden Gai: no estás destinado a pasar toda la noche en un solo lugar. La alegría está en ir de un sitio a otro, en descubrir, en las conversaciones aleatorias con desconocidos en un espacio tan pequeño que tus codos se tocan.
@@ -160,7 +160,7 @@ const EsGuiaShinjuku = () => {
               <strong className="text-foreground">La temporada de cerezos en flor</strong> es cuando Shinjuku Gyoen realmente brilla. Mientras que el Parque Ueno atrae multitudes masivas que pueden parecer más un festival de música que una experiencia de hanami (contemplación de flores), Shinjuku Gyoen aplica una estricta política de prohibición de alcohol y limita la entrada cuando se alcanza la capacidad. El resultado es una experiencia de contemplación de cerezos mucho más tranquila. El parque también cuenta con más de una docena de variedades de cerezo que florecen en diferentes momentos desde mediados de marzo hasta finales de abril, ofreciéndote una ventana de contemplación más amplia que la mayoría de otros lugares de la ciudad.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La entrada cuesta ¥500 para adultos, y el parque está cerrado los lunes (o el siguiente día laborable si el lunes es festivo) y del 29 de diciembre al 3 de enero. Abre a las 9 AM todo el año y cierra a las 4:30 PM del 1 de octubre al 14 de marzo, a las 6 PM del 15 de marzo al 30 de septiembre y a las 7 PM del 11 de junio al 31 de julio; la última entrada es 30 minutos antes del cierre. Del 25 de marzo al 24 de abril abre todos los días, pero los fines de semana de más cerezos puede pedir reserva previa, así que revisa la web oficial. Trae un bento de un konbini cercano o un depachika y almuerza en la gran pradera. Es la pausa perfecta a mediodía de la intensidad de Shinjuku. El invernadero alberga una impresionante colección de plantas tropicales si quieres extender tu visita.
+              La entrada cuesta ¥500 para adultos, y el parque está cerrado los lunes (o el siguiente día laborable si el lunes es festivo) y del 29 de diciembre al 3 de enero. Abre a las 9 AM todo el año y cierra a las 4:30 PM del 1 de octubre al 14 de marzo y a las 6 PM del 15 de marzo al 30 de septiembre, salvo del 11 de junio al 31 de julio, cuando cierra a las 7 PM; la última entrada es 30 minutos antes del cierre. Del 25 de marzo al 24 de abril abre todos los días, pero los fines de semana de más cerezos puede pedir reserva previa, así que revisa la web oficial. Trae un bento de un konbini cercano o un depachika y almuerza en la gran pradera. Es la pausa perfecta a mediodía de la intensidad de Shinjuku. El invernadero alberga una impresionante colección de plantas tropicales si quieres extender tu visita.
             </p>
 
             <figure className="my-8">
@@ -259,7 +259,7 @@ const EsGuiaShinjuku = () => {
                 <strong className="text-foreground">Mejor momento del día:</strong> Visita Shinjuku Gyoen por la mañana, explora los grandes almacenes y los mercados gastronómicos por la tarde, ve a Omoide Yokocho al atardecer, y reserva Golden Gai y Kabukicho para después del anochecer. Esta secuencia sigue el ritmo natural del distrito.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Mirador gratuito:</strong> Los miradores del Edificio del Gobierno Metropolitano de Tokio abren a las 9:30 AM. El mirador sur cierra a las 10 PM (última entrada a las 9:30 PM) y el norte admite visitantes hasta las 5 PM. La entrada es gratis. La vista nocturna desde el mirador sur es genuinamente impresionante y rivaliza con los miradores de pago de toda la ciudad.
+                <strong className="text-foreground">Mirador gratuito:</strong> Los miradores del Edificio del Gobierno Metropolitano de Tokio abren a las 9:30 AM. El mirador sur cierra a las 10 PM (última entrada a las 9:30 PM) y el norte cierra a las 5:30 PM (última entrada a las 5 PM), salvo los días en que cierra el sur, cuando abre hasta las 10 PM. La entrada es gratis. La vista nocturna desde el mirador sur es genuinamente impresionante y rivaliza con los miradores de pago de toda la ciudad.
               </li>
             </ul>
 
@@ -309,7 +309,7 @@ const EsGuiaShinjuku = () => {
                 <strong className="text-foreground">El Santuario Hanazono de noche.</strong> Escondido justo detrás del caos neón de Kabukicho, el Santuario Hanazono es un remanso de serenidad por el que la mayoría de los turistas pasan de largo. El santuario se ilumina por la noche con suaves faroles rojos, creando un contraste surrealista con el distrito de entretenimiento a escasos metros. Visítalo después de las 8 PM para experimentar el efecto completo; pasarás de la sobrecarga sensorial a la contemplación tranquila en unos 30 segundos. El santuario también alberga un popular mercadillo los domingos.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">El mirador sur del Edificio del Gobierno Metropolitano al atardecer.</strong> La mayoría de los visitantes conocen los miradores gratuitos, pero pocos saben que el mirador norte admite visitantes solo hasta las 5 PM, mientras el sur sigue abierto hasta las 10 PM (última entrada a las 9:30 PM). La jugada estratégica es estar en el mirador sur antes de la puesta de sol para las vistas hacia el oeste (Monte Fuji en días despejados) y quedarte mientras se encienden las luces de la ciudad. Revisa antes los días de cierre: el sur cierra el primer y el tercer martes de cada mes y el norte, el segundo y el cuarto lunes (o el siguiente día laborable si es festivo); los dos cierran del 29 al 31 de diciembre y el 2 y 3 de enero.
+                <strong className="text-foreground">El mirador sur del Edificio del Gobierno Metropolitano al atardecer.</strong> La mayoría de los visitantes conocen los miradores gratuitos, pero pocos saben que el mirador norte normalmente admite visitantes solo hasta las 5 PM, mientras el sur sigue abierto hasta las 10 PM (última entrada a las 9:30 PM). La jugada estratégica es estar en el mirador sur antes de la puesta de sol para las vistas hacia el oeste (Monte Fuji en días despejados) y quedarte mientras se encienden las luces de la ciudad. Revisa antes los días de cierre: el sur cierra el primer y el tercer martes de cada mes y el norte, el segundo y el cuarto lunes (o el siguiente día laborable si es festivo); los dos cierran del 29 al 31 de diciembre y el 2 y 3 de enero. Los martes en que cierra el sur, el norte abre hasta las 10 PM.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">El pasaje subterráneo desde la estación Shinjuku-sanchome.</strong> En lugar de navegar el caos de la estación de Shinjuku, los locales expertos usan la estación Shinjuku-sanchome de la línea Marunouchi, que tiene una conexión subterránea directa con los grandes almacenes Isetan y sale a una zona mucho más tranquila del este de Shinjuku. Este simple consejo puede ahorrarte 15 minutos de deambular confundido por la estación principal.
@@ -510,34 +510,34 @@ const EsGuiaShinjuku = () => {
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "¿Es seguro Shinjuku por la noche?",
-                "acceptedAnswer": {
+                name: "¿Es seguro Shinjuku por la noche?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Sí, Shinjuku es en general muy seguro por la noche, incluyendo Kabukicho. Japón tiene una de las tasas de criminalidad más bajas del mundo. Lo principal a lo que hay que prestar atención son los captadores que intentan atraerte a bares con precios inflados. Simplemente rechaza y sigue caminando. Usa el sentido común y quédate en calles bien iluminadas.",
+                  text: "Sí, Shinjuku es en general muy seguro por la noche, incluyendo el distrito de entretenimiento de Kabukicho. Japón tiene una de las tasas de criminalidad más bajas del mundo, y los delitos violentos contra turistas son extremadamente raros. Lo principal a lo que hay que prestar atención son los captadores que intentan atraerte a bares con precios inflados. Simplemente rechaza y sigue caminando. Quédate en calles bien iluminadas, no aceptes bebidas de desconocidos y usa el sentido común. Guío regularmente tours nocturnos por Shinjuku y nunca he tenido un incidente de seguridad.",
                 },
               },
               {
                 "@type": "Question",
-                "name": "¿Cuánto tiempo debería pasar en Shinjuku?",
-                "acceptedAnswer": {
+                name: "¿Cuánto tiempo debería pasar en Shinjuku?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Planifica entre medio día y un día entero para una visita completa. Si vas corto de tiempo, una visita nocturna (a partir de las 5 PM) captura Shinjuku en su momento más atmosférico. Para un día completo, añade tiempo por la mañana en Shinjuku Gyoen y una tarde explorando los grandes almacenes y los mercados gastronómicos.",
+                  text: "Para una visita completa, planifica entre medio día y un día entero. Si vas corto de tiempo, una visita nocturna (a partir de las 5 PM) captura Shinjuku en su momento más atmosférico: empieza con Omoide Yokocho al atardecer, explora Kabukicho y Golden Gai tras el anochecer, y termina con un ramen nocturno. Si puedes dedicar un día completo, añade tiempo por la mañana en Shinjuku Gyoen y una tarde explorando los grandes almacenes y los mercados gastronómicos.",
                 },
               },
               {
                 "@type": "Question",
-                "name": "¿Por qué es más conocido Shinjuku?",
-                "acceptedAnswer": {
+                name: "¿Por qué es más conocido Shinjuku?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Shinjuku es más conocido por su vibrante vida nocturna (Golden Gai y Kabukicho), la estación de tren más transitada del mundo, los miradores gratuitos del Edificio del Gobierno Metropolitano de Tokio, el Jardín Nacional Shinjuku Gyoen y su increíble densidad de restaurantes y bares.",
+                  text: "Shinjuku es más conocido por su vibrante vida nocturna (Golden Gai y Kabukicho), la estación de tren más transitada del mundo, las impresionantes vistas gratuitas desde los miradores del Edificio del Gobierno Metropolitano de Tokio, el Jardín Nacional Shinjuku Gyoen y su increíble densidad de restaurantes y bares. Es esencialmente Tokio a máxima intensidad: luces de neón, edificios imponentes y opciones de entretenimiento interminables concentrados en un solo barrio.",
                 },
               },
               {
                 "@type": "Question",
-                "name": "¿Es seguro Kabukicho para los turistas?",
-                "acceptedAnswer": {
+                name: "¿Es seguro Kabukicho para los turistas?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Kabukicho es seguro para los turistas y se ha limpiado considerablemente en los últimos años. El principal riesgo son los captadores que te abordan en la calle para atraerte a bares. Simplemente rechaza y sigue caminando. Quédate con establecimientos que tengan precios claramente publicados y buenas reseñas.",
+                  text: "Kabukicho es seguro para los turistas y se ha limpiado considerablemente en los últimos años con mayor presencia policial y desarrollos aptos para familias. El principal riesgo es ser abordado por captadores que intentan atraerte a bares o clubes con promesas de bebidas baratas, que suelen acabar en cuentas infladas. La regla simple es: si alguien te aborda en la calle, rechaza educadamente y sigue adelante. Quédate con establecimientos que tengan precios claramente publicados y buenas reseñas, y pasarás un rato estupendo.",
                 },
               },
             ],

@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "¿Es seguro Kabukicho de noche?",
-    a: "En general sí, si caminas por las calles principales. El riesgo real son los captadores que ofrecen bares baratos en la calle: suelen llevarte a locales con cuentas infladas. No sigas a nadie y entra solo en sitios con los precios a la vista.",
+    a: "En general sí, si caminas por las calles principales. El riesgo real es la gente que ofrece bares baratos en la calle: suelen llevarte a locales con cuentas infladas. No sigas a nadie y entra solo en sitios con los precios a la vista.",
   },
 ];
 
@@ -94,7 +94,7 @@ const EsHarajukuShibuyaShinjuku = () => {
                   Harajuku, Shibuya y Shinjuku aparecen en casi todos los itinerarios de Tokio, y a menudo se tratan como si fueran lo mismo: tres barrios modernos, con neones y mucha gente. En realidad piden ritmos distintos. <strong className="text-foreground">Harajuku</strong> se recorre en una o dos horas, <strong className="text-foreground">Shibuya</strong> mejora al caer la tarde y <strong className="text-foreground">Shinjuku</strong> da para un día entero, con jardín por la mañana y bares por la noche.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Para esta guía revisé precios y horarios en las páginas oficiales de cada lugar el 30 y 31 de diciembre de 2026. Los precios son por adulto.
+                  Para esta guía revisé precios y horarios el 30 y 31 de diciembre de 2026, en las páginas oficiales y en las demás fuentes que cito al final. Los precios son por adulto.
                 </p>
 
                 {/* Sección 01 */}
@@ -119,7 +119,7 @@ const EsHarajukuShibuyaShinjuku = () => {
                       <tr><td className="scenario">Lo más famoso</td><td>Calle Takeshita</td><td>El cruce de Shibuya</td><td>Golden Gai y Kabukicho</td></tr>
                       <tr><td className="scenario">Gratis</td><td>Santuario Meiji</td><td>El cruce y Hachiko</td><td>Mirador del Gobierno de Tokio</td></tr>
                       <tr><td className="scenario">De pago</td><td>Jardín interior de Meiji, 500 yenes</td><td>Shibuya Sky, 2.700 a 3.400 yenes</td><td>Shinjuku Gyoen, 500 yenes</td></tr>
-                      <tr><td className="scenario">De noche</td><td>Casi todo cierra temprano</td><td>Bares y discotecas</td><td>La mayor oferta de Tokio</td></tr>
+                      <tr><td className="scenario">De noche</td><td>Casi todo cierra temprano</td><td>Bares y discotecas</td><td>Muchísima oferta: bares, izakayas, karaoke</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -249,7 +249,7 @@ const EsHarajukuShibuyaShinjuku = () => {
                 </p>
                 <h3>El mirador gratuito del Gobierno Metropolitano</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  En el piso 45, a 202 metros de altura, hay dos miradores <strong className="text-foreground">gratis</strong>. El sur abre de 9:30 a 22:00 (última entrada a las 21:30) y cierra el primer y el tercer martes del mes. El norte admite visitantes de 9:30 a 17:00 y cierra el segundo y el cuarto lunes. Si ese día es feriado, el cierre pasa al siguiente día laborable. Los dos cierran del 29 al 31 de diciembre y el 2 y 3 de enero. En los días despejados se ve el Monte Fuji hacia el oeste.
+                  En el piso 45, a 202 metros de altura, hay dos miradores <strong className="text-foreground">gratis</strong>. El sur abre de 9:30 a 22:00 (última entrada a las 21:30) y cierra el primer y el tercer martes del mes. El norte abre de 9:30 a 17:30 (última entrada a las 17:00) y cierra el segundo y el cuarto lunes; los días en que cierra el sur, abre hasta las 22:00. Si ese día es feriado, el cierre pasa al siguiente día laborable. Los dos cierran del 29 al 31 de diciembre y el 2 y 3 de enero. En los días despejados se ve el Monte Fuji hacia el oeste.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Por la noche, la fachada del edificio se convierte en pantalla: es un espectáculo gratis de proyecciones, todos los días si el clima lo permite. En enero de 2027 empieza a las 17:30 y en febrero a las 18:00; el último pase es a las 21:30.
@@ -280,13 +280,13 @@ const EsHarajukuShibuyaShinjuku = () => {
                 </p>
                 <h3>Un día completo: los tres</h3>
                 <ol className="list-decimal pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong>9:00, Shinjuku:</strong> Shinjuku Gyoen a la hora de abrir, o el mirador gratuito desde las 9:30 si es lunes.</li>
+                  <li><strong>9:00, Shinjuku:</strong> Shinjuku Gyoen a la hora de abrir, o el mirador gratuito desde las 9:30 si el jardín está cerrado.</li>
                   <li><strong>Mediodía, Harajuku:</strong> santuario Meiji y calle Takeshita.</li>
                   <li><strong>Media tarde, Shibuya:</strong> bajas por Cat Street, ves el cruce y subes a un mirador al atardecer.</li>
                   <li><strong>Noche, Shinjuku:</strong> cena en Omoide Yokocho y una copa en Golden Gai.</li>
                 </ol>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Es un día largo, con mucha caminata. Si viajas con niños o con personas mayores, quita Shinjuku y déjalo para otra noche. Para repartir el resto del viaje, mira mi{" "}
+                  Es un día largo, con mucha caminata. Si viajas con niños o con personas mayores, quita la noche en Shinjuku y déjala para otro día. Para repartir el resto del viaje, mira mi{" "}
                   <Link to="/es/blog/itinerario-tokio-3-dias" className="text-accent hover:underline">itinerario de 3 días en Tokio</Link>
                   {" "}y, si todavía no tienes hotel, la guía de{" "}
                   <Link to="/es/blog/donde-alojarse-en-tokio" className="text-accent hover:underline">dónde alojarse en Tokio</Link>.

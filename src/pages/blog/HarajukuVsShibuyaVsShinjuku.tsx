@@ -170,7 +170,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
             {/* Harajuku */}
             <div className="section-eyebrow"><span>Section 03 · Harajuku</span></div>
             <h2 id="section-03-harajuku" className="scroll-mt-20">
-              Harajuku: Fashion Subculture Compressed Into 400 Meters
+              Harajuku: Fashion Subculture Compressed Into 350 Meters
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Harajuku is a neighborhood of contrasts stacked on top of each other. It's the birthplace of Japanese youth fashion, home to one of Tokyo's most important Shinto shrines, and a 2-minute walk from one of Tokyo's most architecturally distinguished avenues. All inside a half-kilometer radius.
@@ -187,7 +187,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
               Cat Street & Omotesando (the grown-up side)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              South of Takeshita, Cat Street runs diagonally from Harajuku toward Shibuya — a quieter pedestrian path lined with boutique streetwear, vintage stores, and the kind of small cafés that don't have English menus. It intersects with Omotesando, an avenue sometimes called "Tokyo's Champs-Élysées," where the buildings themselves are the attraction: Toyo Ito's tree-patterned concrete building (built for Tod's, now owned by Kering), SANAA's Dior, and, just past the Aoyama end, Herzog & de Meuron's Prada. For anyone who cares about architecture, this stretch is a free open-air museum.
+              South of Takeshita, Cat Street runs diagonally from Harajuku toward Shibuya — a quieter pedestrian path lined with boutique streetwear, vintage stores, and the kind of small cafés that don't have English menus. It intersects with Omotesando, an avenue sometimes called "Tokyo's Champs-Élysées," where the buildings themselves are the attraction: Toyo Ito's tree-patterned concrete building (built for Tod's, bought by Kering in 2020), SANAA's Dior, and, just past the Aoyama end, Herzog & de Meuron's Prada. For anyone who cares about architecture, this stretch is a free open-air museum.
             </p>
 
             <h3>
@@ -258,7 +258,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
               West side: skyscrapers and the free view
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The west exit is the business district — tall glass buildings, hotel lobbies, and one of the best free experiences in Tokyo: the <strong className="text-foreground">Tokyo Metropolitan Government Building (Tocho)</strong>. Its observation decks are 202 meters up and completely free. The South Deck is open 9:30 AM - 10:00 PM (last entry 9:30 PM) and closes on the first and third Tuesdays of the month; the North Deck takes its last visitors at 5:00 PM and closes on the second and fourth Mondays. If a closing day falls on a holiday, it moves to the next weekday. Both close December 29-31 and January 2-3. On clear days, Mt. Fuji is visible to the west. There's also a free projection mapping show on the building's exterior every night, weather permitting: in January and February 2027 it runs on set times from early evening until 9:30 PM.
+              The west exit is the business district — tall glass buildings, hotel lobbies, and one of the best free experiences in Tokyo: the <strong className="text-foreground">Tokyo Metropolitan Government Building (Tocho)</strong>. Its observation decks are 202 meters up and completely free. The South Deck is open 9:30 AM - 10:00 PM (last entry 9:30 PM) and closes on the first and third Tuesdays of the month; the North Deck closes at 5:30 PM (last entry 5:00 PM), or 10:00 PM on days the South Deck is closed, and is itself closed on the second and fourth Mondays. If a closing day falls on a holiday, it moves to the next weekday. Both close December 29-31 and January 2-3. On clear days, Mt. Fuji is visible to the west. There's also a free projection mapping show on the building's exterior every night, weather permitting: in January and February 2027 it runs on set times from early evening until 9:30 PM.
             </p>
 
             <h3>
@@ -279,7 +279,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
               Shinjuku Gyoen: the green break
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              When Shinjuku overwhelms, Shinjuku Gyoen is the exit. A former imperial garden, now a national garden, ¥500 entry, <strong className="text-foreground">closed Mondays</strong> (or the next weekday if Monday is a holiday) and December 29 to January 3. It opens at 9:00 AM all year; closing time is 4:30 PM from October 1 to March 14, 6:00 PM from March 15 to September 30, and 7:00 PM from June 11 to July 31, with last entry 30 minutes earlier. Cherry blossom season pulls crowds, but the rest of the year you'll find quiet lawns and a Japanese garden that rivals Kyoto's in miniature. From March 25 to April 24 it opens every day, Mondays included, but busy blossom weekends may need an advance reservation — check the official site before you go.
+              When Shinjuku overwhelms, Shinjuku Gyoen is the exit. A former imperial garden, now a national garden, ¥500 entry, <strong className="text-foreground">closed Mondays</strong> (or the next weekday if Monday is a holiday) and December 29 to January 3. It opens at 9:00 AM all year; closing time is 4:30 PM from October 1 to March 14 and 6:00 PM from March 15 to September 30, except June 11 to July 31, when it's 7:00 PM. Last entry is 30 minutes earlier. Cherry blossom season pulls crowds, but the rest of the year you'll find quiet lawns and a Japanese garden that rivals Kyoto's in miniature. From March 25 to April 24 it opens every day, Mondays included, but busy blossom weekends may need an advance reservation — check the official site before you go.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-8">
@@ -303,7 +303,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
                 <strong className="text-foreground">If you have 4 hours →</strong> Harajuku 1 hour (Takeshita + a crêpe) → walk Cat Street to Shibuya (25 min) → Shibuya 2.5 hours. Skip Shinjuku.
               </li>
               <li>
-                <strong className="text-foreground">If you have a full day →</strong> Shinjuku morning (Tocho view at opening, Shinjuku Gyoen, depachika lunch) → Yamanote to Harajuku (Takeshita, Meiji Shrine) → Yamanote to Shibuya → Shibuya Sky at sunset → Kabukicho for dinner/Golden Gai after dark.
+                <strong className="text-foreground">If you have a full day →</strong> Shinjuku morning (Tocho view at opening, Shinjuku Gyoen unless it's a closing day, depachika lunch) → Yamanote to Harajuku (Takeshita, Meiji Shrine) → Yamanote to Shibuya → Shibuya Sky at sunset → Kabukicho for dinner/Golden Gai after dark.
               </li>
               <li>
                 <strong className="text-foreground">If you want nightlife →</strong> Shinjuku, hands down. Kabukicho + Golden Gai + Omoide Yokocho is a three-act evening unmatched in Tokyo.
@@ -318,7 +318,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
 
             <GuideInsiderNote date="April 2026">
               <p>
-                The single most common mistake I see: treating Harajuku, Shibuya, and Shinjuku as equivalent half-day blocks. They're not. Takeshita Street is a 60-minute experience, not a three-hour one — visitors who plan "Harajuku afternoon" end up wandering the same 400 meters twice and then getting tired.
+                The single most common mistake I see: treating Harajuku, Shibuya, and Shinjuku as equivalent half-day blocks. They're not. Takeshita Street is a 60-minute experience, not a three-hour one — visitors who plan "Harajuku afternoon" end up wandering the same 350 meters twice and then getting tired.
               </p>
               <p>
                 The fix is asymmetric allocation. My default sequence on full-day tours: <strong>Shinjuku 3-4 hours in the morning, Harajuku 90 minutes at lunch, Shibuya 3 hours including Shibuya Sky at sunset.</strong> Never the other way around — Shibuya Crossing at noon is half the experience it is at night, and Shinjuku at night is half the experience it is with daylight to actually navigate the side streets.
@@ -439,6 +439,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-23",
+            "dateModified": "2026-12-31",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -462,18 +463,18 @@ const HarajukuVsShibuyaVsShinjuku = () => {
             mainEntity: [
               {
                 "@type": "Question",
-                name: "Which Tokyo neighborhood should I stay in — Harajuku, Shibuya, or Shinjuku?",
+                name: "Which neighborhood should I stay in?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Shinjuku wins on convenience — Japan's busiest station with direct airport and Fuji access, and restaurants that stay open latest. Shibuya is a close second for nightlife access. Harajuku is too quiet after 8 PM to base a trip from.",
+                  text: "Shinjuku wins on pure convenience — the station is Japan's busiest, with direct connections to Narita, Haneda, and the Fuji Excursion to Kawaguchiko. Restaurants stay open latest. Shibuya is a close second, better if nightlife matters and you want direct access to Shibuya Sky. Harajuku is too quiet after 8 PM to base a trip from. For first-timers, my default recommendation is Shinjuku west exit (near the Tocho).",
                 },
               },
               {
                 "@type": "Question",
-                name: "Can I walk between Harajuku, Shibuya, and Shinjuku?",
+                name: "Can I walk between all three?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Partly. Harajuku to Shibuya via Cat Street is ~25 minutes and worth doing. Shinjuku to Harajuku is a little over 2 km; walking through Meiji Shrine's forest takes 35-40 minutes, in daylight only. Most visitors take the Yamanote Line for the Shinjuku leg.",
+                  text: "Partly. Harajuku → Shibuya via Cat Street is ~25 minutes and the walk itself is worth doing — you pass through the best independent shopping stretch in Tokyo. Shinjuku → Harajuku is a little over 2 km. The pleasant way is through Meiji Shrine's forest, entering on the Yoyogi side: allow 35-40 minutes, and go in daylight, because the gates close at sunset. Most visitors take the train for the Shinjuku leg.",
                 },
               },
               {
@@ -481,7 +482,7 @@ const HarajukuVsShibuyaVsShinjuku = () => {
                 name: "When's the best time for Shibuya Crossing photos?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Friday or Saturday night, 7:00-10:00 PM for maximum crowd density and neon. Rainy nights are underrated. For safer daylight shots, weekday midday works; the second floor of Tsutaya Starbucks is the classic angle.",
+                  text: "Friday or Saturday night, 7:00-10:00 PM, for maximum crowd density and neon saturation. Rainy nights are underrated — umbrellas add color and texture that dry nights don't have. For safer daylight photos, weekday midday works well and the Starbucks on the second floor of Tsutaya (order a drink, stay as long as you want) is the classic angle.",
                 },
               },
               {
@@ -489,15 +490,23 @@ const HarajukuVsShibuyaVsShinjuku = () => {
                 name: "Is Kabukicho safe at night?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Generally yes on main streets and in Golden Gai. Ignore touts offering to lead you to 'cheap' bars — that's the primary scam. Stick to places with visible English menus or published prices.",
+                  text: "Generally yes on the main streets (Central Road, Yasukuni-dori frontage, and Golden Gai). The standard advice: ignore touts offering to lead you to \"cheap\" bars — that's the primary scam. Don't follow anyone down side streets. Stick to places with visible English menus or published prices. Golden Gai itself is essentially safe.",
                 },
               },
               {
                 "@type": "Question",
-                name: "How much should I budget for Harajuku, Shibuya, and Shinjuku?",
+                name: "How much should I budget for each?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Harajuku: ¥2,000-3,000 for a crêpe, Takeshita browse, and Meiji Shrine. Shibuya with Shibuya Sky and a meal: ¥6,000-8,000. Shinjuku with Tocho (free), Shinjuku Gyoen (¥500), depachika lunch, and one Golden Gai bar: ¥4,000-6,000.",
+                  text: "Harajuku for a crêpe + Takeshita browse + Meiji Shrine: ¥2,000-3,000. Shibuya with Shibuya Sky + one meal: ¥6,000-8,000. Shinjuku for a Tocho view (free) + Shinjuku Gyoen (¥500) + depachika lunch + one Golden Gai bar: ¥4,000-6,000. Add more for nightlife — Kabukicho can go as high as you let it.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do you offer tours that cover all three?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Yes. My Shibuya & Harajuku walking tour covers the two southern neighborhoods including Cat Street and Meiji Shrine. For a three-neighborhood day including Shinjuku, a custom itinerary is the right fit — the timing and sequence matter too much for a fixed template. Message me with your dates and I'll map it out.",
                 },
               },
             ],

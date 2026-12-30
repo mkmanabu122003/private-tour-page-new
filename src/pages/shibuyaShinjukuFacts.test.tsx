@@ -12,7 +12,7 @@ const EN = ["/blog/harajuku-vs-shibuya-vs-shinjuku", "/blog/shinjuku-guide", "/b
 const ES = ["/es/blog/harajuku-shibuya-shinjuku", "/es/blog/guia-shinjuku", "/es/blog/guia-shibuya-harajuku"];
 
 describe("Harajuku, Shibuya and Shinjuku articles", () => {
-  it("do not repeat claims the official pages contradict", () => {
+  it("do not repeat corrected errors", () => {
     const wrong = [
       /11 PM \(north tower\)/,
       /11 PM \(torre norte\)/,
@@ -26,10 +26,14 @@ describe("Harajuku, Shibuya and Shinjuku articles", () => {
       /Guinness/,
       /7 minutes, ¥160/,
       /shinjuku-gyoen-garden\.webp/,
+      /¥500-1[,.]500/,
+      /under the train tracks/,
+      /bajo las vías del tren/,
       /and Odakyu department stores/,
       /Takashimaya y Odakyu/,
     ];
-    for (const url of [...EN, ...ES]) {
+    const night = ["/blog/best-tokyo-night-tour-2026", "/es/blog/mejor-tour-nocturno-tokio-2026"];
+    for (const url of [...EN, ...ES, ...night]) {
       const page = html(url);
       expect(page.length).toBeGreaterThan(5000);
       for (const pattern of wrong) expect(page, `${url} ${pattern}`).not.toMatch(pattern);
@@ -43,6 +47,37 @@ describe("Harajuku, Shibuya and Shinjuku articles", () => {
     }
     expect(html(ES[0])).toContain("3.400 yenes");
     expect(html(ES[2])).toContain("¥3.400");
+  });
+});
+
+describe("Observation deck, garden and FAQ data", () => {
+  it("give the south deck, north deck and garden hours", () => {
+    expect(html(EN[0])).toContain("9:30 AM - 10:00 PM (last entry 9:30 PM)");
+    expect(html(EN[1])).toContain("closes at 5:30 PM (last entry 5 PM)");
+    expect(html(ES[1])).toContain("cierra a las 5:30 PM (última entrada a las 5 PM)");
+    expect(html(ES[0])).toContain("los días en que cierra el sur, abre hasta las 22:00");
+    expect(html(EN[0])).toContain("except June 11 to July 31");
+  });
+
+  it("keep the FAQ structured data identical to the visible answers", () => {
+    const plain = (t: string) =>
+      t
+        .replace(/<[^>]+>/g, "")
+        .replace(/&#x27;/g, "'")
+        .replace(/&quot;/g, '"')
+        .replace(/&amp;/g, "&")
+        .replace(/\s+/g, " ");
+    for (const url of [EN[0], EN[1], ES[0], ES[1]]) {
+      const page = html(url);
+      const scripts = [...page.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
+      const faq = scripts.map((m) => JSON.parse(m[1])).find((d) => d["@type"] === "FAQPage");
+      expect(faq, url).toBeTruthy();
+      const body = plain(page.replace(/<script[\s\S]*?<\/script>/g, ""));
+      for (const item of faq.mainEntity) {
+        expect(body, url).toContain(item.name);
+        expect(body, url).toContain(item.acceptedAnswer.text);
+      }
+    }
   });
 });
 

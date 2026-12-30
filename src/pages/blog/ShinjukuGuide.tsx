@@ -123,7 +123,7 @@ const ShinjukuGuide = () => {
                 height={533}
               />
               <figcaption className="mt-2 text-sm text-muted-foreground text-center">
-                Golden Gai's narrow alleys are home to over 200 tiny bars
+                Golden Gai's narrow alleys are home to around 280 tiny bars
               </figcaption>
             </figure>
 
@@ -134,8 +134,7 @@ const ShinjukuGuide = () => {
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Golden Gai is unlike anything else on Earth. Packed into six narrow alleys
-              barely wide enough for two people to pass, you'll find over 200 tiny bars,
-              most seating no more than six to eight people. These aren't sleek cocktail
+              barely wide enough for two people to pass, you'll find around 280 tiny bars, many seating only five or six people. These aren't sleek cocktail
               lounges; they're cramped, characterful, smoke-scented rooms presided over
               by a single bartender-owner, or "mama" or "master," who sets the rules, the
               music, and the atmosphere. Each bar has its own identity. Some specialize
@@ -144,7 +143,7 @@ const ShinjukuGuide = () => {
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Etiquette matters here.</strong> Most
-              bars charge a cover (typically ¥500-1,500), which is clearly posted on or
+              bars charge a cover (typically ¥500-1,000, sometimes more), which is clearly posted on or
               near the door. This is standard practice, not a scam. The cover charge
               helps these tiny businesses survive on just a handful of customers per
               night. Always check the sign before entering. Some bars are regulars-only
@@ -284,7 +283,7 @@ const ShinjukuGuide = () => {
             </figure>
 
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Entry is ¥500 for adults, and the park is closed on Mondays (or the next weekday if Monday is a holiday) and from December 29 to January 3. It opens at 9 AM all year and closes at 4:30 PM from October 1 to March 14, 6 PM from March 15 to September 30, and 7 PM from June 11 to July 31, with last entry 30 minutes before closing. From March 25 to April 24 it opens every day, but busy blossom weekends may need an advance reservation, so check the official site. Bring a bento from a
+              Entry is ¥500 for adults, and the park is closed on Mondays (or the next weekday if Monday is a holiday) and from December 29 to January 3. It opens at 9 AM all year and closes at 4:30 PM from October 1 to March 14 and at 6 PM from March 15 to September 30, except June 11 to July 31, when it closes at 7 PM. Last entry is 30 minutes before closing. From March 25 to April 24 it opens every day, but busy blossom weekends may need an advance reservation, so check the official site. Bring a bento from a
               nearby convenience store or depachika and have lunch on the great lawn.
               It's the perfect midday break from Shinjuku's intensity. The greenhouse holds an impressive tropical plant collection if you
               want to extend your visit.
@@ -498,7 +497,7 @@ const ShinjukuGuide = () => {
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Free observation deck:</strong> The
-                Tokyo Metropolitan Government Building observation decks open at 9:30 AM. The South Observation Room stays open until 10 PM (last entry 9:30 PM); the North Observation Room takes its last visitors at 5 PM. No entry fee. The night view from the south side is genuinely stunning
+                Tokyo Metropolitan Government Building observation decks open at 9:30 AM. The South Observation Room stays open until 10 PM (last entry 9:30 PM); the North Observation Room closes at 5:30 PM (last entry 5 PM), except on days the south room is closed, when it stays open until 10 PM. No entry fee. The night view from the south side is genuinely stunning
                 and rivals paid observation decks across the city.
               </li>
             </ul>
@@ -563,7 +562,7 @@ const ShinjukuGuide = () => {
                 <strong className="text-foreground">Hanazono Shrine at night.</strong> Tucked right behind Kabukicho's neon chaos, Hanazono Shrine is a pocket of serenity that most tourists walk right past. The shrine is illuminated at night with soft red lanterns, creating a surreal contrast with the entertainment district just meters away. Visit after 8 PM for the full effect. You'll go from sensory overload to peaceful contemplation in about 30 seconds. The shrine is also the site of a popular flea market on Sundays.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">The Tokyo Metropolitan Government Building South Observatory at sunset.</strong> Most visitors know about the free observation decks, but few realize the north room takes its last visitors at 5 PM while the south room stays open until 10 PM (last entry 9:30 PM). The strategic play is to be in the south room before sunset for the west-facing views (Mt. Fuji on clear days), then stay as the city lights come on. Check the closing days first: the south room closes on the first and third Tuesdays of the month and the north room on the second and fourth Mondays (or the next weekday if that's a holiday), and both close December 29-31 and January 2-3.
+                <strong className="text-foreground">The Tokyo Metropolitan Government Building South Observatory at sunset.</strong> Most visitors know about the free observation decks, but few realize the north room normally takes its last visitors at 5 PM while the south room stays open until 10 PM (last entry 9:30 PM). The strategic play is to be in the south room before sunset for the west-facing views (Mt. Fuji on clear days), then stay as the city lights come on. Check the closing days first: the south room closes on the first and third Tuesdays of the month and the north room on the second and fourth Mondays (or the next weekday if that's a holiday), and both close December 29-31 and January 2-3. On the Tuesdays the south room is closed, the north room stays open until 10 PM instead.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">The underground passage from Shinjuku-sanchome Station.</strong> Rather than navigating the chaos of Shinjuku Station, savvy locals use the Marunouchi Line's Shinjuku-sanchome Station, which has a direct underground connection to Isetan department store and emerges in a much calmer part of east Shinjuku. This single tip can save you 15 minutes of confused wandering through the main station.
@@ -792,34 +791,34 @@ const ShinjukuGuide = () => {
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "Is Shinjuku safe at night?",
-                "acceptedAnswer": {
+                name: "Is Shinjuku safe at night?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Yes, Shinjuku is generally very safe at night, including Kabukicho. Japan has one of the lowest crime rates in the world. The main things to watch for are touts trying to lure you into overpriced bars. Simply decline and keep walking. Use common sense and stick to well-lit streets.",
+                  text: "Yes, Shinjuku is generally very safe at night, including the Kabukicho entertainment district. Japan has one of the lowest crime rates in the world, and violent crime against tourists is extremely rare. The main things to watch for are touts trying to lure you into overpriced bars. Simply decline and keep walking. Stick to well-lit streets, don't accept drinks from strangers, and use common sense. I regularly guide evening tours through Shinjuku and have never had a safety incident.",
                 },
               },
               {
                 "@type": "Question",
-                "name": "How long should I spend in Shinjuku?",
-                "acceptedAnswer": {
+                name: "How long should I spend in Shinjuku?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Plan half a day to a full day for a thorough visit. If short on time, an evening visit (5 PM onwards) captures Shinjuku at its most atmospheric. For a full day, add morning time at Shinjuku Gyoen and afternoon exploration of department stores and food halls.",
+                  text: "For a thorough visit, plan half a day to a full day. If you're short on time, an evening visit (5 PM onwards) captures Shinjuku at its most atmospheric: start with Omoide Yokocho at sunset, explore Kabukicho and Golden Gai after dark, and end with late-night ramen. If you can spend a full day, add morning time at Shinjuku Gyoen and an afternoon exploring the department stores and food halls.",
                 },
               },
               {
                 "@type": "Question",
-                "name": "What is Shinjuku best known for?",
-                "acceptedAnswer": {
+                name: "What is Shinjuku best known for?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Shinjuku is best known for its vibrant nightlife (Golden Gai and Kabukicho), the world's busiest train station, free observation decks at the Tokyo Metropolitan Government Building, Shinjuku Gyoen National Garden, and its incredible density of restaurants and bars.",
+                  text: "Shinjuku is best known for its vibrant nightlife (Golden Gai and Kabukicho), the world's busiest train station, stunning city views from the free Tokyo Metropolitan Government Building observation decks, Shinjuku Gyoen National Garden, and its incredible density of restaurants and bars. It's essentially Tokyo at maximum intensity: neon lights, towering buildings, and endless entertainment options packed into one district.",
                 },
               },
               {
                 "@type": "Question",
-                "name": "Is Kabukicho safe for tourists?",
-                "acceptedAnswer": {
+                name: "Is Kabukicho safe for tourists?",
+                acceptedAnswer: {
                   "@type": "Answer",
-                  "text": "Kabukicho is safe for tourists and has been significantly cleaned up in recent years. The main risk is touts who approach you on the street to lure you into bars. Simply decline and keep walking. Stick to establishments with clearly posted prices and good reviews.",
+                  text: "Kabukicho is safe for tourists and has been significantly cleaned up in recent years with increased police presence and family-friendly developments. The main risk is being approached by touts who try to lure you into bars or clubs with promises of cheap drinks. These often lead to inflated bills. The simple rule is: if someone approaches you on the street, decline politely and move on. Stick to establishments with clearly posted prices and good reviews, and you'll have a great time.",
                 },
               },
             ],
