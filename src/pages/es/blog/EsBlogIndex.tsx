@@ -41,7 +41,7 @@ const blogPosts: BlogPost[] = [
     slug: "tour-gratis-vs-guia-privado-tokio",
     title: "Tour Gratis vs Guía Privado en Tokio: Las Cuentas Reales (2026)",
     description:
-      "Los tours gratis en Tokio esperan ¥1.000–2.000 de propina por persona. Un guía privado con licencia cuesta ¥45.000 por grupo. Cuándo elegir cada uno.",
+      "Los tours gratis en Tokio esperan ¥1.000–2.000 de propina por persona. Un guía privado con licencia cuesta ¥50.000 por grupo. Cuándo elegir cada uno.",
     date: "30 de abril de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías Útiles",
@@ -91,7 +91,7 @@ const blogPosts: BlogPost[] = [
     slug: "tour-grupo-vs-privado-tokio",
     title: "Tour en Grupo vs Privado en Tokio: ¿Cuál Ahorra Tiempo, Dinero o Estrés?",
     description:
-      "Tour en grupo ¥3.000–5.000/persona, privado ¥40.000–80.000/grupo. Un guía oficial de Tokio explica cuándo el grupo gana — y los 4 viajes donde solo el privado funciona.",
+      "Tour en grupo ¥3.000–5.000/persona, privado ¥45.000–90.000/grupo. Un guía oficial de Tokio explica cuándo el grupo gana — y los 4 viajes donde solo el privado funciona.",
     date: "22 de mayo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías Útiles",
@@ -101,7 +101,7 @@ const blogPosts: BlogPost[] = [
     slug: "como-elegir-guia-privado-tokio",
     title: "Cómo Elegir un Guía Privado en Tokio: 7 Preguntas Antes de Reservar",
     description:
-      "Licenciado vs no licenciado, agencia vs directo, tamaño del grupo, política de reembolsos — un guía oficial de Tokio explica qué preguntar antes de pagar ¥40.000+.",
+      "Licenciado vs no licenciado, agencia vs directo, tamaño del grupo, política de reembolsos — un guía oficial de Tokio explica qué preguntar antes de pagar ¥45.000+.",
     date: "22 de mayo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías Útiles",
