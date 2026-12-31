@@ -117,7 +117,8 @@ const SumoInTokyo = () => {
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Source: the Japan Sumo Association's 2027 tournament schedule, checked December 14, 2026. The three Tokyo tournaments are all held at the <strong className="text-foreground">Ryogoku Kokugikan</strong> (両国国技館), the national sumo hall. Every 2027 tournament starts and ends on a Sunday.
+                  Source: the Japan Sumo Association's 2027 tournament schedule, checked December 14, 2026. The three Tokyo tournaments are all held at the <strong className="text-foreground">Ryogoku Kokugikan</strong> (両国国技館), the national sumo hall. Every 2027 tournament starts and ends on a Sunday. The May one overlaps with Asakusa's Sanja Matsuri; see my{" "}
+                  <Link to="/blog/tokyo-in-may" className="text-accent hover:underline">Tokyo in May guide</Link>.
                 </p>
 
                 {/* Section 02 */}

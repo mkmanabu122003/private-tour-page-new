@@ -226,7 +226,9 @@ const BestTimeToVisit = () => {
               <strong className="text-foreground">Golden Week (April 29 – May 5)</strong> compounds the problem. This is Japan's longest holiday period, when the entire country travels simultaneously. Bullet trains sell out. Day trip destinations like Kamakura and Nikko hit capacity. If your trip overlaps with Golden Week, book everything as far in advance as possible, or consider shifting your dates.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Guide's tip:</strong> Mid-to-late May, after Golden Week, is one of Tokyo's best-kept secrets. The weather is warm (18–25°C), crowds vanish, prices drop sharply, and the fresh green foliage, called shinryoku, is beautiful in a quieter way than the blossoms. If you don't need the cherry blossoms specifically, late May is genuinely a better time to visit Tokyo for most people.
+              <strong className="text-foreground">Guide's tip:</strong> Mid-to-late May, after Golden Week, is one of Tokyo's best-kept secrets. The weather is warm (18–25°C), crowds vanish, prices drop sharply, and the fresh green foliage, called shinryoku, is beautiful in a quieter way than the blossoms. If you don't need the cherry blossoms specifically, late May is genuinely a better time to visit Tokyo for most people. My{" "}
+              <Link to="/blog/tokyo-in-may" className="text-accent hover:underline">guide to Tokyo in May 2027</Link>{" "}
+              has the festival dates and the weather.
             </p>
             <div className="section-eyebrow"><span>Section 03 · Summer (June</span></div>
             <h2 id="section-03-summer-june" className="scroll-mt-20">

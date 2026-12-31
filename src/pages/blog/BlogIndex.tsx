@@ -770,6 +770,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
   },
   {
+    slug: "tokyo-in-may",
+    title: "Tokyo in May 2027: Golden Week, Festivals & Weather",
+    description:
+      "Golden Week dates, Sanja Matsuri, the Kanda festival year, sumo from May 9 and average weather, with a licensed guide's advice on which week to pick.",
+    date: "January 1, 2027",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/tours/senso-ji-temple-tokyo.webp",
+  },
+  {
     slug: "tokyo-skytree-vs-tokyo-tower",
     title: "Tokyo Skytree vs Tokyo Tower 2027: Which One to Pick?",
     description:
