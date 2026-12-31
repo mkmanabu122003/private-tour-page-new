@@ -666,7 +666,7 @@ const blogPosts: BlogPost[] = [
     slug: "cerezos-en-flor-tokio",
     title: "Cerezos en Flor en Tokio 2027: Cuándo Ir y Mejores Lugares",
     description:
-      "¿Planeas ver los cerezos de Tokio en 2027? Fechas habituales de floración, cuándo salen los pronósticos y los 7 mejores lugares con precios y reservas.",
+      "Cerezos en Tokio 2027: el primer pronóstico, las fechas promedio de floración y los 7 mejores lugares según un guía, con precios y reservas.",
     date: "22 de marzo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Planifica tu Viaje",
