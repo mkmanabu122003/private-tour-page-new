@@ -25,8 +25,10 @@ describe("Tokyo in May article", () => {
     expect(links).toContain("https://tanuki-tabi-travel.com/blog/tokyo-in-may");
   });
 
-  it("does not present the unannounced Kanda Matsuri dates as fixed", () => {
-    expect(html("/blog/tokyo-in-may")).toContain("until the shrine confirms it");
+  it("gives the Kanda Matsuri days from the shrine's 2027 calendar", () => {
+    const page = html("/blog/tokyo-in-may");
+    expect(page).toContain("main procession on Saturday, May 15");
+    expect(page).toContain("neighborhood mikoshi on Sunday, May 16");
   });
 
   it("says regular prices apply in May, in line with peakSeason.json", () => {

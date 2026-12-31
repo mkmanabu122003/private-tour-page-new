@@ -114,7 +114,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
             </div>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
               <li><strong className="text-foreground">Diciembre y enero:</strong> los mejores meses, con unas 20 mañanas claras cada uno. Febrero les sigue de cerca.</li>
-              <li><strong className="text-foreground">Marzo a mayo:</strong> baja a entre uno de cada cinco y uno de cada tres días. La primavera trae humedad y bruma.</li>
+              <li><strong className="text-foreground">Marzo a mayo:</strong> la probabilidad baja a entre uno de cada cinco y uno de cada tres días. La primavera trae humedad y bruma.</li>
               <li><strong className="text-foreground">Junio a septiembre:</strong> la peor época, con tres o cuatro días al mes. El calor y la humedad tapan la montaña aunque el cielo parezca azul.</li>
               <li><strong className="text-foreground">Octubre y noviembre:</strong> el aire se seca y la vista vuelve: de uno de cada cuatro días a casi uno de cada dos.</li>
             </ul>
@@ -145,7 +145,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               Torre de Tokio
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La Torre de Tokio tiene menos altura que el Skytree (333 metros), pero está más al sur y ofrece un ángulo diferente hacia el Fuji. Desde su plataforma principal a 150 metros, en un día claro puedes ver la montaña enmarcada entre los edificios del distrito de Minato. Es un mirador más íntimo y con menos turistas que el Skytree. La entrada de adulto cuesta 1.500 yenes y abre a las 9:00, tan pronto como el que más de esta lista. Hay algo nostálgico en verla: esta torre roja y blanca inspirada en la Torre Eiffel lleva aquí desde 1958, y durante décadas fue el lugar favorito de los tokiotas para contemplar el Fuji. Esa tradición sigue viva.
+              La Torre de Tokio tiene menos altura que el Skytree (333 metros), pero está más al sur y ofrece un ángulo diferente hacia el Fuji. Desde su plataforma principal a 150 metros, en un día claro puedes ver la montaña enmarcada entre los edificios del distrito de Minato. Es un mirador más íntimo y con menos turistas que el Skytree. La entrada de adulto cuesta 1.500 yenes y abre a las 9:00; ningún otro mirador de esta lista abre antes. Hay algo nostálgico en verla: esta torre roja y blanca inspirada en la Torre Eiffel lleva aquí desde 1958, y durante décadas fue el lugar favorito de los tokiotas para contemplar el Fuji. Esa tradición sigue viva.
             </p>
 
             <h3>
@@ -173,7 +173,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               Gobierno Metropolitano de Tokio (gratis)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Los dos miradores de la planta 45, a 202 metros de altura, son gratuitos y están en pleno Shinjuku. Abren a las 9:30 y la última entrada es 30 minutos antes del cierre. El mirador sur suele abrir hasta las 22:00 y el norte hasta las 17:30. El sur cierra el primer y el tercer martes de cada mes, y el norte el segundo y el cuarto lunes; si ese día es festivo, cierran el siguiente día laborable.
+              Los dos miradores de la planta 45, a 202 metros de altura, son gratuitos y están en pleno Shinjuku. Abren a las 9:30 y la última entrada es 30 minutos antes del cierre. El mirador sur suele abrir hasta las 22:00 y el norte hasta las 17:30. El sur cierra el primer y el tercer martes de cada mes, y el norte el segundo y el cuarto lunes; si ese día es festivo, cierran el siguiente día laborable. Ambos cierran también del 29 al 31 de diciembre, el 2 y el 3 de enero y los días de inspección del edificio.
             </p>
 
             <h3>
@@ -454,7 +454,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   ¿Cuántos días al año se ve el Monte Fuji desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Unos <strong>115 días al año</strong> de media en los últimos diez años, según el recuento que hace el gobierno de Tokio cada día a las 9:00, y entre 107 y 135 según el año. El reparto es muy desigual: diciembre y enero suman unos 20 días cada uno, mientras que entre junio y agosto son unos tres al mes, y algún mes, ninguno. Si tu viaje es en verano, no cuentes con verlo desde la ciudad.
+                  Unos <strong>115 días al año</strong> de media en los últimos diez años, según el recuento que hace el gobierno de Tokio cada día a las 9:00, y entre 107 y 135 según el año. El reparto es muy desigual: diciembre y enero tienen unos 20 días cada uno, mientras que entre junio y agosto son unos tres al mes, y algún mes, ninguno. Si tu viaje es en verano, no cuentes con verlo desde la ciudad.
                 </p>
               </div>
 
@@ -463,7 +463,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   ¿En qué meses se ve mejor el Monte Fuji desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  <strong>Diciembre y enero</strong> son los mejores meses: se ve alrededor del 66 % de los días. Les siguen febrero (58 %) y noviembre (44 %). En marzo y octubre baja a algo más de uno de cada cuatro días, en abril y mayo ronda el 22 %, y de junio a septiembre se queda entre el 9 % y el 14 %.
+                  <strong>Diciembre y enero</strong> son los mejores meses: se ve alrededor del 66 % de los días. Les siguen febrero (58 %) y noviembre (44 %). En marzo y octubre baja a algo más de uno de cada cuatro días, en abril y mayo ronda el 22 o 23 %, y de junio a septiembre se queda entre el 9 % y el 14 %.
                 </p>
               </div>
 
@@ -472,7 +472,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   ¿Cómo saber si se ve el Monte Fuji hoy?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Tres señales rápidas la mañana del día: (1) cielo despejado al amanecer (no nublado), (2) baja humedad — consulta la app del tiempo, por debajo del 50% es buena señal, (3) viento del norte o noroeste (limpia el aire de Tokio). Para confirmación visual, las webcams en directo de la región del Fuji (busca "Fuji webcam live") muestran las condiciones actuales. La mejor hora suele ser justo después del amanecer y antes del atardecer, cuando el aire está más limpio.
+                  Tres señales rápidas la mañana del día: (1) cielo despejado al amanecer (no nublado), (2) baja humedad — consulta la app del tiempo, por debajo del 50% es buena señal, (3) viento del norte o noroeste (limpia el aire de Tokio). Para confirmación visual, las webcams en directo de la región del Fuji (busca "Fuji webcam live") muestran las condiciones actuales. La mejor hora suele ser a primera hora de la mañana.
                 </p>
               </div>
 
@@ -674,7 +674,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 name: "¿Cuántos días al año se ve el Monte Fuji desde Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Unos 115 días al año de media en los últimos diez años, según el recuento que hace el gobierno de Tokio cada día a las 9:00, y entre 107 y 135 según el año. El reparto es muy desigual: diciembre y enero suman unos 20 días cada uno, mientras que entre junio y agosto son unos tres al mes, y algún mes, ninguno. Si tu viaje es en verano, no cuentes con verlo desde la ciudad.",
+                  text: "Unos 115 días al año de media en los últimos diez años, según el recuento que hace el gobierno de Tokio cada día a las 9:00, y entre 107 y 135 según el año. El reparto es muy desigual: diciembre y enero tienen unos 20 días cada uno, mientras que entre junio y agosto son unos tres al mes, y algún mes, ninguno. Si tu viaje es en verano, no cuentes con verlo desde la ciudad.",
                 },
               },
               {
@@ -682,7 +682,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 name: "¿En qué meses se ve mejor el Monte Fuji desde Tokio?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Diciembre y enero son los mejores meses: se ve alrededor del 66 % de los días. Les siguen febrero (58 %) y noviembre (44 %). En marzo y octubre baja a algo más de uno de cada cuatro días, en abril y mayo ronda el 22 %, y de junio a septiembre se queda entre el 9 % y el 14 %.",
+                  text: "Diciembre y enero son los mejores meses: se ve alrededor del 66 % de los días. Les siguen febrero (58 %) y noviembre (44 %). En marzo y octubre baja a algo más de uno de cada cuatro días, en abril y mayo ronda el 22 o 23 %, y de junio a septiembre se queda entre el 9 % y el 14 %.",
                 },
               },
               {

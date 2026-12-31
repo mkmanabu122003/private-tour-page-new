@@ -595,7 +595,7 @@ const PrivateMountFujiTour2026 = () => {
                       <Link to="/blog/mount-fuji-from-tokyo" className="text-accent hover:underline">
                         Can You See Mt. Fuji from Tokyo?
                       </Link>{" "}
-                      for the five viewpoints that actually work in 2026. A tour is only necessary if you want to get closer to the mountain.
+                      for the seven viewpoints I recommend in 2027. A tour is only necessary if you want to get closer to the mountain.
                     </p>
                   </div>
                 </div>

@@ -13,7 +13,7 @@ import { PEAK_SEASON } from "@/data/tourPrices";
 const faqs = [
   {
     q: "Is May a good time to visit Tokyo?",
-    a: "Yes, especially after Golden Week. In the Japan Meteorological Agency's 1991–2020 normals, Tokyo's May averages 18.8°C, with highs around 23.6°C and lows around 14.6°C. It does rain, 139.7 mm on average, but the rainy season normally doesn't start until around June 7. From about May 8 you also get sumo and the big Asakusa festival.",
+    a: "Yes, especially after Golden Week. In the Japan Meteorological Agency's 1991–2020 normals, Tokyo's May averages 18.8°C, with highs around 23.6°C and lows around 14.6°C. It does rain, 139.7 mm on average, but the rainy season normally doesn't start until around June 7. From May 9 you also get sumo, and on the weekend of May 15 and 16 two big festivals, Sanja Matsuri and Kanda Matsuri.",
   },
   {
     q: "When is Golden Week in 2027?",
@@ -22,6 +22,10 @@ const faqs = [
   {
     q: "When is Sanja Matsuri in 2027?",
     a: "Friday, May 14 to Sunday, May 16, according to Asakusa Shrine's schedule. The costume parade is on Friday at 1:00 PM, about 100 neighborhood portable shrines come out on Saturday from noon, and the three main shrines leave Asakusa Shrine at 7:00 AM on Sunday and return around 7:00 to 8:00 PM. The shrine notes that the schedule may change.",
+  },
+  {
+    q: "When is Kanda Matsuri in 2027?",
+    a: "The main procession is on Saturday, May 15 and the neighborhood portable shrines enter Kanda Myojin on Sunday, May 16, according to the shrine's 2027 calendar. The full festival is held only in odd-numbered years. It falls on the same weekend as Sanja Matsuri in Asakusa.",
   },
   {
     q: "Is there sumo in Tokyo in May 2027?",
@@ -38,7 +42,7 @@ const TokyoInMay = () => {
     <Layout>
       <SEO
         title="Tokyo in May 2027: Golden Week, Festivals & Weather"
-        description="Tokyo in May 2027: Golden Week dates, Sanja Matsuri, the Kanda festival year, sumo from May 9, average weather and which week a licensed guide would pick."
+        description="Tokyo in May 2027: Golden Week dates, Sanja Matsuri, Kanda Matsuri, sumo from May 9, average weather and which week a licensed guide would pick."
         canonicalPath="/blog/tokyo-in-may"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-in-may" },
@@ -78,9 +82,9 @@ const TokyoInMay = () => {
               <article>
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Quick answer</p>
-                  <h2>Come between May 8 and 23: Golden Week is over, sumo is on, and Asakusa holds its biggest festival of the year.</h2>
+                  <h2>Come between May 8 and 23: Golden Week is over, sumo is on, and two of Tokyo's great festivals share one weekend.</h2>
                   <p>
-                    <span className="hl-gold">Sanja Matsuri is May 14 to 16, and the grand sumo tournament runs May 9 to 23.</span>
+                    <span className="hl-gold">Sanja Matsuri is May 14 to 16, Kanda Matsuri's main days are May 15 and 16, and the grand sumo tournament runs May 9 to 23.</span>
                   </p>
                   <p>
                     If you can only travel from May 1 to 5, stay in Tokyo, book your trains early and leave the famous day trips for another time.
@@ -106,7 +110,7 @@ const TokyoInMay = () => {
                   Hot days do happen. Central Tokyo first reached 30°C on May 17 in 2026 and on May 20 in 2025. If you're planning a long walk in the second half of the month, start early and carry water.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  May averages <strong className="text-foreground">139.7 mm</strong> of rain, a little more than April, with 179.6 hours of sunshine. The <strong className="text-foreground">rainy season</strong> (梅雨, <em>tsuyu</em>) normally starts around June 7 in the Tokyo region. It began around that date in 2026, but already around May 22 in 2025, so late May can go either way. My{" "}
+                  May averages <strong className="text-foreground">139.7 mm</strong> of rain, a little more than April, with 179.6 hours of sunshine. The <strong className="text-foreground">rainy season</strong> (梅雨, <em>tsuyu</em>) normally starts around June 7 in the Tokyo region. It began around June 2 in 2026 and already around May 22 in 2025, so late May can go either way. My{" "}
                   <Link to="/blog/rainy-day-tokyo" className="text-accent hover:underline">rainy day guide</Link>
                   {" "}has indoor plans.
                 </p>
@@ -169,7 +173,7 @@ const TokyoInMay = () => {
 
                 <h3>May 4: free gardens and zoos</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  On Greenery Day, 15 gardens, zoos and aquariums run by the Tokyo government are free, including Hamarikyu, Rikugien, Kiyosumi Garden, Koishikawa Korakuen and Ueno Zoo. Shinjuku Gyoen, which belongs to the national government, was free on both May 4 and 5 in 2026. It's a nice day out and a crowded one, so be there when the gates open.
+                  On Greenery Day, 15 gardens, zoos and aquariums run by the Tokyo government are free, including Hamarikyu, Rikugien, Kiyosumi Garden, Koishikawa Korakuen and Ueno Zoo. Shinjuku Gyoen, which belongs to the national government, was also free on April 29, May 4 and May 5 in 2026. It's a nice day out and a crowded one, so be there when the gates open.
                 </p>
 
                 <h3>May 5: carp streamers</h3>
@@ -192,15 +196,15 @@ const TokyoInMay = () => {
                     </thead>
                     <tbody>
                       <tr><td className="scenario">Apr 30–May 6*</td><td>Kurayami Matsuri, Fuchu</td></tr>
-                      <tr><td className="scenario">May 8–9 or 15–16**</td><td>Kanda Matsuri, main festival year</td></tr>
                       <tr><td className="scenario">Sun May 9–Sun May 23</td><td>Grand sumo tournament, Ryogoku</td></tr>
                       <tr><td className="scenario">Fri May 14–Sun May 16</td><td>Sanja Matsuri, Asakusa</td></tr>
+                      <tr><td className="scenario">Sat May 15–Sun May 16</td><td>Kanda Matsuri, main days of a full festival year</td></tr>
                       <tr><td className="scenario">Mon May 17–Tue May 18*</td><td>Toshogu Spring Festival, Nikko</td></tr>
                     </tbody>
                   </table>
                 </div>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                  * Held on the same dates every year. I hadn't seen a separate 2027 notice when I checked on January 1, 2027. ** Not announced yet; see below.
+                  * Held on the same dates every year. I hadn't seen a separate 2027 notice when I checked on January 1, 2027.
                 </p>
 
                 <h3>Sanja Matsuri, Asakusa (May 14–16)</h3>
@@ -213,17 +217,17 @@ const TokyoInMay = () => {
                   <li><strong className="text-foreground">Sunday, May 16:</strong> the three main mikoshi leave the shrine at 7:00 AM, go around the district all day and come back around 7:00 to 8:00 PM.</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Saturday afternoon is the easiest day to enjoy: there are mikoshi on almost every street and you can step into a side road when you've had enough. On Sunday, japan-guide.com notes that spectators aren't let into the temple grounds during the 7:00 AM start, so watch the shrines later in the day instead. If what you want is a calm look at Senso-ji, choose another day; my{" "}
+                  Saturday afternoon is the easiest time to enjoy it: there are mikoshi on almost every street and you can step into a side road when you've had enough. On Sunday, japan-guide.com notes that spectators aren't let into the temple grounds during the 7:00 AM start, so watch the shrines later in the day instead. If what you want is a calm look at Senso-ji, choose another day; my{" "}
                   <Link to="/blog/asakusa-guide" className="text-accent hover:underline">Asakusa guide</Link>
                   {" "}has the quiet hours.
                 </p>
 
-                <h3>Kanda Matsuri (2027 is the big year)</h3>
+                <h3>Kanda Matsuri (main days May 15–16)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Kanda Myojin, near Akihabara, holds the full version of its festival only in <strong className="text-foreground">odd-numbered years</strong>, so 2027 is one to catch. On the Saturday a long procession crosses Kanda, Nihonbashi, Marunouchi and Akihabara, and on the Sunday neighborhood mikoshi enter the shrine one after another from morning to evening.
+                  Kanda Myojin, near Akihabara, holds the full version of its festival only in <strong className="text-foreground">odd-numbered years</strong>, so 2027 is one to catch. The shrine's calendar puts the <strong className="text-foreground">main procession on Saturday, May 15</strong> and the <strong className="text-foreground">neighborhood mikoshi on Sunday, May 16</strong>. That's the same weekend as Sanja Matsuri, 3 km or so to the east.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  I couldn't find the 2027 dates on the shrine's website. In 2025 the main weekend was May 10 and 11, and in 2023 it was May 13 and 14. The Japan National Tourism Organization describes it as the weekend before May 15, which would be May 8 and 9 this year, but don't book flights around that until the shrine confirms it.
+                  The calendar doesn't give times or a route yet. In 2025 the procession left the shrine before 8:00 AM, went around by the Imperial Palace and Nihonbashi, and came back through Akihabara in the early evening. On the Sunday, the neighborhood mikoshi entered the shrine one after another from about 9:00 AM to 7:00 PM. With two festivals on the same days, pick one per day: crossing town between crowds is how you miss both.
                 </p>
 
                 <h3>Grand sumo tournament (May 9–23)</h3>
@@ -305,7 +309,7 @@ const TokyoInMay = () => {
 
                 <h3>A five-day plan around the festivals</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  If your dates are free, arrive by Friday, May 14. See the Sanja parade that afternoon, come back for the mikoshi on Saturday, and spend Sunday at the sumo. Keep Monday for the city, then take an early train to Nikko on Tuesday, May 18 for the samurai procession. Buy the sumo ticket on April 10 and the rest falls into place.
+                  If your dates are free, be in Tokyo by Friday, May 14. See the Sanja parade that afternoon and the Sanja mikoshi on Saturday. On Sunday, watch the mikoshi arrive at Kanda Myojin. Go to the sumo on Monday, when seats should be easier to get than at the weekend, then take an early train to Nikko on Tuesday, May 18 for the samurai procession. Only the sumo needs a ticket, so be ready on April 10.
                 </p>
 
                 <h3>Is Mt. Fuji visible in May?</h3>
@@ -317,7 +321,7 @@ const TokyoInMay = () => {
 
                 <h3>Tour prices in May</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  My tours cost {PEAK_SEASON.surchargePercent}% more in cherry blossom season, but that ends on April 10. The regular prices apply for all of May, Golden Week included. Sanja weekend is the one to ask about early.
+                  My tours cost {PEAK_SEASON.surchargePercent}% more in cherry blossom season, but that ends on April 10. The regular prices apply for all of May, Golden Week included. The weekend of May 15 and 16 is the one to ask about early.
                 </p>
 
                 <InlineCTA
@@ -341,7 +345,7 @@ const TokyoInMay = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Sources, checked January 1, 2027: Japan Meteorological Agency, Tokyo climate normals (1991–2020) and rainy season dates; Weathernews, first 30°C day in central Tokyo; National Astronomical Observatory of Japan, sunrise and sunset for 2027; nippon.com, public holidays in 2027; JR Central, Nozomi reservations in Golden Week 2026; Tokyo Metropolitan Government, free admission days; Shinjuku Gyoen, Golden Week 2026; Asakusa Shrine, Sanja Matsuri schedule for 2027; japan-guide.com, Sanja Matsuri and Kanda Matsuri; Kanda Myojin; Japan National Tourism Organization, Kanda Festival; Japan Sumo Association, 2027 schedule; GO TOKYO, Kurayami Matsuri, carp streamers and Jindai rose festival (2026); Nikko City Tourism Association and Tochigi Prefecture's tourism site, Toshogu spring festival; Kita City, Kyu-Furukawa rose festival (2026); Nezu Museum, 2027 exhibitions. Dates can change, so check the organizer's page before you go.
+                  Sources, checked January 1, 2027: Japan Meteorological Agency, Tokyo climate normals (1991–2020) and rainy season dates; Weathernews, first 30°C day in central Tokyo; National Astronomical Observatory of Japan, sunrise and sunset for 2027; nippon.com, public holidays in 2027; JR Central, Nozomi reservations in Golden Week 2026; Tokyo Metropolitan Government, free admission days; Shinjuku Gyoen, Golden Week 2026; Asakusa Shrine, Sanja Matsuri schedule for 2027; japan-guide.com, Sanja Matsuri and Kanda Matsuri; Kanda Myojin, 2027 calendar; Japan Sumo Association, 2027 schedule; GO TOKYO, Kurayami Matsuri, carp streamers and Jindai rose festival (2026); Nikko City Tourism Association and Tochigi Prefecture's tourism site, Toshogu spring festival; Kita City, Kyu-Furukawa rose festival (2026); Nezu Museum, 2027 exhibitions. Dates can change, so check the organizer's page before you go.
                 </p>
 
                 <div className="mt-12">
@@ -355,6 +359,7 @@ const TokyoInMay = () => {
                   { label: "Golden Week peak", value: "May 1–5" },
                   { label: "Sumo", value: "May 9–23" },
                   { label: "Sanja Matsuri", value: "May 14–16" },
+                  { label: "Kanda Matsuri", value: "May 15–16" },
                 ]}
               />
             </div>

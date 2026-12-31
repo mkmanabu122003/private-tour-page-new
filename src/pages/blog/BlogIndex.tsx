@@ -773,7 +773,7 @@ const blogPosts: BlogPost[] = [
     slug: "tokyo-in-may",
     title: "Tokyo in May 2027: Golden Week, Festivals & Weather",
     description:
-      "Golden Week dates, Sanja Matsuri, the Kanda festival year, sumo from May 9 and average weather, with a licensed guide's advice on which week to pick.",
+      "Golden Week dates, Sanja Matsuri, Kanda Matsuri, sumo from May 9 and average weather, with a licensed guide's advice on which week to pick.",
     date: "January 1, 2027",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",

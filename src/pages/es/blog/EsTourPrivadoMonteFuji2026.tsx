@@ -596,7 +596,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                       <Link to="/es/blog/monte-fuji-se-ve-desde-tokio" className="text-accent hover:underline">
                         ¿Se ve el Monte Fuji desde Tokio?
                       </Link>{" "}
-                      para los cinco miradores que realmente funcionan en 2026. Un tour solo es necesario si quieres acercarte a la montaña.
+                      para los siete miradores que recomiendo en 2027. Un tour solo es necesario si quieres acercarte a la montaña.
                     </p>
                   </div>
                 </div>

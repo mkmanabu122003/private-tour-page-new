@@ -206,7 +206,7 @@ const MountFujiFromTokyo = () => {
               7. Tokyo Metropolitan Government Building (free)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The two decks on the 45th floor in Shinjuku, 202 meters up, are free and close to where many visitors stay. They open at 9:30 AM, with last entry 30 minutes before closing. The south deck usually stays open until 10:00 PM and the north deck until 5:30 PM. The south deck closes on the first and third Tuesdays and the north deck on the second and fourth Mondays. If that Monday or Tuesday is a holiday, the deck closes the next weekday instead.
+              The two decks on the 45th floor in Shinjuku, 202 meters up, are free and close to where many visitors stay. They open at 9:30 AM, with last entry 30 minutes before closing. The south deck usually stays open until 10:00 PM and the north deck until 5:30 PM. The south deck closes on the first and third Tuesdays and the north deck on the second and fourth Mondays. If that Monday or Tuesday is a holiday, the deck closes the next weekday instead. Both also close on December 29–31, January 2–3 and building inspection days.
             </p>
 
             <h3>
