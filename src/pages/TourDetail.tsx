@@ -470,10 +470,10 @@ const tourData = {
       "Cultural and geological explanations",
     ],
     notIncluded: [
-      "Hakone Free Pass (approx. ¥6,100; covers all Hakone transport + round trip from Shinjuku)",
+      "Hakone Free Pass (¥7,100 for 2 days; round trip from Shinjuku by regular train + the main Hakone transport)",
       "Lunch",
       "Museum admission / onsen fees",
-      "Romancecar supplement (approx. ¥1,110 each way, optional)",
+      "Romancecar supplement (¥1,200 each way, optional)",
     ],
     practicalInfo: {
       duration: "8-10 hours",
@@ -576,7 +576,7 @@ const tourFAQs: Record<string, { question: string; answer: string }[]> = {
   ],
   "hakone-day-trip": [
     { question: "Will I see Mt. Fuji from Hakone?", answer: "Mt. Fuji visibility depends on weather. Clearest views are typically October through February. Your guide monitors conditions and adjusts the itinerary to maximize your chances." },
-    { question: "What is the Hakone Free Pass?", answer: "The Hakone Free Pass (approx. ¥6,100) covers round-trip train from Shinjuku plus unlimited rides on ropeway, cruise ship, cable car, and buses within Hakone. It's not included in the guide fee but highly recommended." },
+    { question: "What is the Hakone Free Pass?", answer: "The Hakone Free Pass (¥7,100 for 2 days, adult) covers a round trip from Shinjuku by regular Odakyu train plus unlimited rides on the Hakone Tozan train, cable car, ropeway, sightseeing cruise and designated buses. The Romancecar express costs ¥1,200 extra each way. It's not included in the guide fee but highly recommended." },
     { question: "Can we visit an onsen (hot spring) during the tour?", answer: "Yes! We can include a public foot bath (free) or a day-use onsen facility. Let your guide know your preference when booking." },
     { question: "Is the Hakone day trip too long for elderly travelers?", answer: "The tour is mostly transport-based with short walks, so it's manageable for most fitness levels. We can adjust the pace and skip more strenuous segments if needed." },
   ],

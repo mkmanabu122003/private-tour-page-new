@@ -95,7 +95,9 @@ const EsItinerarioTokio3Dias = () => {
               Desde Asakusa, da un paseo panorámico a lo largo del río Sumida hacia el Tokyo Skytree. El paseo ribereño es una de las caminatas más fotogénicas de Tokio, con la pagoda del templo tradicional a un lado y la futurista torre Skytree al otro. En primavera (finales de marzo a principios de abril), esta zona está flanqueada por cerezos en flor, y es uno de los mejores lugares de la ciudad para contemplarlos.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              No necesitas subir al Skytree (largas colas y caro), pero las vistas desde la base y el centro comercial Solamachi circundante merecen los 15 minutos de caminata. El complejo también tiene excelentes opciones gastronómicas si te está entrando hambre.
+              No necesitas subir al Skytree (largas colas y caro), pero las vistas desde la base y el centro comercial Solamachi circundante merecen los 15 minutos de caminata. El complejo también tiene excelentes opciones gastronómicas si te está entrando hambre. Si quieres un mirador en tu viaje, en mi comparación{" "}
+              <Link to="/es/blog/tokyo-skytree-vs-torre-de-tokio" className="text-accent hover:underline">Tokyo Skytree o Torre de Tokio</Link>
+              {" "}tienes precios y horarios.
             </p>
             <figure className="my-8">
               <img

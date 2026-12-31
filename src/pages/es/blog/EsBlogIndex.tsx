@@ -603,6 +603,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/tokyo-airport-terminal.webp",
   },
   {
+    slug: "tokyo-skytree-vs-torre-de-tokio",
+    title: "Tokyo Skytree o Torre de Tokio 2027: ¿Cuál Elegir?",
+    description:
+      "Tokyo Skytree o Torre de Tokio: altura de los miradores, precios oficiales, horarios, reservas y cómo llegar. Un guía con licencia te ayuda a elegir.",
+    date: "25 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Guías Útiles",
+    image: "/images/blog/night-tokyo-tower.jpg",
+  },
+  {
     slug: "tokio-en-febrero",
     title: "Tokio en Febrero 2027: Clima, Eventos y Qué Ver",
     description:

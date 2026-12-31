@@ -3,7 +3,6 @@ import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
-import { GuideInsiderNote } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
@@ -164,10 +163,10 @@ const PrivateMountFujiTour2026 = () => {
                     </thead>
                     <tbody>
                       <tr>
-                        <td className="scenario">DIY train + bus<span className="tag">Cheapest</span></td>
-                        <td className="bar-cell">¥14,000<span className="bar"><i style={{ width: '12%' }} /></span></td>
-                        <td className="bar-cell">¥28,000<span className="bar"><i style={{ width: '23%' }} /></span></td>
-                        <td className="savings">¥7,000</td>
+                        <td className="scenario">DIY with the Hakone Free Pass, before meals<span className="tag">Cheapest</span></td>
+                        <td className="bar-cell">¥14,200<span className="bar"><i style={{ width: '12%' }} /></span></td>
+                        <td className="bar-cell">¥28,400<span className="bar"><i style={{ width: '24%' }} /></span></td>
+                        <td className="savings">¥7,100</td>
                       </tr>
                       <tr>
                         <td className="scenario">Booking-platform group bus</td>
@@ -207,7 +206,7 @@ const PrivateMountFujiTour2026 = () => {
 
                 <h3>The hidden cost in DIY day trips</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The Fuji Excursion limited express from Shinjuku to Kawaguchiko is <strong className="text-foreground">¥4,200 each way</strong> (¥2,580 base + ¥1,620 limited express fee), runs four round-trips a day, and takes about 1 hour 55 minutes. Add a Hakone Free Pass at <strong className="text-foreground">about ¥6,100/adult</strong> if you're going via Hakone, plus ropeway (¥3,000 round trip full line) and pirate ship (about ¥2,220 round trip), plus lunch and any 5th Station shuttle, and a solo DIY day lands around ¥14,000–¥17,000. Two people: roughly ¥28,000–¥34,000. For a couple, DIY still wins on price; the real value of private kicks in at three or more.
+                  The Fuji Excursion limited express from Shinjuku to Kawaguchiko is <strong className="text-foreground">¥4,200 each way</strong> (¥2,580 base + ¥1,620 limited express fee), runs four round-trips a day, and takes about 1 hour 55 minutes. That's ¥8,400 per person round trip, before local buses, any 5th Station shuttle and lunch. For Hakone, the Hakone Free Pass is <strong className="text-foreground">¥7,100 per adult</strong> from Shinjuku for 2 days, and it already includes the regular train, the ropeway and the pirate ship; the Romancecar express adds ¥1,200 each way, so ¥9,500 per person before lunch. Two people: roughly ¥14,200–¥19,000 in transport. For a couple, DIY still wins on price; the real value of private kicks in at three or more.
                 </p>
 
                 {/* ---------- SECTION 03 ---------- */}
@@ -231,21 +230,20 @@ const PrivateMountFujiTour2026 = () => {
                 <h3>Often <em>not</em> included (clarify before booking)</h3>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong className="text-foreground">Transportation for the clients</strong> — train fares, Hakone Free Pass, or vehicle rental are typically billed at cost or as a separate line item</li>
-                  <li><strong className="text-foreground">Ropeway and pirate ship tickets</strong> — usually purchased on the day; ~¥3,000 + ~¥2,220 per person at Hakone</li>
+                  <li><strong className="text-foreground">Ropeway and pirate ship tickets</strong> — included in the Hakone Free Pass; bought separately, ¥3,000 + ¥3,000 per person round trip at Hakone</li>
                   <li><strong className="text-foreground">Lunch</strong> — guide will recommend a place, you pay your own bill</li>
                   <li><strong className="text-foreground">Mt. Fuji ¥4,000 climbing fee</strong> — only if you're actually climbing in July–September; standard day trips don't trigger this</li>
                   <li><strong className="text-foreground">5th Station shuttle</strong> (~¥1,500–¥1,800 per person each way during the climbing season private-vehicle ban)</li>
                 </ul>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The honest framing: a ¥80,000 quote that excludes transport and admissions for a family of 4 going to Hakone will probably land at ¥95,000–¥105,000 all-in once tickets are added. A ¥10,000/person platform quote that includes lunch and admissions is closer to true all-in. Always compare apples to apples.
+                  The honest framing: a ¥80,000 quote that excludes transport and admissions for a family of 4 (two adults and two children aged 6 to 11) going to Hakone will probably land at ¥97,000–¥105,000 once the trains and Hakone transport are added, before lunch. A ¥10,000/person platform quote that includes lunch and admissions is closer to true all-in. Always compare apples to apples.
                 </p>
 
-                <GuideInsiderNote date="April 2026">
-                  <p>
-                    Last week a couple booked me for Hakone and asked whether they should grab the Hakone Free Pass at Shinjuku or pay on the day. I checked their itinerary — Lake Ashi cruise and ropeway, no extras — and told them to skip the pass. Paying à la carte at each entry (¥5,220/person total for both) beat the ¥6,100 Free Pass each, and they didn't end up buying transit they'd never use. It's the kind of small line-item arithmetic that matters when you're already paying a private rate.
-                  </p>
-                </GuideInsiderNote>
+                <h3>Hakone Free Pass or single tickets?</h3>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  Add up your own rides, and include the train from Tokyo. At December 2026 prices, the regular train from Shinjuku to Hakone-Yumoto is ¥1,270 each way, the ropeway ¥2,000 one way, the Lake Ashi cruise ¥1,700 one way, the cable car ¥430 and the bus from Moto-Hakone back to Hakone-Yumoto ¥1,210. That's ¥7,880 even before the mountain train, so for the full loop the ¥7,100 pass wins. If you're traveling by private vehicle, or only taking the train to Hakone-Yumoto for an onsen or one museum, single tickets usually cost less.
+                </p>
 
                 {/* ---------- SECTION 04 ---------- */}
                 <div className="section-eyebrow"><span>Section 04 · The 3 Routes</span></div>

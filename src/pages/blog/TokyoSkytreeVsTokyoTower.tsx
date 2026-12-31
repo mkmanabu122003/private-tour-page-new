@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "What time do they close?",
-    a: "Tokyo Tower's Main Deck is open 9:00 AM to 11:00 PM, with last entry at 10:30 PM, and the Top Deck Tour runs 9:00 AM to 10:45 PM, with the last tour at 10:15 PM. Skytree's hours change by date, so check its official opening hours calendar for your day. Last entry is one hour before closing.",
+    a: "Tokyo Tower's Main Deck is open 9:00 AM to 11:00 PM, with last entry at 10:30 PM, and the Top Deck Tour runs 9:00 AM to 10:45 PM, with the last tour at 10:15 PM. Skytree's hours change by date: from January 3 to 31, 2027, the official calendar shows 9:00 AM to 10:00 PM on weekends and holidays and 10:00 AM to 10:00 PM on other days. Last entry is one hour before closing.",
   },
 ];
 
@@ -39,6 +39,7 @@ const TokyoSkytreeVsTokyoTower = () => {
         canonicalPath="/blog/tokyo-skytree-vs-tokyo-tower"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-skytree-vs-tokyo-tower" },
+          { lang: "es", path: "/es/blog/tokyo-skytree-vs-torre-de-tokio" },
           { lang: "x-default", path: "/blog/tokyo-skytree-vs-tokyo-tower" },
         ]}
         breadcrumbs={[
@@ -178,7 +179,10 @@ const TokyoSkytreeVsTokyoTower = () => {
                   <strong className="text-foreground">Tokyo Tower:</strong> the Main Deck is open 9:00 AM to 11:00 PM, with last entry at 10:30 PM (earlier if it's very crowded). Top Deck Tours leave every 15 minutes from 9:00 AM, and the last one is at 10:15 PM. Diamond Tours start on the hour from 12:00 to 6:00 PM.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Tokyo Skytree:</strong> hours change by date, and the official opening hours calendar shows each day's times. Last entry is one hour before closing. Once you've entered, you can't go back in on the same ticket.
+                  <strong className="text-foreground">Tokyo Skytree:</strong> hours change by date. On the official calendar for January 2027, from January 3 it opens 9:00 AM to 10:00 PM on weekends and holidays and 10:00 AM to 10:00 PM on other days. Last entry is one hour before closing. Once you've entered, you can't go back in on the same ticket.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  <strong className="text-foreground">New Year at Skytree:</strong> it opens 9:00 AM to 10:30 PM from December 29 to 31, 2026, and 8:00 AM to 10:00 PM on January 1 and 2, 2027. The first sunrise opening, 5:30 to 7:30 AM on January 1, needs a special ¥11,000 ticket. The lottery for it has closed, and the official page says same-day tickets may be sold only if places are left.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   My suggestion is to go up shortly before sunset. You see the city by day, watch the lights come on, and get the night view without a second ticket. In December, Tokyo Tower's own staff column puts sunset at around 4:30 PM, and it gets later through the spring. Both towers can lose their upper views in bad weather: Tokyo Tower says its Top Deck and Diamond tours may stop in winds of 20 m/s or more and in snow.
@@ -211,7 +215,6 @@ const TokyoSkytreeVsTokyoTower = () => {
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   The tower sits beside Shiba Park and Zojoji Temple, so you can see a large Buddhist temple and the tower in one short walk, then continue to Roppongi or the{" "}
                   <Link to="/blog/imperial-palace-tokyo-tour-2026" className="text-accent hover:underline">Imperial Palace area</Link>.
-                  {" "}Until December 25, 2026, Tokyo Tower also hosts a Christmas market.
                 </p>
 
                 {/* Section 05 */}
@@ -264,7 +267,7 @@ const TokyoSkytreeVsTokyoTower = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Sources, checked December 20, 2026: Tokyo Skytree official website (tickets and prices, variable pricing announcement of September 5, 2025, FAQ, opening hours, access by public transport); Tokyo Tower official website (fees and business hours, access by train and subway) and its official ticket site's staff columns of November 19 and December 4, 2026. Prices include tax and can change, so check the official pages before you go.
+                  Sources, checked December 20 to 25, 2026: Tokyo Skytree official website (tickets and prices, variable pricing announcement of September 5, 2025, FAQ, opening hours calendar, New Year hours, access by public transport); Tokyo Tower official website (fees and business hours, access by train and subway) and its official ticket site's staff columns of November 19 and December 4, 2026. Prices include tax and can change, so check the official pages before you go.
                 </p>
 
                 <div className="mt-12">
@@ -289,7 +292,7 @@ const TokyoSkytreeVsTokyoTower = () => {
           "@type": "BlogPosting",
           headline: "Tokyo Skytree vs Tokyo Tower: Which One to Pick in 2027",
           datePublished: "2026-12-20",
-          dateModified: "2026-12-20",
+          dateModified: "2026-12-25",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-skytree-vs-tokyo-tower" },
