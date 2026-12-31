@@ -181,9 +181,6 @@ const TokyoSkytreeVsTokyoTower = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Tokyo Skytree:</strong> hours change by date. On the official calendar for January 2027, from January 3 it opens 9:00 AM to 10:00 PM on weekends and holidays and 10:00 AM to 10:00 PM on other days. Last entry is one hour before closing. Once you've entered, you can't go back in on the same ticket.
                 </p>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">New Year at Skytree:</strong> it opens 9:00 AM to 10:30 PM from December 29 to 31, 2026, and 8:00 AM to 10:00 PM on January 1 and 2, 2027. The first sunrise opening, 5:30 to 7:30 AM on January 1, needs a special ¥11,000 ticket. The lottery for it has closed, and the official page says same-day tickets may be sold only if places are left.
-                </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   My suggestion is to go up shortly before sunset. You see the city by day, watch the lights come on, and get the night view without a second ticket. In December, Tokyo Tower's own staff column puts sunset at around 4:30 PM, and it gets later through the spring. Both towers can lose their upper views in bad weather: Tokyo Tower says its Top Deck and Diamond tours may stop in winds of 20 m/s or more and in snow.
                 </p>

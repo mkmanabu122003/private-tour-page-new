@@ -223,7 +223,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
                   <div className="p-4 border-r border-border">DIY en tren (Fuji Excursion)</div>
-                  <div className="p-4 border-r border-border">¥4.130/trayecto (~$28)</div>
+                  <div className="p-4 border-r border-border">¥4.200/trayecto</div>
                   <div className="p-4 border-r border-border">Individual</div>
                   <div className="p-4 border-r border-border">Máxima</div>
                   <div className="p-4">Viajeros con presupuesto, solos</div>
@@ -274,7 +274,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
               En tren (la opción más directa para hacerlo por tu cuenta)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Desde Shinjuku, el <strong className="text-foreground">tren expreso Fuji Excursion</strong> te lleva directamente a Kawaguchiko en 1 hora y 50 minutos (4.130 yenes por trayecto). Tiene reserva obligatoria y se agota rápido. Si tienes el Japan Rail Pass, puedes cubrir parte del trayecto hasta Otsuki y pagar solo el tramo final (1.170 yenes).
+              Desde Shinjuku, el <strong className="text-foreground">tren expreso Fuji Excursion</strong> te lleva directamente a Kawaguchiko en poco menos de 2 horas (4.200 yenes por trayecto). Tiene reserva obligatoria y se agota rápido. Si tienes el Japan Rail Pass, puedes cubrir parte del trayecto hasta Otsuki y pagar solo el tramo final: 1.770 yenes (1.170 de tarifa y 600 de suplemento).
             </p>
 
             <h3>
@@ -526,7 +526,7 @@ const EsMonteFujiSeVeDesdeTokio = () => {
                   ¿Merece la pena un tour privado al Monte Fuji desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Depende del tamaño de tu grupo. Para 1-3 personas, un tour grupal en autobús o un viaje DIY con el tren Fuji Excursion (¥4.130 por trayecto) suele dar mejor valor. Con 4-6 personas, el coste por persona de un tour privado con guía licenciado se acerca al del autobús grupal y añade flexibilidad climática, profundidad cultural y rutas personalizadas — más un guía que lee el pronóstico matutino y pivota si el Fuji está oculto. Para quienes visitan por primera vez y quieren comodidad sin pensar en logística, el privado gana sin importar el tamaño del grupo.
+                  Depende del tamaño de tu grupo. Para 1-3 personas, un tour grupal en autobús o un viaje DIY con el tren Fuji Excursion (¥4.200 por trayecto) suele dar mejor valor. Con 4-6 personas, el coste por persona de un tour privado con guía licenciado se acerca al del autobús grupal y añade flexibilidad climática, profundidad cultural y rutas personalizadas — más un guía que lee el pronóstico matutino y pivota si el Fuji está oculto. Para quienes visitan por primera vez y quieren comodidad sin pensar en logística, el privado gana sin importar el tamaño del grupo.
                 </p>
               </div>
 

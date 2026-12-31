@@ -181,9 +181,6 @@ const EsTokyoSkytreeVsTorreDeTokio = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Tokyo Skytree:</strong> el horario cambia según el día. En el calendario oficial de enero de 2027, a partir del día 3 abre de 9:00 a 22:00 los fines de semana y feriados, y de 10:00 a 22:00 los demás días. La última entrada es una hora antes del cierre, y con la misma entrada no puedes salir y volver a entrar.
                 </p>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Fin de año en la Skytree:</strong> del 29 al 31 de diciembre de 2026 abre de 9:00 a 22:30, y el 1 y 2 de enero de 2027, de 8:00 a 22:00. Para ver el primer amanecer del año, de 5:30 a 7:30 del 1 de enero, hay una entrada especial de ¥11,000 cuyo sorteo ya cerró; la página oficial dice que podría haber venta el mismo día solo si sobran lugares.
-                </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   Mi consejo es subir un poco antes de la puesta de sol: ves la ciudad de día, cómo se encienden las luces y la vista nocturna con una sola entrada. En diciembre, el sol se pone hacia las 16:30, y cada vez más tarde hasta el verano. El mal tiempo puede cerrar los miradores altos: la Torre de Tokio avisa que el Top Deck Tour y el Diamond Tour pueden suspenderse con vientos de 20 m/s o más, o si nieva.
                 </p>

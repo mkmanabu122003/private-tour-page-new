@@ -60,9 +60,4 @@ describe("Narita o Haneda (ES)", () => {
       expect(text).toContain(item.acceptedAnswer.text);
     }
   });
-
-  it("both articles carry the dated train disruption notice", () => {
-    expect(html("/blog/narita-vs-haneda")).toContain("checked on the morning of December 25, 2026");
-    expect(html("/es/blog/narita-vs-haneda")).toContain("revisado la mañana del 25 de diciembre de 2026");
-  });
 });

@@ -156,13 +156,6 @@ const NaritaVsHaneda = () => {
               </p>
             </div>
 
-            {/* Temporary service notice: remove once Keisei, Toei and Keikyu report normal through service. */}
-            <div className="bg-secondary/50 rounded-lg p-5 mb-8" role="note">
-              <p className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Train disruption, checked on the morning of December 25, 2026:</strong> after a derailment on the Keisei Oshiage Line on December 23, the Toei Asakusa Line isn't running between Asakusabashi and Oshiage (this includes Asakusa Station), and through trains between the Keisei, Asakusa and Keikyu lines are suspended. Keisei says Access Express trains are turning back at Shin-Kamagaya or Keisei Takasago, and that Skyliner trains may be delayed or cancelled. Keikyu trains to and from Haneda may also be delayed or cancelled. On December 24, Keisei said it was aiming to reopen the line on December 25 or 26. Check the operators' service pages before you travel.
-              </p>
-            </div>
-
             <p className="text-muted-foreground mb-4">
               "Should I fly into Narita or Haneda?" I get this question from almost every client before their Tokyo trip — usually along with screenshots of two flight options that differ by ¥15,000. The answer isn't just about the airport. It's about <strong className="text-foreground">what happens in the first three hours after your plane lands.</strong>
             </p>
