@@ -142,7 +142,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Como ves, Kawagoe es una de las excursiones más económicas desde Tokio. Por menos de ¥1.000 ida y vuelta, estás en otra época. En comparación, ir a Nikko cuesta alrededor de ¥5.000 y a Kamakura unos ¥2.000. Si buscas un escapada asequible y rápida, Kawagoe no tiene competencia.
+              Como ves, Kawagoe es una de las excursiones más económicas desde Tokio. Por menos de ¥1.000 ida y vuelta, estás en otra época. En comparación, ir a Nikko cuesta alrededor de ¥5.000 y a Kamakura unos ¥2.100. Si buscas un escapada asequible y rápida, Kawagoe no tiene competencia.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Consejo del guía:</strong> El Kawagoe Discount Pass (¥700 de Tobu) incluye el trayecto de ida y vuelta en tren más autobús ilimitado dentro de Kawagoe. Merece la pena si quieres usar el autobús circular entre el barrio de almacenes y la zona de templos. Si prefieres caminar, puedes saltarte el pase. Toda la ciudad se recorre cómodamente a pie.

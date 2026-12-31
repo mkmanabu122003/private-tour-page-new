@@ -220,7 +220,9 @@ const EsGuiaShibuyaHarajuku = () => {
               Santuario Meiji: Un Contraste Apacible
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A solo cinco minutos a pie del caos neón de la calle Takeshita, el Santuario Meiji (Meiji Jingu) se encuentra dentro de un parque boscoso de 70 hectáreas que parece un mundo completamente diferente. Dedicado al Emperador Meiji y a la Emperatriz Shoken, el santuario es uno de los sitios sintoístas más importantes de Tokio. La transición del exceso de cultura pop de Harajuku a los imponentes torii y los caminos de grava del santuario es uno de los contrastes más dramáticos de todo Tokio, y captura perfectamente lo que hace a esta ciudad tan interminablemente fascinante. Llega temprano por la mañana para la experiencia más serena, y estate atento a las procesiones nupciales tradicionales los fines de semana.
+              A solo cinco minutos a pie del caos neón de la calle Takeshita, el Santuario Meiji (Meiji Jingu) se encuentra dentro de un parque boscoso de 70 hectáreas que parece un mundo completamente diferente. Dedicado al Emperador Meiji y a la Emperatriz Shoken, el santuario es uno de los sitios sintoístas más importantes de Tokio. La transición del exceso de cultura pop de Harajuku a los imponentes torii y los caminos de grava del santuario es uno de los contrastes más dramáticos de todo Tokio, y captura perfectamente lo que hace a esta ciudad tan interminablemente fascinante. Llega temprano por la mañana para la experiencia más serena, y estate atento a las procesiones nupciales tradicionales los fines de semana. En mi{" "}
+              <Link to="/es/blog/santuario-meiji-jingu-tokio" className="text-accent hover:underline">guía de Meiji Jingu</Link>
+              {" "}tienes el horario de cada mes, los precios y qué ver.
             </p>
 
             <h3>

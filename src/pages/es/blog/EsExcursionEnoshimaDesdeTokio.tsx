@@ -33,7 +33,7 @@ const EsExcursionEnoshimaDesdeTokio = () => {
           eyebrow="Excursiones de un Día"
           title="Excursión a Enoshima desde Tokio: Playa, Santuarios y Atardecer"
           subtitle="Una isla pequeña, una cueva sagrada, un atardecer en la playa y el Monte Fuji en días despejados — todo a una hora de Tokio. Más cómo combinarla con Kamakura."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -132,13 +132,13 @@ const EsExcursionEnoshimaDesdeTokio = () => {
                   <strong className="text-foreground">Desde Shinjuku (recomendado):</strong> Odakyu Romancecar a Katase-Enoshima, ~65–70 minutos, aproximadamente ¥1.400 ida (¥650 tarifa base + ¥750 suplemento de expreso limitado).
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Desde Shinjuku (más barato):</strong> Odakyu línea local a Fujisawa, transbordo a la línea Enoden a Enoshima. Alrededor de 90 minutos, ~¥640 ida.
+                  <strong className="text-foreground">Desde Shinjuku (más barato):</strong> tren expreso rápido (Rapid Express) de Odakyu hasta Fujisawa y, desde ahí, tren local de Odakyu a Katase-Enoshima. Unos 70 minutos, ¥650 ida. Haces un transbordo, pero te ahorras el suplemento del expreso limitado.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Desde Kamakura:</strong> Línea Enoden, 25 minutos, ¥260.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Si haces ambos, considera el <strong className="text-foreground">Enoshima Kamakura Free Pass</strong> de Odakyu (~¥1.640 desde Shinjuku) que cubre ida y vuelta más viajes ilimitados en Enoden.
+                  Si haces ambos, considera el <strong className="text-foreground">Enoshima Kamakura Free Pass</strong> de Odakyu (¥1.640 desde Shinjuku, válido un día), que cubre la ida y vuelta en los trenes regulares de Odakyu más viajes ilimitados en el Enoden. El suplemento del Romancecar se paga aparte.
                 </p>
 
                 {/* Sección 04 */}
@@ -150,7 +150,7 @@ const EsExcursionEnoshimaDesdeTokio = () => {
                   <strong>1.</strong> Cruza el puente Benten desde tierra firme (10 minutos a pie). <strong>2.</strong> Sube por Nakamise-dori, la calle comercial. Para por <em>shirasu</em> (anchoas). <strong>3.</strong> Santuario Hetsunomiya. <strong>4.</strong> Torre mirador Sea Candle. <strong>5.</strong> Santuarios Nakatsunomiya y Okutsunomiya. <strong>6.</strong> Bajada hasta la Cueva Iwaya. <strong>7.</strong> Regreso por el mismo camino o en barco (¥400).
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Tiempo total a pie: 2,5-3 horas incluyendo paradas. La isla tiene escaleras y pendientes — la escalera mecánica Escar (¥360) salva las piernas en la parte más empinada.
+                  Tiempo total a pie: 2,5-3 horas incluyendo paradas. La isla tiene escaleras y pendientes — la escalera mecánica Escar (¥500 los tres tramos) salva las piernas en la parte más empinada.
                 </p>
 
                 {/* Sección 05 */}
@@ -240,7 +240,7 @@ const EsExcursionEnoshimaDesdeTokio = () => {
               description: "Enoshima está a 1h de Tokio: cueva-santuario, playa, atardecer, Monte Fuji en días despejados. Un guía oficial sobre combinarla con Kamakura y qué comer.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-05-22",
+              dateModified: "2026-12-27",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/excursion-enoshima-desde-tokio" },
             }),

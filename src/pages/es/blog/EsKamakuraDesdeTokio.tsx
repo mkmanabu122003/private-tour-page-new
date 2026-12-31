@@ -30,7 +30,7 @@ const EsKamakuraDesdeTokio = () => {
         imageAlt="Gran Buda de Kamakura: excursión desde Tokio"
         eyebrow="Guías de Excursiones"
         title="Kamakura desde Tokio: Lo Que Nadie Te Cuenta Antes de Ir"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -102,7 +102,7 @@ const EsKamakuraDesdeTokio = () => {
               JR Yokosuka Line desde Tokio/Shinagawa
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La forma más directa y económica es la <strong className="text-foreground">JR Yokosuka Line</strong>, que sale de las estaciones de Tokio y Shinagawa. El trayecto dura aproximadamente una hora desde Tokio Station y unos 50 minutos desde Shinagawa. No necesitas reservar asiento, es un tren local con asientos libres. Si tienes el Japan Rail Pass, este trayecto está incluido, lo cual convierte esta <strong className="text-foreground">excursión Kamakura desde Tokio</strong> en básicamente gratuita en transporte. Sin JR Pass, el billete de ida cuesta alrededor de 950 yenes.
+              La forma más directa y económica es la <strong className="text-foreground">JR Yokosuka Line</strong>, que sale de las estaciones de Tokio y Shinagawa. El trayecto dura aproximadamente una hora desde Tokio Station y unos 50 minutos desde Shinagawa. No necesitas reservar asiento, es un tren local con asientos libres. Si tienes el Japan Rail Pass, este trayecto está incluido, lo cual convierte esta <strong className="text-foreground">excursión Kamakura desde Tokio</strong> en básicamente gratuita en transporte. Sin JR Pass, el billete de ida cuesta 1.040 yenes desde Tokio y 810 yenes desde Shinagawa.
             </p>
 
             <h3>
@@ -116,7 +116,7 @@ const EsKamakuraDesdeTokio = () => {
               Precios y tiempos reales 2026
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Para que puedas planificar tu presupuesto con datos actuales: el trayecto JR Yokosuka Line desde Tokio Station cuesta unos 950 yenes por trayecto (tarifa actualizada tras la subida de marzo de 2026, incluido en el JR Pass). El Enoden cuesta 200-310 yenes por trayecto individual o 800 yenes el pase de día. El tren Shonan-Shinjuku Line desde Shinjuku es otra opción, con un tiempo similar y precio comparable. En total, el transporte de ida y vuelta te costará entre 1.900 y 2.500 yenes sin JR Pass. Con JR Pass, solo pagarás el Enoden local.
+              Para que puedas planificar tu presupuesto con datos actuales: el trayecto JR Yokosuka Line desde Tokio Station cuesta 1.040 yenes por trayecto (tarifa vigente desde la subida de marzo de 2026; incluido en el JR Pass). El Enoden cuesta 200-310 yenes por trayecto individual o 800 yenes el pase de día. El tren Shonan-Shinjuku Line desde Shinjuku es otra opción, con un tiempo similar y precio comparable. En total, el transporte de ida y vuelta te costará entre 2.500 y 2.900 yenes sin JR Pass, contando el Enoden. Con JR Pass, solo pagarás el Enoden local.
             </p>
 
             <InlineCTAEs href="/es/tours/kamakura-day-trip" />
@@ -134,7 +134,7 @@ const EsKamakuraDesdeTokio = () => {
               El Gran Buda (Kotoku-in): la foto obligatoria
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El <strong className="text-foreground">Daibutsu</strong> (Gran Buda) de Kamakura es una estatua de bronce de 13,35 metros de altura que lleva aquí desde 1252. Originalmente estaba dentro de un gran templo de madera, pero un tsunami en el siglo XV destruyó el edificio y desde entonces el Buda ha permanecido al aire libre, expuesto a los elementos. Eso es parte de su magia: mientras que otros Budas gigantes de Japón están encerrados en salones oscuros, este te recibe a cielo abierto. La entrada cuesta 300 yenes, y por 20 yenes adicionales puedes entrar en el interior hueco de la estatua. Llega antes de las 10:00 para fotografiarlo sin doscientas cabezas de fondo. Es el emblema de cualquier <strong className="text-foreground">excursión Kamakura desde Tokio</strong> que se precie.
+              El <strong className="text-foreground">Daibutsu</strong> (Gran Buda) de Kamakura es una estatua de bronce de 13,35 metros de altura que lleva aquí desde 1252. Originalmente estaba dentro de un gran templo de madera, pero un tsunami en el siglo XV destruyó el edificio y desde entonces el Buda ha permanecido al aire libre, expuesto a los elementos. Eso es parte de su magia: mientras que otros Budas gigantes de Japón están encerrados en salones oscuros, este te recibe a cielo abierto. La entrada cuesta 300 yenes, y por 50 yenes adicionales puedes entrar en el interior hueco de la estatua. Llega antes de las 10:00 para fotografiarlo sin doscientas cabezas de fondo. Es el emblema de cualquier <strong className="text-foreground">excursión Kamakura desde Tokio</strong> que se precie.
             </p>
 
             <h3>
@@ -247,7 +247,7 @@ const EsKamakuraDesdeTokio = () => {
                   ¿Cuánto cuesta la excursión Kamakura desde Tokio?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  El presupuesto total para un día en Kamakura, incluyendo transporte, entradas y comida, ronda los 5.000-8.000 yenes por persona. Transporte ida y vuelta: 1.900-2.500 yenes (gratis con JR Pass hasta Kamakura). Entradas: entre 700 y 1.000 yenes para los templos principales. Comida: 2.000-4.000 yenes dependiendo de dónde comas. Es una de las excursiones más asequibles desde Tokio.
+                  El presupuesto total para un día en Kamakura, incluyendo transporte, entradas y comida, ronda los 5.000-8.000 yenes por persona. Transporte ida y vuelta, con el Enoden: 2.500-2.900 yenes (gratis con JR Pass hasta Kamakura). Entradas: entre 700 y 1.000 yenes para los templos principales. Comida: 2.000-4.000 yenes dependiendo de dónde comas. Es una de las excursiones más asequibles desde Tokio.
                 </p>
               </div>
 
@@ -285,7 +285,7 @@ const EsKamakuraDesdeTokio = () => {
                 ¿Quieres hacer la excursión Kamakura desde Tokio con un guía local?
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                En nuestro tour de día a Kamakura, te llevo por la ruta que he afinado después de cientos de visitas. Te explico la historia de cada templo en español, te llevo a los restaurantes donde como yo cuando voy sin clientes y nos saltamos las colas y las trampas para turistas. Un día completo, sin prisas, con todo el contexto que transforma una excursión en una experiencia. Incluye transporte, entradas y recomendaciones gastronómicas personalizadas.
+                En nuestro tour de día a Kamakura, te llevo por la ruta que he afinado después de cientos de visitas. Te explico la historia de cada templo en español, te llevo a los restaurantes donde como yo cuando voy sin clientes y nos saltamos las colas y las trampas para turistas. Un día completo, sin prisas, con todo el contexto que transforma una excursión en una experiencia. Incluye el guía, la planificación de la ruta y recomendaciones gastronómicas personalizadas. Los billetes de tren, las entradas y la comida se pagan aparte.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/es/tours/kamakura-day-trip" className="btn-accent">
@@ -320,6 +320,7 @@ const EsKamakuraDesdeTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
+            "dateModified": "2026-12-27",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

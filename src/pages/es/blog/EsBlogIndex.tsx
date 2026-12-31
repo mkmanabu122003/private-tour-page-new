@@ -222,7 +222,7 @@ const blogPosts: BlogPost[] = [
     slug: "kamakura-con-guia-vs-solo",
     title: "Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
     description:
-      "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
+      "Kamakura en un día: unos ¥3,200 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
     date: "20 de abril de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",
@@ -318,6 +318,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Guía con Licencia",
     category: "Guías de Barrios de Tokio",
     image: "/images/blog/shibuya-harajuku-guide-hero.webp",
+  },
+  {
+    slug: "santuario-meiji-jingu-tokio",
+    title: "Santuario Meiji Jingu 2027: Horarios, Etiqueta y Qué Ver",
+    description:
+      "Horario oficial mes a mes, entrada gratis, precio del museo y del jardín, cómo rezar, reglas para fotos y cómo llegar desde Harajuku.",
+    date: "27 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Guías de Barrios de Tokio",
+    image: "/images/tours/meiji-shrine-torii-gate.webp",
   },
   {
     slug: "guia-shinjuku",

@@ -114,7 +114,7 @@ const DayTripComparison = () => {
                   </tr>
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Transport cost</td>
-                    <td className="p-4 text-muted-foreground">~¥1,900 RT</td>
+                    <td className="p-4 text-muted-foreground">~¥2,080 RT</td>
                     <td className="p-4 text-muted-foreground">~¥7,100 (<GygLink query="Hakone Freepass" campaign="kamakura-vs-hakone-vs-nikko-day-trip">Hakone Free Pass</GygLink>, 2-day)</td>
                     <td className="p-4 text-muted-foreground">~¥5,000-8,000 RT</td>
                   </tr>
@@ -188,7 +188,7 @@ const DayTripComparison = () => {
 
             <h3>How to Get to Kamakura From Tokyo</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The simplest route is the <strong>JR Yokosuka Line</strong> from Tokyo Station or Shinagawa Station direct to Kamakura Station — about 55–60 minutes, no transfers, around ¥950 one-way, and covered by JR Pass. Once you arrive, the <strong>Enoden (Enoshima Electric Railway)</strong> is a charming local tram that runs from Kamakura Station along the coast to Hase (the Great Buddha area) and Enoshima. Most of Kamakura's main sights are walkable from either Kamakura Station or Hase Station on the Enoden, so a Kamakura day trip rarely involves more than two short train rides total.
+              The simplest route is the <strong>JR Yokosuka Line</strong> from Tokyo Station or Shinagawa Station direct to Kamakura Station — about 55–60 minutes, no transfers, ¥1,040 one-way from Tokyo Station, and covered by JR Pass. Once you arrive, the <strong>Enoden (Enoshima Electric Railway)</strong> is a charming local tram that runs from Kamakura Station along the coast to Hase (the Great Buddha area) and Enoshima. Most of Kamakura's main sights are walkable from either Kamakura Station or Hase Station on the Enoden, so a Kamakura day trip rarely involves more than two short train rides total.
               Doing it on your own? You'll be leaning on Maps between temples, so sort out mobile data before you leave — I compare eSIM and Pocket WiFi in my{" "}
               <Link to="/logistics#esim" className="text-accent hover:underline">trip logistics guide</Link>.
             </p>
@@ -205,7 +205,7 @@ const DayTripComparison = () => {
                 <strong className="text-foreground">Hasedera Temple:</strong> Hillside temple with sweeping ocean views and a famous 9-meter wooden Kannon statue. Admission ¥400 for adults. Open 8:00–17:00 (July–March) / 8:00–17:30 (April–June). A short walk from Hase Station.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Hokokuji Temple (Bamboo Grove):</strong> A small Zen temple with a quiet bamboo grove and a tea house where you can drink matcha while looking into the bamboo. Admission ¥400 (or ¥1,000 with matcha included). Open 9:00–16:00. Quieter than the headline spots — worth the extra walk if you want a contemplative pause.
+                <strong className="text-foreground">Hokokuji Temple (Bamboo Grove):</strong> A small Zen temple with a quiet bamboo grove and a tea house where you can drink matcha while looking into the bamboo. Admission ¥400 (or ¥1,000 with matcha included; the tea room is closed for renovation from January 18 to around mid-March 2027). Open 9:00–16:00. Quieter than the headline spots — worth the extra walk if you want a contemplative pause.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Yuigahama Beach:</strong> Free, open year-round. A 5–10 minute walk from Hase Station, this is where Kamakura locals come to surf, swim in summer, and walk in any season. A natural place to slow down between temples — especially with a shirasu (whitebait) rice bowl in hand.
@@ -417,7 +417,7 @@ const DayTripComparison = () => {
               <div>
                 <h3>How do I get to Kamakura from Tokyo?</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The fastest and simplest route is the JR Yokosuka Line direct from Tokyo Station or Shinagawa Station to Kamakura Station — about 55–60 minutes with no transfers, around ¥950 one-way, covered by JR Pass. Inside Kamakura, the Enoden (Enoshima Electric Railway) connects Kamakura Station with Hase Station (the Great Buddha area) and Enoshima along the coast, and is part of the experience.
+                  The fastest and simplest route is the JR Yokosuka Line direct from Tokyo Station or Shinagawa Station to Kamakura Station — about 55–60 minutes with no transfers, ¥1,040 one-way from Tokyo Station, covered by JR Pass. Inside Kamakura, the Enoden (Enoshima Electric Railway) connects Kamakura Station with Hase Station (the Great Buddha area) and Enoshima along the coast, and is part of the experience.
                 </p>
               </div>
               <div>
@@ -511,7 +511,7 @@ const DayTripComparison = () => {
                 "name": "How do I get to Kamakura from Tokyo?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The fastest route is the JR Yokosuka Line direct from Tokyo Station or Shinagawa Station to Kamakura Station — about 55–60 minutes, no transfers, around ¥950 one-way, covered by JR Pass.",
+                  "text": "The fastest route is the JR Yokosuka Line direct from Tokyo Station or Shinagawa Station to Kamakura Station — about 55–60 minutes, no transfers, ¥1,040 one-way from Tokyo Station, covered by JR Pass.",
                 },
               },
               {

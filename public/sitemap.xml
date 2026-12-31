@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/tours/kamakura-day-trip</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/kamakura-vs-hakone-vs-nikko-day-trip</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/kamakura-day-trip-from-tokyo</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -295,7 +295,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/kamakura-day-trip-guide-vs-solo</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -440,7 +440,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/tours/kamakura-day-trip</loc>
-    <lastmod>2026-03-06</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -538,7 +538,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/comparativa-excursiones</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -610,7 +610,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/kamakura-desde-tokio</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -756,7 +756,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/kamakura-con-guia-vs-solo</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -817,7 +817,7 @@
   <!-- 2026-05 batch: 10 new EN + 10 new ES -->
   <url><loc>https://tanuki-tabi-travel.com/blog/best-day-trips-from-tokyo</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/kawaguchiko-vs-hakone-for-mt-fuji</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tanuki-tabi-travel.com/blog/enoshima-day-trip-from-tokyo</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tanuki-tabi-travel.com/blog/enoshima-day-trip-from-tokyo</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/group-vs-private-tour-tokyo</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/how-to-choose-private-tokyo-guide</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/viator-vs-getyourguide-vs-direct-tokyo</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -846,9 +846,10 @@
   <url><loc>https://tanuki-tabi-travel.com/blog/teamlab-planets-vs-borderless</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/es/blog/teamlab-planets-vs-borderless</loc><lastmod>2026-09-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/autumn-leaves-around-tokyo</loc><lastmod>2026-07-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tanuki-tabi-travel.com/blog/new-year-in-tokyo</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tanuki-tabi-travel.com/blog/new-year-in-tokyo</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tanuki-tabi-travel.com/es/blog/santuario-meiji-jingu-tokio</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/es/blog/hojas-otono-cerca-tokio</loc><lastmod>2026-09-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tanuki-tabi-travel.com/es/blog/ano-nuevo-en-tokio</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tanuki-tabi-travel.com/es/blog/ano-nuevo-en-tokio</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/tokyo-winter-illuminations</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/es/blog/iluminaciones-navidad-tokio</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tanuki-tabi-travel.com/blog/tokyo-plum-blossoms</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

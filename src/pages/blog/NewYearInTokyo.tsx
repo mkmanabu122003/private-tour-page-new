@@ -136,7 +136,7 @@ const NewYearInTokyo = () => {
                   Meiji Jingu, in the forest between Harajuku and Yoyogi, is the classic Tokyo hatsumode. Tokyo's official travel site, GO TOKYO, says several million people visit between December 31 and January 3, and that the shrine is open through the night on December 31, 2026.
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong>Hours:</strong> The shrine hasn't posted its 2027 times yet. Last year it opened at 6:40 AM on December 31 and stayed open all night, then closed at 6:30 PM on January 1 and at 6:00 PM on January 2 and 3</li>
+                  <li><strong>Hours:</strong> It opens at 6:40 AM on December 31 and stays open all night. It closes at 6:30 PM on January 1, 2027, at 6:00 PM on January 2 and 3, and at 5:30 PM on January 4. The shrine says these times may change</li>
                   <li><strong>Busiest times:</strong> Around 10 PM on December 31 to 3 AM on January 1, and from 10 AM onward on January 1–3</li>
                   <li><strong>Gates:</strong> Harajuku (1 minute from JR Harajuku and Meiji-jingumae stations), Yoyogi (5 minutes from Yoyogi and Kita-sando) and Sangubashi (5 minutes from Odakyu Sangubashi Station)</li>
                   <li><strong>Omikuji:</strong> Meiji Jingu's fortune slips cost ¥100. Instead of "good luck" or "bad luck", each one carries a waka poem by Emperor Meiji or Empress Shoken, with an English translation</li>
@@ -290,7 +290,7 @@ const NewYearInTokyo = () => {
           "@type": "BlogPosting",
           headline: "New Year in Tokyo 2027: Hatsumode, Trains and What's Open",
           datePublished: "2026-12-04",
-          dateModified: "2026-12-04",
+          dateModified: "2026-12-27",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/new-year-in-tokyo" },

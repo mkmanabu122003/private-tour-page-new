@@ -12,7 +12,7 @@ const KamakuraDayTripGuideVsSolo = () => {
     <Layout>
       <SEO
         title="Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)"
-        description="Kamakura from Tokyo: around ¥4,000 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off."
+        description="Kamakura from Tokyo: around ¥3,200 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off."
         canonicalPath="/blog/kamakura-day-trip-guide-vs-solo"
         hreflang={[
           { lang: "en", path: "/blog/kamakura-day-trip-guide-vs-solo" },
@@ -35,7 +35,7 @@ const KamakuraDayTripGuideVsSolo = () => {
         eyebrow="Day Trips"
         title="Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who leads regular day trips from Tokyo to Kamakura."
-        date="April 20, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -58,7 +58,7 @@ const KamakuraDayTripGuideVsSolo = () => {
             <article>
 
             <QuickAnswer
-              answer="Solo wins on pure cost — about ¥4,000 per person for the classic route (Great Buddha, Hasedera, Tsurugaoka Hachimangu) from Tokyo. Guided is ¥80,000 for up to 4 people and only really pays off in three situations: the June hydrangea season at Hasedera (when timed entry tickets are nearly impossible to secure in English), combining Kamakura with Enoshima in one day, or when you want the hidden temples that most day-trippers walk right past."
+              answer="Solo wins on pure cost — about ¥3,200 per person for the classic route (Great Buddha, Hasedera, Tsurugaoka Hachimangu) from Tokyo. Guided is ¥80,000 for up to 4 people and only really pays off in three situations: the June hydrangea season at Hasedera (when the path runs on limited timed tickets), combining Kamakura with Enoshima in one day, or when you want the hidden temples that most day-trippers walk right past."
               hook="Here's the real cost breakdown — plus the 3 parts of Kamakura that most solo visitors miss completely, and the one piece of modern reservation logistics that's quietly made June the hardest month to do solo."
             />
 
@@ -66,7 +66,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               Kamakura is the one day trip from Tokyo where I'll tell you honestly: for many travelers, going solo works just fine. It's close (about an hour from Tokyo Station), the famous sights are clustered in a small area, and the main route is well-signposted in English. The Great Buddha, Hasedera, and Tsurugaoka Hachimangu are on every guidebook list and easy to find.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              But "works fine" isn't the same as "gets the best of Kamakura." And there are specific situations — hydrangea season especially — where the reservation logistics have quietly become a real barrier for solo travelers without Japanese.
+              But "works fine" isn't the same as "gets the best of Kamakura." And there are specific situations — hydrangea season especially — where timed tickets make a solo day harder to plan.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               I've led this trip regularly. Below is an honest comparison with real 2026 prices, so you can decide which version of Kamakura fits your trip.
@@ -104,7 +104,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Cost per person (3 sites)</td>
-                    <td className="py-3 pr-4">~¥3,800</td>
+                    <td className="py-3 pr-4">~¥3,200</td>
                     <td className="py-3">¥80,000 per tour (up to 4 pax)</td>
                   </tr>
                   <tr className="border-b border-border/50">
@@ -129,7 +129,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4 font-medium text-foreground">Hydrangea season at Hasedera (Jun)</td>
-                    <td className="py-3 pr-4">Online reservation only, timed slots, Japanese interface</td>
+                    <td className="py-3 pr-4">Timed slots booked online each week; same-day tickets can sell out</td>
                     <td className="py-3">Handled by the guide</td>
                   </tr>
                   <tr className="border-b border-border/50">
@@ -156,7 +156,7 @@ const KamakuraDayTripGuideVsSolo = () => {
             </h3>
             <ul className="space-y-3 mb-6">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">JR Yokosuka Line from Tokyo Station.</strong> Direct to Kamakura in about 60 minutes. IC fare around ¥945 one way (roughly ¥1,900 round-trip). The most common route.
+                <strong className="text-foreground">JR Yokosuka Line from Tokyo Station.</strong> Direct to Kamakura in about 60 minutes. ¥1,040 one way, or ¥1,034 with an IC card (about ¥2,080 round-trip). The most common route.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">JR Shonan-Shinjuku Line from Shinjuku.</strong> About 57–61 minutes direct, same fare. Good if you're staying in Shinjuku or the west side.
@@ -170,7 +170,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               Getting around once you're there
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Once you're in Kamakura, the most useful local pass is the Enoden <strong className="text-foreground">"Noriorikun"</strong> one-day pass (¥800 adult / ¥400 child). It lets you hop on and off the Enoden train line, which connects Kamakura Station → Hase (for Hasedera and the Great Buddha) → all the way to Enoshima. For a "Buddha + Hasedera + Enoshima" day it pays for itself in one or two rides.
+              Once you're in Kamakura, the most useful local pass is the Enoden <strong className="text-foreground">"Noriorikun"</strong> one-day pass (¥800 adult / ¥400 child). It lets you hop on and off the Enoden train line, which connects Kamakura Station → Hase (for Hasedera and the Great Buddha) → all the way to Enoshima. Do the math before you buy: Kamakura to Hase is ¥200 and Hase or Kamakura to Enoshima is ¥260, so Kamakura → Hase → Enoshima → Kamakura costs ¥720 in single tickets. The pass pays off once you add another stop along the line. For the Great Buddha and Hasedera alone, single tickets (¥400 return) are cheaper.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               The Enoden from Kamakura to Hase Station (Hasedera and the Great Buddha) takes about 4–5 minutes. Kamakura to Enoshima is about 23 minutes through seaside neighborhoods — a small attraction in itself.
@@ -195,7 +195,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Hasedera hydrangea path ticket (June)</td>
-                    <td className="py-2 text-right">+¥500 (separate, online reservation)</td>
+                    <td className="py-2 text-right">+¥500 (separate, timed ticket)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Tsurugaoka Hachimangu main shrine</td>
@@ -207,7 +207,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Hokokuji (bamboo grove)</td>
-                    <td className="py-2 text-right">¥400 adult (+¥600 for matcha)</td>
+                    <td className="py-2 text-right">¥400 adult (+¥600 for matcha; the tea room is closed for renovation from January 18 to around mid-March 2027)</td>
                   </tr>
                 </tbody>
               </table>
@@ -221,11 +221,11 @@ const KamakuraDayTripGuideVsSolo = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">JR round-trip (Tokyo ⇄ Kamakura)</td>
-                    <td className="py-2 text-right">~¥1,900</td>
+                    <td className="py-2 text-right">~¥2,080</td>
                   </tr>
                   <tr className="border-b border-border/50">
-                    <td className="py-2 pr-4">Enoden Noriorikun 1-day pass</td>
-                    <td className="py-2 text-right">¥800</td>
+                    <td className="py-2 pr-4">Enoden single tickets (Kamakura ⇄ Hase)</td>
+                    <td className="py-2 text-right">¥400</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Great Buddha</td>
@@ -241,13 +241,13 @@ const KamakuraDayTripGuideVsSolo = () => {
                   </tr>
                   <tr>
                     <td className="py-2 pr-4 font-medium text-foreground">Subtotal (no lunch, off-season)</td>
-                    <td className="py-2 text-right font-medium text-foreground">~¥3,400</td>
+                    <td className="py-2 text-right font-medium text-foreground">~¥3,200</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Add Hokokuji (¥400) and the hydrangea ticket (¥500 in June) and you land around ¥4,000–¥4,300 per person. Lunch in Kamakura typically adds ¥1,500–¥3,000.
+              Add Hokokuji (¥400) and the hydrangea ticket (¥500 in June) and you land around ¥3,600–¥4,100 per person. Lunch in Kamakura typically adds ¥1,500–¥3,000.
             </p>
 
             <h3>
@@ -258,7 +258,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                 <strong className="text-foreground">The eastern temple cluster (Hokokuji + Sugimotodera).</strong> Because these are a 5–10 minute bus ride east of Kamakura Station rather than on the Enoden line, most day-trippers with a tight schedule skip them entirely. Hokokuji's bamboo grove rivals Arashiyama in Kyoto and is almost always less crowded. This is the single biggest "hidden in plain sight" miss of a solo Kamakura day.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Hasedera hydrangea timing (June only).</strong> Since 2021, Hasedera has run the hydrangea path on timed entry tickets sold online the Thursday before each week. The interface is Japanese-only, tickets disappear within minutes, and during peak weekends they're nearly impossible to get without a local handling it. Solo visitors routinely show up without a ticket, find the queue full, and have to skip the main reason they came in June.
+                <strong className="text-foreground">Hasedera hydrangea timing (June only).</strong> While the flowers are at their best, Hasedera runs the hydrangea path on timed tickets. In 2026 online booking opened every Tuesday at 10:00 AM Japan time for the seven days starting that weekend. Same-day tickets are sold at the path entrance, but they can sell out. Visitors who turn up without a booking on a busy day risk missing the main reason they came in June.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">The walking routes that connect everything.</strong> Kamakura's real charm is the quiet residential streets, hydrangea-lined stone steps, and small side shrines you pass between the big sites. Google Maps plots the shortest path between points; it doesn't route you through the pretty one. A guide walks the slow route, and it changes the feel of the day.
@@ -306,10 +306,10 @@ const KamakuraDayTripGuideVsSolo = () => {
               <li className="text-muted-foreground leading-relaxed">1 person: ¥80,000 — rarely makes sense vs solo</li>
               <li className="text-muted-foreground leading-relaxed">2 people: ¥40,000 each</li>
               <li className="text-muted-foreground leading-relaxed">3 people: ~¥26,700 each</li>
-              <li className="text-muted-foreground leading-relaxed">4 people: ¥20,000 each — still 5× the solo cost</li>
+              <li className="text-muted-foreground leading-relaxed">4 people: ¥20,000 each — still about 6× the solo cost</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Unlike Nikko (where a guide's door-to-door transport and winter road handling roughly offsets the cost at 4 people), Kamakura's solo option is genuinely cheap and well-supported in English. So the guided case isn't "it's actually cheaper at 4 people" — it's "it's worth paying 4× solo cost because of what you'll actually see and how the day will feel." That's a different sell, and you should be clear with yourself about whether it matches what you want.
+              Unlike Nikko (where a guide's door-to-door transport and winter road handling roughly offsets the cost at 4 people), Kamakura's solo option is genuinely cheap and well-supported in English. So the guided case isn't "it's actually cheaper at 4 people" — it's "it's worth paying about 6× the solo cost because of what you'll actually see and how the day will feel." That's a different sell, and you should be clear with yourself about whether it matches what you want.
             </p>
 
             {/* Decision framework */}
@@ -328,11 +328,11 @@ const KamakuraDayTripGuideVsSolo = () => {
                 <tbody>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">Main goal is the Great Buddha; budget matters</td>
-                    <td className="py-3">Solo with the Enoden Noriorikun pass</td>
+                    <td className="py-3">Solo, with single Enoden tickets (¥200 each way to Hase)</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">Visiting in June (hydrangea season)</td>
-                    <td className="py-3">Guided — the Hasedera timed-ticket reservation is the single hardest logistics piece in Kamakura for non-Japanese speakers</td>
+                    <td className="py-3">Guided — the Hasedera timed-ticket reservation is the hardest piece of logistics in Kamakura</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 pr-4">Want Kamakura + Enoshima in one day</td>
@@ -364,7 +364,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               A Note on Hydrangea Season (June)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Hasedera's hydrangea path (約2,500株) is one of Japan's signature June experiences. Since the temple moved to a timed-entry system, though, the logistics have tightened. Each week's tickets go on sale online on the Thursday before at 10:00 AM Japan time, and popular weekend slots typically sell out within minutes. The reservation site runs in Japanese, and the ticket is separate from the regular ¥400 temple admission — you pay an extra ¥500 for the hydrangea path.
+              Hasedera's hydrangea path (約2,500株) is one of Japan's signature June experiences. Since the temple moved to a timed-entry system, though, the logistics have tightened. In 2026, online booking opened every Tuesday at 10:00 AM Japan time for the seven days starting that weekend, in 60-minute entry slots. Same-day tickets are also sold at the path entrance, but they can sell out. The ticket is separate from the regular ¥400 temple admission: you pay an extra ¥500 for the hydrangea path.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               For solo travelers, this is the #1 failure point I see. People plan their whole Kamakura day around the hydrangea and arrive to find the hydrangea path fully booked out for their timeslot. The workaround is to go on a weekday, very early (the temple opens 8:00 AM in June), and have a Plan B ready.
@@ -427,13 +427,13 @@ const KamakuraDayTripGuideVsSolo = () => {
                 <div>
                   <h3>Is the Enoden day pass worth buying?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    For a classic Kamakura day (Great Buddha + Hasedera + optional Enoshima), yes — the ¥800 Noriorikun pays for itself in two or three rides. For just the shrines near Kamakura Station, a per-ride ticket is cheaper.
+                    Only if you ride a lot. Kamakura to Hase is ¥200 and Hase or Kamakura to Enoshima is ¥260, so a Kamakura → Hase → Enoshima → Kamakura loop costs ¥720 in single tickets, less than the ¥800 Noriorikun. The pass pays off once you add another stop. For just the Great Buddha and Hasedera, buy single tickets.
                   </p>
                 </div>
                 <div>
                   <h3>Is the Japan Rail Pass worth it for Kamakura?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Both the JR Yokosuka Line and the Shonan-Shinjuku Line are covered by the JR Pass, so if you have one, use it. If you don't, round-trip JR tickets run about ¥1,900 — cheap enough that buying a JR Pass just for Kamakura doesn't make sense.
+                    Both the JR Yokosuka Line and the Shonan-Shinjuku Line are covered by the JR Pass, so if you have one, use it. If you don't, round-trip JR tickets run about ¥2,080 — cheap enough that buying a JR Pass just for Kamakura doesn't make sense.
                   </p>
                 </div>
                 <div>
@@ -473,7 +473,7 @@ const KamakuraDayTripGuideVsSolo = () => {
             "@type": "BlogPosting",
             headline: "Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)",
             description:
-              "Kamakura from Tokyo: around ¥4,000 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
+              "Kamakura from Tokyo: around ¥3,200 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
             author: {
               "@type": "Person",
               name: "Manabu",
@@ -481,7 +481,7 @@ const KamakuraDayTripGuideVsSolo = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-04-20",
-            dateModified: "2026-12-02",
+            dateModified: "2026-12-27",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -516,7 +516,7 @@ const KamakuraDayTripGuideVsSolo = () => {
                 name: "Is the Enoden day pass worth buying?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "For a Great Buddha + Hasedera + Enoshima day, yes — the ¥800 Noriorikun pays for itself in two or three rides.",
+                  text: "Only if you ride a lot. Kamakura to Hase is ¥200 and Hase or Kamakura to Enoshima is ¥260, so a Kamakura → Hase → Enoshima → Kamakura loop costs ¥720 in single tickets, less than the ¥800 Noriorikun. The pass pays off once you add another stop. For just the Great Buddha and Hasedera, buy single tickets.",
                 },
               },
               {
@@ -538,7 +538,7 @@ const KamakuraDayTripGuideVsSolo = () => {
         Sources verified via web search on 2026-04-20.
 
         VERIFIED (2026-04-20):
-        - JR Yokosuka Line Tokyo → Kamakura: ~60 min, IC ~¥945 one way (JR East 2026-03-14 fare revision reflected)
+        - JR Yokosuka Line Tokyo → Kamakura: ~60 min. CORRECTED 2026-12-27: ¥1,040 ticket / ¥1,034 IC (JR East fare table for 51-60 km after the 2026-03-14 revision; ¥945 was the old fare)
         - JR Shonan-Shinjuku Line Shinjuku → Kamakura: ~57–61 min, same base fare
         - Enoden 1-day pass "Noriorikun": ¥800 adult / ¥400 child (enoden.co.jp)
         - Great Buddha (Kotoku-in): ¥300 adult + ¥50 to enter the Buddha body
@@ -546,11 +546,11 @@ const KamakuraDayTripGuideVsSolo = () => {
         - Tsurugaoka Hachimangu: main shrine free, treasure hall ¥200
         - Hokokuji: ¥400 adult, matcha +¥600
         - Enoden Kamakura → Hase: ~4–5 min; Kamakura → Enoshima: ~23 min
-        - Hydrangea ticket: released online each Thursday 10:00 AM for the following week, 60-minute slots
+        - Enoden single fares (enoden.co.jp, 2026-12-27): Kamakura-Hase ¥200, Hase-Enoshima ¥260, Kamakura-Enoshima ¥260
+        - Hydrangea ticket: CORRECTED 2026-12-27 from Hasedera's 2026 press release: online booking opens every Tuesday 10:00 AM for seven days from that weekend, 60-minute slots, same-day tickets at the path entrance
 
         DELIBERATELY UNCONFIRMED / ABSTRACTED:
         - 2026 specific hydrangea-ticket start/end dates — article says "check hasedera.jp in late May for the current year's schedule"
-        - JR 2026-03-14 revised fare is reflected; final Tokyo→Kamakura PDF not individually accessed
       */}
     </div>
 
