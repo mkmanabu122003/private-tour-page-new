@@ -5,6 +5,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const EsValelapenaVisitarHakone = () => {
@@ -236,7 +237,7 @@ const EsValelapenaVisitarHakone = () => {
                   Este es el más común. Si fotografiar el Monte Fuji es el único objetivo más importante de tu viaje a Japón, <strong className="text-foreground">Hakone es la elección equivocada</strong>. Las probabilidades de visibilidad son 50:50 (mejor en invierno, peor en verano), e incluso cuando el Fuji es visible desde Hakone, aparece más pequeño y distante que desde la zona de los Cinco Lagos del Fuji.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  En cambio, ve a <strong className="text-foreground">Kawaguchiko</strong>, en el lado norte del Monte Fuji. La montaña está justo ahí. Suma el mirador del Pagoda Chureito (a 15 minutos de subida desde la estación Shimoyoshida) y obtienes la fotografía más reproducida del turismo japonés. Para la comparación completa, ver mi <Link to="/es/blog/kawaguchiko-vs-hakone-monte-fuji" className="text-accent hover:underline">guía Kawaguchiko vs Hakone para el Monte Fuji</Link>.
+                  En cambio, ve a <strong className="text-foreground">Kawaguchiko</strong>, en el lado norte del Monte Fuji. La montaña está justo ahí. Suma el mirador del Pagoda Chureito (a unos 30 minutos a pie desde la estación de Shimoyoshida, con 398 escalones) y obtienes la fotografía más reproducida del turismo japonés. Para la comparación completa, ver mi <Link to="/es/blog/kawaguchiko-vs-hakone-monte-fuji" className="text-accent hover:underline">guía Kawaguchiko vs Hakone para el Monte Fuji</Link>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   He tenido huéspedes que insistieron en Hakone por el Fuji, les tocó un día nublado y se fueron decepcionados a pesar de todo lo demás que Hakone ofrece. No seas ese viajero.
@@ -295,6 +296,7 @@ const EsValelapenaVisitarHakone = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Este es el "circuito clásico de Hakone" — hecho en sentido antihorario, las multitudes son ligeramente más ligeras en cada transbordo. Tiempo total sobre el terreno: 7–8 horas.
                 </p>
+                <HakoneRopewayNotice lang="es" />
 
                 <h3>Excursión de un día vs noche en ryokan</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">

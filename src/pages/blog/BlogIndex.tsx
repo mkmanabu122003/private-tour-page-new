@@ -271,6 +271,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/yokohama-minatomirai-hero.webp",
   },
   {
+    slug: "yokohama-vs-kamakura-day-trip",
+    title: "Yokohama vs Kamakura 2027: Which Day Trip from Tokyo?",
+    description:
+      "Yokohama vs Kamakura from Tokyo: 2027 train fares, opening hours and costs side by side, plus how to do both in one day, from a licensed Tokyo guide.",
+    date: "December 28, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Day Trips from Tokyo",
+    image: "/images/tours/kamakura-great-buddha.webp",
+  },
+  {
     slug: "kawagoe-day-trip-from-tokyo",
     title: "Kawagoe Day Trip from Tokyo: Little Edo Guide",
     description:
@@ -539,7 +549,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "kawaguchiko-vs-hakone-for-mt-fuji",
-    title: "Kawaguchiko vs Hakone for Mt Fuji: Which to Pick (Local Guide, 2026)",
+    title: "Kawaguchiko vs Hakone for Mt Fuji: Which to Pick in 2027",
     description:
       "Kawaguchiko = closer views. Hakone = more to do but the Fuji view is conditional. A licensed Tokyo guide compares both for first-time visitors.",
     date: "May 22, 2026",

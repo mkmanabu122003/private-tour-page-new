@@ -160,7 +160,8 @@ const KamakuraDayTrip = () => {
               <Link to="/blog/kawagoe-day-trip-from-tokyo" className="text-accent hover:underline">Kawagoe</Link>{" "}
               and{" "}
               <Link to="/blog/nikko-day-trip-from-tokyo" className="text-accent hover:underline">Nikko</Link>{" "}
-              day trips from Tokyo.
+              day trips from Tokyo. If you're choosing between Kamakura and Yokohama, read{" "}
+              <Link to="/blog/yokohama-vs-kamakura-day-trip" className="text-accent hover:underline">Yokohama vs Kamakura</Link>.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               If you're specifically weighing whether a guided tour is worth the extra spend vs going solo — including the hydrangea season logistics at Hasedera that catch most solo visitors off guard — I wrote a dedicated comparison:{" "}

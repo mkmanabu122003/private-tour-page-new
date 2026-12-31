@@ -6,6 +6,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { dayTripFinderConfig } from "@/data/diagnostics/dayTripFinder";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
@@ -256,6 +257,7 @@ const DayTripComparison = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               The highlight for most visitors is the view of Mt. Fuji across Lake Ashi. When conditions are right (clear winter mornings are best), the snow-capped peak reflected in the lake is one of Japan's most iconic images. The Hakone Ropeway carries you high over Owakudani, an active volcanic valley where you can see sulfurous steam rising from the ground and try the famous black eggs, regular eggs boiled in the volcanic hot springs that turn the shell black. Legend says each one adds seven years to your life.
             </p>
+            <HakoneRopewayNotice />
             <p className="text-muted-foreground leading-relaxed mb-4">
               Hakone Shrine, with its red torii gate standing in the lake, is one of Japan's most photographed spiritual sites. The approach through the ancient cedar forest is atmospheric, and the lakeside torii creates a stunning composition. Beyond the main attractions, Hakone offers the <GygLink query="Hakone Open-Air Museum" campaign="kamakura-vs-hakone-vs-nikko-day-trip">Open-Air Museum</GygLink> (impressive sculpture garden with Picasso pavilion), traditional ryokan inns, and of course, onsen, the natural hot spring baths that are central to Japanese relaxation culture.
             </p>
