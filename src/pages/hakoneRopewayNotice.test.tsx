@@ -12,6 +12,7 @@ const EN = [
   "/blog/hakone-vs-nikko-day-trip",
   "/blog/is-hakone-worth-visiting",
   "/blog/kamakura-vs-hakone-vs-nikko-day-trip",
+  "/blog/private-mount-fuji-tour-2026",
 ];
 const ES = [
   "/es/blog/kawaguchiko-vs-hakone-monte-fuji",
@@ -19,6 +20,7 @@ const ES = [
   "/es/blog/hakone-vs-nikko-excursion",
   "/es/blog/vale-la-pena-visitar-hakone",
   "/es/blog/comparativa-excursiones",
+  "/es/blog/tour-privado-monte-fuji-2026",
 ];
 
 describe("Hakone Ropeway maintenance notice", () => {

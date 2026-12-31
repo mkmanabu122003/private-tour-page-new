@@ -120,9 +120,9 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "mount-fuji-from-tokyo",
-    title: "Can You See Mt. Fuji from Tokyo? A Guide's 2026 Answer",
+    title: "Can You See Mt. Fuji from Tokyo? A Guide's 2027 Answer",
     description:
-      "Yes — 40-60% of winter days. A licensed Tokyo guide reveals 5 viewpoints that work in 2026, monthly visibility data, and the free spot currently closed.",
+      "Yes, on 2 out of 3 mornings in December and January. A licensed Tokyo guide shares the city's records by month, 7 viewpoints and the free deck that has just reopened.",
     date: "April 23, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",

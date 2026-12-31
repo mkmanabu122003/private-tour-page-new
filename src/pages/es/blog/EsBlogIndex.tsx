@@ -172,7 +172,7 @@ const blogPosts: BlogPost[] = [
     slug: "monte-fuji-se-ve-desde-tokio",
     title: "¿Se Ve el Monte Fuji desde Tokio? Cuándo, Desde Dónde y Cómo",
     description:
-      "Sí, se puede ver el Monte Fuji desde Tokio. Un guía local te dice los mejores puntos, las horas y la época del año para verlo con claridad.",
+      "Sí: 2 de cada 3 mañanas en diciembre y enero. Un guía local te cuenta los datos oficiales mes a mes, los 7 mejores miradores y el gratuito que acaba de reabrir.",
     date: "7 de marzo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",

@@ -15,8 +15,8 @@ const MountFujiFromTokyo = () => {
   return (
     <Layout>
       <SEO
-        title="Mt. Fuji from Tokyo 2026: Views, Day Trips & Private Tours"
-        description="Can you see Mt. Fuji from Tokyo? Yes, 40-60% of winter days. Licensed guide on 5 viewpoints, day trip cost comparison, and private Mt. Fuji tour options."
+        title="Mt. Fuji from Tokyo 2027: Views, Day Trips & Private Tours"
+        description="Can you see Mt. Fuji from Tokyo? Yes, on 2 out of 3 mornings in December and January. City records by month, 7 viewpoints (2 free decks) and day trips."
         canonicalPath="/blog/mount-fuji-from-tokyo"
         hreflang={[
           { lang: "en", path: "/blog/mount-fuji-from-tokyo" },
@@ -37,9 +37,9 @@ const MountFujiFromTokyo = () => {
         image="/images/tours/hakone-pirate-ship-ashi.webp"
         imageAlt="Mt. Fuji seen from Lake Ashi in Hakone — the classic view south of Tokyo"
         eyebrow="Planning Your Trip"
-        title="Can You See Mt. Fuji from Tokyo? A Licensed Guide's 2026 Answer"
+        title="Can You See Mt. Fuji from Tokyo? A Licensed Guide's 2027 Answer"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who has spent years scanning Tokyo's skyline for Fuji-san on the way to work."
-        date="December 2026"
+        date="January 2027"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -52,7 +52,7 @@ const MountFujiFromTokyo = () => {
             <BlogArticleToc items={[
           { num: "01", label: "The Short Answer", href: "#section-01-the-short-answer" },
           { num: "02", label: "Month-by-Month", href: "#section-02-month-by-month" },
-          { num: "03", label: "5 Best Mt. Fuji Viewpoints…", href: "#section-03-5-best-mt-fuji-viewpoints-in-tokyo" },
+          { num: "03", label: "7 Best Mt. Fuji Viewpoints…", href: "#section-03-5-best-mt-fuji-viewpoints-in-tokyo" },
           { num: "04", label: "The Best Time of Day", href: "#section-04-the-best-time-of-day" },
           { num: "05", label: "Why Japanese People Are…", href: "#section-05-why-japanese-people-are-obsessed-with-fuji-san" },
           { num: "06", label: "Mt. Fuji Day Trip from Tokyo", href: "#section-06-day-trip-from-tokyo" },
@@ -64,12 +64,12 @@ const MountFujiFromTokyo = () => {
               <AffiliateDisclosure />
 
             <QuickAnswer
-              answer="Yes, you can see Mt. Fuji from Tokyo — on roughly 40-60% of winter days (November through February), dropping to 10-20% in summer (May through September). The 100 km distance isn't the problem; humidity is. On the right morning, from the right viewpoint, Fuji-san looks close enough to reach out and touch from a tower in central Tokyo."
-              hook="Below: 5 viewpoints that actually work in 2026 (one beloved free spot is closed for renovation until December — I'll flag it so you don't waste a trip), the one piece of weather science that changes everything about timing, and the ¥4,000 rule that surprised climbers this year."
+              answer="Yes, you can see Mt. Fuji from Tokyo: on about two mornings in three in December and January, and only about one in ten from June to August, according to the Tokyo Metropolitan Government's own records. The 100 km distance isn't the problem; humidity is. On the right morning, from the right viewpoint, Fuji-san looks close enough to reach out and touch from a tower in central Tokyo."
+              hook="Below: the odds for every month, 7 viewpoints that work in 2027 (including a free one that has just reopened), the best time of day, and what a day trip to the mountain costs."
             />
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              This article covers everything about seeing Mt. Fuji from Tokyo: the viewpoints that still work in 2026, the best time of day, the months that actually deliver clear views, and how to get closer if a skyline silhouette isn't enough.
+              This article covers everything about seeing Mt. Fuji from Tokyo: the viewpoints that work in 2027, the best time of day, the months that actually deliver clear views, and how to get closer if a skyline silhouette isn't enough.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               "Can you really see Mt. Fuji from Tokyo?" — I get this question almost every week. The short answer is a clean yes. The longer answer is that it depends on the day, the hour, and where you stand. I've been guiding visitors around Tokyo for years, and one of the great pleasures of my job is that moment when someone spots Fuji-san for the first time — unexpectedly, from between two buildings in Shinjuku, or framed by a pedestrian bridge in Odaiba — and just stops talking.
@@ -106,68 +106,108 @@ const MountFujiFromTokyo = () => {
               Month-by-Month: When Fuji Is Actually Visible
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Visibility statistics vary by source, but local observers and Japan Meteorological Agency patterns agree on the broad shape:
+              The Tokyo Metropolitan Government keeps a count. Every day at 9:00 AM it checks from the 31st floor of its building in Shinjuku whether Mt. Fuji can be seen. These are the averages for the last ten years on record, April 2016 to March 2026:
             </p>
+            <div className="overflow-x-auto mb-4">
+              <table className="cost-table">
+                <thead>
+                  <tr>
+                    <th>Month</th>
+                    <th>Days Fuji was visible</th>
+                    <th>Share of days</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td className="scenario">January</td><td>20.5</td><td>66%</td></tr>
+                  <tr><td className="scenario">February</td><td>16.4</td><td>58%</td></tr>
+                  <tr><td className="scenario">March</td><td>9.0</td><td>29%</td></tr>
+                  <tr><td className="scenario">April</td><td>6.6</td><td>22%</td></tr>
+                  <tr><td className="scenario">May</td><td>7.0</td><td>23%</td></tr>
+                  <tr><td className="scenario">June</td><td>3.4</td><td>11%</td></tr>
+                  <tr><td className="scenario">July</td><td>3.2</td><td>10%</td></tr>
+                  <tr><td className="scenario">August</td><td>2.7</td><td>9%</td></tr>
+                  <tr><td className="scenario">September</td><td>4.3</td><td>14%</td></tr>
+                  <tr><td className="scenario">October</td><td>8.2</td><td>26%</td></tr>
+                  <tr><td className="scenario">November</td><td>13.3</td><td>44%</td></tr>
+                  <tr><td className="scenario">December</td><td>20.4</td><td>66%</td></tr>
+                </tbody>
+              </table>
+            </div>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-              <li><strong className="text-foreground">November to February:</strong> Roughly 40-60% of days deliver a clear Fuji view. December and January are the peak, with most mornings open.</li>
-              <li><strong className="text-foreground">March and April:</strong> About 30% of days. Rising humidity and spring haze cut visibility, but early mornings still work often enough.</li>
-              <li><strong className="text-foreground">May to September:</strong> Only 10-20% of days. Summer is the worst season for seeing Fuji from Tokyo. Heat, humidity, and urban pollutants combine to hide the mountain.</li>
-              <li><strong className="text-foreground">October:</strong> Visibility starts rebuilding, around 25-35%. As temperatures drop and the air dries, the sky opens back up.</li>
+              <li><strong className="text-foreground">December and January:</strong> The peak, with about 20 clear mornings a month. February is close behind.</li>
+              <li><strong className="text-foreground">March to May:</strong> The odds drop to between one day in five and one in three. Rising humidity and spring haze get in the way.</li>
+              <li><strong className="text-foreground">June to September:</strong> The worst season, with three or four days a month. Heat and humidity hide the mountain even when the sky looks blue.</li>
+              <li><strong className="text-foreground">October and November:</strong> The view comes back as the air dries, from about one day in four to almost one in two.</li>
             </ul>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              Over a whole year that comes to about 115 days, and between 107 and 135 in any single year. The count is for one moment in the morning from a high floor, so read it as a guide to the season and not as a forecast for your day.
+            </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               If your Tokyo trip lands in winter, your odds are genuinely good. In summer, don't plan your itinerary around Fuji — but don't write it off either: the first clear day after a typhoon, when the wind has scoured the atmosphere, produces some of the most dramatic views of the entire year.
             </p>
 
             {/* Viewpoints */}
-            <div className="section-eyebrow"><span>Section 03 · 5 Best Mt. Fuji Viewpoints in Tokyo</span></div>
+            <div className="section-eyebrow"><span>Section 03 · 7 Best Mt. Fuji Viewpoints in Tokyo</span></div>
             <h2 id="section-03-5-best-mt-fuji-viewpoints-in-tokyo" className="scroll-mt-20">
-              5 Best Mt. Fuji Viewpoints in Tokyo (2026 Update)
+              7 Best Mt. Fuji Viewpoints in Tokyo (2027 Update)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Not all viewpoints are equal. Some are famous but underwhelming. Others are the kind of quiet spots that locals keep to themselves. After years of climbing towers and testing decks on clear and hazy days, these are the ones I still recommend in 2026 — with a warning at the end about one famous free spot you should skip this year.
+              Not all viewpoints are equal. Some are famous but underwhelming. Others are the kind of quiet spots that locals keep to themselves. After years of climbing towers and testing decks on clear and hazy days, these are the ones I recommend in 2027. Two of the seven are free indoor decks, and one of those has only just reopened.
             </p>
 
             <h3>
               1. Tokyo Skytree (the iconic view)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              At 634 meters, Tokyo Skytree is the tallest structure in the city and, logically, one of the best places to see Mt. Fuji from Tokyo. From the Tembo Deck at 350 meters — or higher still on the Tembo Galleria at 450 meters — Fuji appears southwest as an unmistakable silhouette. On a clear winter morning, the view is genuinely stunning. Price-wise: weekday advance online tickets are around ¥2,100 for Tembo Deck and about ¥3,400 for the combo ticket that includes Tembo Galleria. Weekends add ¥300, and same-day counter prices are higher. My advice: book online for a weekday opening slot. That's when the crowds are thinnest and the morning air is clearest.
+              At 634 meters, Tokyo Skytree is the tallest structure in the city and, logically, one of the best places to see Mt. Fuji from Tokyo. From the Tembo Deck at 350 meters — or higher still on the Tembo Galleria at 450 meters — Fuji appears southwest as an unmistakable silhouette. On a clear winter morning, the view is genuinely stunning. Prices change by date: in December 2026 the official ticket page showed adult tickets from ¥1,800 for the Tembo Deck and from ¥3,000 for the combo ticket that includes the Tembo Galleria, and buying at the counter adds ¥500. My advice: book online for a weekday opening slot. That's when the crowds are thinnest and the morning air is clearest. My{" "}
+              <Link to="/blog/tokyo-skytree-vs-tokyo-tower" className="text-accent hover:underline">Skytree vs Tokyo Tower comparison</Link>
+              {" "}has the opening hours and full prices.
             </p>
 
             <h3>
               2. Shibuya Sky (newer, 360°, sunset magic)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Shibuya Sky, on the roof of Shibuya Scramble Square at 229 meters, is the newer contender and has quickly become one of my favorite viewpoints. Fuji is to the west, so late afternoon sessions catch it backlit — and on a clear day, the golden-hour silhouette over Tokyo's skyline is genuinely hard to beat. <GygLink query="Shibuya Sky" campaign="mount-fuji-from-tokyo">Adult tickets</GygLink> are ¥3,000 before 3:00 PM and ¥3,700 after. One warning: sunset slots sell out fast — often within minutes of being released. Book ahead on the official site, and if sunset is taken, a midday slot still delivers Fuji on a clear day (better visibility, less crowd).
+              Shibuya Sky, on the roof of Shibuya Scramble Square at 229 meters, is the newer contender and has quickly become one of my favorite viewpoints. Fuji is to the west, so late afternoon sessions catch it backlit — and on a clear day, the golden-hour silhouette over Tokyo's skyline is genuinely hard to beat. <GygLink query="Shibuya Sky" campaign="mount-fuji-from-tokyo">Adult tickets</GygLink> cost ¥2,700 online for entry before 3:00 PM and ¥3,400 from 3:00 PM (¥3,000 and ¥3,700 at the counter). One warning: sunset slots sell out fast — often within minutes of being released. Book ahead on the official site, and if sunset is taken, a midday slot still delivers Fuji on a clear day (better visibility, less crowd).
             </p>
 
             <h3>
               3. Tokyo Tower (the retro angle)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Tokyo Tower is shorter than Skytree (333 meters total, with the Main Deck at 150 meters), but it sits further south and gives you a different angle on Fuji. The Main Deck frames the mountain between the towers of Minato — a more intimate, less crowded view than Skytree. There's something nostalgic about it: the red-and-white steel tower, inspired by the Eiffel Tower, has been here since 1958, and generations of Tokyoites grew up watching Fuji from this exact platform. That tradition is still alive.
+              Tokyo Tower is shorter than Skytree (333 meters total, with the Main Deck at 150 meters), but it sits further south and gives you a different angle on Fuji. The Main Deck frames the mountain between the towers of Minato — a more intimate, less crowded view than Skytree. Adult admission is ¥1,500, and it opens at 9:00 AM, as early as any deck on this list. There's something nostalgic about it: the red-and-white steel tower, inspired by the Eiffel Tower, has been here since 1958, and generations of Tokyoites grew up watching Fuji from this exact platform. That tradition is still alive.
             </p>
 
             <h3>
               4. Roppongi Hills Mori Tower (Tokyo City View)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The 52nd-floor indoor observation deck at Mori Tower is often overlooked, and that's partly why I like it. The west-facing windows line up with Fuji, and the deck rarely fills up the way Skytree or Shibuya Sky do. Combine it with the adjacent Mori Art Museum on a rainy afternoon, then come back to the windows at golden hour.
+              The 52nd-floor indoor observation deck at Mori Tower is often overlooked, and that's partly why I like it. The west-facing windows line up with Fuji, and the deck rarely fills up the way Skytree or Shibuya Sky do. Combine it with the adjacent Mori Art Museum, then come back to the windows at golden hour. Adult tickets are ¥2,200 online or ¥2,400 at the counter. The open-air Sky Deck on the roof, which older guides still recommend, closed to the public in 2024. Part of the deck facing Fuji sometimes closes while an event is being set up, so check the notices on the official site first.
             </p>
 
             <h3>
               5. Odaiba & Rainbow Bridge at sunset (free)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Odaiba is an artificial island in Tokyo Bay, and the waterfront promenade next to Rainbow Bridge gives you one of the most photographed compositions in the city: Fuji in the far distance, the Tokyo skyline between, the bay in the foreground. At sunset, when visibility holds, Fuji cuts a dark silhouette against an orange-pink sky. Completely free — just show up. I once took a family there without telling them what they'd see. When the mom spotted Fuji framed by the bridge with Tokyo Tower lit up to the left, she teared up. That's what this view does.
+              Odaiba is an artificial island in Tokyo Bay. Look southwest across the water, to the left of Rainbow Bridge and Tokyo Tower, and on a clear evening Fuji cuts a dark silhouette against an orange-pink sky. Trees and buildings block the view from parts of the beach, so walk along the raised promenade until it opens up. I once took a family there without telling them what they'd see. When the mom spotted Fuji on the horizon, she teared up. That's what this view does.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              You can also see Fuji from the bridge itself. The walkway is free: take the <strong>south route</strong>, because you can't change sides halfway. From November to March it's open 10:00 AM to 6:00 PM, from April to October 9:00 AM to 9:00 PM, with last entry 30 minutes before closing. It closes on the third Monday of the month (the next day if that's a holiday) and in strong wind.
             </p>
 
-            <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 rounded-r-lg p-5 my-8">
-              <p className="font-semibold text-foreground mb-2">⚠️ Skip in 2026: Bunkyo Civic Center</p>
-              <p className="text-foreground leading-relaxed text-sm">
-                Older guides and blog posts recommend the free 25th-floor observatory at Bunkyo Civic Center as Tokyo's best-kept Fuji secret. <strong>Don't make a trip there in 2026.</strong> The Sky View Lounge has been closed for renovation since March 1, 2025, and is not scheduled to reopen until December 2026. If you see this recommended anywhere without a date caveat, the source is out of date.
-              </p>
-            </div>
+            <h3>
+              6. Bunkyo Civic Center (free, reopened)
+            </h3>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              The 25th-floor lounge of the Bunkyo city office is free, needs no booking, and looks out to the west, north and east, with Fuji on the west side. It closed for building work on March 1, 2025 and <strong>reopened on November 30, 2026</strong>, so guides that tell you to skip it are out of date. It's open 9:00 AM to 8:30 PM and closes from December 29 to January 3 and on the third Sunday of May.
+            </p>
+
+            <h3>
+              7. Tokyo Metropolitan Government Building (free)
+            </h3>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              The two decks on the 45th floor in Shinjuku, 202 meters up, are free and close to where many visitors stay. They open at 9:30 AM, with last entry 30 minutes before closing. The south deck usually stays open until 10:00 PM and the north deck until 5:30 PM. The south deck closes on the first and third Tuesdays and the north deck on the second and fourth Mondays. If that Monday or Tuesday is a holiday, the deck closes the next weekday instead.
+            </p>
 
             <h3>
               Bonus: The Shinkansen window trick
@@ -191,14 +231,17 @@ const MountFujiFromTokyo = () => {
               Sunrise: the highest-probability window
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Early morning is, by a meaningful margin, the best time to see Fuji. The air is coolest, humidity hasn't accumulated, and the city hasn't generated its daily load of heat and pollutants. Get to a viewpoint before sunrise and your odds are at their highest. Tokyo's winter sunrise is around 6:30 AM, so you don't need to be extreme about it. Seeing the snowcap catch pink and gold light while the city is still asleep is the image most people remember forever.
+              Early morning is, by a meaningful margin, the best time to see Fuji. The air is coolest, humidity hasn't accumulated, and the city hasn't generated its daily load of heat and pollutants. Tokyo's sunrise is at 6:50 AM on January 1 and 6:11 AM on March 2, so you don't need to be extreme about it. Seeing the snowcap catch pink and gold light while the city is still asleep is the image most people remember forever.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              The catch is that the observation decks above aren't open yet. Sunrise works from a high, west-facing hotel room. For a deck, take the first entry of the day: 9:00 AM at Tokyo Tower and Bunkyo Civic Center, 9:30 AM at the Metropolitan Government Building, and 10:00 AM at Skytree on weekdays.
             </p>
 
             <h3>
               Sunset: Fuji as silhouette
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Sunset works too, though visibility is usually lower than morning. The payoff is aesthetic: on a clear evening, Fuji appears as a dark cone against a glowing sky. You lose the snow detail and the texture of the slopes, but the shape is unforgettable. Odaiba and the Tokyo Gate Bridge area are the standout sunset viewpoints.
+              Sunset works too, though visibility is usually lower than morning. The payoff is aesthetic: on a clear evening, Fuji appears as a dark cone against a glowing sky. You lose the snow detail and the texture of the slopes, but the shape is unforgettable. Odaiba and the Tokyo Gate Bridge area are the standout sunset viewpoints. In winter, come early: the sun sets at 4:38 PM on January 1 and 5:17 PM on February 10.
             </p>
 
             <h3>
@@ -246,7 +289,7 @@ const MountFujiFromTokyo = () => {
               Mt. Fuji Day Trip from Tokyo: Cost & Options Compared
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If seeing Fuji as a distant silhouette isn't enough, you can visit the base in a day trip. The Fuji Five Lakes area (Kawaguchiko) is under two hours from Shinjuku, and Hakone — with arguably the best combined Fuji-and-onsen experience — is about 90 minutes south. Here's how the options compare in 2026, from cheapest DIY to premium guided.
+              If seeing Fuji as a distant silhouette isn't enough, you can visit the base in a day trip. The Fuji Five Lakes area (Kawaguchiko) is under two hours from Shinjuku, and Hakone — with arguably the best combined Fuji-and-onsen experience — is about 90 minutes south. Here's how the options compare, from cheapest DIY to premium guided.
             </p>
 
             <div className="my-8 overflow-x-auto">
@@ -318,22 +361,22 @@ const MountFujiFromTokyo = () => {
               By highway bus (cheapest option)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Highway buses leave from Busta Shinjuku (above the station's New South Exit) and reach Kawaguchiko in about 1 hour 45 minutes for around ¥2,200 — roughly half the train fare. Traffic can stretch weekend trips, but it's still the best-value option for budget-conscious travelers. I explain how to book the Shinjuku–Kawaguchiko bus in my{" "}
+              Highway buses leave from Busta Shinjuku (above the station's New South Exit) and reach Kawaguchiko in about 1 hour 45 minutes for ¥2,200, or ¥2,000 if you book and pay online — roughly half the train fare. Traffic can stretch weekend trips, but it's still the best-value option for budget-conscious travelers. I explain how to book the Shinjuku–Kawaguchiko bus in my{" "}
               <Link to="/logistics#bus-who" className="text-accent hover:underline">trip logistics guide</Link>.
             </p>
 
             <h3>
-              Group bus tour from Tokyo (Viator, JTB)
+              Group bus tour from Tokyo
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               If you want fixed pickup, lunch, and scenic stops without thinking, <GygLink query="Mount Fuji day trip from Tokyo" campaign="mount-fuji-from-tokyo">group bus tours to Mt. Fuji from Tokyo</GygLink> start around $66/person on the big booking platforms and reach $150 for tours with more inclusions. Standard package: Shinjuku or Hamamatsucho pickup, Fuji 5th Station, Lake Kawaguchiko or Oshino Hakkai, sometimes lunch. The trade-offs are groups of 20-45 people, a fixed schedule, and limited English depth. It's the easiest option for first-time visitors who just want to see Fuji and don't care about the cultural layer.
             </p>
 
             <h3>
-              Climbing Fuji in 2026: what changed
+              Climbing Fuji in 2027: what to expect
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you want to climb Mt. Fuji itself: the climbing season is July through September only. In 2024, Yamanashi Prefecture introduced a mandatory reservation system and a ¥2,000 fee on the Yoshida Trail. <strong>In 2025 this was expanded and the fee doubled to ¥4,000</strong>, and now applies to all four trails (Yoshida, Subashiri, Gotemba, Fujinomiya). The Yoshida Trail also caps daily climbers at 4,000; book your entry slot online at fujisan-climb.jp. Trailhead gates are open 3:00 AM to 2:00 PM; overnight access is limited to climbers with confirmed mountain hut reservations. The climb from the 5th Station takes 5-7 hours one way.
+              If you want to climb Mt. Fuji itself, you can only do it in summer. The official climbing site expects the 2027 season to run from early July to early September, and the exact dates and rules come out closer to the time. In 2026 <strong>every climber paid ¥4,000</strong> on all four trails (Yoshida, Subashiri, Gotemba, Fujinomiya). The Yoshida Trail also has a limit of 4,000 climbers a day, not counting people staying in a mountain hut, and you can reserve and pay ahead through fujisan-climb.jp. Between 2:00 PM and 3:00 AM, only climbers with a mountain hut booking can start. The climb from the 5th Station takes 5-7 hours one way.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               For most visitors, climbing isn't necessary. Outside the summer climbing window, the views are actually <em>better</em>: a snow-capped Fuji with no crowds, combined with onsen overlooking the mountain and traditional villages like Oshino Hakkai. Hakone and Kawaguchiko in winter or late autumn are experiences most of my clients find more memorable than the climb itself.
@@ -361,7 +404,7 @@ const MountFujiFromTokyo = () => {
             </ul>
 
             <h3>
-              Cost tiers in 2026
+              Cost tiers
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Three tiers cover the market:
@@ -389,7 +432,7 @@ const MountFujiFromTokyo = () => {
               Private is genuinely worth it when:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-              <li>Your group is 3+ people — per-person cost approaches the group bus tour rate</li>
+              <li>Your group is 4 to 6 people — per-person cost approaches the group bus tour rate</li>
               <li>You want flexibility (weather pivot, custom pace, dietary needs)</li>
               <li>You want cultural context, not just a photo stop</li>
               <li>You don't want to navigate Japanese signage or transfers</li>
@@ -417,7 +460,7 @@ const MountFujiFromTokyo = () => {
               {" "}and we can build a custom plan.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              For the deeper comparison — what private tours actually cost in 2026, what's included, and how OTA bus tours stack up against a licensed-guide private — see my{" "}
+              For the deeper comparison — what private tours actually cost, what's included, and how OTA bus tours stack up against a licensed-guide private — see my{" "}
               <Link to="/blog/private-mount-fuji-tour-2026" className="text-accent hover:underline">
                 Private Mt. Fuji Tour from Tokyo 2026 guide
               </Link>
@@ -442,7 +485,7 @@ const MountFujiFromTokyo = () => {
                   Can you see Mt. Fuji from Tokyo all year round?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Technically yes, but the practical odds swing hard by season. In winter (November-February), you'll see Fuji on roughly 40-60% of days. In summer (June-August), probabilities drop to 10-20%. Humidity is the deciding factor — dry air means a clear view.
+                  Technically yes, but the practical odds swing hard by season. At 9:00 AM from the city hall in Shinjuku, Fuji was visible on about two days in three in December and January over the last ten years, and on about one day in ten from June to August. Humidity is the deciding factor: dry air means a clear view.
                 </p>
               </div>
 
@@ -451,7 +494,7 @@ const MountFujiFromTokyo = () => {
                   What's the best free Fuji viewpoint in Tokyo right now?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  In 2026, my top free pick is the Odaiba waterfront at sunset — specifically the promenade next to Rainbow Bridge. Bunkyo Civic Center's free 25th-floor observatory <em>used to be</em> my answer, but it's closed for renovation until December 2026. If you're reading older guides, skip that one this year.
+                  For a deck, the Bunkyo Civic Center's 25th-floor lounge, which reopened on November 30, 2026 after 21 months of building work. It's free, needs no booking and opens at 9:00 AM. The Tokyo Metropolitan Government Building in Shinjuku is the other free deck, with west-facing windows on the 45th floor. Outdoors, walk the south side of the Rainbow Bridge promenade near sunset.
                 </p>
               </div>
 
@@ -499,11 +542,11 @@ const MountFujiFromTokyo = () => {
                   How much does a Mt. Fuji tour from Tokyo cost?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Group bus tours from Tokyo start around $66/person on the big booking platforms and reach $150 for tours with more inclusions. Small-group experiences (such as Magical Trip) run $76-168/person. Private driver-only tours run roughly $80-100/person for a 4-person group. A private licensed-guide tour via my{" "}
+                  Group bus tours from Tokyo start around $66/person on the big booking platforms and reach $150 for tours with more inclusions. Small-group experiences run $76-168/person. Private driver-only tours run roughly $80-100/person for a 4-person group. A private licensed-guide tour via my{" "}
                   <Link to="/tours/hakone-day-trip" className="text-accent hover:underline">
                     Hakone day trip
                   </Link>
-                  {" "}is ¥80,000/group flat (1-6 people). Premium concierge services start at ¥150,000+/group. Per-person value is best at 3-6 people with a private guide.
+                  {" "}is ¥80,000/group flat (1-6 people). Premium concierge services start at ¥150,000+/group. Per-person value is best at 4-6 people with a private guide.
                 </p>
               </div>
 
@@ -512,7 +555,7 @@ const MountFujiFromTokyo = () => {
                   Is a private Mt. Fuji tour from Tokyo worth the cost?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  It depends on your group size. For 1-2 people, a group bus tour or DIY trip with the Fuji Excursion train (¥4,200 each way) is usually better value. For 3+ people, a private licensed-guide tour matches the per-person cost of bus tours while giving you weather flexibility, cultural depth, and custom routing — and one guide who can read the morning forecast and pivot if Fuji is hidden. For first-time visitors who want comfort and don't want to think about logistics, private wins regardless of group size.
+                  It depends on your group size. For 1-3 people, a group bus tour or DIY trip with the Fuji Excursion train (¥4,200 each way) is usually better value. With 4-6 people, the per-person cost of a private licensed-guide tour comes close to a bus tour while giving you weather flexibility, cultural depth, and custom routing — and one guide who can read the morning forecast and pivot if Fuji is hidden. For first-time visitors who want comfort and don't want to think about logistics, private wins regardless of group size.
                 </p>
               </div>
 
@@ -530,7 +573,7 @@ const MountFujiFromTokyo = () => {
                   Mt. Fuji bus tour vs private tour — which should I choose?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Group bus tour ($66-150/person, 20-45 people): Lowest cost, fixed itinerary, limited English depth, fast-paced photo stops. Best for solo or couple travelers on a budget. Private tour (¥80,000+/group, 1-6 people): Custom routing, weather-adaptive, cultural context, no language barrier. Per-person cost matches a group bus tour at 4-6 people. Choose bus if budget is the constraint and English depth isn't critical. Choose private if you have a small group, want flexibility, or value the licensed-guide experience.
+                  Group bus tour ($66-150/person, 20-45 people): Lowest cost, fixed itinerary, limited English depth, fast-paced photo stops. Best for solo or couple travelers on a budget. Private tour (¥80,000+/group, 1-6 people): Custom routing, weather-adaptive, cultural context, no language barrier. Per-person cost comes close to a group bus tour at 4-6 people. Choose bus if budget is the constraint and English depth isn't critical. Choose private if you have a small group, want flexibility, or value the licensed-guide experience.
                 </p>
               </div>
             </div>
@@ -569,14 +612,14 @@ const MountFujiFromTokyo = () => {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "BlogPosting",
-            "headline": "Can You See Mt. Fuji from Tokyo? A Guide's 2026 Answer",
-            "description": "Yes — 40-60% of winter days. A licensed Tokyo guide reveals 5 viewpoints that work in 2026, monthly visibility data, and the free spot currently closed.",
+            "headline": "Can You See Mt. Fuji from Tokyo? A Licensed Guide's 2027 Answer",
+            "description": "Yes, on 2 out of 3 mornings in December and January. A licensed Tokyo guide shares the city's records by month, 7 viewpoints and the free deck that has just reopened.",
             "author": {
               "@type": "Person",
               "name": "Manabu",
             },
             "datePublished": "2026-04-23",
-            "dateModified": "2026-12-28",
+            "dateModified": "2027-01-01",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -603,15 +646,15 @@ const MountFujiFromTokyo = () => {
                 name: "Can you see Mt. Fuji from Tokyo all year round?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Technically yes, but seasonal odds vary sharply. November-February: 40-60% of days. March-April: ~30%. May-September: 10-20%. October: 25-35%. Dry winter air produces the clearest views.",
+                  text: "Technically yes, but the practical odds swing hard by season. At 9:00 AM from the city hall in Shinjuku, Fuji was visible on about two days in three in December and January over the last ten years, and on about one day in ten from June to August. Humidity is the deciding factor: dry air means a clear view.",
                 },
               },
               {
                 "@type": "Question",
-                name: "What's the best free Fuji viewpoint in Tokyo in 2026?",
+                name: "What's the best free Fuji viewpoint in Tokyo right now?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "The Odaiba waterfront at sunset — specifically the promenade next to Rainbow Bridge. Bunkyo Civic Center's free 25th-floor observatory was a popular pick but is closed for renovation until December 2026.",
+                  text: "For a deck, the Bunkyo Civic Center's 25th-floor lounge, which reopened on November 30, 2026 after 21 months of building work. It's free, needs no booking and opens at 9:00 AM. The Tokyo Metropolitan Government Building in Shinjuku is the other free deck, with west-facing windows on the 45th floor. Outdoors, walk the south side of the Rainbow Bridge promenade near sunset.",
                 },
               },
               {
@@ -651,7 +694,7 @@ const MountFujiFromTokyo = () => {
                 name: "Is a private Mt. Fuji tour from Tokyo worth the cost?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "For 1-2 people, a group bus tour or DIY Fuji Excursion train trip is usually better value. For 3+ people, a private licensed-guide tour matches the per-person cost of bus tours while adding weather flexibility, cultural depth, and custom routing.",
+                  text: "For 1-3 people, a group bus tour or DIY Fuji Excursion train trip is usually better value. With 4-6 people, the per-person cost of a private licensed-guide tour comes close to a bus tour while adding weather flexibility, cultural depth, and custom routing.",
                 },
               },
               {
@@ -667,7 +710,7 @@ const MountFujiFromTokyo = () => {
                 name: "Mt. Fuji bus tour vs private tour — which should I choose?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Bus tour ($66-150/person, 20-45 people): lowest cost, fixed itinerary, limited English depth. Best for solo or couple budget travelers. Private tour (¥80,000+/group, 1-6 people): custom routing, weather-adaptive, cultural context. Per-person cost matches bus tour at 4-6 people.",
+                  text: "Bus tour ($66-150/person, 20-45 people): lowest cost, fixed itinerary, limited English depth. Best for solo or couple budget travelers. Private tour (¥80,000+/group, 1-6 people): custom routing, weather-adaptive, cultural context. Per-person cost comes close to a bus tour at 4-6 people.",
                 },
               },
             ],

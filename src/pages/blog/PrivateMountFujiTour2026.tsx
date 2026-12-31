@@ -4,6 +4,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
 
@@ -33,7 +34,7 @@ const PrivateMountFujiTour2026 = () => {
           eyebrow="Booking Guide · Private Tours"
           title="Private Mt. Fuji Tour from Tokyo 2026: A Licensed Guide's Guide"
           subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who runs private Mt. Fuji day trips from Tokyo year-round."
-          date="December 2026"
+          date="January 2027"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -109,7 +110,8 @@ const PrivateMountFujiTour2026 = () => {
                   Most travelers default to one of two options when they search "Mt. Fuji from Tokyo": a group bus tour booked on one of the big booking platforms, or a DIY day trip on the Fuji Excursion train. Both are valid. A private tour solves a specific problem those two don't — the problem of <strong className="text-foreground">one chance, bad weather, and a group whose pace you can't control</strong>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Mt. Fuji is famously visible <span className="hl-gold">only about 40–60% of winter days, dropping to 10–20% in summer</span>. On a group bus tour, you're locked into one route and one set of photo stops. If the cloud cover sits on the summit at the planned viewpoint, you get the photo of a missing mountain. With a private guide, the morning weather check changes the route — Hakone instead of Kawaguchiko, an inland viewpoint instead of a lake stop, or a clean pivot to onsen and town walking if the day is a wash.
+                  From central Tokyo, Mt. Fuji is visible <span className="hl-gold">on about two mornings in three in December and January, but only about one in ten from June to August</span>, according to the{" "}
+                  <Link to="/blog/mount-fuji-from-tokyo" className="text-accent hover:underline">city's ten-year records</Link>. On a group bus tour, you're locked into one route and one set of photo stops. If the cloud cover sits on the summit at the planned viewpoint, you get the photo of a missing mountain. With a private guide, the morning weather check changes the route — Hakone instead of Kawaguchiko, an inland viewpoint instead of a lake stop, or a clean pivot to onsen and town walking if the day is a wash.
                 </p>
 
                 <div className="choice-grid">
@@ -268,6 +270,7 @@ const PrivateMountFujiTour2026 = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Stops:</strong> Owakudani (active volcanic crater on the ropeway), Lake Ashi pirate ship to Moto-Hakone, Hakone Shrine red torii in the lake, Hakone Open-Air Museum or onsen if time. Fuji views from Lake Ashi and the ropeway midpoint on a clear day.
                 </p>
+                <HakoneRopewayNotice />
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Why pick it:</strong> The most reliable route for first-time visitors. Cultural depth (shrine, onsen town, hot springs history) plus the volcanic landscape plus Fuji views in one day. Works year-round; no climbing season restrictions.
                 </p>
@@ -452,14 +455,14 @@ const PrivateMountFujiTour2026 = () => {
                   When to book and the weather contingency
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Mt. Fuji visibility is the single biggest variable on this day. Picking the right month moves your odds from 10% to 60%; picking the right time of day, from average to clean. The pattern, simplified:
+                  Mt. Fuji visibility is the single biggest variable on this day. Picking the right month moves your odds from 10% to 60%; picking the right time of day, from average to clean. The percentages below are the share of mornings when Fuji was visible from central Tokyo over the last ten years. The pattern, simplified:
                 </p>
 
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong className="text-foreground">November to February:</strong> Best months. Dry winter air, ~40–60% of days deliver clear views. Cold mornings, no climbing access.</li>
-                  <li><strong className="text-foreground">March–April:</strong> Cherry blossoms around Kawaguchiko in early-mid April. Visibility drops to ~30% of days.</li>
-                  <li><strong className="text-foreground">May–June:</strong> Pre-rainy season; lavender at Oishi Park late June. Visibility ~20%.</li>
-                  <li><strong className="text-foreground">July–September:</strong> Climbing season opens (Yoshida Trail <strong>July 1 – September 10</strong> in 2026). Visibility drops to ~10–20%. Humidity and afternoon clouds dominate.</li>
+                  <li><strong className="text-foreground">November to February:</strong> Best months. Dry winter air, 44–66% of mornings. Cold mornings, no climbing access.</li>
+                  <li><strong className="text-foreground">March–April:</strong> Cherry blossoms around Kawaguchiko in early-mid April. Visibility drops to 22–29%.</li>
+                  <li><strong className="text-foreground">May–June:</strong> Pre-rainy season; lavender at Oishi Park late June. Visibility 23% in May, 11% in June.</li>
+                  <li><strong className="text-foreground">July–September:</strong> Climbing season opens (Yoshida Trail <strong>July 1 – September 10</strong> in 2026). Visibility is at its lowest, 9–14%. Humidity and afternoon clouds dominate.</li>
                   <li><strong className="text-foreground">October:</strong> Autumn leaves around the lakes, visibility climbing back up. The shoulder sweet spot if dates are flexible.</li>
                 </ul>
 

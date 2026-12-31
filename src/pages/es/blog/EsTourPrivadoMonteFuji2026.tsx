@@ -5,6 +5,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
 
@@ -34,7 +35,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
           eyebrow="Guía de Reserva · Tours Privados"
           title="Tour Privado al Monte Fuji desde Tokio 2026: Guía de un Guía Oficial"
           subtitle="Escrito por Manabu, Guía Intérprete Oficial Nacional (全国通訳案内士) que organiza tours privados de día completo al Monte Fuji desde Tokio durante todo el año."
-          date="diciembre de 2026"
+          date="enero de 2027"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -110,7 +111,8 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   La mayoría de viajeros se queda con una de dos opciones cuando busca "Monte Fuji desde Tokio": un autobús de grupo reservado en una de las grandes plataformas o un viaje por libre con el tren Fuji Excursion. Ambos son válidos. Un tour privado resuelve un problema concreto que ninguna de las otras dos resuelve — el problema de <strong className="text-foreground">una sola oportunidad, mal tiempo, y un grupo cuyo ritmo no puedes controlar</strong>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El Monte Fuji es famosamente visible <span className="hl-gold">solo el 40–60% de los días de invierno, bajando al 10–20% en verano</span>. En un autobús de grupo, estás atrapado en una ruta y unas paradas fotográficas fijas. Si las nubes se asientan sobre la cumbre en el mirador previsto, te llevas a casa la foto de una montaña que no aparece. Con un guía privado, la comprobación matinal del clima cambia la ruta — Hakone en lugar de Kawaguchiko, un mirador interior en lugar de uno junto al lago, o un giro limpio hacia el onsen y un pueblo a pie si el día está perdido.
+                  Desde el centro de Tokio, el Monte Fuji se ve <span className="hl-gold">unas dos de cada tres mañanas en diciembre y enero, pero solo una de cada diez entre junio y agosto</span>, según los{" "}
+                  <Link to="/es/blog/monte-fuji-se-ve-desde-tokio" className="text-accent hover:underline">registros de diez años del gobierno de Tokio</Link>. En un autobús de grupo, estás atrapado en una ruta y unas paradas fotográficas fijas. Si las nubes se asientan sobre la cumbre en el mirador previsto, te llevas a casa la foto de una montaña que no aparece. Con un guía privado, la comprobación matinal del clima cambia la ruta — Hakone en lugar de Kawaguchiko, un mirador interior en lugar de uno junto al lago, o un giro limpio hacia el onsen y un pueblo a pie si el día está perdido.
                 </p>
 
                 <div className="choice-grid">
@@ -269,6 +271,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Paradas:</strong> Owakudani (cráter volcánico activo en el teleférico), barco pirata del Lago Ashi a Moto-Hakone, torii rojo del Santuario de Hakone dentro del lago, Museo al Aire Libre de Hakone u onsen si queda tiempo. Vistas del Fuji desde el Lago Ashi y desde el punto intermedio del teleférico en días despejados.
                 </p>
+                <HakoneRopewayNotice lang="es" />
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Por qué elegirla:</strong> La ruta más fiable para quienes visitan Japón por primera vez. Profundidad cultural (santuario, pueblo de aguas termales, historia de los onsen) más paisaje volcánico más vistas del Fuji en un solo día. Funciona todo el año; sin restricciones de temporada de ascenso.
                 </p>
@@ -453,14 +456,14 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   Cuándo reservar y plan B si el clima falla
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  La visibilidad del Monte Fuji es la mayor variable de este día. Elegir el mes correcto sube tus probabilidades del 10% al 60%; elegir la hora del día acertada las pasa de medias a nítidas. El patrón, simplificado:
+                  La visibilidad del Monte Fuji es la mayor variable de este día. Elegir el mes correcto sube tus probabilidades del 10% al 60%; elegir la hora del día acertada las pasa de medias a nítidas. Los porcentajes de abajo indican en cuántas mañanas se vio el Fuji desde el centro de Tokio durante los últimos diez años. El patrón, simplificado:
                 </p>
 
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
-                  <li><strong className="text-foreground">Noviembre a febrero:</strong> Mejores meses. Aire seco invernal, ~40–60% de los días con vistas claras. Mañanas frías, sin acceso para ascender.</li>
-                  <li><strong className="text-foreground">Marzo–abril:</strong> Cerezos en flor alrededor de Kawaguchiko a principios y mediados de abril. La visibilidad baja al ~30% de los días.</li>
-                  <li><strong className="text-foreground">Mayo–junio:</strong> Pretemporada de lluvias; lavanda en el Parque Oishi a finales de junio. Visibilidad ~20%.</li>
-                  <li><strong className="text-foreground">Julio–septiembre:</strong> Se abre la temporada de ascenso (Sendero Yoshida <strong>1 de julio – 10 de septiembre</strong> en 2026). La visibilidad baja al ~10–20%. Humedad y nubes vespertinas dominan.</li>
+                  <li><strong className="text-foreground">Noviembre a febrero:</strong> Mejores meses. Aire seco invernal, entre el 44 % y el 66 % de las mañanas. Mañanas frías, sin acceso para ascender.</li>
+                  <li><strong className="text-foreground">Marzo–abril:</strong> Cerezos en flor alrededor de Kawaguchiko a principios y mediados de abril. La visibilidad baja a entre el 22 % y el 29 %.</li>
+                  <li><strong className="text-foreground">Mayo–junio:</strong> Pretemporada de lluvias; lavanda en el Parque Oishi a finales de junio. Visibilidad del 23 % en mayo y del 11 % en junio.</li>
+                  <li><strong className="text-foreground">Julio–septiembre:</strong> Se abre la temporada de ascenso (Sendero Yoshida <strong>1 de julio – 10 de septiembre</strong> en 2026). La visibilidad está en su punto más bajo, entre el 9 % y el 14 %. Humedad y nubes vespertinas dominan.</li>
                   <li><strong className="text-foreground">Octubre:</strong> Hojas otoñales alrededor de los lagos, visibilidad recuperándose. El punto dulce de la temporada media si las fechas son flexibles.</li>
                 </ul>
 
