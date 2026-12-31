@@ -284,7 +284,7 @@ const blogPosts: BlogPost[] = [
     slug: "kawagoe-day-trip-from-tokyo",
     title: "Kawagoe Day Trip from Tokyo: Little Edo Guide",
     description:
-      "Kawagoe is 30 minutes from Tokyo and looks like feudal Japan. A licensed guide explains what to see, what to skip, and how to get the most out of one day.",
+      "Kawagoe is 30 minutes from Ikebukuro and looks like old Japan. A licensed guide explains what to see, what to skip, and how to get the most out of one day.",
     date: "March 7, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Day Trips from Tokyo",

@@ -119,7 +119,7 @@ const EsMejoresExcursionesDesdeTokio = () => {
                 <figure className="my-6">
                   <img
                     src="/images/blog/kawagoe-kurazukuri-hero.webp"
-                    alt="Calle Kurazukuri en Kawagoe — almacenes de mercaderes del período Edo"
+                    alt="Calle Kurazukuri en Kawagoe — almacenes de mercaderes, la mayoría de la era Meiji"
                     className="w-full h-[360px] object-cover rounded-lg shadow-md"
                     loading="lazy"
                     width={800}

@@ -221,7 +221,8 @@ const EsTokioEnFebrero = () => {
                   En febrero no hay gran torneo de sumo en Tokio. Según el calendario de la Asociación Japonesa de Sumo, el siguiente es en Osaka, del 14 al 28 de marzo de 2027, y el próximo en Tokio es del 9 al 23 de mayo. Mi{" "}
                   <Link to="/es/blog/sumo-tokio" className="text-accent hover:underline">guía del sumo en Tokio</Link>
                   {" "}explica los boletos y qué más puedes ver en Ryogoku. Y si tu viaje empieza a finales de enero, mira también mi guía de{" "}
-                  <Link to="/es/blog/tokio-en-enero" className="text-accent hover:underline">Tokio en enero</Link>.
+                  <Link to="/es/blog/tokio-en-enero" className="text-accent hover:underline">Tokio en enero</Link>; si estás comparando fechas de primavera, la de{" "}
+                  <Link to="/es/blog/tokio-en-abril" className="text-accent hover:underline">Tokio en abril</Link>.
                 </p>
 
                 <InlineCTAEs
