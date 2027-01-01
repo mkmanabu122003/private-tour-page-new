@@ -264,7 +264,7 @@ const TokyoSkytreeVsTokyoTower = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Sources, checked December 20 to 25, 2026: Tokyo Skytree official website (tickets and prices, variable pricing announcement of September 5, 2025, FAQ, opening hours calendar, New Year hours, access by public transport); Tokyo Tower official website (fees and business hours, access by train and subway) and its official ticket site's staff columns of November 19 and December 4, 2026. Prices include tax and can change, so check the official pages before you go.
+                  Sources, checked December 20 to 25, 2026: Tokyo Skytree official website (tickets and prices, variable pricing announcement of September 5, 2025, FAQ, opening hours calendar, access by public transport); Tokyo Tower official website (fees and business hours, access by train and subway) and its official ticket site's staff columns of November 19 and December 4, 2026. Prices include tax and can change, so check the official pages before you go.
                 </p>
 
                 <div className="mt-12">

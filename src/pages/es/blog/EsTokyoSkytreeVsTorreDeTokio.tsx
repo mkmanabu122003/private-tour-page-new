@@ -264,7 +264,7 @@ const EsTokyoSkytreeVsTorreDeTokio = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Última actualización: diciembre de 2026. Fuentes oficiales, revisadas entre el 20 y el 25 de diciembre de 2026: Tokyo Skytree (entradas y precios, anuncio de precios variables del 5 de septiembre de 2025, preguntas frecuentes, calendario de horarios de diciembre y enero, horario especial de fin de año, acceso); Torre de Tokio (tarifas y horarios, acceso) y las columnas del personal en su sitio oficial de entradas, del 19 de noviembre y el 4 de diciembre de 2026. Los precios incluyen impuestos y pueden cambiar, así que revisa las páginas oficiales antes de ir.
+                  Última actualización: diciembre de 2026. Fuentes oficiales, revisadas entre el 20 y el 25 de diciembre de 2026: Tokyo Skytree (entradas y precios, anuncio de precios variables del 5 de septiembre de 2025, preguntas frecuentes, calendario de horarios de diciembre y enero, acceso); Torre de Tokio (tarifas y horarios, acceso) y las columnas del personal en su sitio oficial de entradas, del 19 de noviembre y el 4 de diciembre de 2026. Los precios incluyen impuestos y pueden cambiar, así que revisa las páginas oficiales antes de ir.
                 </p>
 
                 <div className="mt-12">

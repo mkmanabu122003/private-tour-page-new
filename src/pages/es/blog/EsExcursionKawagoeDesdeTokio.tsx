@@ -58,7 +58,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
         eyebrow="Guías de Excursiones"
         title="Kawagoe desde Tokio: La Pequeña Edo Que la Mayoría de Turistas No Conoce"
         subtitle="Escrito por Manabu, Guía-Intérprete con Licencia Nacional del Gobierno de Japón (全国通訳案内士) con más de 500 tours privados completados."
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />

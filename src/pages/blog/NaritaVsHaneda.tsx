@@ -281,7 +281,7 @@ const NaritaVsHaneda = () => {
               1. Keikyu Airport Line (fastest to Shinagawa and beyond)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The Keikyu Line reaches <strong className="text-foreground">Shinagawa in as little as 11 minutes</strong> (about 20 on slower trains) for <strong className="text-foreground">¥327</strong> with an IC card. From Shinagawa, transfer to the JR Yamanote Line or the Shinkansen. In normal service, many trains continue onto the Toei Asakusa Line, reaching Shimbashi, Nihombashi and Asakusa without a transfer, which is a useful quirk if your hotel is on that line. See the notice at the top of this page for the current suspension.
+              The Keikyu Line reaches <strong className="text-foreground">Shinagawa in as little as 11 minutes</strong> (about 20 on slower trains) for <strong className="text-foreground">¥327</strong> with an IC card. From Shinagawa, transfer to the JR Yamanote Line or the Shinkansen. Many trains continue onto the Toei Asakusa Line, reaching Shimbashi, Nihombashi and Asakusa without a transfer, which is a useful quirk if your hotel is on that line.
             </p>
 
             <h3>
@@ -352,7 +352,7 @@ const NaritaVsHaneda = () => {
               "Haneda is closer, so always Haneda" is good advice with one real exception: when you're staying in the northeast corner of central Tokyo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Staying in Ueno, Nippori or Asakusa?</strong> The Skyliner runs straight to Nippori and Ueno, with a reserved seat, a place for your suitcase and no change of trains. Asakusa is a few minutes from Ueno on the Ginza Line, and in normal service Keisei's slower Access Express goes direct to Asakusa for ¥1,290.
+              <strong className="text-foreground">Staying in Ueno, Nippori or Asakusa?</strong> The Skyliner runs straight to Nippori and Ueno, with a reserved seat, a place for your suitcase and no change of trains. Asakusa is a few minutes from Ueno on the Ginza Line, and Keisei's slower Access Express goes direct to Asakusa for ¥1,290.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               From Haneda to Ueno, you take the Monorail and change to the Yamanote or Keihin-Tohoku Line at Hamamatsucho. It's still shorter and much cheaper (<strong className="text-foreground">¥519 plus a short JR ride, against ¥2,470</strong>), but you'll be moving your bags between trains.
