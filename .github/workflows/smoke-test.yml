@@ -9,8 +9,8 @@ jobs:
   smoke-test:
     runs-on: ubuntu-latest
     steps:
-      - name: Wait for Netlify deploy
-        run: sleep 90
+      - name: Wait for the Cloudflare build and deploy
+        run: sleep 240
 
       - name: Smoke test critical endpoints
         env:
@@ -67,7 +67,7 @@ jobs:
               fail=1
               return
             fi
-            # Netlify returns absolute URLs; normalize to path for comparison.
+            # The Worker returns absolute URLs; normalize to path for comparison.
             local loc_path="${location#https://tanuki-tabi-travel.com}"
             loc_path="${loc_path%%\?*}"
             if [ "$loc_path" = "$path" ]; then

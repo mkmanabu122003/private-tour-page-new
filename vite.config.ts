@@ -1,10 +1,10 @@
-import { defineConfig, loadEnv, type Plugin } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
 
-// reCAPTCHA site key for the inquiry form. Netlify's custom-reCAPTCHA
-// integration names it SITE_RECAPTCHA_KEY, which is outside envPrefix (the
+// reCAPTCHA site key for the inquiry form. It is a build variable named
+// SITE_RECAPTCHA_KEY, which is outside envPrefix (the
 // matching SITE_RECAPTCHA_SECRET must never reach the client), so the key alone
 // is inlined explicitly. PUBLIC_RECAPTCHA_SITE_KEY is the local-dev spelling.
 // See src/lib/recaptcha.ts for the full picture.
@@ -17,32 +17,6 @@ function readRecaptchaSiteKey(mode: string): string {
     "";
   const key = raw.trim();
   return key.startsWith("TODO_") ? "" : key;
-}
-
-// Netlify reads the hidden detection forms in index.html at build time. When
-// a site key is configured they must carry data-netlify-recaptcha="true" so
-// Netlify verifies g-recaptcha-response on every POST; when it is not, the
-// attribute must be absent or Netlify would reject every real inquiry.
-function netlifyRecaptchaFlag(enabled: boolean): Plugin {
-  return {
-    name: "tanuki-netlify-recaptcha-flag",
-    transformIndexHtml(html) {
-      if (!enabled) return html;
-      const pattern =
-        /<form name="(contact|contact-es)" netlify netlify-honeypot="bot-field" hidden>/g;
-      let replaced = 0;
-      const out = html.replace(pattern, (_m, name: string) => {
-        replaced += 1;
-        return `<form name="${name}" netlify netlify-honeypot="bot-field" data-netlify-recaptcha="true" hidden>`;
-      });
-      if (replaced !== 2) {
-        throw new Error(
-          `netlifyRecaptchaFlag: expected 2 hidden Netlify forms in index.html, found ${replaced}`,
-        );
-      }
-      return out;
-    },
-  };
 }
 
 // https://vitejs.dev/config/
@@ -59,7 +33,6 @@ export default defineConfig(({ mode, isSsrBuild }) => {
     },
     plugins: [
       react(),
-      netlifyRecaptchaFlag(Boolean(recaptchaSiteKey)),
       mode === "development" && componentTagger(),
     ].filter(Boolean),
     resolve: {

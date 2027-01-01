@@ -6,12 +6,9 @@
 // — which the downstream AI Reply Copilot then read as a single customer's
 // history.
 //
-// The Netlify built-in email notification is configured in the site's
-// submission_created hook with the template
-//   [Tanuki Inquiry] %{submissionId} | %{formName}
-// and this helper resolves to the same string, so the Netlify notification and
-// the Resend admin copy for one submission share a thread and never join
-// another submission's.
+// The format is unchanged since the Netlify days, so mail filters and the
+// Copilot keep working:
+//   [Tanuki Inquiry] <submission id> | <form name>
 //
 // Only the submission id and the form name reach the subject. Nothing the
 // visitor typed is interpolated here.
@@ -19,8 +16,8 @@
 const SUBJECT_PREFIX = "[Tanuki Inquiry]";
 
 /**
- * @param {string} submissionId Netlify submission id (payload.id)
- * @param {string} formName     Netlify form name ("contact" / "contact-es")
+ * @param {string} submissionId submission id
+ * @param {string} formName     form name ("contact" / "contact-es")
  * @returns {string}
  */
 function buildNotificationSubject(submissionId, formName) {
@@ -36,7 +33,7 @@ function sanitizeToken(value) {
   return value.trim().replace(/[^A-Za-z0-9._-]/g, "").slice(0, 64);
 }
 
-// Netlify always sends payload.id, but a notification with a colliding subject
+// The Worker always passes an id, but a notification with a colliding subject
 // is worse than one with a synthetic id, so never fall back to a constant.
 function fallbackId() {
   return `no-id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;

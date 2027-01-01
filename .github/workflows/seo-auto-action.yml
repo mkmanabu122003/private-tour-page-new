@@ -130,7 +130,7 @@ jobs:
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 title: context.payload.issue.title.replace('[SEO Auto]', '[SEO PR]'),
-                body: `## Auto-generated PR\n\nImplements #${issueNumber}\n\n**Please review the changes before merging.**\n\nAfter merging, Netlify will auto-deploy.`,
+                body: `## Auto-generated PR\n\nImplements #${issueNumber}\n\n**Please review the changes before merging.**\n\nAfter merging, Cloudflare will auto-deploy.`,
                 head: branch,
                 base: 'main'
               });

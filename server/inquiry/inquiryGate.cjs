@@ -1,20 +1,19 @@
 // Server-side gate for contact form submissions.
 //
 // The inquiry form enforces its own rules in the browser (required fields,
-// email type, adults 1-20), but Netlify Forms accepts any POST to "/" that
-// carries a known form-name. On 2026-09-16 an automated SQL-injection scanner
+// email type, adults 1-20), but anyone can POST to "/" with
+// a known form-name. On 2026-09-16 an automated SQL-injection scanner
 // sent ~45 submissions in 40 seconds with payloads such as
 //   ' ORDER BY 1000-- -
 //   ) AND (1361740536=1361740536'
 // in the name field and every other field empty. The honeypot cannot catch a
-// client that leaves the honeypot empty, and Akismet let them through, so each
+// client that leaves the honeypot empty, so each
 // one reached Slack and Resend.
 //
 // This module decides whether a submission looks like it came from the real
-// form. It only guards the fan-out (auto-reply, admin copy, Slack, staging
-// lead). Netlify still stores the submission and still sends its own built-in
-// notification, so a rejected one is never lost: it can be read in the Netlify
-// Forms dashboard.
+// form. It only guards the fan-out (notification, auto-reply, Slack). A
+// rejected submission is still stored in D1 with its reject_reason, and the
+// visitor sees an error with the email address instead of a thank-you page.
 //
 // Bias toward accepting. A lost customer inquiry costs far more than one spam
 // notification, so a submission is rejected only when it plainly cannot have
@@ -47,7 +46,7 @@ function str(value) {
 }
 
 /**
- * @param {Record<string, unknown>} data Netlify payload.data
+ * @param {Record<string, unknown>} data submitted fields
  * @returns {{ ok: true } | { ok: false, reason: string }}
  */
 function assessSubmission(data) {

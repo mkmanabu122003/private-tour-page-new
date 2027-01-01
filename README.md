@@ -1,73 +1,63 @@
-# Welcome to your Lovable project
+# Tanuki Tabi Travel
 
-## Project info
+Website of Tanuki Tabi Travel (https://tanuki-tabi-travel.com), English and Spanish.
+Vite + React + TypeScript + Tailwind CSS. Every route is prerendered to HTML.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
-
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Develop
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm ci
+npm run dev        # site only, http://localhost:8080
+npm test           # unit tests, including the Worker
+npm run build      # client build + prerender into dist/
+npm run check:worker
 ```
 
-**Edit a file directly in GitHub**
+To run the site the way production does, including redirects and the inquiry form:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```sh
+npm run build && npm run cf:dev
+```
 
-**Use GitHub Codespaces**
+Mails are not really sent locally. Put test values for the secrets in `.dev.vars` if needed.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Browser tests: `PLAYWRIGHT_BASE_URL=<url> npm run test:e2e`.
 
-## What technologies are used for this project?
+## Hosting
 
-This project is built with:
+Cloudflare Workers, since 2027-01-01 (before that, Netlify).
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- `wrangler.jsonc`: configuration. `worker/`: redirects and the inquiry form.
+- `server/inquiry/`: spam gate, mail subject, customer auto-reply and its prices.
+- Pushing to `main` builds and deploys. Build command `npm run build`, deploy command
+  `npm run cf:deploy`.
+- Retired URLs: add them to `worker/redirects.json`. The target must be the final URL.
 
-## How can I deploy this project?
+### Settings in the Cloudflare dashboard
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+This repository is public, so none of these values belong in it.
 
-## Can I connect a custom domain to my Lovable project?
+| Name | Kind | Needed for |
+| --- | --- | --- |
+| `NOTIFY_TO` | Worker secret | Owner notification. Must be a verified destination address |
+| `RESEND_API_KEY` | Worker secret | Auto-reply to the customer. Off while unset |
+| `SITE_RECAPTCHA_SECRET` | Worker secret | reCAPTCHA check. Off unless both are set |
+| `SITE_RECAPTCHA_KEY` | Build variable | reCAPTCHA widget |
+| `SLACK_WEBHOOK_URL` | Worker secret | Slack message, optional |
+| `PUBLIC_WHATSAPP_NUMBER`, `VITE_PUBLIC_WHATSAPP_NUMBER` | Build variable | WhatsApp button, optional |
 
-Yes, you can!
+### Inquiries
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+A submission is stored in the D1 database `tanuki-inquiries` first, then the owner is notified and
+the customer gets the auto-reply. Failed deliveries are retried every 30 minutes for a day.
+Rejected submissions stay in the table with a `reject_reason`. To look at recent ones, use the
+database's Console in the dashboard:
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+```sql
+SELECT created_at, form_name, name, email, reject_reason, notify_status, reply_status, last_error
+FROM inquiries ORDER BY created_at DESC LIMIT 20;
+```
+
+DNS records and how to go back: `docs/dns-records.md`.
+
+`netlify.toml` and `netlify/` are kept only until the move has settled.

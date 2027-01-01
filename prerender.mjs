@@ -51,7 +51,7 @@ function deriveRoutes() {
   if (goSlugs.length === 0) {
     throw new Error(
       "prerender: no affiliate slugs found in src/lib/affiliates.ts — " +
-        "/go/{slug} pages would 404 on Netlify."
+        "/go/{slug} pages would 404 in production."
     );
   }
   const goRoutes = goSlugs.map((slug) => `/go/${slug}`);

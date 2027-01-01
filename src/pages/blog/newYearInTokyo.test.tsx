@@ -5,7 +5,7 @@ import { render } from "@/entry-server";
 
 // Renders this article through the same entry point the prerender
 // step uses, so a page that fails to render (or falls through to the 404
-// page) fails CI instead of breaking the Netlify build.
+// page) fails CI instead of breaking the deploy build.
 const NOT_FOUND = ["Oops! Page not found", "Tour not found"];
 
 const renderPage = (url: string) => {

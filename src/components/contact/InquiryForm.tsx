@@ -228,9 +228,6 @@ export const InquiryForm = ({ lang, initialTour = "" }: InquiryFormProps) => {
     <form
       name={formName}
       method="POST"
-      data-netlify="true"
-      data-netlify-honeypot="bot-field"
-      data-netlify-recaptcha={recaptchaSiteKey ? "true" : undefined}
       onSubmit={handleSubmit}
       className="jh-form space-y-6"
     >

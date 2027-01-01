@@ -7,7 +7,7 @@ import {
 } from "./inquiryForm";
 
 describe("composeGroupSize", () => {
-  it("joins adults and children into the hidden Netlify field value", () => {
+  it("joins adults and children into the hidden groupSize field value", () => {
     expect(composeGroupSize("2", "1")).toBe("2 adults, 1 children");
   });
 

@@ -24,7 +24,7 @@ Google Sheetsと連携し、毎朝自動でSEOデータを収集・分析・ア�
     ↓
 [7] Claude Code: 実装 → 新ブランチ → PR作成
     ↓
-[8] PRを確認 → マージ → Netlifyが自動デプロイ
+[8] PRを確認 → マージ → Cloudflareが自動デプロイ
 ```
 
 ## ファイル構成
@@ -84,7 +84,7 @@ Configシートに以下の値を入力:
 3. Actionsシートで承認するものにチェック
 4. メニュー → 「承認済みアクションを実行」
 5. GitHub Issueが自動作成 → Claude Codeが実装 → PR作成
-6. GitHubでPRを確認 → マージ → Netlifyが自動デプロイ
+6. GitHubでPRを確認 → マージ → Cloudflareが自動デプロイ
 
 **所要時間**: 朝5分（メール確認＋承認）+ PRレビュー5分
 

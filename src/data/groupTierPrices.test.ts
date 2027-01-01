@@ -9,7 +9,7 @@ const IDS = Object.keys(GROUP_TIER_PRICES) as TieredTourId[];
 function runCatalog(expr: string): string {
   return execFileSync(
     "node",
-    ["-e", `const c=require("./netlify/functions/tourCatalog.cjs"); process.stdout.write(String(${expr}))`],
+    ["-e", `const c=require("./server/inquiry/tourCatalog.cjs"); process.stdout.write(String(${expr}))`],
     { encoding: "utf8", cwd: process.cwd() },
   );
 }
@@ -71,8 +71,8 @@ describe("food-included tours priced by group size", () => {
     expect(runCatalog(`c.formatAutoReplyTierPrice("asakusa", "2 adults", "en")`)).toBe("undefined");
   });
 
-  it("submission-created uses the tiered lines for food-included tours", () => {
-    const src = readFileSync("netlify/functions/submission-created.js", "utf8");
+  it("autoReply uses the tiered lines for food-included tours", () => {
+    const src = readFileSync("server/inquiry/autoReply.cjs", "utf8");
     expect(src).toContain("formatAutoReplyTierPrice");
     expect(src).toContain("isTieredTour(tourType)");
   });
