@@ -30,7 +30,7 @@ const EsExcursionNikkoDesdeTokio = () => {
         imageAlt="Entrada al santuario Toshogu a través del torii de piedra en Nikko"
         eyebrow="Guías de Excursiones"
         title="Excursión a Nikko desde Tokio: Guía Completa 2026"
-        date="7 de marzo de 2026"
+        date="2 de enero de 2027"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -109,7 +109,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La línea Tobu sale de la estación de Asakusa y te lleva directamente a Tobu-Nikko. El tren expreso limitado, el flamante "Spacia X", tarda aproximadamente 1 hora y 50 minutos y cuesta alrededor de 2.800 yenes por trayecto. Si quieres ahorrar más, puedes tomar el tren rápido (kaisoku), que tarda unas 2 horas y 20 minutos pero cuesta solo unos 1.400 yenes. Esta es la opción que más recomiendo a los viajeros con presupuesto ajustado. La estación de salida en Asakusa está justo al lado del barrio del Senso-ji, así que puedes combinar ambas visitas si te organizas bien.
+              La línea Tobu sale de la estación de Asakusa y te lleva directamente a Tobu-Nikko. El tren expreso limitado, el flamante "Spacia X", tarda aproximadamente 1 hora y 50 minutos y cuesta entre unos 3.050 y 3.540 yenes por trayecto, según el tren y la temporada. Si quieres ahorrar más, puedes tomar el tren rápido (kaisoku), que tarda unas 2 horas y 20 minutos pero cuesta solo unos 1.400 yenes. Esta es la opción que más recomiendo a los viajeros con presupuesto ajustado. La estación de salida en Asakusa está justo al lado del barrio del Senso-ji, así que puedes combinar ambas visitas si te organizas bien.
             </p>
             <figure className="my-8">
               <img
@@ -139,7 +139,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               Tiempos reales y precios actualizados 2026
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Para que lo tengas claro de un vistazo: <strong className="text-foreground">Tobu Express desde Asakusa: ~1h50min, ~2.800 yenes</strong>. <strong className="text-foreground">Tobu Rápido desde Asakusa: ~2h20min, ~1.400 yenes</strong>. <strong className="text-foreground">JR Shinkansen + local: ~1h40min, ~5.500 yenes (cubierto por JR Pass)</strong>. Mi consejo: sal temprano. El primer tren Tobu Express sale alrededor de las 7:30 AM y te permite estar en Nikko a las 9:20, justo cuando abren los santuarios y antes de que lleguen los autobuses turísticos.
+              Para que lo tengas claro de un vistazo: <strong className="text-foreground">Tobu Express desde Asakusa: ~1h50min, ~3.050–3.540 yenes</strong>. <strong className="text-foreground">Tobu Rápido desde Asakusa: ~2h20min, ~1.400 yenes</strong>. <strong className="text-foreground">JR Shinkansen + local: ~1h40min, ~5.500 yenes (cubierto por JR Pass)</strong>. Mi consejo: sal temprano. El primer tren Tobu Express sale alrededor de las 7:30 AM y te permite estar en Nikko a las 9:20, justo cuando abren los santuarios y antes de que lleguen los autobuses turísticos.
             </p>
 
             <InlineCTAEs href="/es/tours/nikko-day-trip" />
@@ -160,7 +160,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               El santuario Toshogu es el plato principal y necesitas al menos 90 minutos para verlo con calma. La puerta Yomeimon, con más de 500 tallas de dragones, flores, sabios y criaturas míticas, es la pieza central. Los artesanos que la construyeron tardaron 12 años. Fíjate en que una de las columnas tiene el patrón tallado al revés: se hizo a propósito. En la creencia japonesa, la perfección invita a la decadencia, así que el "error" deliberado protege al edificio de la ruina. Ese tipo de detalle es lo que un guía te puede señalar y una audioguía no.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Dentro del complejo encontrarás también los famosos tres monos sabios (no ver, no oír, no hablar) tallados en el establo sagrado, y el gato durmiente (nemuri-neko) sobre la puerta que lleva a la tumba de Ieyasu. La subida a la tumba, por unas 200 escaleras de piedra entre cedros inmensos, es uno de los momentos más sobrecogedores de toda la excursión. La entrada a Toshogu cuesta 1.300 yenes para adultos.
+              Dentro del complejo encontrarás también los famosos tres monos sabios (no ver, no oír, no hablar) tallados en el establo sagrado, y el gato durmiente (nemuri-neko) sobre la puerta que lleva a la tumba de Ieyasu. La subida a la tumba, por unas 200 escaleras de piedra entre cedros inmensos, es uno de los momentos más sobrecogedores de toda la excursión. La entrada a Toshogu cuesta 1.600 yenes para adultos.
             </p>
 
             <h3>
@@ -345,7 +345,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               ¿Cuánto cuesta?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Presupuesto mínimo para un día: transporte ida y vuelta en Tobu rápido (~2.800 yenes), entrada a Toshogu (1.300 yenes), comida (~1.500 yenes). Total aproximado: unos 5.600 yenes (alrededor de 35-40 euros). Si usas el tren expreso o subes al Lago Chuzenji, añade unos 2.000-3.000 yenes más.
+              Presupuesto mínimo para un día: transporte ida y vuelta en Tobu rápido (~2.800 yenes), entrada a Toshogu (1.600 yenes), comida (~1.500 yenes). Total aproximado: unos 5.900 yenes. Si usas el tren expreso a la ida y a la vuelta, añade unos 3.300-4.300 yenes, y si subes al Lago Chuzenji, el autobús se paga aparte.
             </p>
 
             <h3>

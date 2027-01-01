@@ -195,7 +195,7 @@ const tourData = {
     images: [
       { src: "/images/tours/shibuya-scramble-crossing.webp", alt: "Shibuya Scramble Crossing - Tokyo's most famous intersection", position: "center" },
       { src: "/images/tours/harajuku-takeshita-street.webp", alt: "Takeshita Street Harajuku - center of Tokyo youth culture", position: "center" },
-      { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Meiji Shrine entrance - peaceful contrast to busy Harajuku", position: "center" },
+      { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Main courtyard of Meiji Shrine, a peaceful contrast to busy Harajuku", position: "center" },
     ],
     highlights: [
       "Shibuya Crossing - The world's busiest pedestrian crossing",

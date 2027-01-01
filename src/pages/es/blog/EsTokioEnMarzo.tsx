@@ -133,7 +133,7 @@ const EsTokioEnMarzo = () => {
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Japón no usa horario de verano. Si tu país cambia la hora en marzo, la diferencia con Tokio también cambia en una hora a mitad del viaje.
+                  Japón no usa horario de verano. Si tu país cambia la hora en marzo, la diferencia con Tokio también puede cambiar una hora durante tu viaje.
                 </p>
 
                 {/* Sección 02 */}
@@ -226,7 +226,7 @@ const EsTokioEnMarzo = () => {
 
                 <h3>Feria de los daruma en Jindaiji (suele ser el 3 y 4 de marzo)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Jindaiji, un templo antiguo de Chofu, en el oeste de Tokio, celebra cada marzo una feria de <strong className="text-foreground">daruma</strong>, los muñecos rojos y redondos que se compran al pedir un deseo. GO TOKYO, la guía oficial de turismo de la ciudad, habla de unos 150 puestos, y de monjes que pintan el primer ojo del muñeco con un carácter sánscrito. Se llega en autobús desde las estaciones Chofu, Mitaka o Kichijoji.
+                  Jindaiji, un templo antiguo de Chofu, en el oeste de Tokio, celebra cada marzo una feria de <strong className="text-foreground">daruma</strong>, los muñecos rojos y redondos que se compran al pedir un deseo. GO TOKYO, la guía oficial de turismo de la ciudad, habla de unos 150 puestos, y cuenta que un monje escribe un carácter sánscrito en el daruma nuevo. Se llega en autobús desde las estaciones Chofu, Mitaka o Kichijoji.
                 </p>
 
                 <h3>Maratón de Tokio (domingo 7 de marzo)</h3>
@@ -239,12 +239,12 @@ const EsTokioEnMarzo = () => {
 
                 <h3>Caminata sobre las brasas en el monte Takao (segundo domingo de marzo)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Yakuoin, el templo del monte Takao, celebra el <strong className="text-foreground">Hiwatari-sai</strong> (火渡り祭) cada segundo domingo de marzo, que en 2027 es el 14. Los monjes de montaña rezan alrededor de una gran hoguera y después cruzan descalzos las brasas; cuando el fuego se apaga, el público también puede cruzar. En 2026, el templo repartió pulseras desde las 9:00 a las primeras 1,000 personas que querían caminar, y la ceremonia empezó a las 13:00 en la explanada al pie del monte, a unos 5 minutos a pie de la estación Takaosanguchi, en la línea Keio. El templo pide no llevar telas sintéticas, como el poliéster, porque las chispas pueden agujerearlas.
+                  Yakuoin, el templo del monte Takao, celebra el <strong className="text-foreground">Hiwatari-sai</strong> (火渡り祭) cada segundo domingo de marzo, que en 2027 es el 14. Los monjes de montaña rezan alrededor de una gran hoguera y después cruzan descalzos las brasas; cuando el fuego se apaga, el público también puede cruzar. En 2026, el templo repartió pulseras desde las 9:00 a las primeras 1,000 personas que querían caminar, y la ceremonia empezó a las 13:00 en la explanada al pie del monte, a unos 5 minutos a pie de la estación Takaosanguchi, en la línea Keio. A quienes caminan, el templo les pide no llevar telas sintéticas, como el poliéster, porque las chispas pueden agujerearlas.
                 </p>
 
                 <h3>Danza del Dragón Dorado en Senso-ji (18 de marzo)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Según la tradición, Senso-ji nació el 18 de marzo del año 628, cuando dos pescadores sacaron del río Sumida una estatua de Kannon. Cada 18 de marzo el templo lo celebra, normalmente con una procesión de monjes por Nakamise y una ceremonia a las 14:00, y en el recinto se presenta el <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), la Danza del Dragón Dorado, con un dragón de 18 metros de largo. Los horarios de 2027 aún no estaban publicados. Mi{" "}
+                  Según la tradición, Senso-ji nació el 18 de marzo del año 628, cuando dos pescadores sacaron del río Sumida una estatua de Kannon. Cada 18 de marzo el templo lo celebra, con una procesión de monjes por Nakamise y una ceremonia a las 14:00, y en el recinto se presenta el <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), la Danza del Dragón Dorado, con un dragón de 18 metros de largo. Los horarios de la danza en 2027 aún no estaban publicados. Mi{" "}
                   <Link to="/es/blog/guia-asakusa-completa" className="text-accent hover:underline">guía completa de Asakusa</Link>
                   {" "}te ayuda a llenar el resto del día.
                 </p>
@@ -264,7 +264,7 @@ const EsTokioEnMarzo = () => {
                     <p className="choice-label">Del 1 al 18 de marzo</p>
                     <h3>Ven antes si…</h3>
                     <ul>
-                      <li>Prefieres menos gente a ver cerezos.</li>
+                      <li>Prefieres evitar las multitudes, aunque te pierdas los cerezos.</li>
                       <li>Quieres ver un festival: los daruma, las brasas o el dragón.</li>
                       <li>No te molestan las noches frías.</li>
                     </ul>

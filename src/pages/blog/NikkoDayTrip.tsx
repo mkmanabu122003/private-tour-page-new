@@ -29,7 +29,7 @@ const NikkoDayTrip = () => {
         imageAlt="The ornate Yomeimon Gate at Nikko Tosho-gu Shrine surrounded by towering cedar trees"
         eyebrow="Day Trip Guides"
         title="Nikko Day Trip from Tokyo: Complete Guide"
-        date="March 8, 2026"
+        date="January 2, 2027"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -77,7 +77,7 @@ const NikkoDayTrip = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Getting to Nikko is straightforward once you know which train to take, but there are two completely different routes and choosing the wrong one can cost you both money and time. The route I recommend to almost everyone is the Tobu Nikko Line, which departs from Tobu Asakusa Station in central Tokyo. The limited express trains on this line, branded as "Spacia X" or the older "Spacia Kinu," run direct to Tobu-Nikko Station without requiring any transfers. The ride takes approximately one hour and fifty minutes, and a one-way ticket costs around 2,800 yen for a reserved seat on the limited express. If you are willing to ride the regular rapid train instead of the limited express, you can get there for about 1,400 yen, though the journey takes closer to two hours and twenty minutes with a transfer at Shimo-Imaichi.
+              Getting to Nikko is straightforward once you know which train to take, but there are two completely different routes and choosing the wrong one can cost you both money and time. The route I recommend to almost everyone is the Tobu Nikko Line, which departs from Tobu Asakusa Station in central Tokyo. The limited express trains on this line, branded as "Spacia X" or the older "Spacia Kinu," run direct to Tobu-Nikko Station without requiring any transfers. The ride takes approximately one hour and fifty minutes, and a one-way ticket with a reserved seat on the limited express costs about 3,050 to 3,540 yen, depending on the train and the season. If you are willing to ride the regular rapid train instead of the limited express, you can get there for about 1,400 yen, though the journey takes closer to two hours and twenty minutes with a transfer at Shimo-Imaichi.
             </p>
             <figure className="my-8">
               <img
@@ -352,7 +352,7 @@ const NikkoDayTrip = () => {
               "url": "https://tanuki-tabi-travel.com/about",
             },
             "datePublished": "2026-03-08",
-            "dateModified": "2026-03-08",
+            "dateModified": "2027-01-02",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -387,7 +387,7 @@ const NikkoDayTrip = () => {
                 "name": "What is the cheapest way to get to Nikko from Tokyo?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The Tobu Nikko Line from Asakusa Station is the cheapest option at around 1,400 yen one way for the regular rapid train, or 2,800 yen for the limited express with reserved seats. The JR Shinkansen route costs about 5,500 yen each way but is covered by the Japan Rail Pass.",
+                  "text": "The Tobu Nikko Line from Asakusa Station is the cheapest option at around 1,400 yen one way for the regular rapid train, or about 3,050 to 3,540 yen for the limited express with reserved seats, depending on the train and the season. The JR Shinkansen route costs about 5,500 yen each way but is covered by the Japan Rail Pass.",
                 },
               },
               {

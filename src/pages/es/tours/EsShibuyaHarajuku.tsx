@@ -60,7 +60,7 @@ const EsShibuyaHarajuku = () => {
         images={[
           { src: "/images/tours/shibuya-scramble-crossing.webp", alt: "Cruce de Shibuya - la intersección más famosa de Tokio" },
           { src: "/images/tours/harajuku-takeshita-street.webp", alt: "Calle Takeshita en Harajuku - centro de la cultura juvenil de Tokio" },
-          { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Entrada al Santuario Meiji - contraste pacífico con el bullicioso Harajuku" },
+          { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Patio principal del Santuario Meiji, un contraste tranquilo con el bullicio de Harajuku" },
         ]}
         price={siteDisplayPrice("shibuya-harajuku", "es")}
         peakLine={peakSeasonLine("shibuya-harajuku", "es")}

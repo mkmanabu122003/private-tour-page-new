@@ -189,7 +189,7 @@ const HakoneVsNikkoDayTrip = () => {
                     <tr>
                       <td className="p-4 font-medium text-foreground">Main attraction admission</td>
                       <td className="p-4 text-muted-foreground">Most loop transport included in pass</td>
-                      <td className="p-4 text-muted-foreground">Toshogu Shrine: ¥1,300 (¥2,100 with treasure museum)</td>
+                      <td className="p-4 text-muted-foreground">Toshogu Shrine: ¥1,600 (¥2,400 with the treasure museum)</td>
                     </tr>
                     <tr className="bg-secondary/20">
                       <td className="p-4 font-medium text-foreground">Walking required</td>
@@ -392,7 +392,7 @@ const HakoneVsNikkoDayTrip = () => {
                   <div>
                     <h3>How much should I budget for a Hakone or Nikko day trip?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      For Hakone from Shinjuku: ¥7,100 (Hakone Free Pass) + ¥2,400 (Romance Car round-trip surcharge) + ¥1,500-3,000 lunch + optional ¥1,000-2,500 onsen = roughly ¥12,000-15,000 per person before souvenirs. For Nikko from Asakusa: ¥3,000 (Nikko Pass World Heritage) + ~¥3,300 (Revaty limited-express round-trip surcharge) + ¥1,300 (Toshogu admission) + ¥1,500-2,500 lunch = roughly ¥9,100-10,100 per person. Nikko is slightly cheaper in transport but requires more individual admission fees if you visit multiple temples.
+                      For Hakone from Shinjuku: ¥7,100 (Hakone Free Pass) + ¥2,400 (Romance Car round-trip surcharge) + ¥1,500-3,000 lunch + optional ¥1,000-2,500 onsen = roughly ¥12,000-15,000 per person before souvenirs. For Nikko from Asakusa: ¥3,000 (Nikko Pass World Heritage) + ~¥3,300 (Revaty limited-express round-trip surcharge) + ¥1,600 (Toshogu admission) + ¥1,500-2,500 lunch = roughly ¥9,400-10,400 per person. Nikko is slightly cheaper in transport but requires more individual admission fees if you visit multiple temples.
                     </p>
                   </div>
                   <div>
@@ -428,7 +428,7 @@ const HakoneVsNikkoDayTrip = () => {
         headline: "Hakone vs Nikko: Which Day Trip From Tokyo Should You Choose? (2026)",
         description: "Hakone (hot springs, Mt Fuji views, easy logistics) or Nikko (UNESCO temples, waterfalls, history depth)? A licensed Tokyo guide compares both day trips for cost, time, and traveler type.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-12-28",
+        datePublished: "2026-05-09", dateModified: "2027-01-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/hakone-vs-nikko-day-trip" }
       })}} />
@@ -441,7 +441,7 @@ const HakoneVsNikkoDayTrip = () => {
           { "@type": "Question", name: "Can I visit both Hakone and Nikko in one trip?", acceptedAnswer: { "@type": "Answer", text: "Yes, but not on consecutive days unless you have at least 7-8 days in Tokyo. Both are full days. Space them at least 2 days apart with a rest day or Tokyo neighborhood day in between." }},
           { "@type": "Question", name: "Which is better in autumn — Hakone or Nikko?", acceptedAnswer: { "@type": "Answer", text: "Nikko, by a clear margin. The Iroha-zaka mountain road and Lake Chuzenji area deliver some of the best autumn foliage accessible from Tokyo, peaking late October to early November." }},
           { "@type": "Question", name: "Which is better in winter — Hakone or Nikko?", acceptedAnswer: { "@type": "Answer", text: "Hakone in most cases. Winter visibility for Mt Fuji is at its annual peak December to February, and the onsen experience is most appreciated in cold weather. Nikko gets serious snow and Lake Chuzenji can become inaccessible." }},
-          { "@type": "Question", name: "How much should I budget for a Hakone or Nikko day trip?", acceptedAnswer: { "@type": "Answer", text: "Hakone from Shinjuku: roughly ¥12,000-15,000 per person (Hakone Free Pass ¥7,100 + Romance Car surcharge ¥2,400 + lunch + optional onsen). Nikko from Asakusa: roughly ¥9,100-10,100 per person (Nikko Pass ¥3,000 + Revaty limited-express round-trip surcharge ~¥3,300 + Toshogu admission ¥1,300 + lunch)." }},
+          { "@type": "Question", name: "How much should I budget for a Hakone or Nikko day trip?", acceptedAnswer: { "@type": "Answer", text: "Hakone from Shinjuku: roughly ¥12,000-15,000 per person (Hakone Free Pass ¥7,100 + Romance Car surcharge ¥2,400 + lunch + optional onsen). Nikko from Asakusa: roughly ¥9,400-10,400 per person (Nikko Pass ¥3,000 + Revaty limited-express round-trip surcharge ~¥3,300 + Toshogu admission ¥1,600 + lunch)." }},
           { "@type": "Question", name: "Do I need to book trains in advance for Hakone or Nikko?", acceptedAnswer: { "@type": "Answer", text: "For weekday off-peak, no — Romance Car and Spacia X usually have seats a few hours ahead. For weekends, holidays, and Nikko autumn foliage season, reserve at least a day in advance through the Odakyu and Tobu apps." }},
           { "@type": "Question", name: "Are Hakone and Nikko good day trips for kids?", acceptedAnswer: { "@type": "Answer", text: "Hakone is excellent for kids — the variety of transport (train, cable car, ropeway, pirate ship, bus) keeps them engaged. Nikko is better for kids age 8 and up; younger kids tend to find the temple complex tedious. Default to Hakone for younger children." }}
         ]

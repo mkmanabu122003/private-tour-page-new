@@ -20,6 +20,24 @@ describe("guide license wording", () => {
   });
 });
 
+// Toshogu's own price list (toshogu.jp): 1,600 yen, 2,400 with the treasure museum.
+describe("Nikko figures", () => {
+  it.each([
+    ["/blog/hakone-vs-nikko-day-trip", "¥1,600", /Toshogu[^<]{0,20}¥1,300/],
+    ["/es/blog/hakone-vs-nikko-excursion", "¥1.600", /Toshogu[^<]{0,20}¥1\.300/],
+    ["/es/blog/excursion-nikko-desde-tokio", "1.600 yenes", /1\.300 yenes/],
+  ])("%s shows the current Toshogu admission", (url, current, old) => {
+    const page = html(url);
+    expect(page).toContain(current);
+    expect(page).not.toMatch(old);
+  });
+
+  it("the limited express isn't quoted at the regular round-trip fare", () => {
+    expect(html("/blog/nikko-day-trip-from-tokyo")).toContain("3,050 to 3,540 yen");
+    expect(html("/es/blog/excursion-nikko-desde-tokio")).toContain("3.050 y 3.540 yenes");
+  });
+});
+
 describe("pages people use to enquire", () => {
   it("the inquiry form's example date isn't last year's", () => {
     expect(html("/contact")).not.toMatch(/Oct 2026/);

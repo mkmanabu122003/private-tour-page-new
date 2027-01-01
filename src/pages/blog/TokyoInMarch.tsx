@@ -59,7 +59,7 @@ const TokyoInMarch = () => {
           eyebrow="Seasonal · March"
           title="Tokyo in March 2027: Weather, Cherry Blossoms and What's On"
           subtitle="The month starts in a winter coat and often ends under the cherry trees. Here's what the first 2027 forecast says, which dates are fixed, and how I'd choose your week."
-          date="December 2026"
+          date="January 2027"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -213,7 +213,7 @@ const TokyoInMarch = () => {
 
                 <h3>Daruma fair at Jindaiji (usually March 3–4)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Jindaiji, an old temple in Chofu in the west of Tokyo, holds a fair every March for <strong className="text-foreground">daruma</strong>, the round red dolls you buy when you make a wish. GO TOKYO, the city's official travel guide, describes around 150 stalls, and monks who paint the doll's first eye with a Sanskrit character. The temple is a bus ride from Chofu, Mitaka or Kichijoji Station.
+                  Jindaiji, an old temple in Chofu in the west of Tokyo, holds a fair every March for <strong className="text-foreground">daruma</strong>, the round red dolls you buy when you make a wish. GO TOKYO, the city's official travel guide, describes around 150 stalls, and says a monk writes a Sanskrit character on each new doll. The temple is a bus ride from Chofu, Mitaka or Kichijoji Station.
                 </p>
 
                 <h3>Tokyo Marathon (Sunday, March 7)</h3>
@@ -328,7 +328,7 @@ const TokyoInMarch = () => {
           "@type": "BlogPosting",
           headline: "Tokyo in March 2027: Weather, Cherry Blossoms and What's On",
           datePublished: "2026-12-24",
-          dateModified: "2026-12-24",
+          dateModified: "2027-01-02",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-in-march" },

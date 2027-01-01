@@ -10,7 +10,7 @@ export const neighborhoodFinderEsConfig: DiagnosticConfig = {
     "Tokio tiene 23 distritos y cientos de barrios, pero siempre recomiendo los mismos cinco. Déjame encontrar el tuyo.",
   ctaLabel: "Descubrirlo",
   triggerImage: "/images/tours/meiji-shrine-torii-gate.webp",
-  triggerImageAlt: "Torii del Santuario Meiji — descubre qué barrio de Tokio va contigo",
+  triggerImageAlt: "Patio principal del Santuario Meiji — descubre qué barrio de Tokio va contigo",
   questions: [
     {
       id: "draw",

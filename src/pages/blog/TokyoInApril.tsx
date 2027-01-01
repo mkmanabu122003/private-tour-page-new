@@ -59,7 +59,7 @@ const TokyoInApril = () => {
           eyebrow="Seasonal · April"
           title="Tokyo in April 2027: Weather, Flowers and Golden Week"
           subtitle="It opens with the last cherry petals and closes with wisteria and Japan's big spring holiday. Here are the dates that are fixed, the ones that aren't yet, and the weeks I'd pick."
-          date="December 2026"
+          date="January 2027"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -360,7 +360,7 @@ const TokyoInApril = () => {
           "@type": "BlogPosting",
           headline: "Tokyo in April 2027: Weather, Flowers and Golden Week",
           datePublished: "2026-12-30",
-          dateModified: "2026-12-30",
+          dateModified: "2027-01-02",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-in-april" },

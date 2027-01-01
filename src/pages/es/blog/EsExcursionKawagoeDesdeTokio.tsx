@@ -58,7 +58,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
         eyebrow="Guías de Excursiones"
         title="Kawagoe desde Tokio: La Pequeña Edo Que la Mayoría de Turistas No Conoce"
         subtitle="Escrito por Manabu, Guía-Intérprete con Licencia Nacional del Gobierno de Japón (全国通訳案内士) con más de 500 tours privados completados."
-        date="diciembre de 2026"
+        date="enero de 2027"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -79,7 +79,6 @@ const EsExcursionKawagoeDesdeTokio = () => {
 
             <article>
 
-            <p className="text-sm text-muted-foreground mb-8">Última actualización: diciembre de 2026</p>
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -318,7 +317,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-07",
-            dateModified: "2026-12-29",
+            dateModified: "2027-01-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

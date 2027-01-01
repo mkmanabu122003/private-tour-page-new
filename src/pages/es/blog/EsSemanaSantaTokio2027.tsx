@@ -176,7 +176,8 @@ const EsSemanaSantaTokio2027 = () => {
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   La próxima actualización de ese pronóstico está prevista para el 5 de enero de 2027. Si quieres saber más sobre los lugares concretos, tengo una{" "}
-                  <Link to="/es/blog/cerezos-en-flor-tokio" className="text-accent hover:underline">guía de los mejores lugares para ver cerezos en Tokio</Link>.
+                  <Link to="/es/blog/cerezos-en-flor-tokio" className="text-accent hover:underline">guía de los mejores lugares para ver cerezos en Tokio</Link>, y otra con el clima y los festivales de{" "}
+                  <Link to="/es/blog/tokio-en-marzo" className="text-accent hover:underline">Tokio en marzo</Link>.
                 </p>
 
                 <InlineCTAEs
