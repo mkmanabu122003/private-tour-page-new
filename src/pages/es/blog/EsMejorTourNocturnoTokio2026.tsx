@@ -233,7 +233,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   />
                 </figure>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Paradas:</strong> Kabukicho (la cabeza de Godzilla, host clubs desde la calle), Omoide Yokocho (yakitori bajo las vías del tren, ~80 locales diminutos), Golden Gai (más de 200 microbares en callejones estrechos), Shinjuku 3-chome para izakayas más limpios.
+                  <strong className="text-foreground">Paradas:</strong> Kabukicho (la cabeza de Godzilla, host clubs desde la calle), Omoide Yokocho (yakitori junto a las vías del tren, ~80 locales diminutos), Golden Gai (unos 280 microbares en callejones estrechos), Shinjuku 3-chome para izakayas más limpios.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Por qué elegirlo:</strong> Máxima densidad de "cosas que ver" por metro cuadrado. Si has visto algún vídeo de Tokio de noche en YouTube, has visto Shinjuku. El más fiable para quienes visitan por primera vez y quieren las fotos icónicas de neón.
@@ -260,7 +260,7 @@ const EsMejorTourNocturnoTokio2026 = () => {
                   <strong className="text-foreground">Por qué elegirlo:</strong> La versión "Tokio moderno". Más pulido y menos rudo que Kabukicho. Shibuya Sky te da el skyline nocturno de la ciudad, que Shinjuku no ofrece a la misma altura.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Compromiso:</strong> Shibuya Sky requiere entrada reservada (¥3.000) y las colas pueden ser largas. La experiencia nocturna aquí es más "mirador + cócteles agradables" que "bares de neón con onda dive bar".
+                  <strong className="text-foreground">Compromiso:</strong> Shibuya Sky requiere entrada reservada (¥3.400 en la web desde las 15:00) y las colas pueden ser largas. La experiencia nocturna aquí es más "mirador + cócteles agradables" que "bares de neón con onda dive bar".
                 </p>
 
                 <h3>C — Asakusa + Ueno (luces del viejo Tokio)</h3>

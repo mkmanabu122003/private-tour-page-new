@@ -115,13 +115,13 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/shibuya-harajuku-guide</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/shinjuku-guide</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -378,7 +378,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/best-tokyo-night-tour-2026</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -390,7 +390,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/blog/harajuku-vs-shibuya-vs-shinjuku</loc>
-    <lastmod>2026-04-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -514,15 +514,21 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/guia-shibuya-harajuku</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/guia-shinjuku</loc>
-    <lastmod>2026-03-06</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tanuki-tabi-travel.com/es/blog/harajuku-shibuya-shinjuku</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/guia-tsukiji</loc>
@@ -604,7 +610,7 @@
   </url>
   <url>
     <loc>https://tanuki-tabi-travel.com/es/blog/mejor-tour-nocturno-tokio-2026</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
