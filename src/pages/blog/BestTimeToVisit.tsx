@@ -31,7 +31,7 @@ const BestTimeToVisit = () => {
             {/* Hero — overlaid title (BlogArticleHero) */}
       <BlogArticleHero
         image="/images/tours/meiji-shrine-torii-gate.webp"
-        imageAlt="Meiji Shrine torii gate in Tokyo, beautiful in every season"
+        imageAlt="Visitors in the main courtyard of Meiji Jingu in Tokyo, surrounded by trees"
         eyebrow="Planning Your Trip"
         title="Best Time to Visit Tokyo: A Local Guide's Honest Answer (Not the Usual One)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who guides tours year-round in Tokyo. This is based on 500+ tours across every season."

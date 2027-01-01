@@ -443,7 +443,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
 
                 <h3>La cuestión del "guía oficial" que sí importa</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  En Japón, "guía con licencia" se refiere específicamente a la cualificación de <strong className="text-foreground">Guía Intérprete Oficial Nacional (全国通訳案内士)</strong> — un examen estatal que cubre historia, geografía y cultura japonesa, además del idioma destino. Es la única cualificación de guía legalmente reconocida en Japón. Muchos tours comercializados como "privados con guía" los lleva gente local entusiasta sin esta credencial. No siempre es un problema (algunos guías sin licencia son excelentes), pero conviene saber por qué estás pagando. Escribí sobre ello con detalle en{" "}
+                  En Japón, "guía con licencia" se refiere específicamente a la cualificación de <strong className="text-foreground">Guía Intérprete Oficial Nacional (全国通訳案内士)</strong> — un examen estatal que cubre historia, geografía y cultura japonesa, además del idioma destino. Desde 2018 la licencia no es obligatoria para trabajar como guía, pero solo quienes aprobaron el examen y se registraron pueden usar el título. Muchos tours comercializados como "privados con guía" los lleva gente local entusiasta sin esta credencial. No siempre es un problema (algunos guías sin licencia son excelentes), pero conviene saber por qué estás pagando. Escribí sobre ello con detalle en{" "}
                   <Link to="/es/blog/guia-licencia-oficial-japon" className="text-accent hover:underline">
                     Guía con licencia vs sin licencia en Japón
                   </Link>

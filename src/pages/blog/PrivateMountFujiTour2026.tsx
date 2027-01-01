@@ -442,7 +442,7 @@ const PrivateMountFujiTour2026 = () => {
 
                 <h3>The "licensed" question that matters</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  "Licensed guide" in Japan specifically refers to the <strong className="text-foreground">National Government Licensed Guide Interpreter (全国通訳案内士)</strong> qualification — a national exam covering Japanese history, geography, culture, and a target language. It's the only legally recognized guide qualification in Japan. Many tours marketed as "private guide" are run by enthusiastic locals without this credential. That's not always a problem (some unlicensed guides are excellent), but it's worth knowing what you're paying for. I wrote about the difference at length in{" "}
+                  "Licensed guide" in Japan specifically refers to the <strong className="text-foreground">National Government Licensed Guide Interpreter (全国通訳案内士)</strong> qualification — a national exam covering Japanese history, geography, culture, and a target language. Since 2018 the license isn't required to guide for a fee, but only people who passed the exam and registered may use the title. Many tours marketed as "private guide" are run by enthusiastic locals without this credential. That's not always a problem (some unlicensed guides are excellent), but it's worth knowing what you're paying for. I wrote about the difference at length in{" "}
                   <Link to="/blog/licensed-vs-unlicensed-tour-guides-japan" className="text-accent hover:underline">
                     Licensed vs unlicensed tour guides in Japan
                   </Link>

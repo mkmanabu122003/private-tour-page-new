@@ -454,7 +454,7 @@ const tourData = {
       { time: "9:30 AM", activity: "Arrive Hakone-Yumoto by Romancecar (scenic express train)" },
       { time: "10:00 AM", activity: "Hakone Ropeway to Owakudani" },
       { time: "11:00 AM", activity: "Owakudani volcanic valley (try the famous black eggs!)" },
-      { time: "12:00 PM", activity: "Continue ropeway to Togendai" },
+      { time: "12:00 PM", activity: "Continue ropeway to Togendai (replacement bus from January 12 to February 26, 2027)" },
       { time: "12:30 PM", activity: "Lake Ashi cruise (Mt. Fuji views on clear days)" },
       { time: "1:30 PM", activity: "Hakone Shrine (walk the lakeside torii gate path)" },
       { time: "2:30 PM", activity: "Lunch at a local restaurant" },

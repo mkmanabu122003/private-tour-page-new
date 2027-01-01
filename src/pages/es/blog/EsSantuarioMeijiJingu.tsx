@@ -69,7 +69,7 @@ const EsSantuarioMeijiJingu = () => {
       <div className="prose-editorial">
         <BlogArticleHero
           image="/images/tours/meiji-shrine-torii-gate.webp"
-          imageAlt="Gran torii de madera en el camino del bosque hacia el santuario Meiji Jingu, en Tokio"
+          imageAlt="Patio principal del santuario Meiji Jingu, en Tokio, rodeado de galerías de madera y árboles"
           eyebrow="Barrios de Tokio · Harajuku"
           title="Santuario Meiji Jingu 2027: Horarios, Etiqueta y Qué Ver"
           subtitle="El gran santuario del bosque de Tokio es gratis, abre todos los días y está al lado de la estación de Harajuku. Aquí te explico a qué hora ir y qué no perderte, con los datos oficiales del santuario."
