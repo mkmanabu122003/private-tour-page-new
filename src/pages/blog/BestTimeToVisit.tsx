@@ -35,7 +35,7 @@ const BestTimeToVisit = () => {
         eyebrow="Planning Your Trip"
         title="Best Time to Visit Tokyo: A Local Guide's Honest Answer (Not the Usual One)"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) who guides tours year-round in Tokyo. This is based on 500+ tours across every season."
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />
@@ -214,7 +214,7 @@ const BestTimeToVisit = () => {
               Let me be direct: cherry blossom season is the best time to visit Tokyo if you want one specific, unforgettable visual experience, and it's the worst time if you value personal space, spontaneity, or reasonable hotel prices. Both things are true simultaneously.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Peak bloom in Tokyo typically hits between late March and early April, lasting 7–10 days. The Japan Meteorological Corporation publishes forecasts starting in January, and I track them obsessively because my clients depend on accurate timing. In 2025, full bloom in Tokyo hit on March 28. In some years, it's been as early as March 20 or as late as April 5. You're essentially betting on a one-week window.
+              Peak bloom in Tokyo typically hits between late March and early April, lasting 7–10 days. The Japan Meteorological Corporation publishes forecasts starting in December, and I track them obsessively because my clients depend on accurate timing. Tokyo reached full bloom on March 22 in 2023, April 4 in 2024, March 30 in 2025 and March 28 in 2026. You're essentially betting on a one-week window.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               When you hit it, though, it's extraordinary. Ueno Park, Chidorigafuchi moat, the Meguro River, Shinjuku Gyoen. These places become tunnels of pale pink that look like they've been painted. The tradition of hanami (flower viewing) fills parks with families, couples, and office workers sitting on blue tarps, sharing bento boxes and beer. It's a genuinely communal experience, and joining it, even as a visitor, feels welcoming rather than intrusive.
@@ -223,7 +223,9 @@ const BestTimeToVisit = () => {
               The trade-offs are significant. Hotels during peak cherry blossom season run 2–3x normal prices. Flights from the US book out months ahead. Popular restaurants need reservations weeks in advance. And every major attraction (Senso-ji, Meiji Shrine, the Tsukiji outer market) is noticeably more crowded.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Golden Week (April 29 – May 5)</strong> compounds the problem. This is Japan's longest holiday period, when the entire country travels simultaneously. Bullet trains sell out. Day trip destinations like Kamakura and Nikko hit capacity. If your trip overlaps with Golden Week, book everything as far in advance as possible, or consider shifting your dates.
+              <strong className="text-foreground">Golden Week (April 29 – May 5)</strong> compounds the problem. This is Japan's longest holiday period, when the entire country travels simultaneously. Bullet trains sell out. Day trip destinations like Kamakura and Nikko hit capacity. If your trip overlaps with Golden Week, book everything as far in advance as possible, or consider shifting your dates. The weeks between the blossoms and Golden Week are the gap to aim for; my{" "}
+              <Link to="/blog/tokyo-in-april" className="text-accent hover:underline">guide to Tokyo in April 2027</Link>{" "}
+              has the dates and what's in bloom.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Guide's tip:</strong> Mid-to-late May, after Golden Week, is one of Tokyo's best-kept secrets. The weather is warm (18–25°C), crowds vanish, prices drop sharply, and the fresh green foliage, called shinryoku, is beautiful in a quieter way than the blossoms. If you don't need the cherry blossoms specifically, late May is genuinely a better time to visit Tokyo for most people.
@@ -330,7 +332,7 @@ const BestTimeToVisit = () => {
                 <div>
                   <h3>When are cherry blossoms in Tokyo?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Cherry blossoms in Tokyo typically reach full bloom between late March and early April, lasting 7–10 days at peak. The exact dates vary each year depending on winter temperatures. The Japan Meteorological Corporation publishes forecasts starting in January. Follow these closely when planning. Book flights and hotels 4–6 months in advance for cherry blossom season.
+                    Cherry blossoms in Tokyo typically reach full bloom between late March and early April, lasting 7–10 days at peak. The exact dates vary each year depending on winter temperatures. The Japan Meteorological Corporation publishes forecasts starting in December. Follow these closely when planning. Book flights and hotels 4–6 months in advance for cherry blossom season.
                   </p>
                 </div>
                 <div>
@@ -374,7 +376,7 @@ const BestTimeToVisit = () => {
         headline: "Best Time to Visit Tokyo 2026: Month-by-Month Guide (Local Tips)",
         description: "Best months: March-April (cherry blossoms) & October-November (autumn). Cheapest: January. Worst: August. A Tokyo guide's honest month-by-month breakdown with crowd levels, weather & events.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-03-07", dateModified: "2026-03-07",
+        datePublished: "2026-03-07", dateModified: "2026-12-30",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/best-time-to-visit-tokyo" }
       })}} />

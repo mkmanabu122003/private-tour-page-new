@@ -740,6 +740,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/kanamachi-inn-living-room-1.webp",
   },
   {
+    slug: "tokyo-in-april",
+    title: "Tokyo in April 2027: Weather, Flowers & Golden Week",
+    description:
+      "Average weather, late cherry blossoms, azaleas and wisteria, two one-day sumo events and the Golden Week dates, with a licensed guide's advice on which week to pick.",
+    date: "December 30, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/meguro-river-cherry-blossoms.webp",
+  },
+  {
     slug: "tokyo-in-january",
     title: "Tokyo in January 2027: Weather, Events & What's Open",
     description:

@@ -33,7 +33,7 @@ const EsAsakusaTokioGuia = () => {
         imageAlt="Guía completa de Asakusa, más allá de Senso-ji"
         eyebrow="Guías de Barrios de Tokio"
         title="Asakusa: Qué Ver, Qué Evitar y Cómo Ir Antes Que los Turistas"
-        date="7 de marzo de 2026"
+        date="diciembre de 2026"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -119,7 +119,7 @@ const EsAsakusaTokioGuia = () => {
               Los Santuarios Escondidos que el 99% No Visita
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A cinco minutos al norte del Senso-ji hay un pequeño santuario llamado Imado-jinja. Está dedicado a los gatos de la suerte (maneki-neko) y a las parejas que buscan amor. Las figuritas de cerámica y los ema (tablillas de deseos) son encantadores, pero lo mejor es la tranquilidad absoluta del lugar. A diez minutos a pie en la dirección opuesta, hacia el oeste, encuentras el santuario de Chingo-do, escondido en un callejón y dedicado a los tanuki, las criaturas mitológicas japonesas con forma de mapache. Hay estatuas de tanuki por todas partes, y el ambiente es completamente diferente al del Senso-ji. Estos rincones no aparecen en la mayoría de guías turísticas, y esa es precisamente la razón por la que merecen tu tiempo.
+              Al noreste del Senso-ji, a unos 15 minutos a pie de la estación de Asakusa, hay un pequeño santuario llamado Imado-jinja. Está dedicado a los gatos de la suerte (maneki-neko) y a las parejas que buscan amor. Las figuritas de cerámica y los ema (tablillas de deseos) son encantadores, pero lo mejor es la tranquilidad absoluta del lugar. Mucho más cerca, junto a la residencia Denboin del propio Senso-ji, encuentras Chingo-do, un pequeño santuario de 1883 dedicado a los tanuki, las criaturas mitológicas japonesas con forma de mapache. Hay estatuas de tanuki por todas partes, y el ambiente es completamente diferente al del Senso-ji. Estos rincones no aparecen en la mayoría de guías turísticas, y esa es precisamente la razón por la que merecen tu tiempo.
             </p>
 
             <h3>
@@ -210,7 +210,7 @@ const EsAsakusaTokioGuia = () => {
               Desde Cualquier Punto de Tokio
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Asakusa es accesible desde prácticamente cualquier punto de Tokio en menos de 30 minutos. La estación principal es Asakusa, servida por la línea Ginza del metro (línea naranja), la línea Asakusa de Toei (línea rosa) y el Tsukuba Express. Desde Shinjuku, toma la línea Marunouchi hasta Akasaka-mitsuke y cambia a la Ginza, unos 30 minutos en total. Desde Shibuya, toma la Ginza hasta Asakusa directamente, unos 30 minutos. Desde Tokyo Station, usa la Ginza, unos 15 minutos. Si vienes desde Ueno, son solo dos paradas en la Ginza. La salida 1 de la estación te deja a cien metros de Kaminarimon. Si quieres llegar a las 7 AM, calcula tu ruta con antelación: el metro empieza a funcionar sobre las 5 AM, así que incluso madrugar mucho es perfectamente viable.
+              Asakusa es accesible desde gran parte del centro de Tokio en unos 30 o 40 minutos. La estación principal es Asakusa, servida por la línea Ginza del metro (línea naranja), la línea Asakusa de Toei (línea rosa) y el Tsukuba Express. Desde Shinjuku, toma la línea Marunouchi hasta Akasaka-mitsuke y cambia a la Ginza, unos 35 o 40 minutos en total. Desde Shibuya, toma la Ginza hasta Asakusa directamente, 33 minutos. Desde Tokyo Station, toma la línea JR Yamanote hasta Kanda y cambia a la Ginza: unos 16 minutos, más el transbordo. Si vienes desde Ueno, son solo tres paradas en la Ginza, unos 5 minutos. La salida 1 de la estación te deja a cien metros de Kaminarimon. Si quieres llegar a las 7 AM, calcula tu ruta con antelación: el metro empieza a funcionar sobre las 5 AM, así que incluso madrugar mucho es perfectamente viable.
             </p>
 
             <h3>
@@ -254,7 +254,7 @@ const EsAsakusaTokioGuia = () => {
                   ¿Es gratis entrar al Senso-ji?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Sí, completamente gratis. El recinto está abierto las 24 horas. El salón principal tiene horario limitado (generalmente de 6 AM a 5 PM), pero no cobra entrada. Los papeles de la fortuna (omikuji) cuestan 100 yenes, pero son opcionales.
+                  Sí, completamente gratis. El recinto está abierto las 24 horas. El salón principal tiene horario limitado (de 6 AM a 5 PM; de octubre a marzo abre a las 6:30), pero no cobra entrada. Los papeles de la fortuna (omikuji) cuestan 100 yenes, pero son opcionales.
                 </p>
               </div>
 
@@ -263,7 +263,7 @@ const EsAsakusaTokioGuia = () => {
                   ¿Puedo combinar Asakusa con otros barrios?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Asakusa combina perfectamente con el Tokyo Skytree (10 minutos a pie), Ueno (10 minutos en metro) o Yanaka (20 minutos en tren). Una mañana temprana en Asakusa seguida de una tarde en cualquiera de estos barrios hace un itinerario de día completo excelente.
+                  Asakusa combina perfectamente con el Tokyo Skytree (unos 20 minutos a pie), Ueno (unos 5 minutos en metro) o Yanaka (20 minutos en tren). Una mañana temprana en Asakusa seguida de una tarde en cualquiera de estos barrios hace un itinerario de día completo excelente.
                 </p>
               </div>
 
@@ -324,6 +324,7 @@ const EsAsakusaTokioGuia = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-03-07",
+            "dateModified": "2026-12-30",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -367,7 +368,7 @@ const EsAsakusaTokioGuia = () => {
                 name: "¿Es gratis entrar al Senso-ji?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Sí, completamente gratis. El recinto está abierto las 24 horas. El salón principal tiene horario limitado (de 6 AM a 5 PM aproximadamente), pero no cobra entrada.",
+                  text: "Sí, completamente gratis. El recinto está abierto las 24 horas. El salón principal tiene horario limitado (de 6 AM a 5 PM; de octubre a marzo abre a las 6:30), pero no cobra entrada.",
                 },
               },
               {
@@ -375,7 +376,7 @@ const EsAsakusaTokioGuia = () => {
                 name: "¿Puedo combinar Asakusa con otros barrios?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Asakusa combina perfectamente con Tokyo Skytree (10 min a pie), Ueno (10 min en metro) o Yanaka (20 min en tren). Una mañana temprana en Asakusa seguida de una tarde en cualquiera de estos hace un día completo excelente.",
+                  text: "Asakusa combina perfectamente con Tokyo Skytree (unos 20 min a pie), Ueno (unos 5 min en metro) o Yanaka (20 min en tren). Una mañana temprana en Asakusa seguida de una tarde en cualquiera de estos hace un día completo excelente.",
                 },
               },
               {
