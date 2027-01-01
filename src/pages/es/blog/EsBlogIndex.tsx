@@ -41,7 +41,7 @@ const blogPosts: BlogPost[] = [
     slug: "tour-gratis-vs-guia-privado-tokio",
     title: "Tour Gratis vs Guía Privado en Tokio: Las Cuentas Reales (2026)",
     description:
-      "Los tours gratis en Tokio esperan ¥1.000–2.000 de propina por persona. Un guía privado con licencia cuesta ¥45.000 por grupo. Cuándo elegir cada uno.",
+      "Los tours gratis en Tokio esperan ¥1.000–2.000 de propina por persona. Un guía privado con licencia cuesta ¥50.000 por grupo. Cuándo elegir cada uno.",
     date: "30 de abril de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías Útiles",
@@ -91,7 +91,7 @@ const blogPosts: BlogPost[] = [
     slug: "tour-grupo-vs-privado-tokio",
     title: "Tour en Grupo vs Privado en Tokio: ¿Cuál Ahorra Tiempo, Dinero o Estrés?",
     description:
-      "Tour en grupo ¥3.000–5.000/persona, privado ¥40.000–80.000/grupo. Un guía oficial de Tokio explica cuándo el grupo gana — y los 4 viajes donde solo el privado funciona.",
+      "Tour en grupo ¥3.000–5.000/persona, privado ¥45.000–90.000/grupo. Un guía oficial de Tokio explica cuándo el grupo gana — y los 4 viajes donde solo el privado funciona.",
     date: "22 de mayo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías Útiles",
@@ -101,7 +101,7 @@ const blogPosts: BlogPost[] = [
     slug: "como-elegir-guia-privado-tokio",
     title: "Cómo Elegir un Guía Privado en Tokio: 7 Preguntas Antes de Reservar",
     description:
-      "Licenciado vs no licenciado, agencia vs directo, tamaño del grupo, política de reembolsos — un guía oficial de Tokio explica qué preguntar antes de pagar ¥40.000+.",
+      "Licenciado vs no licenciado, agencia vs directo, tamaño del grupo, política de reembolsos — un guía oficial de Tokio explica qué preguntar antes de pagar ¥45.000+.",
     date: "22 de mayo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías Útiles",
@@ -222,7 +222,7 @@ const blogPosts: BlogPost[] = [
     slug: "kamakura-con-guia-vs-solo",
     title: "Kamakura desde Tokio 2026: ¿Con Guía o por tu Cuenta? Comparativa Real",
     description:
-      "Kamakura en un día: unos ¥4,000 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
+      "Kamakura en un día: unos ¥3,200 por tu cuenta vs ¥90,000 con guía privado. Un guía con licencia compara los templos que casi nadie visita y cuándo compensa realmente ir con guía.",
     date: "20 de abril de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",
@@ -240,7 +240,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "excursion-kawagoe-desde-tokio",
-    title: "Kawagoe desde Tokio 2026: La Pequeña Edo a 30 min",
+    title: "Kawagoe desde Tokio 2027: La Pequeña Edo a 30 min",
     description:
       "Kawagoe, la Pequeña Edo, está a 30 minutos de Ikebukuro. Ruta completa, dulces de boniato, precios de transporte y cómo evitar las multitudes.",
     date: "7 de marzo de 2026",
@@ -270,7 +270,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "kawaguchiko-vs-hakone-monte-fuji",
-    title: "Kawaguchiko vs Hakone para el Monte Fuji: Cuál Elegir (Guía Oficial 2026)",
+    title: "Kawaguchiko vs Hakone 2027: cuál elegir para ver el Fuji",
     description:
       "Kawaguchiko = vistas más cercanas, menos actividades. Hakone = onsen, arte, lago — pero la vista del Fuji depende del clima. Un guía oficial de Tokio compara ambos.",
     date: "22 de mayo de 2026",
@@ -318,6 +318,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Guía con Licencia",
     category: "Guías de Barrios de Tokio",
     image: "/images/blog/shibuya-harajuku-guide-hero.webp",
+  },
+  {
+    slug: "santuario-meiji-jingu-tokio",
+    title: "Santuario Meiji Jingu 2027: Horarios, Etiqueta y Qué Ver",
+    description:
+      "Horario oficial mes a mes, entrada gratis, precio del museo y del jardín, cómo rezar, reglas para fotos y cómo llegar desde Harajuku.",
+    date: "27 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Guías de Barrios de Tokio",
+    image: "/images/tours/meiji-shrine-torii-gate.webp",
   },
   {
     slug: "guia-shinjuku",
@@ -603,6 +613,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/tokyo-airport-terminal.webp",
   },
   {
+    slug: "tokyo-skytree-vs-torre-de-tokio",
+    title: "Tokyo Skytree o Torre de Tokio 2027: ¿Cuál Elegir?",
+    description:
+      "Tokyo Skytree o Torre de Tokio: altura de los miradores, precios oficiales, horarios, reservas y cómo llegar. Un guía con licencia te ayuda a elegir.",
+    date: "25 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Guías Útiles",
+    image: "/images/blog/night-tokyo-tower.jpg",
+  },
+  {
     slug: "tokio-en-febrero",
     title: "Tokio en Febrero 2027: Clima, Eventos y Qué Ver",
     description:
@@ -611,6 +631,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Guía con Licencia",
     category: "Planifica tu Viaje",
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
+  },
+  {
+    slug: "tokio-en-abril",
+    title: "Tokio en Abril 2027: Clima, Flores y Golden Week",
+    description:
+      "Clima promedio, últimos cerezos, azaleas y glicinas, sumo de un día, festivales y las fechas de la Golden Week de 2027, con consejos de un guía con licencia.",
+    date: "29 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
   },
   {
     slug: "tokio-en-enero",
@@ -666,7 +696,7 @@ const blogPosts: BlogPost[] = [
     slug: "cerezos-en-flor-tokio",
     title: "Cerezos en Flor en Tokio 2027: Cuándo Ir y Mejores Lugares",
     description:
-      "¿Planeas ver los cerezos de Tokio en 2027? Fechas habituales de floración, cuándo salen los pronósticos y los 7 mejores lugares con precios y reservas.",
+      "Cerezos en Tokio 2027: el primer pronóstico, las fechas promedio de floración y los 7 mejores lugares según un guía, con precios y reservas.",
     date: "22 de marzo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Planifica tu Viaje",

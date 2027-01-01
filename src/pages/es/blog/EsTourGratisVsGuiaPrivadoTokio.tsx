@@ -107,7 +107,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
             <InlineCTAEs message="¿Quieres saber cómo es realmente un tour con un guía con licencia?" href="/es/tours" />
 
             <h3>
-              Tours privados directos con guía con licencia: ¥40,000–80,000 por grupo
+              Tours privados directos con guía con licencia: ¥45,000–90,000 por grupo
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Esto es lo que yo hago, y lo que hacen otros guías independientes con licencia cuando reservas directamente a través de nuestras propias webs. El precio es fijo por grupo (1–6 personas en la mayoría de mis tours a pie), sin comisión de plataforma ni recargo por persona.
@@ -381,7 +381,7 @@ const EsTourGratisVsGuiaPrivadoTokio = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-30",
-            "dateModified": "2026-12-18",
+            "dateModified": "2026-12-26",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

@@ -153,7 +153,7 @@ const BestDayTripsFromTokyo = () => {
                 <figure className="my-6">
                   <img
                     src="/images/blog/kawagoe-kurazukuri-hero.webp"
-                    alt="Kurazukuri Street in Kawagoe — dark-walled merchant warehouses from the Edo period"
+                    alt="Kurazukuri Street in Kawagoe — dark-walled merchant warehouses, most of them from the Meiji era"
                     className="w-full h-[360px] object-cover rounded-lg shadow-md"
                     loading="lazy"
                     width={800}

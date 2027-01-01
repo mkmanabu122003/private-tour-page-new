@@ -4,7 +4,6 @@ import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
-import { GuideInsiderNoteEs } from "@/components/blog/GuideInsiderNote";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc } from "@/components/blog/BlogArticleSidebar";
 import manabuPortrait from "@/assets/About_page_Manabu_team_photo.webp";
@@ -61,7 +60,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   <p className="qd-eyebrow">Decisión rápida</p>
                   <h2>Para la mayoría de viajeros, un tour privado al Monte Fuji desde Tokio cuesta entre <span className="hl-gold">¥30.000 y ¥120.000 para todo el grupo</span> en un día completo.</h2>
                   <p>
-                    Con 2 personas es caro por cabeza. Con 4 personas se acerca a lo que cuesta un autobús de grupo por persona — con flexibilidad total, una ruta adaptada al clima y un guía oficial que lee el pronóstico de la mañana.
+                    Con 2 personas es caro por cabeza. Con 4 personas cuesta menos del doble por persona que un autobús de grupo — con flexibilidad total, una ruta adaptada al clima y un guía oficial que lee el pronóstico de la mañana.
                   </p>
                   <p>
                     Si te basta con sentarte en un autobús con desconocidos y hacer una foto estándar, los tours de grupo OTA están bien. Si has venido a Japón con una sola oportunidad de ver el Fuji y no quieres jugártela, quieres un guía privado.
@@ -91,7 +90,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                     <p className="gn-label">La visión de Manabu</p>
                     <h3>Con dos personas, el tour privado se gana su precio. Con cuatro, simplemente tiene sentido económico.</h3>
                     <p>
-                      No trato de vender un tour privado a cada visitante. El mismo día que le digo a un mochilero solo con presupuesto ajustado que coja el tren Fuji Excursion y se salte el guía, también le digo a una familia de cinco que el tour privado les saldrá más barato por persona que tres asientos de un autobús reservado en una plataforma — y les dará una vía de escape si las nubes aparecen a mediodía.
+                      No trato de vender un tour privado a cada visitante. El mismo día que le digo a un mochilero solo con presupuesto ajustado que coja el tren Fuji Excursion y se salte el guía, también le digo a una familia de cinco que el tour privado les sale a unos ¥18.000 por persona, algo más que un asiento de autobús reservado en una plataforma — y les da una vía de escape si las nubes aparecen a mediodía.
                     </p>
                   </div>
                 </div>
@@ -165,10 +164,10 @@ const EsTourPrivadoMonteFuji2026 = () => {
                     </thead>
                     <tbody>
                       <tr>
-                        <td className="scenario">Por libre (tren + bus)<span className="tag">El más barato</span></td>
-                        <td className="bar-cell">¥14.000<span className="bar"><i style={{ width: '12%' }} /></span></td>
-                        <td className="bar-cell">¥28.000<span className="bar"><i style={{ width: '23%' }} /></span></td>
-                        <td className="savings">¥7.000</td>
+                        <td className="scenario">Por libre con el Hakone Free Pass, sin comida<span className="tag">El más barato</span></td>
+                        <td className="bar-cell">¥14.200<span className="bar"><i style={{ width: '12%' }} /></span></td>
+                        <td className="bar-cell">¥28.400<span className="bar"><i style={{ width: '24%' }} /></span></td>
+                        <td className="savings">¥7.100</td>
                       </tr>
                       <tr>
                         <td className="scenario">Autobús de grupo (plataformas de reserva)</td>
@@ -184,7 +183,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                       </tr>
                       <tr>
                         <td className="scenario">Privado con guía oficial<span className="tag">Recomendado con 4+</span></td>
-                        <td className="bar-cell win">¥70.000<span className="bar"><i style={{ width: '58%' }} /></span></td>
+                        <td className="bar-cell win">¥90.000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="bar-cell win">¥90.000<span className="bar"><i style={{ width: '75%' }} /></span></td>
                         <td className="savings">¥22.500</td>
                       </tr>
@@ -208,7 +207,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
 
                 <h3>El coste oculto en los viajes por libre</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El tren Fuji Excursion desde Shinjuku a Kawaguchiko cuesta <strong className="text-foreground">¥4.200 por trayecto</strong> (¥2.580 de tarifa base + ¥1.620 de suplemento de exprés limitado), opera con cuatro idas y vueltas al día y tarda aproximadamente 1 hora 55 minutos. Súmale un Hakone Free Pass de <strong className="text-foreground">unos ¥6.100 por adulto</strong> si vas vía Hakone, más el teleférico (¥3.000 ida y vuelta de la línea completa) y el barco pirata (unos ¥2.220 ida y vuelta), más comida y el autobús lanzadera de la 5ª estación si aplica, y un día por libre para una persona se queda alrededor de ¥14.000–¥17.000. Dos personas: aproximadamente ¥28.000–¥34.000. Para una pareja, ir por libre sigue ganando en precio; el valor real del privado aparece a partir de tres personas.
+                  El tren Fuji Excursion desde Shinjuku a Kawaguchiko cuesta <strong className="text-foreground">¥4.200 por trayecto</strong> (¥2.580 de tarifa base + ¥1.620 de suplemento de exprés limitado), opera con cuatro idas y vueltas al día y tarda aproximadamente 1 hora 55 minutos. Son ¥8.400 por persona ida y vuelta, sin contar los autobuses locales, el autobús lanzadera de la 5ª estación si aplica ni la comida. Para Hakone, el Hakone Free Pass cuesta <strong className="text-foreground">¥7.100 por adulto</strong> desde Shinjuku por 2 días y ya incluye el tren regular, el teleférico y el barco pirata; el expreso Romancecar suma ¥1.200 por trayecto, es decir, ¥9.500 por persona sin la comida. Dos personas: aproximadamente ¥14.200–¥19.000 en transporte. Para una pareja, ir por libre sigue ganando en precio; el valor real del privado aparece a partir de tres personas.
                 </p>
 
                 {/* ---------- SECCIÓN 03 ---------- */}
@@ -232,21 +231,20 @@ const EsTourPrivadoMonteFuji2026 = () => {
                 <h3>Frecuentemente <em>no</em> incluido (confírmalo antes de reservar)</h3>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong className="text-foreground">Transporte de los clientes</strong> — billetes de tren, Hakone Free Pass o alquiler de vehículo suelen facturarse a coste o como línea separada</li>
-                  <li><strong className="text-foreground">Entradas del teleférico y el barco pirata</strong> — habitualmente se compran el mismo día; ~¥3.000 + ~¥2.220 por persona en Hakone</li>
+                  <li><strong className="text-foreground">Entradas del teleférico y el barco pirata</strong> — incluidas en el Hakone Free Pass; por separado, ¥3.000 + ¥3.000 por persona ida y vuelta en Hakone</li>
                   <li><strong className="text-foreground">Comida</strong> — el guía te recomendará un sitio, tú pagas tu cuenta</li>
                   <li><strong className="text-foreground">Tasa de ascenso al Fuji de ¥4.000</strong> — solo si vas a ascender físicamente en julio–septiembre; los tours estándar no la pagan</li>
                   <li><strong className="text-foreground">Lanzadera a la 5ª estación</strong> (~¥1.500–¥1.800 por persona y trayecto durante la temporada de ascenso, cuando se prohíben los coches privados)</li>
                 </ul>
 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El encuadre honesto: una cotización de ¥80.000 que excluye transporte y entradas para una familia de 4 que va a Hakone probablemente acabará en ¥95.000–¥105.000 todo incluido una vez sumadas las entradas. Una cotización de ¥10.000 por persona en una plataforma que incluye comida y entradas se acerca más al precio real todo incluido. Compara siempre manzanas con manzanas.
+                  El encuadre honesto: una cotización de ¥80.000 que excluye transporte y entradas para una familia de 4 (dos adultos y dos niños de 6 a 11 años) que va a Hakone probablemente acabará en ¥97.000–¥105.000 una vez sumados los trenes y el transporte de Hakone, sin la comida. Una cotización de ¥10.000 por persona en una plataforma que incluye comida y entradas se acerca más al precio real todo incluido. Compara siempre manzanas con manzanas.
                 </p>
 
-                <GuideInsiderNoteEs date="abril de 2026">
-                  <p>
-                    La semana pasada una pareja me reservó para Hakone y me preguntó si debían comprar el Hakone Free Pass en Shinjuku o pagar en el día. Revisé su itinerario — crucero por el Lago Ashi y teleférico, sin extras — y les dije que se saltaran el pase. Pagar a la carta en cada entrada (¥5.220 por persona en total para ambos) salió mejor que los ¥6.100 del Free Pass cada uno, y evitaron pagar transporte que no iban a usar. Es el tipo de aritmética por líneas que importa cuando ya estás pagando una tarifa privada.
-                  </p>
-                </GuideInsiderNoteEs>
+                <h3>¿Hakone Free Pass o billetes sueltos?</h3>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  Suma tus propios trayectos, e incluye el tren desde Tokio. Con los precios de diciembre de 2026, el tren regular de Shinjuku a Hakone-Yumoto cuesta ¥1.270 por trayecto, el teleférico ¥2.000 solo ida, el barco del lago Ashi ¥1.700 solo ida, el funicular ¥430 y el autobús de vuelta de Moto-Hakone a Hakone-Yumoto ¥1.210. Son ¥7.880 incluso sin contar el tren de montaña, así que para el circuito completo conviene el pase de ¥7.100. Si vas en vehículo privado, o solo tomas el tren hasta Hakone-Yumoto para ir a un onsen o a un museo, los billetes sueltos suelen salir más baratos.
+                </p>
 
                 {/* ---------- SECCIÓN 04 ---------- */}
                 <div className="section-eyebrow"><span>Sección 04 · Las 3 Rutas</span></div>
@@ -549,7 +547,7 @@ const EsTourPrivadoMonteFuji2026 = () => {
                   <div>
                     <h3 className="text-foreground">¿Cuánto cuesta un tour privado al Monte Fuji desde Tokio en 2026?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Un tour privado de día completo con guía oficial cuesta aproximadamente ¥70.000–¥120.000 por grupo según el tamaño, el vehículo y la ruta. Los servicios de solo chófer salen por ¥50.000–¥60.000. El concierge premium empieza en torno a ¥120.000 y sube. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona.
+                      Un tour privado de día completo con guía oficial cuesta aproximadamente ¥90.000–¥120.000 por grupo según el tamaño, el vehículo y la ruta. Los servicios de solo chófer salen por ¥50.000–¥60.000. El concierge premium empieza en torno a ¥120.000 y sube. Los tours en autobús de grupo de las grandes plataformas de reserva cuestan ¥10.000–¥18.000 por persona.
                     </p>
                   </div>
                   <div>

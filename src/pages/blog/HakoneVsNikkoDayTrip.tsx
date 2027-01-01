@@ -4,6 +4,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const HakoneVsNikkoDayTrip = () => {
@@ -230,7 +231,7 @@ const HakoneVsNikkoDayTrip = () => {
               </p>
               <h3>You want a chance to see Mt Fuji</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Mt Fuji visibility is famously unreliable — even on apparently clear days, the mountain often hides behind cloud or haze. From November to February, statistical visibility from the Hakone area runs around 40-60%, peaking in winter when cold dry air clears the sky. The classic shot is from Lake Ashi with the pirate ship in the foreground, but the Owakudani ropeway also offers spectacular views on a clear day. If Mt Fuji is on your bucket list, Hakone gives you a much better chance than Nikko, which has no Fuji views at all.
+                Mt Fuji visibility is famously unreliable — even on apparently clear days, the mountain often hides behind cloud or haze. Winter is the best season: Fuji City, on the south side of the mountain, saw the whole of Fuji at 8 AM on 61–79% of days in the months from November to February in 2025, against 7–16% from June to August. The classic shot is from Lake Ashi with the pirate ship in the foreground, but the Owakudani ropeway also offers spectacular views on a clear day. If Mt Fuji is on your bucket list, Hakone gives you a much better chance than Nikko, which has no Fuji views at all.
               </p>
               <h3>You want an onsen (hot spring) experience</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -292,6 +293,7 @@ const HakoneVsNikkoDayTrip = () => {
               <p className="text-muted-foreground leading-relaxed mb-4">
                 The <strong className="text-foreground">Hakone Free Pass</strong> from Shinjuku costs ¥7,100 for 2 days and includes the round-trip base fare plus unlimited use of the Hakone Tozan Railway, Hakone Tozan Bus, Hakone Ropeway, and the Lake Ashi pirate ship. It's the only sensible option for a Hakone day trip — buying individual tickets for each segment of the loop costs significantly more.
               </p>
+              <HakoneRopewayNotice />
 
               <h3>Tokyo to Nikko</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -426,7 +428,7 @@ const HakoneVsNikkoDayTrip = () => {
         headline: "Hakone vs Nikko: Which Day Trip From Tokyo Should You Choose? (2026)",
         description: "Hakone (hot springs, Mt Fuji views, easy logistics) or Nikko (UNESCO temples, waterfalls, history depth)? A licensed Tokyo guide compares both day trips for cost, time, and traveler type.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-05-09",
+        datePublished: "2026-05-09", dateModified: "2026-12-28",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/hakone-vs-nikko-day-trip" }
       })}} />

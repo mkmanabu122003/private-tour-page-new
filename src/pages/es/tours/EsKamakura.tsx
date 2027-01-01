@@ -102,7 +102,7 @@ const EsKamakura = () => {
           "Contexto cultural y explicaciones históricas en cada lugar",
         ]}
         excluded={[
-          "Billetes de tren (aprox. ¥1,500-2,000 ida y vuelta por persona)",
+          "Billetes de tren (aprox. ¥2,100 ida y vuelta por persona)",
           "Almuerzo y aperitivos",
           "Entradas a templos (aprox. ¥200-400 por sitio)",
         ]}

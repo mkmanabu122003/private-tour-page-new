@@ -227,7 +227,7 @@ const EsValeLaPenaGuia = () => {
               ¿Cuánto Cuesta un Guía Privado en Tokio?
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si te preguntas el coste de un guía privado en Tokio, esta es la respuesta franca. Los tours privados a pie suelen costar entre ¥25.000 y ¥40.000 por grupo para una experiencia de medio día (2,5 a 4 horas). Este es un precio por grupo, no por persona, por lo que el valor aumenta significativamente con grupos más grandes. Para una familia de cuatro, sale a unos ¥7.500-10.000 por persona.
+              Si te preguntas el coste de un guía privado en Tokio, esta es la respuesta franca. Los tours privados a pie con guía en español cuestan entre ¥45.000 y ¥55.000 por grupo para una experiencia de medio día (2,5 a 4 horas). Este es un precio por grupo, no por persona, por lo que el valor aumenta significativamente con grupos más grandes. Para una familia de cuatro, un tour de ¥50.000 sale a ¥12.500 por persona.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Las excursiones de un día a{" "}
@@ -242,14 +242,14 @@ const EsValeLaPenaGuia = () => {
               <Link to="/es/tours/nikko-day-trip" className="text-accent hover:underline">
                 Nikko
               </Link>{" "}
-              cuestan entre ¥50.000 y ¥60.000 por un día completo (7-10 horas). Incluyen servicio de guía, planificación del itinerario y navegación completa del transporte: esencialmente, tienes un conserje personal durante todo el día.
+              cuestan ¥90.000 por grupo por un día completo (7-10 horas). Incluyen servicio de guía, planificación del itinerario y navegación completa del transporte: esencialmente, tienes un conserje personal durante todo el día.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Para la opción más flexible, nuestro{" "}
               <Link to="/es/tours/custom" className="text-accent hover:underline">
                 Tour Personalizado
               </Link>{" "}
-              empieza desde ¥10.000 por hora, permitiéndote diseñar exactamente la experiencia que deseas. Consulta nuestras{" "}
+              por la ciudad cuesta ¥55.000 por 4 horas, ¥70.000 por 6 horas y ¥80.000 por 8 horas, y te permite diseñar exactamente la experiencia que deseas. Consulta nuestras{" "}
               <Link to="/es/tours" className="text-accent hover:underline">
                 páginas de tours
               </Link>{" "}
@@ -281,7 +281,7 @@ const EsValeLaPenaGuia = () => {
               Un tour privado significa que el guía es solo tuyo — para ti, tu familia o tus compañeros de viaje, y nadie más. Un tour grupal significa unirte a entre 6 y 20 desconocidos siguiendo un itinerario y un ritmo fijos, con el coste repartido entre todo el grupo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Para viajeros que viajan solos con presupuesto ajustado, los tours grupales suelen ganar en coste bruto: ¥8.000-¥15.000 por persona frente a ¥25.000+ por un tour privado de medio día. Pero para parejas y familias de dos a seis personas, las cuentas cambian rápido — un tour privado de medio día por ¥30.000 sale a ¥7.500 por persona con cuatro viajeros, a menudo más barato que el equivalente por persona en un tour grupal, y con un itinerario totalmente personalizable encima.
+              Para viajeros que viajan solos con presupuesto ajustado, los tours grupales suelen ganar en coste bruto: ¥8.000-¥15.000 por persona frente a ¥45.000+ por un tour privado de medio día. Con más personas, las cuentas cambian: un tour privado de medio día por ¥50.000 sale a ¥25.000 por persona para una pareja, a ¥12.500 con cuatro viajeros y a unos ¥8.300 con seis. A partir de cuatro personas, el precio por persona ya se parece al de un tour grupal, y el itinerario es totalmente personalizable.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               El formato también importa para niños, alergias, problemas de movilidad, paradas para fotos o cualquier interés que no encaje en un guion fijo. Si en un tour grupal te encontrarías pensando en silencio "¿podemos quedarnos un poco más aquí?", lo que necesitas es un tour privado.
@@ -352,7 +352,7 @@ const EsValeLaPenaGuia = () => {
             </h3>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Grupos de 2 a 6 personas.</strong> El precio por grupo significa que el coste por persona baja rápido. Un tour de medio día de 30.000 ¥ son 7.500 ¥ por persona con cuatro personas — ya más barato que la mayoría de los tours privados de plataforma.
+                <strong className="text-foreground">Grupos de 2 a 6 personas.</strong> El precio por grupo significa que el coste por persona baja rápido. Un tour de medio día de ¥50.000 son ¥12.500 por persona con cuatro personas y unos ¥8.300 con seis.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Intereses específicos que no encajan en una plantilla:</strong> rutas gastronómicas vegetarianas o halal, viajar con niños, necesidades de accesibilidad, enfoque en historia del arte, o atención a clientes de empresa.
@@ -502,7 +502,7 @@ const EsValeLaPenaGuia = () => {
                 <strong className="text-foreground">Entiende la diferencia entre tours privados y grupales.</strong> Los tours privados (como los que ofrecemos) te dan la atención exclusiva del guía. Los tours grupales son más baratos por persona pero ofrecen menos flexibilidad y personalización. Para familias, parejas y cualquier persona con intereses específicos, los tours privados aportan un valor significativamente mayor.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Conoce el rango de precios.</strong> Los tours privados a pie en Tokio suelen costar entre ¥25.000 y ¥40.000 por grupo para experiencias de medio día. Los tours de día completo y las excursiones a Kamakura, Hakone o Nikko oscilan entre ¥50.000 y ¥60.000. Son precios por grupo, no por persona, así que el coste por persona se reduce con grupos más grandes. Ten precaución con guías que cobren significativamente menos, ya que puede indicar falta de experiencia o de credenciales.
+                <strong className="text-foreground">Conoce el rango de precios.</strong> Los tours privados a pie en Tokio con guía en español cuestan entre ¥45.000 y ¥55.000 por grupo para experiencias de medio día. Los tours de día completo por la ciudad cuestan ¥70.000-¥80.000 y las excursiones a Kamakura, Hakone o Nikko, ¥90.000. Son precios por grupo, no por persona, así que el coste por persona se reduce con grupos más grandes. Ten precaución con guías que cobren significativamente menos, ya que puede indicar falta de experiencia o de credenciales.
               </li>
             </ul>
 
@@ -536,7 +536,7 @@ const EsValeLaPenaGuia = () => {
                     ¿Cuánto cuesta contratar un guía turístico privado en Tokio?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Los tours privados a pie en Tokio suelen costar entre ¥25.000 y ¥40.000 por grupo para una experiencia de medio día (2,5-4 horas). Los tours de día completo y las excursiones a destinos como Kamakura o Hakone oscilan entre ¥50.000 y ¥60.000. Son precios por grupo, no por persona, por lo que contratar un guía privado para una familia de cuatro cuesta lo mismo que para una pareja. También hay tours personalizados disponibles desde ¥10.000 por hora para máxima flexibilidad.
+                    Los tours privados a pie en Tokio con guía en español cuestan entre ¥45.000 y ¥55.000 por grupo para una experiencia de medio día (2,5-4 horas). Los tours de día completo por la ciudad cuestan ¥70.000-¥80.000 y las excursiones a destinos como Kamakura o Hakone, ¥90.000. Son precios por grupo, no por persona, por lo que contratar un guía privado para una familia de cuatro cuesta lo mismo que para una pareja. También hay tours personalizados por Tokio: ¥55.000 por 4 horas, ¥70.000 por 6 horas y ¥80.000 por 8 horas.
                   </p>
                 </div>
                 <div>
@@ -552,7 +552,7 @@ const EsValeLaPenaGuia = () => {
                     ¿Es más barato contratar un guía privado o unirse a un tour grupal en Tokio?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Depende del tamaño del grupo. Para viajeros que viajan solos, unirse a un tour a pie en pequeño grupo a ¥8.000-¥15.000 por persona es casi siempre más barato que un tour privado. Para parejas y familias de dos a seis personas, contratar un guía privado suele salir más barato por persona — un tour privado de medio día de ¥30.000 sale a ¥7.500 por persona con cuatro viajeros, a menudo menos que cuatro entradas de tour grupal — y obtienes un itinerario totalmente personalizable encima.
+                    Depende del tamaño del grupo. Para viajeros que viajan solos, unirse a un tour a pie en pequeño grupo a ¥8.000-¥15.000 por persona es casi siempre más barato que un tour privado. Para una pareja, el tour privado también cuesta más: uno de medio día de ¥50.000 son ¥25.000 por persona. A partir de cuatro personas los precios se acercan: ¥12.500 por persona con cuatro viajeros y unos ¥8.300 con seis, con un itinerario totalmente personalizable.
                   </p>
                 </div>
                 <div>
@@ -615,7 +615,7 @@ const EsValeLaPenaGuia = () => {
               "url": "https://tanuki-tabi-travel.com/es/about",
             },
             "datePublished": "2026-02-25",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-26",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -642,7 +642,7 @@ const EsValeLaPenaGuia = () => {
                 "name": "¿Cuánto cuesta contratar un guía turístico privado en Tokio?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Los tours privados a pie en Tokio suelen costar entre ¥25.000 y ¥40.000 por grupo para una experiencia de medio día (2,5-4 horas). Los tours de día completo y las excursiones oscilan entre ¥50.000 y ¥60.000. Son precios por grupo, no por persona. También hay tours personalizados desde ¥10.000 por hora.",
+                  "text": "Los tours privados a pie en Tokio con guía en español cuestan entre ¥45.000 y ¥55.000 por grupo para una experiencia de medio día (2,5-4 horas). Los tours de día completo por la ciudad cuestan ¥70.000-¥80.000 y las excursiones a destinos como Kamakura o Hakone, ¥90.000. Son precios por grupo, no por persona. También hay tours personalizados por Tokio: ¥55.000 por 4 horas, ¥70.000 por 6 horas y ¥80.000 por 8 horas.",
                 },
               },
               {
@@ -658,7 +658,7 @@ const EsValeLaPenaGuia = () => {
                 "name": "¿Es más barato contratar un guía privado o unirse a un tour grupal en Tokio?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Depende del tamaño del grupo. Para viajeros que viajan solos, unirse a un tour a pie en pequeño grupo a ¥8.000-¥15.000 por persona es casi siempre más barato que un tour privado. Para parejas y familias de dos a seis personas, contratar un guía privado suele salir más barato por persona — un tour privado de medio día de ¥30.000 sale a ¥7.500 por persona con cuatro viajeros, a menudo menos que cuatro entradas de tour grupal.",
+                  "text": "Depende del tamaño del grupo. Para viajeros que viajan solos, unirse a un tour a pie en pequeño grupo a ¥8.000-¥15.000 por persona es casi siempre más barato que un tour privado. Para una pareja, el tour privado también cuesta más: uno de medio día de ¥50.000 son ¥25.000 por persona. A partir de cuatro personas los precios se acercan: ¥12.500 por persona con cuatro viajeros y unos ¥8.300 con seis, con un itinerario totalmente personalizable.",
                 },
               },
               {

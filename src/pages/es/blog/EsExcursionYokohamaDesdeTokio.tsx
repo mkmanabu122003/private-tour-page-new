@@ -104,7 +104,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
               Chinatown de Yokohama
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El <strong className="text-foreground">Chinatown de Yokohama</strong> es el barrio chino más grande de Japón y uno de los más grandes del mundo. Más de 500 tiendas y restaurantes llenan una cuadrícula compacta de calles enmarcadas por puertas ornamentales (paifang) en cada entrada cardinal. Lleva aquí desde la década de 1860, cuando los comerciantes chinos llegaron junto a los occidentales, y ha evolucionado continuamente desde entonces.
+              El <strong className="text-foreground">Chinatown de Yokohama</strong> es el barrio chino más grande de Japón y uno de los más grandes del mundo. Más de 600 tiendas y restaurantes llenan una cuadrícula compacta de calles enmarcadas por puertas ornamentales (paifang) en cada entrada cardinal. Lleva aquí desde la década de 1860, cuando los comerciantes chinos llegaron junto a los occidentales, y ha evolucionado continuamente desde entonces.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Lo que les digo a mis clientes: ven con hambre. Solo la comida callejera ya justifica la visita. Bollos al vapor (nikuman) del tamaño de tu puño, bolas de sésamo recién fritas, xiaolongbao con caldo hirviendo dentro, castañas asadas en invierno. Pero más allá de la comida, dedica tiempo a visitar el Kanteibyo, el ornamentado templo de Guan Di en el corazón del barrio chino. Está dedicado a Guan Yu, la deidad china de la prosperidad y la lealtad, y su elaborada decoración rivaliza con cualquier cosa que puedas ver en una ciudad china. La mayoría de visitantes pasan de largo camino a su siguiente dumpling. No cometas ese error.
@@ -132,7 +132,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
               Esta es la atracción de Yokohama que la mayoría de excursionistas se saltan, y la que yo creo que no deberían. Sankeien es un jardín paisajístico tradicional japonés construido en 1906 por Tomitaro Hara, un acaudalado comerciante de seda. Lo que lo hace excepcional no es solo su diseño (que es precioso), sino los edificios históricos que Hara reunió y trasladó aquí desde distintos puntos de Japón: una pagoda de tres pisos de Kioto construida originalmente en 1457, una casa de campo de las montañas de Gifu, casas de té de Kamakura, una residencia señorial de Wakayama. Pasear por Sankeien es como visitar seis regiones diferentes de Japón en un solo jardín.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              ¿El inconveniente? Sankeien está a unos 20 minutos en autobús del centro de Yokohama, lo que desanima a algunos visitantes. Pero si dispones de un día completo para tu <strong className="text-foreground">excursión a Yokohama desde Tokio</strong>, te recomiendo encarecidamente hacer el desvío. En primavera (cerezos en flor) o en otoño (follaje), es uno de los lugares más tranquilos y fotogénicos de toda la región de Kanto.
+              ¿El inconveniente? Sankeien está a unos 40 minutos en autobús de la estación de Yokohama, o a poco menos de 30 de la de Sakuragicho, lo que desanima a algunos visitantes. Pero si dispones de un día completo para tu <strong className="text-foreground">excursión a Yokohama desde Tokio</strong>, te recomiendo encarecidamente hacer el desvío. En primavera (cerezos en flor) o en otoño (follaje), es uno de los lugares más tranquilos y fotogénicos de toda la región de Kanto.
             </p>
 
             {/* Cuánto tiempo necesitas */}
@@ -202,7 +202,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
               <li className="text-muted-foreground leading-relaxed"><strong className="text-foreground">17:00:</strong> Regreso a Tokio desde Kamakura (60 minutos)</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Es un día largo, pero funciona bien porque las dos ciudades ofrecen experiencias muy distintas: el bullicio internacional de Yokohama por la mañana, la serenidad de los templos de Kamakura por la tarde. Esta combinación de medio día en Yokohama y medio día en Kamakura es, de hecho, una de las opciones preferidas de mis clientes hispanohablantes.
+              Es un día largo, pero funciona bien porque las dos ciudades ofrecen experiencias muy distintas: el bullicio internacional de Yokohama por la mañana, la serenidad de los templos de Kamakura por la tarde. En este orden, ve primero a Hase al llegar a Kamakura: de julio a marzo la última entrada a Hasedera es a las 16:30 y, en invierno, la del Gran Buda es a las 16:45. Esta combinación de medio día en Yokohama y medio día en Kamakura es, de hecho, una de las opciones preferidas de mis clientes hispanohablantes.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Otra opción que me encanta: una visita nocturna a Yokohama. Si has pasado el día explorando Tokio, ve a Yokohama a última hora de la tarde. Pasea por el frente marítimo mientras el sol se pone sobre la bahía, cena en Chinatown y contempla las luces del puerto desde los almacenes Akarenga. Yokohama de noche tiene un romanticismo genuino que pocas ciudades japonesas logran, y el tren de 30 minutos de vuelta a Tokio significa que no pierdes sueño por ello.
@@ -289,7 +289,7 @@ const EsExcursionYokohamaDesdeTokio = () => {
         description: "Yokohama está a 30 min de Tokio, pero ¿vale un día entero? Chinatown, Museo del Ramen, paseo marítimo y cómo combinarlo con Kamakura. Guía honesta.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "Guía-Intérprete Nacional con Licencia del Gobierno", url: "https://tanuki-tabi-travel.com/about" },
         datePublished: "2026-03-07",
-        dateModified: "2026-04-06",
+        dateModified: "2026-12-28",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/excursion-yokohama-desde-tokio" },
         inLanguage: "es"

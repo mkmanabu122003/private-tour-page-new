@@ -243,14 +243,14 @@ const IsItWorthHiringGuide = () => {
               <Link to="/tours/nikko-day-trip" className="text-accent hover:underline">
                 Nikko
               </Link>{" "}
-              range from ¥70,000 to ¥80,000 for a full day (7-10 hours). These include guide service, itinerary planning, and full transport navigation. Essentially, you get a personal concierge for the entire day.
+              cost ¥80,000 per group for a full day (7-10 hours). These include guide service, itinerary planning, and full transport navigation. Essentially, you get a personal concierge for the entire day.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               For the most flexible option, our{" "}
               <Link to="/tours/custom" className="text-accent hover:underline">
                 Custom Tour
               </Link>{" "}
-              starts from ¥10,000~ per hour, letting you design exactly the experience you want. Check our{" "}
+              in the city costs ¥50,000 for 4 hours, ¥60,000 for 6 hours or ¥70,000 for 8 hours, and lets you design exactly the experience you want. Check our{" "}
               <Link to="/tours" className="text-accent hover:underline">
                 tour pages
               </Link>{" "}
@@ -282,7 +282,7 @@ const IsItWorthHiringGuide = () => {
               A private tour means the guide is yours alone — you, your family, or your travel companions, and no one else. A group tour means joining 6 to 20 strangers on a fixed itinerary and a fixed pace, with the cost split across the group.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              For solo travelers on a tight budget, group tours usually win on raw cost: ¥8,000–¥15,000 per person versus ¥40,000+ for a private half-day. But for couples and families of two to six, the math reverses fast — a ¥45,000 private half-day works out to ¥11,250 per person at four people, and ¥7,500 per person at six, often cheaper than the per-person group rate, with a fully customizable itinerary on top.
+              For solo travelers on a tight budget, group tours usually win on raw cost: ¥8,000–¥15,000 per person versus ¥40,000+ for a private half-day. With more people the math changes: a ¥45,000 private half-day is ¥22,500 per person for a couple, ¥11,250 at four people and ¥7,500 at six. From four people up, the per-person price is close to a group tour, and the itinerary is fully customizable.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Format also matters for kids, allergies, mobility needs, photography priorities, and any interest that doesn't fit a fixed script. If you'd otherwise be silently thinking "can we just stay here a bit longer?" on a group tour, a private tour is the right call.
@@ -503,7 +503,7 @@ const IsItWorthHiringGuide = () => {
                 <strong className="text-foreground">Understand private vs. group tours.</strong> Private tours (like what we offer) give you a guide's undivided attention. Group tours are cheaper per person but offer less flexibility and personalization. For families, couples, and anyone with specific interests, private tours deliver significantly more value.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Know the price range.</strong> Private walking tours in Tokyo typically cost ¥40,000–¥50,000 per group for half-day experiences. Full-day tours and day trips to Kamakura, Hakone, or Nikko range from ¥70,000–¥80,000. These are per-group prices, not per-person, so the cost per person decreases with larger groups. Be cautious of guides charging significantly less, as it may indicate inexperience or lack of credentials.
+                <strong className="text-foreground">Know the price range.</strong> Private walking tours in Tokyo typically cost ¥40,000–¥50,000 per group for half-day experiences. Full-day city tours cost ¥60,000–¥70,000, and day trips to Kamakura, Hakone, or Nikko cost ¥80,000. These are per-group prices, not per-person, so the cost per person decreases with larger groups. Be cautious of guides charging significantly less, as it may indicate inexperience or lack of credentials.
               </li>
             </ul>
 
@@ -532,7 +532,7 @@ const IsItWorthHiringGuide = () => {
                     How much does it cost to hire a private tour guide in Tokyo?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Private walking tours in Tokyo typically cost ¥40,000–¥50,000 per group for a half-day experience (2.5–4 hours). Full-day tours and day trips to destinations like Kamakura or Hakone range from ¥70,000–¥80,000. These are per-group prices, not per-person, so hiring a private guide for a family of four costs the same as a couple. Custom tours are available from ¥10,000~ per hour for maximum flexibility.
+                    Private walking tours in Tokyo typically cost ¥40,000–¥50,000 per group for a half-day experience (2.5–4 hours). Full-day city tours cost ¥60,000–¥70,000, and day trips to destinations like Kamakura or Hakone cost ¥80,000. These are per-group prices, not per-person, so hiring a private guide for a family of four costs the same as a couple. Custom Tokyo tours cost ¥50,000 for 4 hours, ¥60,000 for 6 hours and ¥70,000 for 8 hours.
                   </p>
                 </div>
                 <div>
@@ -548,7 +548,7 @@ const IsItWorthHiringGuide = () => {
                     Is it cheaper to hire a private guide or join a group tour in Tokyo?
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    It depends on group size. For solo travelers, joining a small-group walking tour at ¥8,000–¥15,000 per person is almost always cheaper than a private tour. For couples and families of two to six, hiring a private guide usually works out cheaper per person — a ¥45,000 half-day private tour comes to ¥11,250 per person at four people, dropping to ¥7,500 at six, often less than the equivalent number of group-tour tickets — and you get a fully customizable itinerary on top.
+                    It depends on group size. For solo travelers, joining a small-group walking tour at ¥8,000–¥15,000 per person is almost always cheaper than a private tour. For a couple, private costs more too: a ¥45,000 half-day tour is ¥22,500 each. From four people the prices get close, at ¥11,250 per person for four and ¥7,500 for six, with a fully customizable itinerary.
                   </p>
                 </div>
                 <div>
@@ -611,7 +611,7 @@ const IsItWorthHiringGuide = () => {
               "url": "https://tanuki-tabi-travel.com/about",
             },
             "datePublished": "2026-02-25",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-26",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",
@@ -638,7 +638,7 @@ const IsItWorthHiringGuide = () => {
                 "name": "How much does it cost to hire a private tour guide in Tokyo?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Private walking tours in Tokyo typically cost ¥40,000–¥50,000 per group for a half-day experience (2.5–4 hours). Full-day tours and day trips range from ¥70,000–¥80,000. These are per-group prices, not per-person. Custom tours are available from ¥10,000~ per hour.",
+                  "text": "Private walking tours in Tokyo typically cost ¥40,000–¥50,000 per group for a half-day experience (2.5–4 hours). Full-day city tours cost ¥60,000–¥70,000, and day trips to destinations like Kamakura or Hakone cost ¥80,000. These are per-group prices, not per-person. Custom Tokyo tours cost ¥50,000 for 4 hours, ¥60,000 for 6 hours and ¥70,000 for 8 hours.",
                 },
               },
               {
@@ -654,7 +654,7 @@ const IsItWorthHiringGuide = () => {
                 "name": "Is it cheaper to hire a private guide or join a group tour in Tokyo?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "It depends on group size. For solo travelers, joining a small-group walking tour at ¥8,000–¥15,000 per person is almost always cheaper than a private tour. For couples and families of two to six, hiring a private guide usually works out cheaper per person — a ¥45,000 half-day private tour comes to ¥11,250 per person at four people, dropping to ¥7,500 at six, often less than the equivalent number of group-tour tickets.",
+                  "text": "It depends on group size. For solo travelers, joining a small-group walking tour at ¥8,000–¥15,000 per person is almost always cheaper than a private tour. For a couple, private costs more too: a ¥45,000 half-day tour is ¥22,500 each. From four people the prices get close, at ¥11,250 per person for four and ¥7,500 for six, with a fully customizable itinerary.",
                 },
               },
               {

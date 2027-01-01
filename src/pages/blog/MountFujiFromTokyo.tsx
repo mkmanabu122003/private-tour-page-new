@@ -260,7 +260,7 @@ const MountFujiFromTokyo = () => {
                 </div>
                 <div className="grid grid-cols-5 text-sm text-muted-foreground border-t border-border">
                   <div className="p-4 border-r border-border">DIY by train (Fuji Excursion)</div>
-                  <div className="p-4 border-r border-border">¥4,130/way (~$28)</div>
+                  <div className="p-4 border-r border-border">¥4,200/way</div>
                   <div className="p-4 border-r border-border">Self</div>
                   <div className="p-4 border-r border-border">Maximum</div>
                   <div className="p-4">Budget travelers, solo planners</div>
@@ -311,7 +311,7 @@ const MountFujiFromTokyo = () => {
               By train (the most direct DIY option)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              The <strong>Fuji Excursion limited express</strong> runs from Shinjuku directly to Kawaguchiko in 1 hour 50 minutes. One-way fare is ¥4,130, with four round-trips a day plus seasonal extras. Every seat is reserved — there are no unreserved cars — so book in advance, especially on weekends and in cherry blossom or autumn leaf season. If you're traveling with a Japan Rail Pass, you can cover the JR section to Otsuki with the pass and pay only the Fujikyu Railway section (around ¥1,170) on top.
+              The <strong>Fuji Excursion limited express</strong> runs from Shinjuku directly to Kawaguchiko in just under 2 hours. One-way fare is ¥4,200 (¥2,580 base fare plus ¥1,620 limited express fee), with four round-trips a day plus seasonal extras. Every seat is reserved — there are no unreserved cars — so book in advance, especially on weekends and in cherry blossom or autumn leaf season. If you're traveling with a Japan Rail Pass, you can cover the JR section to Otsuki with the pass and pay only the Fujikyu Railway section on top: ¥1,770 (¥1,170 fare plus ¥600 express fee).
             </p>
 
             <h3>
@@ -512,7 +512,7 @@ const MountFujiFromTokyo = () => {
                   Is a private Mt. Fuji tour from Tokyo worth the cost?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  It depends on your group size. For 1-2 people, a group bus tour or DIY trip with the Fuji Excursion train (¥4,130 each way) is usually better value. For 3+ people, a private licensed-guide tour matches the per-person cost of bus tours while giving you weather flexibility, cultural depth, and custom routing — and one guide who can read the morning forecast and pivot if Fuji is hidden. For first-time visitors who want comfort and don't want to think about logistics, private wins regardless of group size.
+                  It depends on your group size. For 1-2 people, a group bus tour or DIY trip with the Fuji Excursion train (¥4,200 each way) is usually better value. For 3+ people, a private licensed-guide tour matches the per-person cost of bus tours while giving you weather flexibility, cultural depth, and custom routing — and one guide who can read the morning forecast and pivot if Fuji is hidden. For first-time visitors who want comfort and don't want to think about logistics, private wins regardless of group size.
                 </p>
               </div>
 
@@ -576,7 +576,7 @@ const MountFujiFromTokyo = () => {
               "name": "Manabu",
             },
             "datePublished": "2026-04-23",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-28",
             "publisher": {
               "@type": "Organization",
               "name": "Tanuki Tabi Travel",

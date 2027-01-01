@@ -5,6 +5,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const EsValelapenaVisitarHakone = () => {
@@ -33,7 +34,7 @@ const EsValelapenaVisitarHakone = () => {
           eyebrow="Ayuda en la Decisión"
           title="¿Vale la pena visitar Hakone? La respuesta honesta de un guía oficial"
           subtitle="Después de más de 50 tours en Hakone, te digo cuándo merece el día y cuándo es mejor elegir otro destino."
-          date="mayo de 2026"
+          date="diciembre de 2026"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -236,7 +237,7 @@ const EsValelapenaVisitarHakone = () => {
                   Este es el más común. Si fotografiar el Monte Fuji es el único objetivo más importante de tu viaje a Japón, <strong className="text-foreground">Hakone es la elección equivocada</strong>. Las probabilidades de visibilidad son 50:50 (mejor en invierno, peor en verano), e incluso cuando el Fuji es visible desde Hakone, aparece más pequeño y distante que desde la zona de los Cinco Lagos del Fuji.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  En cambio, ve a <strong className="text-foreground">Kawaguchiko</strong>, en el lado norte del Monte Fuji. La montaña está justo ahí. Suma el mirador del Pagoda Chureito (a 15 minutos de subida desde la estación Shimoyoshida) y obtienes la fotografía más reproducida del turismo japonés. Para la comparación completa, ver mi <Link to="/es/blog/kawaguchiko-vs-hakone-monte-fuji" className="text-accent hover:underline">guía Kawaguchiko vs Hakone para el Monte Fuji</Link>.
+                  En cambio, ve a <strong className="text-foreground">Kawaguchiko</strong>, en el lado norte del Monte Fuji. La montaña está justo ahí. Suma el mirador del Pagoda Chureito (a unos 30 minutos a pie desde la estación de Shimoyoshida, con 398 escalones) y obtienes la fotografía más reproducida del turismo japonés. Para la comparación completa, ver mi <Link to="/es/blog/kawaguchiko-vs-hakone-monte-fuji" className="text-accent hover:underline">guía Kawaguchiko vs Hakone para el Monte Fuji</Link>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   He tenido huéspedes que insistieron en Hakone por el Fuji, les tocó un día nublado y se fueron decepcionados a pesar de todo lo demás que Hakone ofrece. No seas ese viajero.
@@ -285,7 +286,7 @@ const EsValelapenaVisitarHakone = () => {
 
                 <h3>Usa el Hakone Free Pass</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  El Hakone Free Pass de Odakyu (alrededor de ¥6.100 desde Shinjuku por 2 días) cubre ida y vuelta del Romancecar, el ferrocarril Hakone Tozan completo, el teleférico, el barco pirata y la mayoría de autobuses locales. Si haces más de uno o dos desplazamientos internos, se paga solo.
+                  El Hakone Free Pass de Odakyu (¥7.100 por adulto desde Shinjuku por 2 días) cubre la ida y vuelta en los trenes regulares de Odakyu, el tren y el funicular Hakone Tozan, el teleférico, el barco pirata y los autobuses locales designados. No cubre el suplemento del expreso Romancecar, que cuesta ¥1.200 más por trayecto (¥1.150 en línea). Para el circuito completo de abajo, el pase sale más barato que comprar cada billete por separado.
                 </p>
 
                 <h3>La ruta óptima (sentido antihorario desde Hakone-Yumoto)</h3>
@@ -295,6 +296,7 @@ const EsValelapenaVisitarHakone = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Este es el "circuito clásico de Hakone" — hecho en sentido antihorario, las multitudes son ligeramente más ligeras en cada transbordo. Tiempo total sobre el terreno: 7–8 horas.
                 </p>
+                <HakoneRopewayNotice lang="es" />
 
                 <h3>Excursión de un día vs noche en ryokan</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
@@ -370,7 +372,7 @@ const EsValelapenaVisitarHakone = () => {
               description: "Un guía oficial de Tokio comparte la perspectiva de más de 50 tours en Hakone: cuándo merece la excursión y cuándo elegir Kawaguchiko, Kamakura o Nikko en su lugar.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-23",
-              dateModified: "2026-05-23",
+              dateModified: "2026-12-25",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/vale-la-pena-visitar-hakone" },
             }),

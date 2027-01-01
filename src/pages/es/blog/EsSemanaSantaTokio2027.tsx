@@ -156,7 +156,7 @@ const EsSemanaSantaTokio2027 = () => {
                   ¿Habrá cerezos en flor en Semana Santa 2027?
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Todavía no hay pronóstico para 2027. Lo que sí sabemos son las fechas medias de la Agencia Meteorológica de Japón (JMA), que observa el árbol de referencia de Tokio en el santuario Yasukuni:
+                  Ya hay un primer pronóstico. El 17 de diciembre de 2026, la empresa privada Japan Meteorological Corporation anunció para Tokio la primera floración hacia el 19 de marzo y la plena floración hacia el 27 de marzo de 2027, es decir, en plena Semana Santa. Con tanta antelación las fechas aún pueden moverse varios días, así que conviene compararlas con las medias de la Agencia Meteorológica de Japón (JMA), que observa el árbol de referencia de Tokio en el santuario Yasukuni:
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
                   <li><strong>Primera floración (開花), media 1991–2020:</strong> 24 de marzo</li>
@@ -175,7 +175,7 @@ const EsSemanaSantaTokio2027 = () => {
                   <span className="hl-gold">En un año normal, la Semana Santa 2027 coincide con las primeras flores y con los días previos a la plena floración</span>. Si la primavera es cálida, como en 2023, podrías encontrar los cerezos en su mejor momento. Si es fría, como en 2024, verás sobre todo los primeros árboles abiertos, que en Tokio ya son muchos: las variedades tempranas y los árboles bien soleados se adelantan al árbol de referencia.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Actualizaré esta página cuando se publiquen los pronósticos de floración para 2027. Si quieres saber más sobre los lugares concretos, tengo una{" "}
+                  La próxima actualización de ese pronóstico está prevista para el 5 de enero de 2027. Si quieres saber más sobre los lugares concretos, tengo una{" "}
                   <Link to="/es/blog/cerezos-en-flor-tokio" className="text-accent hover:underline">guía de los mejores lugares para ver cerezos en Tokio</Link>.
                 </p>
 
@@ -247,7 +247,7 @@ const EsSemanaSantaTokio2027 = () => {
                   <div>
                     <h3 className="text-foreground">¿Veré los cerezos en flor en Tokio durante la Semana Santa de 2027?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Es probable que veas cerezos en flor. En un año normal la floración empieza hacia el 24 de marzo y la plena floración llega hacia el 31, según las medias de la Agencia Meteorológica de Japón. El pronóstico exacto para 2027 todavía no se ha publicado.
+                      Es probable que veas cerezos en flor. En un año normal la floración empieza hacia el 24 de marzo y la plena floración llega hacia el 31, según las medias de la Agencia Meteorológica de Japón. El primer pronóstico para 2027, publicado el 17 de diciembre de 2026, sitúa la primera floración hacia el 19 de marzo y la plena floración hacia el 27 de marzo, justo antes del Domingo de Resurrección.
                     </p>
                   </div>
                   <div>
@@ -294,7 +294,7 @@ const EsSemanaSantaTokio2027 = () => {
           "@context": "https://schema.org", "@type": "BlogPosting",
           headline: "Semana Santa 2027 en Tokio: Cerezos en Flor y Tours Privados en Español",
           datePublished: "2026-12-02",
-          dateModified: "2026-12-02",
+          dateModified: "2026-12-24",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es"
@@ -303,7 +303,7 @@ const EsSemanaSantaTokio2027 = () => {
           "@context": "https://schema.org", "@type": "FAQPage",
           mainEntity: [
             { "@type": "Question", name: "¿Cuándo es la Semana Santa de 2027?", acceptedAnswer: { "@type": "Answer", text: "Del domingo 21 de marzo (Domingo de Ramos) al domingo 28 de marzo de 2027 (Domingo de Resurrección)." }},
-            { "@type": "Question", name: "¿Veré los cerezos en flor en Tokio durante la Semana Santa de 2027?", acceptedAnswer: { "@type": "Answer", text: "Es probable que veas cerezos en flor. En un año normal la floración empieza hacia el 24 de marzo y la plena floración llega hacia el 31, según las medias de la Agencia Meteorológica de Japón. El pronóstico exacto para 2027 todavía no se ha publicado." }},
+            { "@type": "Question", name: "¿Veré los cerezos en flor en Tokio durante la Semana Santa de 2027?", acceptedAnswer: { "@type": "Answer", text: "Es probable que veas cerezos en flor. En un año normal la floración empieza hacia el 24 de marzo y la plena floración llega hacia el 31, según las medias de la Agencia Meteorológica de Japón. El primer pronóstico para 2027, publicado el 17 de diciembre de 2026, sitúa la primera floración hacia el 19 de marzo y la plena floración hacia el 27 de marzo, justo antes del Domingo de Resurrección." }},
             { "@type": "Question", name: "¿Los tours son en español?", acceptedAnswer: { "@type": "Answer", text: "Sí. Manabu es guía-intérprete con licencia nacional y guía en español, además de en inglés y japonés. Los tours son privados, solo para tu grupo." }},
             { "@type": "Question", name: "¿Con cuánta antelación debo reservar?", acceptedAnswer: { "@type": "Answer", text: "Para Semana Santa se recomienda escribir en cuanto tengas los vuelos. Es una de las épocas con más demanda del año en Tokio." }}
           ]

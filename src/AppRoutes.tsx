@@ -39,6 +39,7 @@ import TsukijiMarketGuide from "./pages/blog/TsukijiMarketGuide";
 import YanakaWalkingRoute from "./pages/blog/YanakaWalkingRoute";
 import YanakaWalkingTourGuide from "./pages/blog/YanakaWalkingTourGuide";
 import YokohamaDayTrip from "./pages/blog/YokohamaDayTrip";
+import YokohamaVsKamakura from "./pages/blog/YokohamaVsKamakura";
 import VegetarianFoodTourTokyo from "./pages/blog/VegetarianFoodTourTokyo";
 import TokyoPrivateTourGuideCost from "./pages/blog/TokyoPrivateTourGuideCost";
 import FreeWalkingTourVsPrivate from "./pages/blog/FreeWalkingTourVsPrivate";
@@ -86,6 +87,7 @@ import EsBlogIndex from "./pages/es/blog/EsBlogIndex";
 import EsItinerarioTokio3Dias from "./pages/es/blog/EsItinerarioTokio3Dias";
 import EsGuiaAsakusa from "./pages/es/blog/EsGuiaAsakusa";
 import EsGuiaShibuyaHarajuku from "./pages/es/blog/EsGuiaShibuyaHarajuku";
+import EsSantuarioMeijiJingu from "./pages/es/blog/EsSantuarioMeijiJingu";
 import EsGuiaShinjuku from "./pages/es/blog/EsGuiaShinjuku";
 import EsGuiaTsukiji from "./pages/es/blog/EsGuiaTsukiji";
 import EsMejorEpocaVisitarTokio from "./pages/es/blog/EsMejorEpocaVisitarTokio";
@@ -123,6 +125,7 @@ import EsIluminacionesNavidadTokio from "./pages/es/blog/EsIluminacionesNavidadT
 import EsCiruelosEnFlorTokio from "./pages/es/blog/EsCiruelosEnFlorTokio";
 import EsSetsubunTokio from "./pages/es/blog/EsSetsubunTokio";
 import EsSumoTokio from "./pages/es/blog/EsSumoTokio";
+import EsTokioEnAbril from "./pages/es/blog/EsTokioEnAbril";
 import EsTokioEnEnero from "./pages/es/blog/EsTokioEnEnero";
 import EsTokioEnFebrero from "./pages/es/blog/EsTokioEnFebrero";
 import EsNaritaVsHaneda from "./pages/es/blog/EsNaritaVsHaneda";
@@ -170,6 +173,7 @@ import EsDondeAlojarseEnTokio from "./pages/es/blog/EsDondeAlojarseEnTokio";
 import EsTokioConPadresMayores from "./pages/es/blog/EsTokioConPadresMayores";
 import EsTokioParaNoAnglohablantes from "./pages/es/blog/EsTokioParaNoAnglohablantes";
 import EsDiaDeLluviaEnTokio from "./pages/es/blog/EsDiaDeLluviaEnTokio";
+import EsTokyoSkytreeVsTorreDeTokio from "./pages/es/blog/EsTokyoSkytreeVsTorreDeTokio";
 // 2026-05-23 batch: Is Hakone Worth Visiting? (from daily brief Routine)
 import IsHakoneWorthVisiting from "./pages/blog/IsHakoneWorthVisiting";
 import EsValelapenaVisitarHakone from "./pages/es/blog/EsValelapenaVisitarHakone";
@@ -188,8 +192,10 @@ import SumoInTokyo from "./pages/blog/SumoInTokyo";
 import StayNearShibamata from "./pages/blog/StayNearShibamata";
 import TokyoInJanuary from "./pages/blog/TokyoInJanuary";
 import TokyoInFebruary from "./pages/blog/TokyoInFebruary";
+import TokyoInMarch from "./pages/blog/TokyoInMarch";
 import TokyoSkytreeVsTokyoTower from "./pages/blog/TokyoSkytreeVsTokyoTower";
 import MeijiJinguShrineGuide from "./pages/blog/MeijiJinguShrineGuide";
+import AsakusaVsUeno from "./pages/blog/AsakusaVsUeno";
 // 2026-07-20 batch: Autumn Leaves around Tokyo (Tier 1 data-driven)
 import AutumnLeavesAroundTokyo from "./pages/blog/AutumnLeavesAroundTokyo";
 import EsHojasOtonoCercaTokio from "./pages/es/blog/EsHojasOtonoCercaTokio";
@@ -242,6 +248,7 @@ const AppRoutes = () => (
         <Route path="/blog/yanaka-tokyo-walking-route" element={<YanakaWalkingRoute />} />
         <Route path="/blog/yanaka-walking-tour-guide" element={<YanakaWalkingTourGuide />} />
         <Route path="/blog/yokohama-day-trip-from-tokyo" element={<YokohamaDayTrip />} />
+        <Route path="/blog/yokohama-vs-kamakura-day-trip" element={<YokohamaVsKamakura />} />
         <Route path="/blog/vegetarian-food-tour-tokyo" element={<VegetarianFoodTourTokyo />} />
         <Route path="/blog/tokyo-private-tour-guide-cost" element={<TokyoPrivateTourGuideCost />} />
         <Route path="/blog/free-walking-tour-vs-private-tokyo" element={<FreeWalkingTourVsPrivate />} />
@@ -291,6 +298,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/itinerario-tokio-3-dias" element={<EsItinerarioTokio3Dias />} />
         <Route path="/es/blog/guia-asakusa" element={<EsGuiaAsakusa />} />
         <Route path="/es/blog/guia-shibuya-harajuku" element={<EsGuiaShibuyaHarajuku />} />
+        <Route path="/es/blog/santuario-meiji-jingu-tokio" element={<EsSantuarioMeijiJingu />} />
         <Route path="/es/blog/guia-shinjuku" element={<EsGuiaShinjuku />} />
         <Route path="/es/blog/guia-tsukiji" element={<EsGuiaTsukiji />} />
         <Route path="/es/blog/mejor-epoca-visitar-tokio" element={<EsMejorEpocaVisitarTokio />} />
@@ -328,6 +336,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/ciruelos-en-flor-tokio" element={<EsCiruelosEnFlorTokio />} />
         <Route path="/es/blog/setsubun-tokio" element={<EsSetsubunTokio />} />
         <Route path="/es/blog/sumo-tokio" element={<EsSumoTokio />} />
+        <Route path="/es/blog/tokio-en-abril" element={<EsTokioEnAbril />} />
         <Route path="/es/blog/tokio-en-enero" element={<EsTokioEnEnero />} />
         <Route path="/es/blog/tokio-en-febrero" element={<EsTokioEnFebrero />} />
         <Route path="/es/blog/narita-vs-haneda" element={<EsNaritaVsHaneda />} />
@@ -373,6 +382,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/tokio-con-padres-mayores" element={<EsTokioConPadresMayores />} />
         <Route path="/es/blog/tokio-para-no-anglohablantes" element={<EsTokioParaNoAnglohablantes />} />
         <Route path="/es/blog/dia-de-lluvia-en-tokio" element={<EsDiaDeLluviaEnTokio />} />
+        <Route path="/es/blog/tokyo-skytree-vs-torre-de-tokio" element={<EsTokyoSkytreeVsTorreDeTokio />} />
         {/* 2026-05-23 batch */}
         <Route path="/blog/is-hakone-worth-visiting" element={<IsHakoneWorthVisiting />} />
         <Route path="/es/blog/vale-la-pena-visitar-hakone" element={<EsValelapenaVisitarHakone />} />
@@ -390,8 +400,10 @@ const AppRoutes = () => (
         <Route path="/blog/stay-near-shibamata" element={<StayNearShibamata />} />
         <Route path="/blog/tokyo-in-january" element={<TokyoInJanuary />} />
         <Route path="/blog/tokyo-in-february" element={<TokyoInFebruary />} />
+        <Route path="/blog/tokyo-in-march" element={<TokyoInMarch />} />
         <Route path="/blog/tokyo-skytree-vs-tokyo-tower" element={<TokyoSkytreeVsTokyoTower />} />
         <Route path="/blog/meiji-jingu-shrine-guide" element={<MeijiJinguShrineGuide />} />
+        <Route path="/blog/asakusa-vs-ueno" element={<AsakusaVsUeno />} />
         <Route path="/es/blog/hojas-otono-cerca-tokio" element={<EsHojasOtonoCercaTokio />} />
         <Route path="/es/cancellation-policy" element={<EsCancellationPolicy />} />
         <Route path="/es/affiliate-disclosure" element={<EsAffiliateDisclosure />} />

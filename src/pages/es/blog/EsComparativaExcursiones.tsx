@@ -7,6 +7,7 @@ import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { DiagnosticTrigger } from "@/components/blog/DiagnosticTrigger";
 import { dayTripFinderConfigEs } from "@/data/diagnostics/dayTripFinderEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 import { GygLink } from "@/components/affiliate/GygLink";
 import { AffiliateDisclosure } from "@/components/affiliate/AffiliateDisclosure";
@@ -119,7 +120,7 @@ const EsComparativaExcursiones = () => {
                   </tr>
                   <tr className="bg-secondary/20">
                     <td className="p-4 font-medium text-foreground">Coste transporte</td>
-                    <td className="p-4 text-muted-foreground">~¥1.900 ida y vuelta</td>
+                    <td className="p-4 text-muted-foreground">~¥2.080 ida y vuelta</td>
                     <td className="p-4 text-muted-foreground">~¥7.100 (<GygLink query="Hakone Freepass" campaign="es-comparativa-excursiones" lang="es">Hakone Free Pass</GygLink>, 2 días)</td>
                     <td className="p-4 text-muted-foreground">~¥5.000-8.000 ida y vuelta</td>
                   </tr>
@@ -188,7 +189,7 @@ const EsComparativaExcursiones = () => {
 
             <h3>Cómo Llegar a Kamakura desde Tokio</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La ruta más sencilla es la <strong>Línea JR Yokosuka</strong> desde la Estación de Tokio o de Shinagawa directa a la Estación de Kamakura — unos 55–60 minutos, sin transbordos, alrededor de ¥950 por trayecto, e incluida en el JR Pass. Una vez allí, el <strong>Enoden (Ferrocarril Eléctrico de Enoshima)</strong> es un encantador tranvía local que va desde la Estación de Kamakura por la costa hasta Hase (la zona del Gran Buda) y Enoshima. La mayoría de las atracciones principales de Kamakura están a poca distancia caminando desde la Estación de Kamakura o de Hase, así que una excursión a Kamakura rara vez implica más de dos cortos viajes en tren en total.
+              La ruta más sencilla es la <strong>Línea JR Yokosuka</strong> desde la Estación de Tokio o de Shinagawa directa a la Estación de Kamakura — unos 55–60 minutos, sin transbordos, ¥1.040 por trayecto desde la Estación de Tokio, e incluida en el JR Pass. Una vez allí, el <strong>Enoden (Ferrocarril Eléctrico de Enoshima)</strong> es un encantador tranvía local que va desde la Estación de Kamakura por la costa hasta Hase (la zona del Gran Buda) y Enoshima. La mayoría de las atracciones principales de Kamakura están a poca distancia caminando desde la Estación de Kamakura o de Hase, así que una excursión a Kamakura rara vez implica más de dos cortos viajes en tren en total.
               ¿Vas por tu cuenta? Entre templo y templo vas a depender del mapa del móvil, así que deja resuelto el tema de los datos antes de salir: en mi{" "}
               <Link to="/es/logistics#esim" className="text-accent hover:underline">guía de logística del viaje</Link>{" "}
               comparo la eSIM y el Pocket WiFi.
@@ -206,7 +207,7 @@ const EsComparativaExcursiones = () => {
                 <strong className="text-foreground">Templo Hasedera:</strong> templo en la ladera con espectaculares vistas al océano y una famosa estatua de Kannon de madera de 9 metros. Entrada ¥400 para adultos. Abierto 8:00–17:00 (julio–marzo) / 8:00–17:30 (abril–junio). A poca distancia caminando de la Estación de Hase.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Templo Hokokuji (Bosque de Bambú):</strong> un pequeño templo zen con un sereno bosque de bambú y una casa de té donde puedes tomar matcha mientras contemplas el bambú. Entrada ¥400 (o ¥1.000 con matcha incluido). Abierto 9:00–16:00. Más tranquilo que los grandes nombres — vale la pena la caminata extra si buscas una pausa contemplativa.
+                <strong className="text-foreground">Templo Hokokuji (Bosque de Bambú):</strong> un pequeño templo zen con un sereno bosque de bambú y una casa de té donde puedes tomar matcha mientras contemplas el bambú. Entrada ¥400 (o ¥1.000 con matcha incluido; la sala de té cierra por obras del 18 de enero a mediados de marzo de 2027, aproximadamente). Abierto 9:00–16:00. Más tranquilo que los grandes nombres — vale la pena la caminata extra si buscas una pausa contemplativa.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Playa de Yuigahama:</strong> gratuita, abierta todo el año. A 5–10 minutos a pie de la Estación de Hase, es donde los locales de Kamakura van a hacer surf, nadar en verano y pasear en cualquier época. Un buen lugar para bajar el ritmo entre templos — especialmente con un bol de arroz con shirasu (anchoítas blancas) en mano.
@@ -254,6 +255,7 @@ const EsComparativaExcursiones = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               El punto culminante para la mayoría de los visitantes es la vista del Monte Fuji sobre el Lago Ashi. Cuando las condiciones son favorables (las mañanas despejadas de invierno son las mejores), la cima nevada reflejada en el lago es una de las imágenes más icónicas de Japón. El teleférico de Hakone te lleva por encima de Owakudani, un valle volcánico activo donde puedes ver vapor sulfuroso saliendo del suelo y probar los famosos huevos negros, huevos normales cocidos en las aguas termales volcánicas que tiñen la cáscara de negro. La leyenda dice que cada uno añade siete años a tu vida.
             </p>
+            <HakoneRopewayNotice lang="es" />
             <p className="text-muted-foreground leading-relaxed mb-4">
               El Santuario de Hakone, con su torii rojo situado en el lago, es uno de los lugares espirituales más fotografiados de Japón. El camino de acceso a través del antiguo bosque de cedros es atmosférico, y el torii junto al lago crea una composición impresionante. Más allá de las atracciones principales, Hakone ofrece el <GygLink query="Hakone Open-Air Museum" campaign="es-comparativa-excursiones" lang="es">Museo al Aire Libre</GygLink> (impresionante jardín de esculturas con pabellón de Picasso), posadas tradicionales ryokan y, por supuesto, onsen, los baños termales naturales que son fundamentales en la cultura japonesa de relajación.
             </p>
@@ -405,7 +407,7 @@ const EsComparativaExcursiones = () => {
               <div>
                 <h3>¿Cómo llego a Kamakura desde Tokio?</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  La ruta más rápida y sencilla es la Línea JR Yokosuka directa desde la Estación de Tokio o la de Shinagawa hasta la Estación de Kamakura — unos 55–60 minutos sin transbordos, alrededor de ¥950 por trayecto, incluida en el JR Pass. Dentro de Kamakura, el Enoden (Ferrocarril Eléctrico de Enoshima) conecta la Estación de Kamakura con la Estación de Hase (la zona del Gran Buda) y Enoshima por la costa, y forma parte de la experiencia.
+                  La ruta más rápida y sencilla es la Línea JR Yokosuka directa desde la Estación de Tokio o la de Shinagawa hasta la Estación de Kamakura — unos 55–60 minutos sin transbordos, ¥1.040 por trayecto desde la Estación de Tokio, incluida en el JR Pass. Dentro de Kamakura, el Enoden (Ferrocarril Eléctrico de Enoshima) conecta la Estación de Kamakura con la Estación de Hase (la zona del Gran Buda) y Enoshima por la costa, y forma parte de la experiencia.
                 </p>
               </div>
               <div>
@@ -499,7 +501,7 @@ const EsComparativaExcursiones = () => {
                 "name": "¿Cómo llego a Kamakura desde Tokio?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "La ruta más rápida es la Línea JR Yokosuka directa desde la Estación de Tokio o la de Shinagawa hasta la Estación de Kamakura — unos 55–60 minutos sin transbordos, alrededor de ¥950 por trayecto, incluida en el JR Pass.",
+                  "text": "La ruta más rápida es la Línea JR Yokosuka directa desde la Estación de Tokio o la de Shinagawa hasta la Estación de Kamakura — unos 55–60 minutos sin transbordos, ¥1.040 por trayecto desde la Estación de Tokio, incluida en el JR Pass.",
                 },
               },
               {

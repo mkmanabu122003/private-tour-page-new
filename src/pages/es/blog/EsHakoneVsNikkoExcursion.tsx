@@ -4,6 +4,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const EsHakoneVsNikkoExcursion = () => {
@@ -226,7 +227,7 @@ const EsHakoneVsNikkoExcursion = () => {
               </p>
               <h3>Quieres una oportunidad de ver el Monte Fuji</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                La visibilidad del Monte Fuji es notoriamente caprichosa — incluso en días aparentemente despejados, la montaña se esconde a menudo tras nubes o calima. De noviembre a febrero, las estadísticas de visibilidad desde la zona de Hakone rondan el 40-60%, alcanzando su máximo en invierno cuando el aire frío y seco despeja el cielo. La foto clásica es desde el lago Ashi con el barco pirata en primer plano, pero el teleférico de Owakudani también ofrece vistas espectaculares en días claros. Si el Monte Fuji está en tu lista, Hakone te da bastante más probabilidad que Nikko, donde el Fuji simplemente no se ve.
+                La visibilidad del Monte Fuji es notoriamente caprichosa — incluso en días aparentemente despejados, la montaña se esconde a menudo tras nubes o calima. El invierno es la mejor época: en 2025, la ciudad de Fuji, al sur de la montaña, vio el Fuji entero a las 8:00 entre el 61 y el 79 % de los días en los meses de noviembre a febrero, frente al 7–16 % de junio a agosto. La foto clásica es desde el lago Ashi con el barco pirata en primer plano, pero el teleférico de Owakudani también ofrece vistas espectaculares en días claros. Si el Monte Fuji está en tu lista, Hakone te da bastante más probabilidad que Nikko, donde el Fuji simplemente no se ve.
               </p>
               <h3>Quieres probar un onsen (baño termal)</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -284,6 +285,7 @@ const EsHakoneVsNikkoExcursion = () => {
               <p className="text-muted-foreground leading-relaxed mb-4">
                 El <strong className="text-foreground">Hakone Free Pass</strong> desde Shinjuku cuesta ¥7.100 por 2 días e incluye el billete base ida y vuelta más uso ilimitado del tren Hakone Tozan, autobús Tozan, teleférico de Hakone y el barco pirata del lago Ashi. Es la única opción sensata para una excursión de un día — comprar billetes individuales para cada tramo del bucle sale considerablemente más caro.
               </p>
+              <HakoneRopewayNotice lang="es" />
 
               <h3>De Tokio a Nikko</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -418,7 +420,7 @@ const EsHakoneVsNikkoExcursion = () => {
         headline: "Hakone vs Nikko: ¿Qué Excursión Desde Tokio Deberías Elegir? (2026)",
         description: "Hakone (aguas termales, vistas al Monte Fuji, logística sencilla) o Nikko (templos UNESCO, cascadas, historia)? Una guía con licencia de Tokio compara ambas excursiones por coste, tiempo y tipo de viajero.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-05-09",
+        datePublished: "2026-05-09", dateModified: "2026-12-28",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/es/blog/hakone-vs-nikko-excursion" }
       })}} />

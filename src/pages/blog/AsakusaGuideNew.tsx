@@ -283,7 +283,11 @@ const AsakusaGuideNew = () => {
                 covers the best of this hidden neighborhood.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Ueno.</strong> Only about ten minutes by train from Asakusa. Ueno Park is home to several world-class museums (Tokyo National Museum, National Museum of Western Art), a zoo, temples, and the lively Ameyoko market street. A morning in Asakusa followed by an afternoon in Ueno makes an excellent full-day itinerary through Tokyo's historic east side.
+                <strong className="text-foreground">Ueno.</strong> Three stops and about five minutes from Asakusa on the Ginza Line. Ueno Park is home to several world-class museums (Tokyo National Museum, National Museum of Western Art), a zoo, temples, and the lively Ameyoko market street. A morning in Asakusa followed by an afternoon in Ueno makes an excellent full-day itinerary through Tokyo's historic east side. My{" "}
+                <Link to="/blog/asakusa-vs-ueno" className="text-accent hover:underline">
+                  Asakusa vs Ueno comparison
+                </Link>{" "}
+                has hours, prices and a one-day plan.
               </li>
             </ul>
 

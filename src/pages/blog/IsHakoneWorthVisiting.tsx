@@ -4,6 +4,7 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const IsHakoneWorthVisiting = () => {
@@ -32,7 +33,7 @@ const IsHakoneWorthVisiting = () => {
           eyebrow="Decision Helpers"
           title="Is Hakone Worth Visiting? A Private Guide's Honest Take"
           subtitle="50+ Hakone tours later, I'll tell you when it's worth the day and when you should pick somewhere else."
-          date="May 2026"
+          date="December 2026"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -235,7 +236,7 @@ const IsHakoneWorthVisiting = () => {
                   This is the most common one. If photographing Mt. Fuji is the single most important goal of your Japan trip, <strong className="text-foreground">Hakone is the wrong choice</strong>. The visibility odds are 50:50 (better in winter, worse in summer), and even when Fuji is visible from Hakone, it appears smaller and more distant than from the Fuji Five Lakes area.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Instead, go to <strong className="text-foreground">Kawaguchiko</strong>, on the north side of Mt. Fuji. The mountain is right there. Add the Chureito Pagoda viewpoint (a 15-minute climb from Shimoyoshida Station) and you get the most reproduced photograph in Japanese tourism. For the full comparison, see my <Link to="/blog/kawaguchiko-vs-hakone-for-mt-fuji" className="text-accent hover:underline">Kawaguchiko vs Hakone for Mt. Fuji guide</Link>.
+                  Instead, go to <strong className="text-foreground">Kawaguchiko</strong>, on the north side of Mt. Fuji. The mountain is right there. Add the Chureito Pagoda viewpoint (about 30 minutes on foot from Shimoyoshida Station, including 398 steps) and you get the most reproduced photograph in Japanese tourism. For the full comparison, see my <Link to="/blog/kawaguchiko-vs-hakone-for-mt-fuji" className="text-accent hover:underline">Kawaguchiko vs Hakone for Mt. Fuji guide</Link>.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   I've had guests insist on Hakone for Fuji, get a cloudy day, and leave disappointed despite everything else Hakone offers. Don't be that traveler.
@@ -284,7 +285,7 @@ const IsHakoneWorthVisiting = () => {
 
                 <h3>Use the Hakone Free Pass</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The Odakyu Hakone Free Pass (around ¥6,100 from Shinjuku for 2 days) covers round-trip Romancecar, the entire internal Hakone Tozan Railway, the ropeway, the pirate ship, and most local buses. If you're doing more than one or two internal moves, it pays for itself.
+                  The Odakyu Hakone Free Pass (¥7,100 per adult from Shinjuku for 2 days) covers the round trip on regular Odakyu trains, the Hakone Tozan train and cable car, the ropeway, the pirate ship, and designated local buses. It doesn't cover the Romancecar's limited-express fee, which is ¥1,200 extra each way (¥1,150 online). For the full loop below, the pass costs less than buying each ticket separately.
                 </p>
 
                 <h3>The optimal route (counter-clockwise from Hakone-Yumoto)</h3>
@@ -294,6 +295,7 @@ const IsHakoneWorthVisiting = () => {
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   This is the standard "Hakone loop" — done counter-clockwise, the crowds are slightly lighter at each transfer. Total on-the-ground time: 7–8 hours.
                 </p>
+                <HakoneRopewayNotice />
 
                 <h3>Day trip vs overnight ryokan</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
@@ -368,7 +370,7 @@ const IsHakoneWorthVisiting = () => {
               description: "A licensed Tokyo guide shares 50+ Hakone tours of insight: when Hakone is worth the day trip and when to choose Kawaguchiko, Kamakura, or Nikko instead.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-23",
-              dateModified: "2026-05-23",
+              dateModified: "2026-12-25",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/is-hakone-worth-visiting" },
             }),

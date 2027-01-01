@@ -21,7 +21,7 @@ const extraFaqs: TourFaqItem[] = [
   {
     question: "¿Qué es el Hakone Free Pass?",
     answer:
-      "El Hakone Free Pass (aprox. ¥6,100) cubre el tren de ida y vuelta desde Shinjuku más viajes ilimitados en teleférico, barco, funicular y autobuses dentro de Hakone. No está incluido en la tarifa del guía, pero es muy recomendable.",
+      "El Hakone Free Pass (¥7,100 por 2 días, adulto) cubre la ida y vuelta desde Shinjuku en tren regular de Odakyu, más viajes ilimitados en el tren Hakone Tozan, el funicular, el teleférico, el barco del lago Ashi y los autobuses designados. El expreso Romancecar cuesta ¥1,200 más por trayecto. No está incluido en la tarifa del guía, pero es muy recomendable.",
   },
   {
     question: "¿Se puede visitar un onsen (aguas termales) durante el tour?",
@@ -32,6 +32,11 @@ const extraFaqs: TourFaqItem[] = [
     question: "¿La excursión a Hakone es demasiado larga para personas mayores?",
     answer:
       "El tour se basa principalmente en transporte con caminatas cortas, por lo que es manejable para la mayoría de los niveles de condición física. Podemos ajustar el ritmo y omitir los tramos más exigentes si es necesario.",
+  },
+  {
+    question: "¿Funciona todo el teleférico de Hakone este invierno?",
+    answer:
+      "Del 12 de enero al 26 de febrero de 2027, no. El tramo Togendai–Ubako–Owakudani cierra por mantenimiento programado y lo sustituyen autobuses que salen más o menos cada 15 minutos. El tramo Sounzan–Owakudani funciona con normalidad, así que puedes visitar igual el valle volcánico. En esas fechas, tu guía organiza el día contando con el autobús.",
   },
 ];
 
@@ -103,10 +108,10 @@ const EsHakone = () => {
           "Explicaciones culturales y geológicas",
         ]}
         excluded={[
-          "Hakone Free Pass (aprox. ¥6,100, cubre todo el transporte de Hakone + ida y vuelta desde Shinjuku)",
+          "Hakone Free Pass (¥7,100 por 2 días; ida y vuelta desde Shinjuku en tren regular + el transporte principal de Hakone)",
           "Almuerzo",
           "Entradas al museo / tarifas de onsen",
-          "Suplemento Romancecar (aprox. ¥1,110 por trayecto, opcional)",
+          "Suplemento Romancecar (¥1,200 por trayecto, opcional)",
         ]}
         whyGuide={'El sistema de transporte de Hakone (trenes, funiculares, teleféricos, autobuses, barcos) puede ser abrumador para los visitantes primerizos. Un guía navega el famoso "Circuito de Hakone" de manera eficiente, ahorrándote tiempo y confusión. Más importante aún, la visibilidad del Monte Fuji cambia cada hora, y tu guía ajusta el itinerario en tiempo real para maximizar tus posibilidades de esa vista icónica.'}
         practicalInfo={[

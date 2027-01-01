@@ -4,14 +4,15 @@ import { SEO } from "@/components/SEO";
 import { RelatedTourCards } from "@/components/blog/RelatedTourCards";
 import { InlineCTA } from "@/components/blog/InlineCTA";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
+import { HakoneRopewayNotice } from "@/components/blog/HakoneRopewayNotice";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
 const KawaguchikoVsHakoneForMtFuji = () => {
   return (
     <Layout>
       <SEO
-        title="Kawaguchiko vs Hakone for Mt Fuji: Which to Pick (Local Guide, 2026)"
-        description="Kawaguchiko = closer views, fewer activities. Hakone = onsen, art, lake — but the Fuji view is conditional. A licensed Tokyo guide compares both for first-time visitors."
+        title="Kawaguchiko vs Hakone for Mt Fuji: Which to Pick in 2027"
+        description="Kawaguchiko vs Hakone for Mt Fuji: how often the mountain shows in each season, 2027 fares and travel times, and which one a licensed guide would pick."
         canonicalPath="/blog/kawaguchiko-vs-hakone-for-mt-fuji"
         hreflang={[
           { lang: "en", path: "/blog/kawaguchiko-vs-hakone-for-mt-fuji" },
@@ -109,7 +110,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                   Mt Fuji View Quality Compared
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Kawaguchiko sits at roughly 1,000 meters elevation on the north side of Mt Fuji, directly facing the mountain across a lake. On a clear day, Fuji feels enormous — close enough that you can see snow detail on the upper slopes. The Chureito Pagoda viewpoint (a 15-minute climb from Shimoyoshida Station) frames Fuji with a five-storied pagoda in the foreground, and that single photograph is one of the most reproduced images in Japanese tourism.
+                  Lake Kawaguchiko sits at about 830 meters on the north side of Mt Fuji, and from its north shore you look straight at the mountain across the water. On a clear day, Fuji feels enormous — close enough that you can see snow detail on the upper slopes. The Chureito Pagoda viewpoint (about 10 minutes on foot from Shimoyoshida Station to the foot of the hill, then 398 steps) frames Fuji with a five-storied pagoda in the foreground, and that single photograph is one of the most reproduced images in Japanese tourism.
                 </p>
                 <figure className="my-6">
                   <img
@@ -125,7 +126,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                   </figcaption>
                 </figure>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Hakone is farther from the mountain — roughly 30km southeast — so Fuji appears smaller and through more atmospheric haze. The classic Hakone view is from Lake Ashi (Ashinoko), where Fuji rises behind the lake and the bright red Hakone Shrine torii gate makes for the best composition. It's a beautiful photo, but the mountain looks notably more distant than from Kawaguchiko.
+                  Hakone is farther from the mountain — roughly 30km southeast, about twice as far as Kawaguchiko — so Fuji appears smaller and through more atmospheric haze. The classic Hakone view is from Lake Ashi (Ashinoko), where Fuji rises behind the lake and the bright red Hakone Shrine torii gate makes for the best composition. It's a beautiful photo, but the mountain looks notably more distant than from Kawaguchiko.
                 </p>
                 <figure className="my-6">
                   <img
@@ -141,7 +142,28 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                   </figcaption>
                 </figure>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Visibility reliability:</strong> Mt Fuji is visible from both locations on roughly the same days — clear winter mornings (November to early March) give you the best odds, around 60-70%. Spring and summer drop that to 30-40% or lower because of haze and clouds. But here's the difference: when Fuji is partly obscured, Kawaguchiko still gives you a recognizable mountain silhouette. From Hakone, partial obscuration often means you see nothing at all.
+                  <strong className="text-foreground">Visibility reliability:</strong> Mt Fuji is visible from both locations on roughly the same days, and winter mornings are by far your best chance. Fuji City, on the south side of the mountain, writes down every morning at 8 AM whether it can see Fuji. It isn't a record from either resort, but it's a good guide to the seasons:
+                </p>
+                <div className="overflow-x-auto mb-4">
+                  <table className="cost-table">
+                    <thead>
+                      <tr>
+                        <th>2025</th>
+                        <th>Mornings with the whole mountain in view</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td className="scenario">November to February</td><td>61–79%, depending on the month</td></tr>
+                      <tr><td className="scenario">March</td><td>42%</td></tr>
+                      <tr><td className="scenario">April and May</td><td>About 30%</td></tr>
+                      <tr><td className="scenario">June to August</td><td>7–16%</td></tr>
+                      <tr><td className="scenario">September</td><td>20%</td></tr>
+                      <tr><td className="scenario">October</td><td>32%</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  The difference between the two shows on in-between days: when Fuji is partly obscured, Kawaguchiko still gives you a recognizable mountain silhouette. From Hakone, partial obscuration often means you see nothing at all.
                 </p>
                 <blockquote className="pull-quote">
                   If the weather is borderline, Kawaguchiko gives you a fighting chance. Hakone is more all-or-nothing.
@@ -154,12 +176,13 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                 </h2>
                 <h3>Kawaguchiko: Photography Day</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Once you've done Chureito Pagoda, the lakeshore, and maybe Oishi Park (lavender or kawaguchi-style views depending on the season), the day is largely over. There are a few small museums, a music box museum, a Ferris wheel (Mt Fuji Panoramic Ropeway), and lake activities — but Kawaguchiko is genuinely a viewing destination. If the weather is bad, the day feels hollow.
+                  Once you've done Chureito Pagoda, the lakeshore, and maybe Oishi Park (flower beds with Fuji behind them), the day is largely over. There are a few small museums, a music box museum, the Mt. Fuji Panoramic Ropeway (3 minutes up to a 1,075-meter viewpoint, ¥1,000 round trip), and lake activities — but Kawaguchiko is genuinely a viewing destination. If the weather is bad, the day feels hollow.
                 </p>
                 <h3>Hakone: A Full Day Even Without Fuji</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Hakone has the Hakone Open-Air Museum (sculpture park with a Picasso pavilion), the Pola Museum (impressionist collection), the volcanic Owakudani valley (black eggs from the sulphur springs), Lake Ashi with sightseeing cruises, and dozens of onsen ryokan. The full Hakone loop using the regional pass — train, cable car, ropeway, ship, bus — is a recognizable itinerary even if Fuji never appears. This is the structural difference: Hakone has plan B baked in.
                 </p>
+                <HakoneRopewayNotice />
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   For a deeper Hakone-specific plan, see my <Link to="/blog/hakone-day-trip-guide-vs-solo" className="text-accent hover:underline">Hakone day trip guide</Link>. For how it stacks up against Kamakura and Nikko, see <Link to="/blog/kamakura-vs-hakone-vs-nikko-day-trip" className="text-accent hover:underline">my full day trip comparison</Link>.
                 </p>
@@ -181,13 +204,13 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                     <tbody>
                       <tr>
                         <td className="scenario">Fastest train/bus</td>
-                        <td>~1h 45min (direct bus)</td>
+                        <td>~1h 45min (direct bus) or ~1h 55min (Fuji Excursion train)</td>
                         <td>~80 min (Romancecar to Hakone-Yumoto)</td>
                       </tr>
                       <tr>
                         <td className="scenario">Round-trip cost (no pass)</td>
-                        <td>~¥4,500</td>
-                        <td>~¥4,500</td>
+                        <td>¥4,400 by bus (¥4,000 booked online), ¥8,400 by Fuji Excursion</td>
+                        <td>¥4,940 by Romancecar, ¥2,540 by regular train</td>
                       </tr>
                       <tr>
                         <td className="scenario">Regional pass</td>
@@ -214,7 +237,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                   Best Time to Visit Each
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Kawaguchiko:</strong> Best from late November through early March. Clear, cold mornings before 10 AM give you the highest probability of seeing the full mountain. April through June is cherry blossom (Chureito Pagoda has roughly 650 sakura trees) but visibility drops. Summer (July to August) is hazy. Late October to early November is autumn foliage around the lake.
+                  <strong className="text-foreground">Kawaguchiko:</strong> Best from late November through early March. Clear, cold mornings before 10 AM give you the highest probability of seeing the full mountain. Cherry blossoms around Chureito Pagoda (about 650 trees) usually come in the first half of April, when clear mornings are already down to about 30%. Expect queues there: Fujiyoshida City cancelled its 2026 blossom festival because of overcrowding. From June to August the mountain is hidden most mornings. Late October to early November is autumn foliage around the lake.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Hakone:</strong> Hakone is good year-round because the activities don't depend on the Fuji view. That said, autumn (mid-October to mid-November) is the most popular for the foliage at the Open-Air Museum and around the lake. Winter is best for onsen + clearest Fuji odds.
@@ -227,11 +250,11 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                 </h2>
                 <h3>Kawaguchiko Day Plan (clear winter morning)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong>7:30 AM</strong> — Bus from Shinjuku Bus Terminal. <strong>9:30 AM</strong> — Arrive Kawaguchiko Station. <strong>10:00 AM</strong> — Chureito Pagoda (the climb is steep but short). <strong>12:00 PM</strong> — Lake lunch at Hoto Fudo (regional noodle dish). <strong>1:30 PM</strong> — Oishi Park lakeshore for the second-angle photo. <strong>3:00 PM</strong> — Kachi Kachi Ropeway for a higher view. <strong>5:00 PM</strong> — Bus back to Shinjuku. You're back by 7 PM.
+                  <strong>7:30 AM</strong> — Bus from Shinjuku Bus Terminal. <strong>9:30 AM</strong> — Arrive Kawaguchiko Station, then take the local train to Shimoyoshida. <strong>10:30 AM</strong> — Chureito Pagoda (the climb is steep but short). <strong>12:00 PM</strong> — Lake lunch at Hoto Fudo (regional noodle dish). <strong>1:30 PM</strong> — Oishi Park lakeshore for the second-angle photo. <strong>3:00 PM</strong> — Mt. Fuji Panoramic Ropeway for a higher view (it runs until 5:00 PM). <strong>5:00 PM</strong> — Bus back to Shinjuku. You're back by 7 PM.
                 </p>
                 <h3>Hakone Day Plan (full loop)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong>8:00 AM</strong> — Romancecar from Shinjuku. <strong>9:30 AM</strong> — Hakone-Yumoto Station, switch to the Hakone Tozan Railway. <strong>10:30 AM</strong> — Hakone Open-Air Museum (1.5 hours). <strong>12:30 PM</strong> — Lunch in Gora. <strong>1:30 PM</strong> — Cable car + ropeway to Owakudani for the black eggs and volcanic view. <strong>3:00 PM</strong> — Pirate ship across Lake Ashi to Motohakone. <strong>4:00 PM</strong> — Hakone Shrine torii on the lake (Fuji photo here if you're lucky). <strong>5:00 PM</strong> — Bus back to Hakone-Yumoto, Romancecar to Shinjuku, home by 8 PM.
+                  <strong>8:00 AM</strong> — Romancecar from Shinjuku. <strong>9:30 AM</strong> — Hakone-Yumoto Station, switch to the Hakone Tozan Railway. <strong>10:30 AM</strong> — Hakone Open-Air Museum (1.5 hours). <strong>12:30 PM</strong> — Lunch in Gora. <strong>1:30 PM</strong> — Cable car + ropeway to Owakudani for the black eggs and volcanic view. <strong>3:00 PM</strong> — Pirate ship across Lake Ashi to Motohakone. <strong>4:00 PM</strong> — Hakone Shrine torii on the lake (Fuji photo here if you're lucky). <strong>5:00 PM</strong> — Bus back to Hakone-Yumoto, Romancecar to Shinjuku, home by 8 PM. From January 12 to February 26, 2027, you'll take the replacement bus from Owakudani to the pirate ship at Togendai, so shorten lunch and leave Gora a little earlier.
                 </p>
 
                 <InlineCTA
@@ -249,7 +272,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                   <div>
                     <h3 className="text-foreground">Can I do both Kawaguchiko and Hakone in one day?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      No. They're in different prefectures and connecting them takes 2-3 hours on local trains. Pick one for the day, or do one as a day trip and the other as an overnight ryokan stay.
+                      No. They're in different prefectures and there's no direct train between them. By bus you usually change in Gotemba, and it takes 2-3 hours. Pick one for the day, or do one as a day trip and the other as an overnight ryokan stay.
                     </p>
                   </div>
                   <div>
@@ -261,7 +284,7 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                   <div>
                     <h3 className="text-foreground">What about climbing Mt Fuji?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      Climbing season is only July to early September. Outside that window the trails are closed. Most day-trippers want to see the mountain, not climb it — which is what Kawaguchiko and Hakone are for.
+                      Climbing season is only July to early September. On the Yoshida Trail, the 2026 season ran from July 1 to September 10 with a ¥4,000 fee. Outside the season the trails are closed. My <Link to="/blog/mt-fuji-climbing-season-guide" className="text-accent hover:underline">climbing season guide</Link> has the details. Most day-trippers want to see the mountain, not climb it — which is what Kawaguchiko and Hakone are for.
                     </p>
                   </div>
                   <div>
@@ -271,6 +294,10 @@ const KawaguchikoVsHakoneForMtFuji = () => {
                     </p>
                   </div>
                 </div>
+
+                <p className="text-sm text-muted-foreground leading-relaxed mt-10">
+                  Sources, checked December 28, 2026: Fuji City, record of days with Mt. Fuji visible (2025, 8 AM); Fujikyu Bus and Highway Bus (Shinjuku–Kawaguchiko fare and time); Fujikyu Railway (Fuji Excursion); Odakyu Electric Railway (Romancecar fares); Mt. Fuji Panoramic Ropeway; Hakone Navi (ropeway maintenance); Yamanashi Prefecture (lake elevation, Yoshida Trail season) and its tourism site (Arakurayama Sengen Park). Fares and hours can change, so check the operator before you travel.
+                </p>
 
                 <InlineCTA
                   message="Ready to book your Mt Fuji day?"
@@ -292,11 +319,11 @@ const KawaguchikoVsHakoneForMtFuji = () => {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "BlogPosting",
-              headline: "Kawaguchiko vs Hakone for Mt Fuji: Which to Pick (Local Guide, 2026)",
+              headline: "Kawaguchiko vs Hakone for Mt Fuji: Which to Pick in 2027",
               description: "Kawaguchiko gives the closer, more reliable Mt Fuji view. Hakone gives a full day with onsen, art, and lake — but Fuji is conditional. A licensed Tokyo guide compares both.",
               author: { "@type": "Person", name: "Manabu" },
               datePublished: "2026-05-22",
-              dateModified: "2026-12-09",
+              dateModified: "2026-12-28",
               publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
               mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/kawaguchiko-vs-hakone-for-mt-fuji" },
             }),

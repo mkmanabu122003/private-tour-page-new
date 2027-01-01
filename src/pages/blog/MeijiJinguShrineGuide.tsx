@@ -55,6 +55,7 @@ const MeijiJinguShrineGuide = () => {
         canonicalPath="/blog/meiji-jingu-shrine-guide"
         hreflang={[
           { lang: "en", path: "/blog/meiji-jingu-shrine-guide" },
+          { lang: "es", path: "/es/blog/santuario-meiji-jingu-tokio" },
           { lang: "x-default", path: "/blog/meiji-jingu-shrine-guide" },
         ]}
         breadcrumbs={[
@@ -153,6 +154,9 @@ const MeijiJinguShrineGuide = () => {
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-4">
+                  <strong className="text-foreground">New Year is different:</strong> the shrine stays open all through the night of December 31, and closes later than usual from January 1 to 4.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-4">
                   The shrine notes that some places and facilities inside keep shorter hours, mainly 9:00 AM to 4:00 PM. The goshuin counter, where you can get a shrine seal in a stamp book, is open from 9:00 AM until the gates close.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
@@ -171,7 +175,7 @@ const MeijiJinguShrineGuide = () => {
                   The forest was planted by hand. According to the shrine, about 110,000 volunteers planted trees of 234 kinds donated from all over Japan, and the planners chose each tree for how the forest would look in 100 or 200 years. Because the forest is treated as sacred, nothing is added or taken away, and fallen trees are left to return to the soil. Please stay on the paths: the shrine asks visitors not to go into the woods.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  On the way in you pass the Ootorii, the great wooden gate. The shrine's precinct map gives it a height of 12 m and a width of 17.1 m. The original gate of 1920 was destroyed by lightning in 1966, and the current one, completed in 1975, is made from a Japanese cypress about 1,500 years old.
+                  On the way in you pass the Ootorii, the great wooden gate. The shrine's precinct map gives it a height of 12 m and a width of 17.1 m. Lightning damaged the original gate of 1920 in 1966, and the current one, completed in 1975, is made from a Taiwanese cypress more than 1,500 years old.
                 </p>
 
                 <h3>Sake barrels and wine barrels</h3>
@@ -189,7 +193,7 @@ const MeijiJinguShrineGuide = () => {
 
                 <h3>The Inner Garden (Gyoen) and Kiyomasa's Well</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  The Inner Garden predates the shrine: in the Edo period it belonged to the lords of the Kumamoto domain, and later it became an imperial garden. Empress Shoken loved its iris garden, which blooms in June. At the far end is Kiyomasa's Well, a spring that many visitors come to see. Entry is a ¥500 maintenance contribution, and the garden keeps its own seasonal hours, which can be shorter than the shrine gates.
+                  The Inner Garden predates the shrine: in the Edo period it belonged to two families of feudal lords, the Kato and the Ii, and later it became an imperial garden. Empress Shoken loved its iris garden, which blooms in June. At the far end is Kiyomasa's Well, a spring that many visitors come to see. Entry is a ¥500 maintenance contribution. The garden is open 9:00 AM to 4:30 PM from March to October and 9:00 AM to 4:00 PM from November to February, with longer hours in June (8:00 AM to 5:00 PM, until 6:00 PM on weekends).
                 </p>
 
                 <h3>Meiji Jingu Museum</h3>
@@ -214,7 +218,7 @@ const MeijiJinguShrineGuide = () => {
                 <ol className="list-decimal pl-6 space-y-2 text-muted-foreground mb-4">
                   <li><strong>At the water basin (temizuya):</strong> rinse your hands, rinse your mouth, then rinse your hands again.</li>
                   <li><strong>At the main shrine:</strong> put your offering in the box and stand straight.</li>
-                  <li><strong>Bow twice,</strong> then put your hands together in front of your chest and <strong>clap twice</strong> while you make your prayer.</li>
+                  <li><strong>Bow twice,</strong> then put your hands together in front of your chest, <strong>clap twice</strong>, and make your prayer with your hands together.</li>
                   <li><strong>Bow once more,</strong> deeply.</li>
                 </ol>
                 <p className="text-muted-foreground leading-relaxed mb-4">
@@ -294,7 +298,7 @@ const MeijiJinguShrineGuide = () => {
           "@type": "BlogPosting",
           headline: "Meiji Jingu Shrine Guide 2027: Hours, Etiquette and What to See",
           datePublished: "2026-12-22",
-          dateModified: "2026-12-22",
+          dateModified: "2026-12-27",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/meiji-jingu-shrine-guide" },

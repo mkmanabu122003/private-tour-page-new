@@ -102,7 +102,7 @@ const blogPosts: BlogPost[] = [
     slug: "tokyo-cherry-blossom-guide",
     title: "Tokyo Cherry Blossoms 2027: When to Go & Best Spots",
     description:
-      "Planning Tokyo cherry blossoms in 2027? Typical bloom dates, when forecasts come out, and a licensed guide's 7 best spots with fees and booking rules.",
+      "Tokyo cherry blossoms 2027: the first forecast, average bloom dates, and a licensed guide's 7 best spots with fees and booking rules.",
     date: "March 22, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
@@ -160,9 +160,9 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "narita-vs-haneda",
-    title: "Narita vs Haneda: Which Tokyo Airport Is Better in 2026?",
+    title: "Narita vs Haneda: Which Tokyo Airport Is Better in 2027?",
     description:
-      "Haneda is closer and cheaper to reach. Narita has more flights and LCCs. A licensed Tokyo guide compares both by cost, time, and arrival-day practicality.",
+      "Haneda is closer and cheaper to reach; Narita has more low-cost airlines. A licensed Tokyo guide compares fares, last trains, taxis and arrival logistics.",
     date: "April 24, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
@@ -271,10 +271,20 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/yokohama-minatomirai-hero.webp",
   },
   {
+    slug: "yokohama-vs-kamakura-day-trip",
+    title: "Yokohama vs Kamakura 2027: Which Day Trip from Tokyo?",
+    description:
+      "Yokohama vs Kamakura from Tokyo: 2027 train fares, opening hours and costs side by side, plus how to do both in one day, from a licensed Tokyo guide.",
+    date: "December 28, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Day Trips from Tokyo",
+    image: "/images/tours/kamakura-great-buddha.webp",
+  },
+  {
     slug: "kawagoe-day-trip-from-tokyo",
     title: "Kawagoe Day Trip from Tokyo: Little Edo Guide",
     description:
-      "Kawagoe is 30 minutes from Tokyo and looks like feudal Japan. A licensed guide explains what to see, what to skip, and how to get the most out of one day.",
+      "Kawagoe is 30 minutes from Ikebukuro and looks like old Japan. A licensed guide explains what to see, what to skip, and how to get the most out of one day.",
     date: "March 7, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Day Trips from Tokyo",
@@ -438,7 +448,7 @@ const blogPosts: BlogPost[] = [
     slug: "kamakura-day-trip-guide-vs-solo",
     title: "Kamakura Day Trip 2026: Guided Tour vs Going Solo (Honest Comparison)",
     description:
-      "Kamakura from Tokyo: around ¥4,000 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
+      "Kamakura from Tokyo: around ¥3,200 solo vs ¥80,000 guided. A licensed guide compares the temples most visitors miss, hydrangea season logistics, and when guided actually pays off.",
     date: "April 20, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Day Trips from Tokyo",
@@ -539,7 +549,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "kawaguchiko-vs-hakone-for-mt-fuji",
-    title: "Kawaguchiko vs Hakone for Mt Fuji: Which to Pick (Local Guide, 2026)",
+    title: "Kawaguchiko vs Hakone for Mt Fuji: Which to Pick in 2027",
     description:
       "Kawaguchiko = closer views. Hakone = more to do but the Fuji view is conditional. A licensed Tokyo guide compares both for first-time visitors.",
     date: "May 22, 2026",
@@ -750,6 +760,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
   },
   {
+    slug: "tokyo-in-march",
+    title: "Tokyo in March 2027: Weather, Cherry Blossoms & Events",
+    description:
+      "Average weather, the first 2027 cherry blossom forecast, the three-day weekend, the Tokyo Marathon and festival dates, with a licensed guide's advice on which week to pick.",
+    date: "December 24, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
+  },
+  {
     slug: "tokyo-skytree-vs-tokyo-tower",
     title: "Tokyo Skytree vs Tokyo Tower 2027: Which One to Pick?",
     description:
@@ -768,6 +788,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Licensed Tour Guide",
     category: "Tokyo Neighborhoods",
     image: "/images/tours/meiji-shrine-torii-gate.webp",
+  },
+  {
+    slug: "asakusa-vs-ueno",
+    title: "Asakusa vs Ueno 2027: Which to Visit First, or Both?",
+    description:
+      "Asakusa vs Ueno: what each area does best, official hours and prices, the 5-minute train between them and a one-day plan from a licensed Tokyo guide.",
+    date: "December 26, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Tokyo Neighborhoods",
+    image: "/images/blog/asakusa-sensoji-pagoda.webp",
   },
 ];
 

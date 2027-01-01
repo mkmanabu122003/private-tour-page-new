@@ -7,11 +7,34 @@ import { InlineCTAEs } from "@/components/blog/InlineCTAEs";
 import { BlogArticleHero } from "@/components/blog/BlogArticleHero";
 import { BlogArticleToc, BlogArticleAside } from "@/components/blog/BlogArticleSidebar";
 
+const faqs = [
+  {
+    q: "¿Cuánto tiempo necesito para una excursión a Kawagoe desde Tokio?",
+    a: "Medio día (4-5 horas incluyendo el transporte) cubre cómodamente el barrio de almacenes, la torre de campana y el callejón de los dulces. Un día completo (6-8 horas) te permite añadir el templo Kitain, explorar callejuelas secundarias y comer sin prisas. La mayoría de mis clientes hacen la visita de medio día y quedan satisfechos.",
+  },
+  {
+    q: "¿El JR Pass sirve para llegar a Kawagoe?",
+    a: "Sí, la ruta de JR desde Shinjuku (líneas Saikyo y Kawagoe) tarda alrededor de una hora hasta la estación de Kawagoe. Sin embargo, la línea Tobu Tojo desde Ikebukuro tarda unos 30 minutos y no está cubierta por el JR Pass. A menos que vayas a usar activamente el JR Pass ese día, la línea Tobu (¥490 por trayecto) es mejor opción.",
+  },
+  {
+    q: "¿Cuál es la mejor época para visitar Kawagoe?",
+    a: "Las mañanas entre semana son ideales para evitar multitudes. El otoño (octubre-noviembre) es perfecto por el clima y la temporada de boniato. El Festival de Kawagoe, uno de los festivales de carrozas más impresionantes de Japón, se celebra el tercer domingo de octubre y el día anterior (según esa regla, el 16 y 17 de octubre en 2027). Es espectacular, pero atrae a enormes multitudes. La primavera y el invierno también son buenas épocas; el verano es caluroso pero manejable.",
+  },
+  {
+    q: "¿Merece la pena visitar Kawagoe si ya voy a Kamakura?",
+    a: "Sí, son experiencias completamente diferentes. Kamakura gira en torno a templos, naturaleza y el Gran Buda. Kawagoe se centra en la cultura mercantil, los antiguos almacenes de arcilla y la gastronomía. Se complementan a la perfección. Muchos de mis clientes hacen ambas en días diferentes y dicen que Kawagoe fue la sorpresa inesperada del viaje.",
+  },
+  {
+    q: '¿Es Kawagoe la auténtica "Pequeña Edo" de Japón?',
+    a: "Kawagoe es una de las ciudades que llevan el apodo de Pequeña Edo (Koedo), y se lo ganó como ciudad castillo y centro comercial que abastecía a la capital. La mayoría de sus almacenes no son del período Edo, sino de la era Meiji: se construyeron después del gran incendio de 1893, siguiendo el modelo de la Casa Osawa, de 1792, que sobrevivió al fuego. Muchos siguen en uso como tiendas y cafeterías.",
+  },
+];
+
 const EsExcursionKawagoeDesdeTokio = () => {
   return (
     <Layout>
       <SEO
-        title="Kawagoe desde Tokio 2026: La Pequeña Edo a 30 min"
+        title="Kawagoe desde Tokio 2027: La Pequeña Edo a 30 min"
         description="Kawagoe, la Pequeña Edo, está a 30 minutos de Ikebukuro. Ruta completa, dulces de boniato, precios de transporte y cómo evitar las multitudes."
         canonicalPath="/es/blog/excursion-kawagoe-desde-tokio"
         hreflang={[
@@ -56,14 +79,14 @@ const EsExcursionKawagoeDesdeTokio = () => {
 
             <article>
 
-            <p className="text-sm text-muted-foreground mb-8">Última actualización: abril 2026</p>
+            <p className="text-sm text-muted-foreground mb-8">Última actualización: diciembre de 2026</p>
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Treinta minutos. Eso es todo lo que necesitas para pasar del caos de la estación de Ikebukuro a una calle que parece sacada del Japón de 1850. Sin billete de tren bala, sin transbordos complicados, sin comprometer un día entero. Solo un tren directo en la línea Tobu Tojo y, de repente, estás frente a almacenes de paredes de arcilla que los comerciantes del período Edo construyeron para proteger sus mercancías del fuego, y que siguen en pie hoy porque cumplieron su función.
+              Treinta minutos. Eso es todo lo que necesitas para pasar del caos de la estación de Ikebukuro a una calle que parece sacada del Japón antiguo. Sin billete de tren bala, sin transbordos complicados, sin comprometer un día entero. Solo un tren directo en la línea Tobu Tojo y, de repente, estás frente a almacenes de paredes de arcilla que los comerciantes construyeron para proteger sus mercancías del fuego, y que hoy siguen siendo negocios.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Kawagoe ha ganado muchísima popularidad en los últimos dos años. El interés de búsqueda por "excursión Kawagoe desde Tokio" ha crecido aproximadamente un 900% interanual, pero sigue siendo mucho menos concurrida que Kamakura o Nikko. La mayoría de los visitantes internacionales ni siquiera la conocen. Eso está cambiando rápido, y si planeas un viaje a Tokio en 2026, esta es la excursión de un día que yo pondría en lo más alto de tu lista.
+              Muchos de quienes visitan Tokio por primera vez planean antes Kamakura o Nikko y dejan fuera Kawagoe. Si preparas un viaje a Tokio en 2027 y buscas algo fácil, esta es la excursión de un día que yo pondría en lo más alto de tu lista.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8">
               Aquí tienes todo lo que necesitas para planear una <strong className="text-foreground">excursión a Kawagoe desde Tokio</strong>, contado por un guía que lleva clientes aquí regularmente y sigue descubriendo nuevas razones para volver.
@@ -75,13 +98,13 @@ const EsExcursionKawagoeDesdeTokio = () => {
               Por qué Kawagoe se llama "la Pequeña Edo"
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Durante el período Edo (1603-1868), Kawagoe era una de las ciudades castillo más importantes cerca de la capital. Abastecía a Edo (la actual Tokio) de mercancías a través del río Shingashi, y sus comerciantes se enriquecieron con ese comercio. Construyeron sus almacenes en un estilo a prueba de incendios llamado kurazukuri: gruesas paredes de arcilla, pesados tejados de teja y contraventanas reforzadas con hierro. Estos edificios estaban diseñados para sobrevivir a los incendios que destruían regularmente las ciudades japonesas de madera.
+              Durante el período Edo (1603-1868), Kawagoe era una de las ciudades castillo más importantes cerca de la capital. Abastecía a Edo (la actual Tokio) de mercancías a través del río Shingashi, y sus comerciantes se enriquecieron con ese comercio. Pero en 1893 un gran incendio quemó más de un tercio de la ciudad. Uno de los edificios que se salvaron fue una casa de comerciantes de paredes de arcilla construida en 1792, hoy llamada Casa Osawa, y sirvió de modelo para la reconstrucción. El estilo se llama kurazukuri: gruesas paredes de arcilla con acabado de yeso negro, pesados tejados de teja y gruesas puertas dobles que se cierran contra el fuego.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La ironía es que mientras el antiguo Edo, la ciudad a la que servían estos almacenes, fue casi completamente destruido por terremotos y bombardeos, Kawagoe sobrevivió. Hoy, su barrio de almacenes se parece más al viejo Edo que cualquier lugar en la Tokio actual. Caminar por la calle principal es como adentrarse en un grabado ukiyo-e. Edificios kurazukuri de dos plantas flanquean ambos lados, con sus paredes oscuras de arcilla y sus pesadas puertas de madera sin cambios desde la era Meiji.
+              La ironía es que mientras el antiguo Edo, la ciudad a la que abastecía Kawagoe, fue casi completamente destruido por terremotos y bombardeos, la calle reconstruida de Kawagoe sobrevivió. La mayoría de los edificios que verás son de la era Meiji, posteriores al incendio de 1893, y no del período Edo, pero la calle se sigue pareciendo más al viejo Edo que cualquier lugar en la Tokio actual. Edificios kurazukuri de dos plantas flanquean ambos lados, con sus paredes oscuras y sus pesadas puertas.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Yo se lo explico así a mis clientes: si quieres entender cómo era realmente la Tokio del período Edo, las calles de los comerciantes, el comercio, la arquitectura, Kawagoe es lo más cerca que vas a estar. La propia Tokio siguió adelante. Kawagoe recordó. Para los amantes de la historia, es como encontrar una cápsula del tiempo perfectamente conservada a media hora de la metrópoli más moderna del mundo.
+              Yo se lo explico así a mis clientes: si quieres entender cómo era realmente la Tokio del período Edo, las calles de los comerciantes, el comercio, la arquitectura, Kawagoe es lo más cerca que vas a estar. La propia Tokio siguió adelante. Kawagoe recordó. Para los amantes de la historia, es como encontrar una cápsula del tiempo a media hora de la metrópoli más moderna del mundo.
             </p>
 
             {/* Cómo llegar */}
@@ -90,17 +113,20 @@ const EsExcursionKawagoeDesdeTokio = () => {
               Cómo llegar (y qué tren tomar)
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Hay tres formas de llegar a Kawagoe desde el centro de Tokio, y la que elijas importa más de lo que piensas:
+              Hay cuatro formas de llegar a Kawagoe desde el centro de Tokio, y la mejor depende de dónde salgas:
             </p>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Línea Tobu Tojo desde Ikebukuro (recomendada):</strong> 30 minutos en el expreso (kyuko), unos ¥480. Directo, sencillo, y te deja en la estación de Kawagoe. Es la opción más rápida y la que uso con mis clientes.
+                <strong className="text-foreground">Línea Tobu Tojo desde Ikebukuro (recomendada):</strong> Unos 30 minutos en tren directo, ¥490 (¥481 con tarjeta IC). Es sencillo y te deja en la estación de Kawagoe. Es la opción más rápida y la que uso con mis clientes.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Línea Seibu Shinjuku desde la estación Seibu-Shinjuku:</strong> Unos 60 minutos en expreso, ¥500. Ojo: NO es la estación de Shinjuku normal. Es una estación separada, a 5 minutos a pie al norte. Llega a la estación Hon-Kawagoe, que en realidad está más cerca del barrio de almacenes.
+                <strong className="text-foreground">Línea Fukutoshin desde Shinjuku-sanchome:</strong> Algunos trenes del metro continúan por la línea Tobu Tojo, así que puedes llegar a Kawagoe sin transbordos. Unos 45 minutos, ¥590 (¥576 con tarjeta IC). Es práctico si te alojas en Shinjuku o Shibuya.
               </li>
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Línea JR Kawagoe desde Shinjuku (vía Saikyo Line):</strong> Unos 50 minutos, cubierto por el JR Pass. Llega a la estación de Kawagoe. Solo elige esta opción si tienes un JR Pass y quieres aprovecharlo. Si no, la línea Tobu es más rápida.
+                <strong className="text-foreground">Línea Seibu Shinjuku desde la estación Seibu-Shinjuku:</strong> Alrededor de una hora en los trenes normales, ¥600 (¥592 con tarjeta IC), o unos 45 minutos en el expreso limitado Koedo, con asiento reservado, por ¥600 más. Ojo: NO es la estación de Shinjuku normal. Es una estación separada, a 5 minutos a pie al norte. Llega a la estación Hon-Kawagoe, que en realidad está más cerca del barrio de almacenes.
+              </li>
+              <li className="text-muted-foreground leading-relaxed">
+                <strong className="text-foreground">Línea JR Kawagoe desde Shinjuku (vía Saikyo Line):</strong> Alrededor de una hora, ¥810, cubierto por el JR Pass. Llega a la estación de Kawagoe. Solo elige esta opción si tienes un JR Pass y quieres aprovecharlo. Si no, la línea Tobu es más rápida y más barata.
               </li>
             </ul>
 
@@ -121,31 +147,36 @@ const EsExcursionKawagoeDesdeTokio = () => {
                   <tr className="border-b border-border/50">
                     <td className="py-3 px-4 text-muted-foreground">Tobu Tojo (Ikebukuro)</td>
                     <td className="py-3 px-4 text-muted-foreground">30 min</td>
-                    <td className="py-3 px-4 text-muted-foreground">~¥960</td>
+                    <td className="py-3 px-4 text-muted-foreground">¥980</td>
+                  </tr>
+                  <tr className="border-b border-border/50">
+                    <td className="py-3 px-4 text-muted-foreground">Fukutoshin y Tobu Tojo (Shinjuku-sanchome)</td>
+                    <td className="py-3 px-4 text-muted-foreground">45 min</td>
+                    <td className="py-3 px-4 text-muted-foreground">¥1.180</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 px-4 text-muted-foreground">Seibu Shinjuku</td>
                     <td className="py-3 px-4 text-muted-foreground">60 min</td>
-                    <td className="py-3 px-4 text-muted-foreground">~¥1.000</td>
+                    <td className="py-3 px-4 text-muted-foreground">¥1.200</td>
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-3 px-4 text-muted-foreground">JR Kawagoe Line (Shinjuku)</td>
-                    <td className="py-3 px-4 text-muted-foreground">50 min</td>
-                    <td className="py-3 px-4 text-muted-foreground">Incluido con JR Pass</td>
+                    <td className="py-3 px-4 text-muted-foreground">60 min</td>
+                    <td className="py-3 px-4 text-muted-foreground">¥1.620 (incluido con JR Pass)</td>
                   </tr>
                   <tr className="border-b border-border/50">
-                    <td className="py-3 px-4 text-foreground font-medium">Kawagoe Discount Pass (Tobu)</td>
+                    <td className="py-3 px-4 text-foreground font-medium">Kawagoe Discount Pass Premium (Tobu, desde Ikebukuro)</td>
                     <td className="py-3 px-4 text-muted-foreground">30 min</td>
-                    <td className="py-3 px-4 text-muted-foreground">¥700 (tren + bus ilimitado)</td>
+                    <td className="py-3 px-4 text-muted-foreground">¥1.200 (tren + bus ilimitado)</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Como ves, Kawagoe es una de las excursiones más económicas desde Tokio. Por menos de ¥1.000 ida y vuelta, estás en otra época. En comparación, ir a Nikko cuesta alrededor de ¥5.000 y a Kamakura unos ¥2.000. Si buscas un escapada asequible y rápida, Kawagoe no tiene competencia.
+              Como ves, Kawagoe es una de las excursiones más económicas desde Tokio. Por menos de ¥1.000 ida y vuelta, estás en otra época. En comparación, ir a Nikko cuesta alrededor de ¥5.000 y a Kamakura unos ¥2.100. Si buscas un escapada asequible y rápida, Kawagoe no tiene competencia.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              <strong className="text-foreground">Consejo del guía:</strong> El Kawagoe Discount Pass (¥700 de Tobu) incluye el trayecto de ida y vuelta en tren más autobús ilimitado dentro de Kawagoe. Merece la pena si quieres usar el autobús circular entre el barrio de almacenes y la zona de templos. Si prefieres caminar, puedes saltarte el pase. Toda la ciudad se recorre cómodamente a pie.
+              <strong className="text-foreground">Consejo del guía:</strong> El KAWAGOE DISCOUNT PASS PREMIUM de Tobu cuesta ¥1.200 (¥600 para niños) e incluye el trayecto de ida y vuelta desde Ikebukuro más un día de autobuses Tobu en Kawagoe, entre ellos el autobús circular Koedo. Necesitas tu pasaporte para comprarlo. El pase normal, más barato, que todavía mencionan guías antiguas dejó de venderse el 31 de marzo de 2026. La ida y vuelta normal cuesta ¥980, así que el pase solo compensa si vas a usar el autobús entre la estación, el barrio de almacenes y la zona de templos. Si prefieres caminar, no lo necesitas: toda la ciudad se recorre cómodamente a pie.
             </p>
 
             {/* Qué ver */}
@@ -156,7 +187,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
 
             <h3>El barrio de almacenes kurazukuri</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Esta es la atracción principal y la razón de hacer una <strong className="text-foreground">excursión a Kawagoe desde Tokio</strong>. Unos treinta almacenes kurazukuri bordean la calle Ichibangai, la mayoría convertidos en tiendas, cafeterías y galerías que conservan sus fachadas originales. El efecto es como caminar por un museo viviente. Los edificios son estructuras auténticas de la era Edo-Meiji, pero son negocios en funcionamiento, no piezas de exposición detrás de un cristal.
+              Esta es la atracción principal y la razón de hacer una <strong className="text-foreground">excursión a Kawagoe desde Tokio</strong>. En la zona de la calle Ichibangai quedan más de treinta edificios kurazukuri, la mayoría convertidos en tiendas, cafeterías y galerías que conservan sus fachadas originales. El efecto es como caminar por un museo viviente. Los edificios son auténticos (casi todos de la era Meiji, más la Casa Osawa de 1792), pero son negocios en funcionamiento, no piezas de exposición detrás de un cristal.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Fíjate en los detalles: las contraventanas a prueba de incendios que podían sellarse durante los fuegos, los emblemas familiares (kamon) tallados sobre las puertas y las variaciones en el grosor de los muros que delatan la riqueza de cada comerciante. Cuanto más gruesos los muros, más rica la familia. Un seguro contra incendios medido en arcilla.
@@ -164,17 +195,20 @@ const EsExcursionKawagoeDesdeTokio = () => {
 
             <h3>Toki no Kane (la torre de campana)</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La icónica torre de campana de madera de Kawagoe lleva marcando las horas desde el siglo XVII, y todavía suena cuatro veces al día (6:00, 12:00, 15:00 y 18:00). La estructura actual fue reconstruida tras un incendio en 1893, pero la tradición permanece intacta. Es el símbolo de Kawagoe, y escucharla sonar mientras estás entre los almacenes es uno de esos momentos en los que los siglos se comprimen y sientes una conexión genuina con el pasado.
+              La icónica torre de campana de madera de Kawagoe lleva marcando las horas desde el siglo XVII, y todavía suena cuatro veces al día (6:00, 12:00, 15:00 y 18:00). Los incendios de la ciudad la quemaron más de una vez, y la torre actual se construyó en 1894, un año después del gran incendio. Es el símbolo de Kawagoe, y escucharla sonar mientras estás entre los almacenes es uno de esos momentos en los que los siglos se comprimen y sientes una conexión genuina con el pasado.
             </p>
 
             <h3>Kashiya Yokocho (el callejón de los dulces)</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Un estrecho callejón con unas veinte tiendas que venden dulces tradicionales japoneses: caramelos duros artesanales, galletas de arroz, karinto y los famosísimos piruletas gigantes de ¥200 que son toda una institución en Kawagoe. Esto no es un invento para turistas: Kawagoe es un centro de fabricación de dulces desde la era Meiji, cuando el gran incendio de Tokio de 1923 interrumpió la industria dulcera de la capital y Kawagoe ocupó su lugar. Las tiendas de aquí son las herederas de aquella época.
+              Un estrecho callejón empedrado con pequeñas tiendas (entre veinte y treinta) que venden dulces tradicionales japoneses: caramelos duros artesanales, galletas de arroz, karinto y largos bastones de fugashi con azúcar moreno. Esto no es un invento para turistas. El callejón nació a principios de la era Meiji, cuando un confitero empezó a hacer dulces frente al templo Yojuin. Después de que el gran terremoto de Kanto de 1923 devastara a los fabricantes de dulces de Tokio, Kawagoe ayudó a cubrir ese hueco, y se cuenta que a principios de la era Showa había más de 70 tiendas en el callejón.
             </p>
 
             <h3>Templo Kitain</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              A menudo ignorado por los excursionistas que se centran en el barrio de almacenes, Kitain es uno de los templos más importantes históricamente de la región de Kanto. Contiene las únicas habitaciones que se conservan del Castillo de Edo original, trasladadas aquí en el siglo XVII después de que un incendio destruyera el castillo. Esto significa que estás caminando por las habitaciones donde nació Tokugawa Iemitsu, el tercer shogun. Déjalo asimilar: esas habitaciones ya no existen en Tokio, pero existen en Kawagoe. Kitain también tiene 540 estatuas de piedra rakan (discípulos de Buda) únicas, cada una con una expresión facial diferente. Encontrar la que "se parece a alguien que conoces" es una tradición muy querida.
+              A menudo ignorado por los excursionistas que se centran en el barrio de almacenes, Kitain es uno de los templos más importantes históricamente de la región de Kanto. En 1638 un incendio en Kawagoe quemó casi todo el templo, y el tercer shogun, Tokugawa Iemitsu, mandó trasladar aquí un edificio del palacio del Castillo de Edo para reconstruirlo. Esto significa que puedes caminar por habitaciones que estuvieron dentro del Castillo de Edo, entre ellas la que se conoce como la sala donde nació Iemitsu. Kitain también tiene 538 estatuas de piedra rakan (discípulos de Buda), cada una con una expresión facial diferente. Encontrar la que "se parece a alguien que conoces" es una tradición muy querida.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              <strong className="text-foreground">Antes de ir:</strong> la entrada cuesta ¥400 (¥200 para estudiantes de primaria y secundaria), y abre de las 9:00 hasta entre las 16:00 y las 16:50, según la temporada y el día, con última entrada 30 minutos antes del cierre. Las salas y las estatuas cierran del 25 de diciembre al 8 de enero, el 2 (por la tarde) y el 3 de febrero, y del 2 al 4 de abril, y pueden cerrar por actos del templo.
             </p>
 
             {/* Qué comer */}
@@ -208,7 +242,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
             </p>
             <ul className="space-y-4 mb-8">
               <li className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Kawagoe:</strong> 30 minutos desde Tokio, centrada en la cultura mercantil y la arquitectura del período Edo, escena gastronómica excelente, se recorre a pie, posible en medio día. Ideal para: viajeros que quieren una excursión fácil y relajada con auténtica atmósfera histórica sin las exigencias físicas del senderismo ni la complejidad logística de destinos lejanos.
+                <strong className="text-foreground">Kawagoe:</strong> 30 minutos desde Tokio, centrada en la cultura mercantil y los antiguos almacenes de arcilla, escena gastronómica excelente, se recorre a pie, posible en medio día. Ideal para: viajeros que quieren una excursión fácil y relajada con auténtica atmósfera histórica sin las exigencias físicas del senderismo ni la complejidad logística de destinos lejanos.
               </li>
               <li className="text-muted-foreground leading-relaxed">
                 <strong className="text-foreground"><Link to="/es/blog/kamakura-desde-tokio" className="text-accent hover:underline">Kamakura</Link>:</strong> 60 minutos desde Tokio, centrada en templos y el Gran Buda, con rutas de senderismo y playa. Ideal para: viajeros que quieren una mezcla de cultura, naturaleza y exploración activa. Más concurrida que Kawagoe.
@@ -246,39 +280,19 @@ const EsExcursionKawagoeDesdeTokio = () => {
               <div className="section-eyebrow"><span>Sección 06 · Preguntas Frecuentes</span></div>
               <h2 id="section-06-faq" className="scroll-mt-20">Preguntas frecuentes sobre Kawagoe desde Tokio</h2>
               <div className="faq-block space-y-8">
-                <div>
-                  <h3>¿Cuánto tiempo necesito para una excursión a Kawagoe desde Tokio?</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Medio día (4-5 horas incluyendo el transporte) cubre cómodamente el barrio de almacenes, la torre de campana y el callejón de los dulces. Un día completo (6-8 horas) te permite añadir el templo Kitain, explorar callejuelas secundarias y comer sin prisas. La mayoría de mis clientes hacen la visita de medio día y quedan satisfechos.
-                  </p>
-                </div>
-                <div>
-                  <h3>¿El JR Pass sirve para llegar a Kawagoe?</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Sí, la línea JR Kawagoe cubre la ruta desde Shinjuku (vía Saikyo Line) hasta la estación de Kawagoe. Sin embargo, la línea Tobu Tojo desde Ikebukuro es más rápida y no está cubierta por el JR Pass. A menos que vayas a usar activamente el JR Pass ese día, la línea Tobu es mejor opción.
-                  </p>
-                </div>
-                <div>
-                  <h3>¿Cuál es la mejor época para visitar Kawagoe?</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Las mañanas entre semana son ideales para evitar multitudes. El otoño (octubre-noviembre) es perfecto por el clima y la temporada de boniato. El Festival de Kawagoe a mediados de octubre, uno de los festivales de carrozas más impresionantes de Japón, es espectacular pero atrae a enormes multitudes. La primavera y el invierno también son buenas épocas; el verano es caluroso pero manejable.
-                  </p>
-                </div>
-                <div>
-                  <h3>¿Merece la pena visitar Kawagoe si ya voy a Kamakura?</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Sí, son experiencias completamente diferentes. Kamakura gira en torno a templos, naturaleza y el Gran Buda. Kawagoe se centra en la cultura mercantil, la arquitectura del período Edo y la gastronomía. Se complementan a la perfección. Muchos de mis clientes hacen ambas en días diferentes y dicen que Kawagoe fue la sorpresa inesperada del viaje.
-                  </p>
-                </div>
-                <div>
-                  <h3>¿Es Kawagoe la auténtica "Pequeña Edo" de Japón?</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Kawagoe es la ciudad que más legítimamente se ha ganado el título de Pequeña Edo (Koedo). Mientras que otras localidades usan el apodo por marketing, Kawagoe conserva auténticos almacenes del período Edo construidos por los comerciantes que abastecían la capital. Es el único lugar cerca de Tokio donde puedes ver cómo era realmente una calle mercantil de la era Edo, con edificios originales que siguen en uso.
-                  </p>
-                </div>
+                {faqs.map((f) => (
+                  <div key={f.q}>
+                    <h3>{f.q}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{f.a}</p>
+                  </div>
+                ))}
               </div>
             </div>
-          
+
+            <p className="text-sm text-muted-foreground leading-relaxed mt-10">
+              Fuentes consultadas el 28 y 29 de diciembre de 2026: Tobu Railway (acceso y pases), Ekitan (tarifas de tren), Ciudad de Kawagoe (historia del barrio de almacenes, la torre de campana y el callejón de los dulces), Asociación de Turismo Koedo Kawagoe, templo Kitain (historia, horario y entrada) y sitio oficial del Festival de Kawagoe.
+            </p>
+
             </article>
 
             <BlogArticleAside />
@@ -304,7 +318,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-07",
-            dateModified: "2026-04-06",
+            dateModified: "2026-12-29",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",
@@ -325,48 +339,11 @@ const EsExcursionKawagoeDesdeTokio = () => {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "¿Cuánto tiempo necesito para una excursión a Kawagoe desde Tokio?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Medio día (4-5 horas) cubre los puntos principales. Un día completo (6-8 horas) te permite añadir el templo y comer sin prisas.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "¿El JR Pass sirve para llegar a Kawagoe?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Sí, por la línea JR Kawagoe desde Shinjuku. Pero la línea Tobu Tojo desde Ikebukuro es más rápida y no está cubierta por el JR Pass.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "¿Cuál es la mejor época para visitar Kawagoe?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Mañanas entre semana. El otoño es ideal por el clima y la temporada de boniato. El festival de octubre es espectacular pero muy concurrido.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "¿Merece la pena visitar Kawagoe si ya voy a Kamakura?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Sí, son experiencias completamente diferentes. Kamakura es templos y naturaleza; Kawagoe es cultura mercantil y gastronomía. Se complementan perfectamente.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "¿Es Kawagoe la auténtica Pequeña Edo de Japón?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Sí, Kawagoe conserva auténticos almacenes del período Edo y es el único lugar cerca de Tokio donde se puede ver una calle mercantil original de esa era.",
-                },
-              },
-            ],
+            mainEntity: faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
           }),
         }}
       />
