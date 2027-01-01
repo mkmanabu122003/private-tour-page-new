@@ -195,6 +195,7 @@ import StayNearShibamata from "./pages/blog/StayNearShibamata";
 import TokyoInJanuary from "./pages/blog/TokyoInJanuary";
 import TokyoInFebruary from "./pages/blog/TokyoInFebruary";
 import TokyoInMarch from "./pages/blog/TokyoInMarch";
+import TokyoInMay from "./pages/blog/TokyoInMay";
 import TokyoSkytreeVsTokyoTower from "./pages/blog/TokyoSkytreeVsTokyoTower";
 import MeijiJinguShrineGuide from "./pages/blog/MeijiJinguShrineGuide";
 import AsakusaVsUeno from "./pages/blog/AsakusaVsUeno";
@@ -405,6 +406,7 @@ const AppRoutes = () => (
         <Route path="/blog/tokyo-in-january" element={<TokyoInJanuary />} />
         <Route path="/blog/tokyo-in-february" element={<TokyoInFebruary />} />
         <Route path="/blog/tokyo-in-march" element={<TokyoInMarch />} />
+        <Route path="/blog/tokyo-in-may" element={<TokyoInMay />} />
         <Route path="/blog/tokyo-skytree-vs-tokyo-tower" element={<TokyoSkytreeVsTokyoTower />} />
         <Route path="/blog/meiji-jingu-shrine-guide" element={<MeijiJinguShrineGuide />} />
         <Route path="/blog/asakusa-vs-ueno" element={<AsakusaVsUeno />} />
