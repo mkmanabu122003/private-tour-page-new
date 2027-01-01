@@ -2,16 +2,16 @@
 import { execFileSync } from "node:child_process";
 import { describe, expect, it } from "vitest";
 
-// The helper lives beside the Netlify function that uses it, so it is CommonJS
+// The helper lives in server/inquiry with the auto-reply, so it is CommonJS
 // and is exercised through a child process, the same way tourPrices.test.ts
-// reaches into netlify/functions.
+// reaches into server/inquiry.
 function buildNotificationSubject(submissionId: string | undefined, formName: string): string {
   const arg = (v: string | undefined) => (v === undefined ? "undefined" : JSON.stringify(v));
   return execFileSync(
     "node",
     [
       "-e",
-      `const s=require("./netlify/functions/inquirySubject.cjs");` +
+      `const s=require("./server/inquiry/inquirySubject.cjs");` +
         `process.stdout.write(s.buildNotificationSubject(${arg(submissionId)}, ${arg(formName)}))`,
     ],
     { encoding: "utf8", cwd: process.cwd() },
@@ -61,9 +61,7 @@ describe("buildNotificationSubject", () => {
     );
   });
 
-  it("resolves to the same string as the Netlify subject template", () => {
-    // The site's submission_created hook is configured with this template, and
-    // both notifications for one submission must match so they share a thread.
+  it("keeps the format mail filters rely on", () => {
     const resolved = "[Tanuki Inquiry] %{submissionId} | %{formName}"
       .replace("%{submissionId}", "6aa2b5331d3e544e7e0a0d32")
       .replace("%{formName}", "contact");

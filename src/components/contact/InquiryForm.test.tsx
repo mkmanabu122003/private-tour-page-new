@@ -141,10 +141,10 @@ describe("InquiryForm fields", () => {
 });
 
 describe("InquiryForm reCAPTCHA", () => {
-  it("renders no widget and no Netlify recaptcha attribute without a site key", () => {
+  it("renders no widget without a site key", () => {
     const { container } = renderForm("en");
     expect(screen.queryByTestId("recaptcha-box")).not.toBeInTheDocument();
-    expect(container.querySelector("form")).not.toHaveAttribute("data-netlify-recaptcha");
+    expect(container.querySelector("form")).toBeInTheDocument();
   });
 
   it("still submits without a token when no site key is configured", async () => {
@@ -162,10 +162,10 @@ describe("InquiryForm reCAPTCHA", () => {
     expect(toastSpy).not.toHaveBeenCalled();
   });
 
-  it("renders the widget and flags the form for Netlify when a site key is set", async () => {
+  it("renders the widget when a site key is set", async () => {
     recaptchaState.siteKey = "site-key-123";
     const { container } = renderForm("es");
-    expect(container.querySelector("form")).toHaveAttribute("data-netlify-recaptcha", "true");
+    expect(container.querySelector("form")).toHaveAttribute("name", "contact-es");
     expect(screen.getByTestId("recaptcha-box")).toBeInTheDocument();
     await waitFor(() => expect(window.__testRecaptchaPass).toBeTypeOf("function"));
   });

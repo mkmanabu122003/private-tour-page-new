@@ -1,6 +1,6 @@
 /**
- * Booking rules shared by listing pages, policy pages and the Netlify
- * auto-reply (`netlify/functions/tourCatalog.cjs`): Tokyo custom-tour rates,
+ * Booking rules shared by listing pages, policy pages and the
+ * auto-reply (`server/inquiry/tourCatalog.cjs`): Tokyo custom-tour rates,
  * the large-group surcharge and the deposit rule. Amounts live in
  * bookingRules.json only. Do not hardcode them in pages or emails.
  */

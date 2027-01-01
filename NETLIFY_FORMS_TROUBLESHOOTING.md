@@ -1,3 +1,5 @@
+> **Outdated.** The form has been handled by `worker/form.ts` since 2027-01-01. See README.md.
+
 # Netlify Forms トラブルシューティングガイド
 
 ## メールが届かない場合のチェックリスト

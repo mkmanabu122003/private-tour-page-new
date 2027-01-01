@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 /**
- * DOM/navigation only. Does not POST to Netlify Forms (no live inbox / Slack noise).
+ * DOM/navigation only. Does not submit the form (no live inbox / Slack noise).
  */
 
 test.describe("EN contact form", () => {

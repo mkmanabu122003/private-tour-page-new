@@ -1,7 +1,7 @@
 /**
  * Auto-reply price table. Reads the same JSON the site listing pages use.
- * Do not hardcode yen amounts here. Keep the require() path static so Netlify
- * can bundle the JSON with this function.
+ * Do not hardcode yen amounts here. Keep the require() path static so the
+ * Worker bundle includes the JSON.
  */
 const tourPrices = require("../../src/data/tourPrices.json");
 const peakSeason = require("../../src/data/peakSeason.json");

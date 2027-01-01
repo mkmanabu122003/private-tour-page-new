@@ -1,6 +1,6 @@
 /**
  * Shared tour price catalog. Listing pages, sticky bars, tour JSON-LD, and the
- * Netlify auto-reply (`netlify/functions/tourCatalog.cjs`) all read this JSON.
+ * auto-reply (`server/inquiry/tourCatalog.cjs`) all read this JSON.
  * Do not hardcode yen amounts in pages or email templates.
  *
  * `amount` / `displayEn` is the English-guided price, `amountEs` / `displayEs`

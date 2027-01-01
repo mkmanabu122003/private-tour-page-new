@@ -4,14 +4,14 @@ import { describe, expect, it } from "vitest";
 
 type Verdict = { ok: true } | { ok: false; reason: string };
 
-// The gate lives beside the Netlify function that uses it, so it is CommonJS
+// The gate lives in server/inquiry with the auto-reply, so it is CommonJS
 // and is exercised through a child process, like inquirySubject.test.ts.
 function assess(data: Record<string, unknown>): Verdict {
   const out = execFileSync(
     "node",
     [
       "-e",
-      `const g=require("./netlify/functions/inquiryGate.cjs");` +
+      `const g=require("./server/inquiry/inquiryGate.cjs");` +
         `process.stdout.write(JSON.stringify(g.assessSubmission(${JSON.stringify(data)})))`,
     ],
     { encoding: "utf8", cwd: process.cwd() },

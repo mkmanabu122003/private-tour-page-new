@@ -1,0 +1,39 @@
+{
+  // Cloudflare Workers: the prerendered site (dist/) + the inquiry form handler.
+  // Deploy steps: README.md. DNS records: docs/dns-records.md
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tanuki-tabi-travel",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    // Static files skip the Worker; public/_headers covers them.
+    "run_worker_first": ["/*", "!/assets/*", "!/images/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "tanuki-inquiries",
+      "database_id": "b270fb2e-754c-4892-a4f5-1448af13b88f",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Owner notifications. On the free plan the recipient must be a verified
+  // destination address of the account.
+  "send_email": [{ "name": "EMAIL" }],
+  "ratelimits": [
+    { "name": "FORM_LIMITER", "namespace_id": "42001", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "vars": { "NOTIFY_FROM": "noreply@tanuki-tabi-travel.com" },
+  // This repository is public. These are Secrets, set in the Cloudflare dashboard:
+  //   NOTIFY_TO              owner's address (required)
+  //   RESEND_API_KEY         customer auto-reply; off while unset
+  //   SITE_RECAPTCHA_SECRET  see src/lib/recaptcha.ts; off while unset
+  //   SLACK_WEBHOOK_URL      optional
+  "triggers": { "crons": ["*/30 * * * *"] },
+  "observability": { "enabled": true }
+}

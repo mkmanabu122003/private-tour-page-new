@@ -1,8 +1,8 @@
 /**
  * Food-included tours (Tokyo Food Tour, Tokyo Night Tour) are priced by group
  * size, because the food grows with every guest. Amounts live in
- * groupTierPrices.json only; the tour pages and the Netlify auto-reply
- * (`netlify/functions/tourCatalog.cjs`) read it. Peak dates add +15% to the
+ * groupTierPrices.json only; the tour pages and the auto-reply
+ * (`server/inquiry/tourCatalog.cjs`) read it. Peak dates add +15% to the
  * whole price, rounded up to the next ¥1,000 (same rule as every other tour).
  */
 import tiers from "./groupTierPrices.json";

@@ -3,7 +3,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 // Every internal page link must land on a route in AppRoutes.tsx (or on a
-// netlify.toml redirect, which internalRedirectLinks.test.ts then flags).
+// worker/redirects.json redirect, which internalRedirectLinks.test.ts then flags).
 // A link to a path with no route, such as /es/contacto instead of
 // /es/contact, shows readers the 404 page.
 const root = path.resolve(__dirname, "../..");
@@ -13,11 +13,9 @@ const routes = [...readFileSync(path.join(srcDir, "AppRoutes.tsx"), "utf8").matc
   .map((m) => m[1])
   .filter((p) => p !== "*");
 
-const redirectSources = [
-  ...readFileSync(path.join(root, "netlify.toml"), "utf8").matchAll(/^\s*from\s*=\s*"([^"]+)"/gm),
-].map((m) => m[1])
-  // "/*" is the single-page-app fallback to index.html, not a redirect.
-  .filter((from) => from !== "/*");
+const redirectSources = Object.keys(
+  JSON.parse(readFileSync(path.join(root, "worker/redirects.json"), "utf8")) as Record<string, string>,
+);
 
 const toRegExp = (p: string) =>
   new RegExp(

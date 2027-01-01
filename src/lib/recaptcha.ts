@@ -1,27 +1,21 @@
 /**
- * reCAPTCHA v2 (checkbox) for the inquiry form, verified by Netlify Forms.
+ * reCAPTCHA v2 (checkbox) for the inquiry form, verified by worker/form.ts.
  *
  * Why: on 2026-09-16 and again on 2026-10-12 an SQL-injection scanner posted
- * ~45 and ~90 submissions straight to the Netlify Forms endpoint. The honeypot
- * does nothing against a client that leaves the honeypot empty, and the
- * server-side gate in netlify/functions/inquiryGate.cjs only stops the fan-out;
- * every probe still counted against the Forms quota and still triggered
- * Netlify's own notification email. reCAPTCHA rejects them before Netlify
- * stores anything.
+ * ~45 and ~90 submissions straight to the form endpoint. The honeypot does
+ * nothing against a client that leaves the honeypot empty.
  *
- * How (Netlify "custom reCAPTCHA 2"):
- *   - Netlify env vars SITE_RECAPTCHA_KEY (Builds + Runtime) and
- *     SITE_RECAPTCHA_SECRET (Runtime). Both are set in the Netlify UI, never in
- *     the repo.
- *   - vite.config.ts inlines SITE_RECAPTCHA_KEY as import.meta.env.RECAPTCHA_SITE_KEY
- *     and, when it is set, adds data-netlify-recaptcha="true" to the hidden
- *     detection forms in index.html.
+ * How:
+ *   - SITE_RECAPTCHA_KEY: build variable of the Cloudflare Worker. vite.config.ts
+ *     inlines it as import.meta.env.RECAPTCHA_SITE_KEY, and `npm run cf:deploy`
+ *     passes it on so the Worker knows the widget is there.
+ *   - SITE_RECAPTCHA_SECRET: Worker secret, never in the repo.
  *   - The React form renders the widget and sends g-recaptcha-response with
- *     the POST. Netlify checks it against the secret.
+ *     the POST. The Worker checks it against the secret.
  *
- * With no site key (local dev, a preview without the env var) nothing changes:
- * no widget, no attribute, and the form submits as before. That is deliberate.
- * A missing env var must degrade to "no captcha", never to "no inquiries".
+ * With either one missing (local dev, a preview) the check is off. That is
+ * deliberate: a missing setting must degrade to "no captcha", never to "no
+ * inquiries".
  */
 
 export function getRecaptchaSiteKey(): string {

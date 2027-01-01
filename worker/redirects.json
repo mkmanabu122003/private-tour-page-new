@@ -1,0 +1,22 @@
+{
+  "/routes/ginza-the-luxury-shopping-district": "/tours/tsukiji-ginza",
+  "/routes/asakusa-senso-ji-temple": "/tours/asakusa",
+  "/routes/yanaka-old-town": "/tours/yanaka",
+  "/routes/shibuya-harajuku": "/tours/shibuya-harajuku",
+  "/routes/imperial-palace": "/tours/imperial-palace",
+  "/routes/selection-of-temples-and-shrines": "/tours/asakusa",
+  "/routes/shita-machi": "/tours/asakusa",
+  "/routes/*": "/tours",
+  "/custom-tours": "/tours/custom",
+  "/booking": "/contact",
+  "/multi-day-tours": "/tours",
+  "/blog/tsukiji-guide-food-lover": "/blog/tsukiji-market-guide",
+  "/es/blog/mercado-tsukiji-tokio": "/es/blog/guia-tsukiji",
+  "/blog/licensed-tour-guide-japan": "/blog/is-it-worth-hiring-a-tour-guide-in-tokyo",
+  "/es/blog/monte-fuji-desde-tokio": "/es/blog/monte-fuji-se-ve-desde-tokio",
+  "/blog/asakusa-guide-what-to-see": "/blog/asakusa-guide",
+  "/es/tours/kamakura": "/es/tours/kamakura-day-trip",
+  "/es/tours/nikko": "/es/tours/nikko-day-trip",
+  "/es/tours/tokyo-night-tour": "/es/tours",
+  "/es/tours/tokyo-food-tour": "/es/tours"
+}

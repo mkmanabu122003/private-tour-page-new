@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { customTokyoLine, largeGroupLine, paymentLine } from "./bookingRules";
 
 const require = createRequire(import.meta.url);
-const { formatAutoReplyGroupNote, totalGuests } = require("../../netlify/functions/tourCatalog.cjs");
+const { formatAutoReplyGroupNote, totalGuests } = require("../../server/inquiry/tourCatalog.cjs");
 
 describe("bookingRules", () => {
   it("lists the custom Tokyo rates from one table", () => {

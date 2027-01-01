@@ -16,7 +16,7 @@ function runCatalog(expr: string): string {
     "node",
     [
       "-e",
-      `const c=require("./netlify/functions/tourCatalog.cjs"); process.stdout.write(String(${expr}))`,
+      `const c=require("./server/inquiry/tourCatalog.cjs"); process.stdout.write(String(${expr}))`,
     ],
     { encoding: "utf8", cwd: process.cwd() },
   );
@@ -24,7 +24,7 @@ function runCatalog(expr: string): string {
 
 function extractTourInfoKeys(src: string): string[] {
   const block = src.match(/const tourInfo = \{([\s\S]*?)\n\};/);
-  if (!block) throw new Error("tourInfo object not found in submission-created.js");
+  if (!block) throw new Error("tourInfo object not found in autoReply.cjs");
   return [...block[1].matchAll(/(?:^|\n)\s*(?:(\w+)|"([^"]+)"): \{ name:/g)].map(
     (m) => m[1] || m[2],
   );
@@ -63,7 +63,7 @@ describe("auto-reply prices vs site catalog", () => {
     expect([...EN_LISTING_IDS].sort()).toEqual(pricedSlugs);
   });
 
-  it("Netlify tourCatalog require matches shared site display prices", () => {
+  it("tourCatalog require matches shared site display prices", () => {
     for (const id of EN_LISTING_IDS) {
       expect(runCatalog(`c.getTourPriceDisplay(${JSON.stringify(id)}, "en")`)).toBe(
         siteDisplayPrice(id, "en"),
@@ -74,9 +74,9 @@ describe("auto-reply prices vs site catalog", () => {
     }
   });
 
-  it("fails if submission-created hardcodes yen tour prices instead of tourCatalog", () => {
-    const src = readFileSync("netlify/functions/submission-created.js", "utf8");
-    const catalogSrc = readFileSync("netlify/functions/tourCatalog.cjs", "utf8");
+  it("fails if autoReply hardcodes yen tour prices instead of tourCatalog", () => {
+    const src = readFileSync("server/inquiry/autoReply.cjs", "utf8");
+    const catalogSrc = readFileSync("server/inquiry/tourCatalog.cjs", "utf8");
     expect(src).toContain('require("./tourCatalog.cjs")');
     expect(src).toContain("formatAutoReplyPrice");
     expect(src).not.toMatch(/price:\s*"¥/);
@@ -184,7 +184,7 @@ describe("price amounts and peak season", () => {
     expect(peakSeasonLine(undefined, "en")).toBeNull();
   });
 
-  it("Netlify auto-reply peak note matches the site", () => {
+  it("auto-reply peak note matches the site", () => {
     for (const id of Object.keys(TOUR_PRICES)) {
       for (const lang of ["en", "es"] as const) {
         const site = peakSeasonLine(id, lang);
