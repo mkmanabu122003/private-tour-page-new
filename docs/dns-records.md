@@ -12,7 +12,7 @@ Nameservers: `natasha.ns.cloudflare.com`, `tony.ns.cloudflare.com`
 | TXT | `@` | `v=spf1 include:_spf.google.com include:_spf.onamae.ne.jp ~all` | SPF: Google and お名前メール |
 | TXT | `_dmarc` | `v=DMARC1; p=none` | DMARC, monitoring only |
 | TXT | `default._domainkey` | copy from the お名前メール control panel → DNS | DKIM for mail sent through お名前メール |
-| TXT | `google._domainkey` | **to do**: copy from Google Admin → Gmail → Authenticate email | DKIM for mail sent through Google |
+| TXT | `google._domainkey` | copy from Google Admin → Gmail → Authenticate email (set 2027-01-01) | DKIM for mail sent through Google |
 | TXT | `resend._domainkey` | copy from Resend → Domains → Records | DKIM for the customer auto-reply |
 | MX | `send` | `feedback-smtp.ap-northeast-1.amazonses.com` (priority 10) | Resend bounces |
 | TXT | `send` | `v=spf1 include:amazonses.com ~all` | Resend SPF |
