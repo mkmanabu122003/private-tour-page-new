@@ -77,7 +77,8 @@ const EsCerezosEnFlorTokio = () => {
               <li><strong>2023:</strong> primera floración el 14 de marzo, plena floración el 22 de marzo</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Como ves, en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Si vas a comprar los vuelos ahora, <strong>una estadía que cubra más o menos del 25 de marzo al 5 de abril</strong> te da las mejores probabilidades de ver los árboles en su punto o muy cerca. Si llegas después, seguramente verás la caída de pétalos, que sigue siendo preciosa, sobre todo con los pétalos flotando en ríos y estanques.
+              Como ves, en los últimos años la plena floración ha caído entre el 22 de marzo y el 4 de abril. Si vas a comprar los vuelos ahora, <strong>una estadía que cubra más o menos del 25 de marzo al 5 de abril</strong> te da las mejores probabilidades de ver los árboles en su punto o muy cerca. Si llegas después, seguramente verás la caída de pétalos, que sigue siendo preciosa, sobre todo con los pétalos flotando en ríos y estanques. Para el clima, los feriados y los festivales de esas semanas, mira mi guía de{" "}
+              <Link to="/es/blog/tokio-en-marzo" className="text-accent hover:underline">Tokio en marzo</Link>.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong>Importante:</strong> cada variedad florece en un momento distinto. En Shinjuku Gyoen, por ejemplo, hay cerezos de flor doble que florecen de principios a finales de abril, así que allí todavía puedes verlos después de la temporada principal.

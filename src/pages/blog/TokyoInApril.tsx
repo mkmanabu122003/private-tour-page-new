@@ -42,6 +42,7 @@ const TokyoInApril = () => {
         canonicalPath="/blog/tokyo-in-april"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-in-april" },
+          { lang: "es", path: "/es/blog/tokio-en-abril" },
           { lang: "x-default", path: "/blog/tokyo-in-april" },
         ]}
         breadcrumbs={[
@@ -303,7 +304,9 @@ const TokyoInApril = () => {
                 </p>
                 <h3>From April 29: only with everything booked</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Golden Week can work if you stay in Tokyo and have your hotel and trains confirmed. If you can shift the trip, the days after May 5 are usually calmer, and they line up with the May sumo tournament. For other months, see my guide to{" "}
+                  Golden Week can work if you stay in Tokyo and have your hotel and trains confirmed. If you can shift the trip, the days after May 5 are usually calmer, and they line up with the May sumo tournament; my{" "}
+                  <Link to="/blog/tokyo-in-may" className="text-accent hover:underline">Tokyo in May guide</Link>
+                  {" "}has those dates. For other months, see my guide to{" "}
                   <Link to="/blog/best-time-to-visit-tokyo" className="text-accent hover:underline">the best time to visit Tokyo</Link>.
                 </p>
                 <h3>Tour prices go back to normal on April 11</h3>

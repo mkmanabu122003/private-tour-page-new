@@ -42,6 +42,7 @@ const TokyoInMarch = () => {
         canonicalPath="/blog/tokyo-in-march"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-in-march" },
+          { lang: "es", path: "/es/blog/tokio-en-marzo" },
           { lang: "x-default", path: "/blog/tokyo-in-march" },
         ]}
         breadcrumbs={[
@@ -277,7 +278,8 @@ const TokyoInMarch = () => {
                 </p>
                 <h3>Tour prices change on March 20</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Demand for guides jumps with the blossoms, so my tours cost {PEAK_SEASON.surchargePercent}% more during cherry blossom season, from March 20 to April 10. Before March 20 the regular prices apply. If you want a date in late March, write as early as you can.
+                  Demand for guides jumps with the blossoms, so my tours cost {PEAK_SEASON.surchargePercent}% more during cherry blossom season, from March 20 to April 10. Before March 20 the regular prices apply. If you want a date in late March, write as early as you can. If your trip runs on into the next month, see my{" "}
+                  <Link to="/blog/tokyo-in-april" className="text-accent hover:underline">Tokyo in April guide</Link>.
                 </p>
 
                 <InlineCTA

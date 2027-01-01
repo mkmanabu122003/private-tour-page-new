@@ -643,6 +643,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
   },
   {
+    slug: "tokio-en-marzo",
+    title: "Tokio en Marzo 2027: Clima, Cerezos y Semana Santa",
+    description:
+      "Clima promedio, el primer pronóstico de los cerezos, Semana Santa, el fin de semana largo del 20 al 22 y los festivales de marzo de 2027, con consejos de un guía con licencia.",
+    date: "2 de enero de 2027",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/meguro-river-cherry-blossoms.webp",
+  },
+  {
     slug: "tokio-en-abril",
     title: "Tokio en Abril 2027: Clima, Flores y Golden Week",
     description:
