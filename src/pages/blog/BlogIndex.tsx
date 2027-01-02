@@ -252,7 +252,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "nikko-day-trip-from-tokyo",
-    title: "Nikko Day Trip from Tokyo: Complete Guide (2025)",
+    title: "Nikko Day Trip from Tokyo 2027: Complete Guide",
     description:
       "Planning a Nikko day trip from Tokyo? A licensed guide covers trains, top sights, and why a private guided tour makes all the difference.",
     date: "March 8, 2026",

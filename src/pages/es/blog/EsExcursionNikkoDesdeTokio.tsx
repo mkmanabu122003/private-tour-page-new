@@ -109,7 +109,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              La línea Tobu sale de la estación de Asakusa y te lleva directamente a Tobu-Nikko. El tren expreso limitado, el flamante "Spacia X", tarda aproximadamente 1 hora y 50 minutos y cuesta entre unos 3.050 y 3.540 yenes por trayecto, según el tren y la temporada. Si quieres ahorrar más, puedes tomar el tren rápido (kaisoku), que tarda unas 2 horas y 20 minutos pero cuesta solo unos 1.400 yenes. Esta es la opción que más recomiendo a los viajeros con presupuesto ajustado. La estación de salida en Asakusa está justo al lado del barrio del Senso-ji, así que puedes combinar ambas visitas si te organizas bien.
+              La línea Tobu sale de la estación de Asakusa y te lleva directamente a Tobu-Nikko. El tren expreso limitado, el flamante "Spacia X", tarda aproximadamente 1 hora y 50 minutos y cuesta entre 2.850 y 3.540 yenes por trayecto, según el tren y la temporada. Si quieres ahorrar más, puedes ir en trenes normales, que tardan dos horas y media o más, con entre uno y tres transbordos, pero cuestan solo 1.400 yenes. Esta es la opción que más recomiendo a los viajeros con presupuesto ajustado. La estación de salida en Asakusa está justo al lado del barrio del Senso-ji, así que puedes combinar ambas visitas si te organizas bien.
             </p>
             <figure className="my-8">
               <img
@@ -125,7 +125,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               </figcaption>
             </figure>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si quieres que el viaje sea parte de la experiencia, el Spacia X ofrece un vagón premium con asientos reclinables amplios, mucho espacio para las piernas y ventanas panorámicas. El sobrecoste es modesto — unos 1.000 yenes más que un asiento estándar — y en un trayecto matutino, puedes ver cómo el paisaje urbano de Tokio da paso a arrozales, colinas boscosas y finalmente las montañas de Tochigi. Mis clientes dicen a menudo que el vagón premium marcó el tono de todo el día.
+              Si quieres que el viaje sea parte de la experiencia, el Spacia X ofrece un vagón premium con asientos reclinables amplios, mucho espacio para las piernas y ventanas panorámicas. El sobrecoste es modesto — unos 580 yenes más que un asiento estándar — y en un trayecto matutino, puedes ver cómo el paisaje urbano de Tokio da paso a arrozales, colinas boscosas y finalmente las montañas de Tochigi. Mis clientes dicen a menudo que el vagón premium marcó el tono de todo el día.
             </p>
 
             <h3>
@@ -139,7 +139,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               Tiempos reales y precios actualizados 2026
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Para que lo tengas claro de un vistazo: <strong className="text-foreground">Tobu Express desde Asakusa: ~1h50min, ~3.050–3.540 yenes</strong>. <strong className="text-foreground">Tobu Rápido desde Asakusa: ~2h20min, ~1.400 yenes</strong>. <strong className="text-foreground">JR Shinkansen + local: ~1h40min, ~5.500 yenes (cubierto por JR Pass)</strong>. Mi consejo: sal temprano. El primer tren Tobu Express sale alrededor de las 7:30 AM y te permite estar en Nikko a las 9:20, justo cuando abren los santuarios y antes de que lleguen los autobuses turísticos.
+              Para que lo tengas claro de un vistazo: <strong className="text-foreground">Tobu Express desde Asakusa: ~1h50min, 2.850–3.540 yenes</strong>. <strong className="text-foreground">Trenes normales de Tobu desde Asakusa: 2h30min o más, 1.400 yenes</strong>. <strong className="text-foreground">JR Shinkansen + local: ~1h40min, ~5.500 yenes (cubierto por JR Pass)</strong>. Mi consejo: sal temprano. El primer Spacia X sale de Asakusa a las 7:50 y llega a Nikko a las 9:39, poco después de que abra Toshogu. El santuario abre a las 9:00 todo el año y cierra a las 17:00 de abril a octubre y a las 16:00 de noviembre a marzo; la última entrada es 30 minutos antes.
             </p>
 
             <InlineCTAEs href="/es/tours/nikko-day-trip" />
@@ -207,7 +207,7 @@ const EsExcursionNikkoDesdeTokio = () => {
               Lago Chuzenji y cascada Kegon (si tienes tiempo)
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Si sales temprano de Tokio y eres eficiente en los santuarios, puedes tomar el autobús desde Nikko hasta el Lago Chuzenji (unos 50 minutos, carretera de montaña con curvas espectaculares). El lago, de origen volcánico, está a 1.269 metros de altitud y la cascada Kegon cae 97 metros desde su desagüe. Un ascensor te baja a la base de la cascada por 570 yenes. En otoño, con los arces rojos reflejados en el agua, es uno de los paisajes más impresionantes de la región de Kanto. Pero sé realista con los tiempos: si eliges subir al lago, necesitarás un día muy largo o sacrificar parte de la visita a los santuarios.
+              Si sales temprano de Tokio y eres eficiente en los santuarios, puedes tomar el autobús desde Nikko hasta el Lago Chuzenji (unos 50 minutos, carretera de montaña con curvas espectaculares). El lago, de origen volcánico, está a 1.269 metros de altitud y la cascada Kegon cae 97 metros desde su desagüe. Un ascensor te baja a la base de la cascada por 600 yenes. En otoño, con los arces rojos reflejados en el agua, es uno de los paisajes más impresionantes de la región de Kanto. Pero sé realista con los tiempos: si eliges subir al lago, necesitarás un día muy largo o sacrificar parte de la visita a los santuarios.
             </p>
 
             {/* Qué comer */}
@@ -345,14 +345,14 @@ const EsExcursionNikkoDesdeTokio = () => {
               ¿Cuánto cuesta?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Presupuesto mínimo para un día: transporte ida y vuelta en Tobu rápido (~2.800 yenes), entrada a Toshogu (1.600 yenes), comida (~1.500 yenes). Total aproximado: unos 5.900 yenes. Si usas el tren expreso a la ida y a la vuelta, añade unos 3.300-4.300 yenes, y si subes al Lago Chuzenji, el autobús se paga aparte.
+              Presupuesto mínimo para un día: transporte ida y vuelta en trenes normales de Tobu (2.800 yenes), entrada a Toshogu (1.600 yenes), comida (~1.500 yenes). Total aproximado: unos 5.900 yenes. Si usas el tren expreso a la ida y a la vuelta, añade unos 2.900-4.300 yenes, y si subes al Lago Chuzenji, el autobús se paga aparte.
             </p>
 
             <h3>
               ¿Merece la pena el Nikko Pass?
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              El Nikko Pass de Tobu Railway existe en dos versiones: el básico (que cubre el trayecto Asakusa-Nikko y autobuses locales) y el "all area" (que incluye los autobuses hasta el Lago Chuzenji). Si planeas subir al lago, el all area pass se amortiza fácilmente. Si solo vas a ver los santuarios del centro de Nikko, el pase básico puede ahorrarte unos cientos de yenes, pero no es imprescindible.
+              El Nikko Pass de Tobu Railway existe en dos versiones: el básico (que cubre el trayecto Asakusa-Nikko y autobuses locales) y el "all area" (que incluye los autobuses hasta el Lago Chuzenji). Si planeas subir al lago, compara el precio del all area con el del básico más el pase de autobús de 2 días hasta el lago Chuzenji (2.300 yenes en la estación de Tobu-Nikko). Si solo vas a ver los santuarios del centro de Nikko, el pase básico puede ahorrarte unos cientos de yenes, pero no es imprescindible.
             </p>
 
             <h3>

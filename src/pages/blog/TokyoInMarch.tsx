@@ -213,7 +213,7 @@ const TokyoInMarch = () => {
 
                 <h3>Daruma fair at Jindaiji (usually March 3–4)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Jindaiji, an old temple in Chofu in the west of Tokyo, holds a fair every March for <strong className="text-foreground">daruma</strong>, the round red dolls you buy when you make a wish. GO TOKYO, the city's official travel guide, describes around 150 stalls, and says a monk writes a Sanskrit character on each new doll. The temple is a bus ride from Chofu, Mitaka or Kichijoji Station.
+                  Jindaiji, an old temple in Chofu in the west of Tokyo, holds a fair every March for <strong className="text-foreground">daruma</strong>, the round red dolls you buy when you make a wish. GO TOKYO, the city's official travel guide, describes around 150 stalls, and says a monk writes a Sanskrit character on new dolls. The temple is a bus ride from Chofu, Mitaka or Kichijoji Station.
                 </p>
 
                 <h3>Tokyo Marathon (Sunday, March 7)</h3>
@@ -231,7 +231,7 @@ const TokyoInMarch = () => {
 
                 <h3>Golden Dragon Dance at Senso-ji (March 18)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Senso-ji traces its founding to March 18, 628, when two fishermen are said to have pulled a statue of Kannon from the Sumida River. Every March 18 the temple marks the day, normally with a procession of monks along Nakamise and a service at 2:00 PM, and the <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), the Golden Dragon Dance, is performed in the temple grounds. The dragon is 18 meters long. Performance times for 2027 weren't posted yet when I checked. My{" "}
+                  Senso-ji traces its founding to March 18, 628, when two fishermen are said to have pulled a statue of Kannon from the Sumida River. Every March 18 the temple marks the day with a procession of monks along Nakamise and a service at 2:00 PM, and the <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), the Golden Dragon Dance, is performed in the temple grounds. The dragon is 18 meters long. The dance times for 2027 weren't posted yet when I checked. My{" "}
                   <Link to="/blog/asakusa-guide" className="text-accent hover:underline">Asakusa guide</Link>
                   {" "}helps you fill the rest of the day.
                 </p>

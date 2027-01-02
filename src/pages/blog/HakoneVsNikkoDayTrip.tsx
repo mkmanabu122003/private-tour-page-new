@@ -270,7 +270,7 @@ const HakoneVsNikkoDayTrip = () => {
               </p>
               <h3>You want a serious waterfall</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Kegon Falls drops 97 meters in a single plunge from Lake Chuzenji into a forested gorge. It's officially one of Japan's three great waterfalls, and a paid elevator (¥570) takes you down to a viewing platform at the base where you feel the spray. There's nothing comparable in the Hakone area. If you want a powerful natural feature to anchor your day trip, Nikko's waterfalls deliver in a way Hakone's gentler scenery doesn't.
+                Kegon Falls drops 97 meters in a single plunge from Lake Chuzenji into a forested gorge. It's officially one of Japan's three great waterfalls, and a paid elevator (¥600) takes you down to a viewing platform at the base where you feel the spray. There's nothing comparable in the Hakone area. If you want a powerful natural feature to anchor your day trip, Nikko's waterfalls deliver in a way Hakone's gentler scenery doesn't.
               </p>
               <h3>You've already done Hakone or seen Mt Fuji</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -297,7 +297,7 @@ const HakoneVsNikkoDayTrip = () => {
 
               <h3>Tokyo to Nikko</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                The default route is the <strong className="text-foreground">Tobu Limited Express</strong> (Spacia X or Revaty) from Asakusa Station to Tobu-Nikko, taking about 1 hour 50 minutes to 2 hours depending on train type. Spacia X is the newer premium train with cafe service. The total reserved-seat fare runs about ¥3,050 each way on Revaty/Kegon (¥1,400 base + ~¥1,650 limited-express surcharge) and about ¥3,340 each way on Spacia X (¥1,400 base + ~¥1,940 limited-express surcharge). The regular Tobu train takes around 2.5 hours with one transfer and costs only the ¥1,400 base fare.
+                The default route is the <strong className="text-foreground">Tobu Limited Express</strong> (Spacia X or Revaty) from Asakusa Station to Tobu-Nikko, taking about 1 hour 50 minutes to 2 hours depending on train type. Spacia X is the newer premium train with cafe service. The total reserved-seat fare runs about ¥3,050 each way on Revaty/Kegon (¥1,400 base + ~¥1,650 limited-express surcharge) and about ¥3,340 each way on Spacia X (¥1,400 base + ~¥1,940 limited-express surcharge). Those are regular-season fares, and they move by about ¥200 in the low and peak seasons. Regular Tobu trains take 2.5 hours or more with one to three transfers and cost only the ¥1,400 base fare.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 The <strong className="text-foreground">Nikko Pass World Heritage Area</strong> from Asakusa costs ¥3,000 for 2 days and includes the regular round-trip Tobu fare plus unlimited buses inside the World Heritage temple area. This pass does <em>not</em> include the limited-express surcharge — if you want to take Spacia X or Revaty, you pay the surcharge separately. For most day-trippers it's worth paying for the limited express on the outbound leg to save morning time.
@@ -327,7 +327,7 @@ const HakoneVsNikkoDayTrip = () => {
 
               <h3>Nikko Day Trip (Round-Trip from Asakusa)</h3>
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-                <li><strong className="text-foreground">06:30</strong> — Spacia X from Asakusa to Tobu-Nikko</li>
+                <li><strong className="text-foreground">06:30</strong> — Revaty Kegon limited express from Asakusa to Tobu-Nikko</li>
                 <li><strong className="text-foreground">08:30</strong> — Arrive Tobu-Nikko, World Heritage Bus to Shinkyo</li>
                 <li><strong className="text-foreground">09:00</strong> — Cross the Shinkyo bridge and walk up to the temple complex</li>
                 <li><strong className="text-foreground">09:30</strong> — Toshogu Shrine (allow 90 minutes minimum)</li>

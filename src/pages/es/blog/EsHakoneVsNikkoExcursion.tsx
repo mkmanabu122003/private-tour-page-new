@@ -262,7 +262,7 @@ const EsHakoneVsNikkoExcursion = () => {
               </p>
               <h3>Quieres una cascada potente</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Las cataratas Kegon caen 97 metros en un único salto desde el lago Chuzenji a un cañón boscoso. Es oficialmente una de las tres grandes cascadas de Japón, y un ascensor de pago (¥570) te baja a una plataforma en la base donde sientes el rocío. No hay nada comparable en la zona de Hakone. Si quieres un elemento natural potente que ancle tu día, las cascadas de Nikko entregan algo que el paisaje más suave de Hakone no.
+                Las cataratas Kegon caen 97 metros en un único salto desde el lago Chuzenji a un cañón boscoso. Es oficialmente una de las tres grandes cascadas de Japón, y un ascensor de pago (¥600) te baja a una plataforma en la base donde sientes el rocío. No hay nada comparable en la zona de Hakone. Si quieres un elemento natural potente que ancle tu día, las cascadas de Nikko entregan algo que el paisaje más suave de Hakone no.
               </p>
               <h3>Ya hiciste Hakone o ya viste el Monte Fuji</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -289,7 +289,7 @@ const EsHakoneVsNikkoExcursion = () => {
 
               <h3>De Tokio a Nikko</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                La ruta por defecto es el <strong className="text-foreground">expreso limitado de Tobu</strong> (Spacia X o Revaty) desde la estación de Asakusa hasta Tobu-Nikko, en unos 1h 50min a 2h según el tipo de tren. Spacia X es el tren premium nuevo con servicio de cafetería. La tarifa total con asiento reservado ronda los ¥3.050 cada trayecto en Revaty/Kegon (¥1.400 base + ~¥1.650 suplemento expreso) y unos ¥3.340 cada trayecto en Spacia X (¥1.400 base + ~¥1.940 suplemento expreso). El tren Tobu regular tarda unas 2,5 horas con un transbordo y solo cuesta los ¥1.400 de billete base.
+                La ruta por defecto es el <strong className="text-foreground">expreso limitado de Tobu</strong> (Spacia X o Revaty) desde la estación de Asakusa hasta Tobu-Nikko, en unos 1h 50min a 2h según el tipo de tren. Spacia X es el tren premium nuevo con servicio de cafetería. La tarifa total con asiento reservado ronda los ¥3.050 cada trayecto en Revaty/Kegon (¥1.400 base + ~¥1.650 suplemento expreso) y unos ¥3.340 cada trayecto en Spacia X (¥1.400 base + ~¥1.940 suplemento expreso). Son tarifas de temporada normal, y cambian unos ¥200 en temporada baja y alta. Los trenes normales de Tobu tardan 2,5 horas o más, con entre uno y tres transbordos, y solo cuestan los ¥1.400 de billete base.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 El <strong className="text-foreground">Nikko Pass World Heritage Area</strong> desde Asakusa cuesta ¥3.000 por 2 días e incluye el billete regular ida y vuelta de Tobu más buses ilimitados dentro del área Patrimonio. Este pase <em>no</em> incluye el suplemento de expreso limitado — si quieres tomar Spacia X o Revaty, pagas el suplemento aparte. Para la mayoría de excursiones de un día vale la pena pagar el expreso al menos en la ida para ahorrar tiempo de mañana.
@@ -319,7 +319,7 @@ const EsHakoneVsNikkoExcursion = () => {
 
               <h3>Excursión a Nikko (ida y vuelta desde Asakusa)</h3>
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-                <li><strong className="text-foreground">06:30</strong> — Spacia X de Asakusa a Tobu-Nikko</li>
+                <li><strong className="text-foreground">06:30</strong> — Expreso Revaty Kegon de Asakusa a Tobu-Nikko</li>
                 <li><strong className="text-foreground">08:30</strong> — Llegada a Tobu-Nikko, autobús World Heritage hasta Shinkyo</li>
                 <li><strong className="text-foreground">09:00</strong> — Cruce del puente Shinkyo y subida a pie al complejo de templos</li>
                 <li><strong className="text-foreground">09:30</strong> — Santuario Toshogu (deja al menos 90 minutos)</li>
