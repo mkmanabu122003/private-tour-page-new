@@ -177,7 +177,7 @@ const EsNikkoConGuiaVsSolo = () => {
               Tobu ofrece el <strong className="text-foreground">Nikko Pass World Heritage Area</strong> (2 días, unos ¥3,000 para adulto a fecha de este artículo), que cubre el billete base de ida y vuelta desde Asakusa más los buses locales de la zona Patrimonio. Es la opción más sencilla si solo vas a hacer los santuarios. El suplemento de tren limitado va aparte.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Para el Lago Chuzenji y la Cascada Kegon necesitas el bus desde la estación de Tobu-Nikko (o JR Nikko) hasta la parada de <strong className="text-foreground">Chuzenji-onsen</strong>. El trayecto es de 40 a 50 minutos por sentido (unos ¥1,200–1,300 cada uno), con frecuencia aproximada de cada 30 minutos durante el día. La Cascada Kegon queda a unos 5 minutos andando desde esa parada; el ascensor hasta el pie de la cascada cuesta unos ¥570 para adulto.
+              Para el Lago Chuzenji y la Cascada Kegon necesitas el bus desde la estación de Tobu-Nikko (o JR Nikko) hasta la parada de <strong className="text-foreground">Chuzenji-onsen</strong>. El trayecto es de 40 a 50 minutos por sentido (unos ¥1,200–1,300 cada uno), con frecuencia aproximada de cada 30 minutos durante el día. La Cascada Kegon queda a unos 5 minutos andando desde esa parada; el ascensor hasta el pie de la cascada cuesta unos ¥600 para adulto.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6 text-sm">
               Precios y frecuencias pueden cambiar según la temporada — conviene revisar las tarifas y horarios actuales de Tobu Bus Nikko la semana de tu viaje.
@@ -207,11 +207,11 @@ const EsNikkoConGuiaVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Ascensor Cascada Kegon</td>
-                    <td className="py-2 text-right">~¥570</td>
+                    <td className="py-2 text-right">~¥600</td>
                   </tr>
                   <tr>
                     <td className="py-2 pr-4 font-medium text-foreground">Subtotal (sin comida)</td>
-                    <td className="py-2 text-right font-medium text-foreground">~¥12,450</td>
+                    <td className="py-2 text-right font-medium text-foreground">~¥12,480</td>
                   </tr>
                 </tbody>
               </table>

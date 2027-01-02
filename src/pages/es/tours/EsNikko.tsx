@@ -32,7 +32,7 @@ const extraFaqs: TourFaqItem[] = [
   {
     question: "¿Qué no incluye el precio del tour?",
     answer:
-      "Los billetes de tren (aprox. ¥5,000-8,000 ida y vuelta), la entrada al Santuario Toshogu (¥1,600), el almuerzo, el ascensor de las Cascadas Kegon (¥570, opcional) y las tarifas de autobús local no están incluidos en la tarifa del guía.",
+      "Los billetes de tren (aprox. ¥5,000-8,000 ida y vuelta), la entrada al Santuario Toshogu (¥1,600), el almuerzo, el ascensor de las Cascadas Kegon (¥600, opcional) y las tarifas de autobús local no están incluidos en la tarifa del guía.",
   },
 ];
 
@@ -105,7 +105,7 @@ const EsNikko = () => {
           "Billetes de tren (aprox. ¥5,000-8,000 ida y vuelta según tipo de tren)",
           "Entrada al Santuario Toshogu (¥1,600)",
           "Almuerzo",
-          "Ascensor de las Cascadas Kegon (¥570, opcional)",
+          "Ascensor de las Cascadas Kegon (¥600, opcional)",
           "Tarifas de autobús dentro de la zona de Nikko",
         ]}
         whyGuide={'El Santuario Toshogu tiene más de 5.000 tallas intrincadas. Sin un guía, pasarás de largo el 90% de ellas sin entender su significado. El complejo del santuario es una obra maestra de la artesanía de la era Tokugawa, y un guía conocedor transforma la visita de "edificios bonitos" en una inmersión profunda en la historia política y espiritual de Japón. El guía también gestiona la compleja logística de transporte entre la ciudad de Nikko y la zona del lago de montaña.'}

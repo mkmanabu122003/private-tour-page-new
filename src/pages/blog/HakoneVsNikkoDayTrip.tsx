@@ -189,7 +189,7 @@ const HakoneVsNikkoDayTrip = () => {
                     <tr>
                       <td className="p-4 font-medium text-foreground">Main attraction admission</td>
                       <td className="p-4 text-muted-foreground">Most loop transport included in pass</td>
-                      <td className="p-4 text-muted-foreground">Toshogu Shrine: ¥1,300 (¥2,100 with treasure museum)</td>
+                      <td className="p-4 text-muted-foreground">Toshogu Shrine: ¥1,600 (¥2,400 with the treasure museum)</td>
                     </tr>
                     <tr className="bg-secondary/20">
                       <td className="p-4 font-medium text-foreground">Walking required</td>
@@ -270,7 +270,7 @@ const HakoneVsNikkoDayTrip = () => {
               </p>
               <h3>You want a serious waterfall</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Kegon Falls drops 97 meters in a single plunge from Lake Chuzenji into a forested gorge. It's officially one of Japan's three great waterfalls, and a paid elevator (¥570) takes you down to a viewing platform at the base where you feel the spray. There's nothing comparable in the Hakone area. If you want a powerful natural feature to anchor your day trip, Nikko's waterfalls deliver in a way Hakone's gentler scenery doesn't.
+                Kegon Falls drops 97 meters in a single plunge from Lake Chuzenji into a forested gorge. It's officially one of Japan's three great waterfalls, and a paid elevator (¥600) takes you down to a viewing platform at the base where you feel the spray. There's nothing comparable in the Hakone area. If you want a powerful natural feature to anchor your day trip, Nikko's waterfalls deliver in a way Hakone's gentler scenery doesn't.
               </p>
               <h3>You've already done Hakone or seen Mt Fuji</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -297,7 +297,7 @@ const HakoneVsNikkoDayTrip = () => {
 
               <h3>Tokyo to Nikko</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                The default route is the <strong className="text-foreground">Tobu Limited Express</strong> (Spacia X or Revaty) from Asakusa Station to Tobu-Nikko, taking about 1 hour 50 minutes to 2 hours depending on train type. Spacia X is the newer premium train with cafe service. The total reserved-seat fare runs about ¥3,050 each way on Revaty/Kegon (¥1,400 base + ~¥1,650 limited-express surcharge) and about ¥3,340 each way on Spacia X (¥1,400 base + ~¥1,940 limited-express surcharge). The regular Tobu train takes around 2.5 hours with one transfer and costs only the ¥1,400 base fare.
+                The default route is the <strong className="text-foreground">Tobu Limited Express</strong> (Spacia X or Revaty) from Asakusa Station to Tobu-Nikko, taking about 1 hour 50 minutes to 2 hours depending on train type. Spacia X is the newer premium train with cafe service. The total reserved-seat fare runs about ¥3,050 each way on Revaty/Kegon (¥1,400 base + ~¥1,650 limited-express surcharge) and about ¥3,340 each way on Spacia X (¥1,400 base + ~¥1,940 limited-express surcharge). Those are regular-season fares, and they move by about ¥200 in the low and peak seasons. Regular Tobu trains take 2.5 hours or more with one to three transfers and cost only the ¥1,400 base fare.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 The <strong className="text-foreground">Nikko Pass World Heritage Area</strong> from Asakusa costs ¥3,000 for 2 days and includes the regular round-trip Tobu fare plus unlimited buses inside the World Heritage temple area. This pass does <em>not</em> include the limited-express surcharge — if you want to take Spacia X or Revaty, you pay the surcharge separately. For most day-trippers it's worth paying for the limited express on the outbound leg to save morning time.
@@ -327,7 +327,7 @@ const HakoneVsNikkoDayTrip = () => {
 
               <h3>Nikko Day Trip (Round-Trip from Asakusa)</h3>
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-6">
-                <li><strong className="text-foreground">06:30</strong> — Spacia X from Asakusa to Tobu-Nikko</li>
+                <li><strong className="text-foreground">06:30</strong> — Revaty Kegon limited express from Asakusa to Tobu-Nikko</li>
                 <li><strong className="text-foreground">08:30</strong> — Arrive Tobu-Nikko, World Heritage Bus to Shinkyo</li>
                 <li><strong className="text-foreground">09:00</strong> — Cross the Shinkyo bridge and walk up to the temple complex</li>
                 <li><strong className="text-foreground">09:30</strong> — Toshogu Shrine (allow 90 minutes minimum)</li>
@@ -392,7 +392,7 @@ const HakoneVsNikkoDayTrip = () => {
                   <div>
                     <h3>How much should I budget for a Hakone or Nikko day trip?</h3>
                     <p className="text-muted-foreground leading-relaxed">
-                      For Hakone from Shinjuku: ¥7,100 (Hakone Free Pass) + ¥2,400 (Romance Car round-trip surcharge) + ¥1,500-3,000 lunch + optional ¥1,000-2,500 onsen = roughly ¥12,000-15,000 per person before souvenirs. For Nikko from Asakusa: ¥3,000 (Nikko Pass World Heritage) + ~¥3,300 (Revaty limited-express round-trip surcharge) + ¥1,300 (Toshogu admission) + ¥1,500-2,500 lunch = roughly ¥9,100-10,100 per person. Nikko is slightly cheaper in transport but requires more individual admission fees if you visit multiple temples.
+                      For Hakone from Shinjuku: ¥7,100 (Hakone Free Pass) + ¥2,400 (Romance Car round-trip surcharge) + ¥1,500-3,000 lunch + optional ¥1,000-2,500 onsen = roughly ¥12,000-15,000 per person before souvenirs. For Nikko from Asakusa: ¥3,000 (Nikko Pass World Heritage) + ~¥3,300 (Revaty limited-express round-trip surcharge) + ¥1,600 (Toshogu admission) + ¥1,500-2,500 lunch = roughly ¥9,400-10,400 per person. Nikko is slightly cheaper in transport but requires more individual admission fees if you visit multiple temples.
                     </p>
                   </div>
                   <div>
@@ -428,7 +428,7 @@ const HakoneVsNikkoDayTrip = () => {
         headline: "Hakone vs Nikko: Which Day Trip From Tokyo Should You Choose? (2026)",
         description: "Hakone (hot springs, Mt Fuji views, easy logistics) or Nikko (UNESCO temples, waterfalls, history depth)? A licensed Tokyo guide compares both day trips for cost, time, and traveler type.",
         author: { "@type": "Person", name: "Manabu", jobTitle: "National Government Licensed Guide Interpreter", url: "https://tanuki-tabi-travel.com/about" },
-        datePublished: "2026-05-09", dateModified: "2026-12-28",
+        datePublished: "2026-05-09", dateModified: "2027-01-02",
         publisher: { "@type": "Organization", name: "Tanuki Tabi Travel", url: "https://tanuki-tabi-travel.com" },
         mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/hakone-vs-nikko-day-trip" }
       })}} />
@@ -441,7 +441,7 @@ const HakoneVsNikkoDayTrip = () => {
           { "@type": "Question", name: "Can I visit both Hakone and Nikko in one trip?", acceptedAnswer: { "@type": "Answer", text: "Yes, but not on consecutive days unless you have at least 7-8 days in Tokyo. Both are full days. Space them at least 2 days apart with a rest day or Tokyo neighborhood day in between." }},
           { "@type": "Question", name: "Which is better in autumn — Hakone or Nikko?", acceptedAnswer: { "@type": "Answer", text: "Nikko, by a clear margin. The Iroha-zaka mountain road and Lake Chuzenji area deliver some of the best autumn foliage accessible from Tokyo, peaking late October to early November." }},
           { "@type": "Question", name: "Which is better in winter — Hakone or Nikko?", acceptedAnswer: { "@type": "Answer", text: "Hakone in most cases. Winter visibility for Mt Fuji is at its annual peak December to February, and the onsen experience is most appreciated in cold weather. Nikko gets serious snow and Lake Chuzenji can become inaccessible." }},
-          { "@type": "Question", name: "How much should I budget for a Hakone or Nikko day trip?", acceptedAnswer: { "@type": "Answer", text: "Hakone from Shinjuku: roughly ¥12,000-15,000 per person (Hakone Free Pass ¥7,100 + Romance Car surcharge ¥2,400 + lunch + optional onsen). Nikko from Asakusa: roughly ¥9,100-10,100 per person (Nikko Pass ¥3,000 + Revaty limited-express round-trip surcharge ~¥3,300 + Toshogu admission ¥1,300 + lunch)." }},
+          { "@type": "Question", name: "How much should I budget for a Hakone or Nikko day trip?", acceptedAnswer: { "@type": "Answer", text: "Hakone from Shinjuku: roughly ¥12,000-15,000 per person (Hakone Free Pass ¥7,100 + Romance Car surcharge ¥2,400 + lunch + optional onsen). Nikko from Asakusa: roughly ¥9,400-10,400 per person (Nikko Pass ¥3,000 + Revaty limited-express round-trip surcharge ~¥3,300 + Toshogu admission ¥1,600 + lunch)." }},
           { "@type": "Question", name: "Do I need to book trains in advance for Hakone or Nikko?", acceptedAnswer: { "@type": "Answer", text: "For weekday off-peak, no — Romance Car and Spacia X usually have seats a few hours ahead. For weekends, holidays, and Nikko autumn foliage season, reserve at least a day in advance through the Odakyu and Tobu apps." }},
           { "@type": "Question", name: "Are Hakone and Nikko good day trips for kids?", acceptedAnswer: { "@type": "Answer", text: "Hakone is excellent for kids — the variety of transport (train, cable car, ropeway, pirate ship, bus) keeps them engaged. Nikko is better for kids age 8 and up; younger kids tend to find the temple complex tedious. Default to Hakone for younger children." }}
         ]

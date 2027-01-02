@@ -68,7 +68,7 @@ const MeijiJinguShrineGuide = () => {
       <div className="prose-editorial">
         <BlogArticleHero
           image="/images/tours/meiji-shrine-torii-gate.webp"
-          imageAlt="Wooden torii gate on the forest approach to Meiji Jingu in Tokyo"
+          imageAlt="Main courtyard of Meiji Jingu in Tokyo, framed by wooden galleries and trees"
           eyebrow="Tokyo Neighborhoods · Harajuku"
           title="Meiji Jingu Shrine Guide 2027: Hours, Etiquette and What to See"
           subtitle="Tokyo's great forest shrine is free, open every day and right next to Harajuku Station. Here's how to time your visit and what not to miss, from the shrine's own official pages."

@@ -120,9 +120,9 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "mount-fuji-from-tokyo",
-    title: "Can You See Mt. Fuji from Tokyo? A Guide's 2026 Answer",
+    title: "Can You See Mt. Fuji from Tokyo? A Guide's 2027 Answer",
     description:
-      "Yes — 40-60% of winter days. A licensed Tokyo guide reveals 5 viewpoints that work in 2026, monthly visibility data, and the free spot currently closed.",
+      "Yes, on 2 out of 3 mornings in December and January. A licensed Tokyo guide shares the city's records by month, 7 viewpoints and the free deck that has just reopened.",
     date: "April 23, 2026",
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
@@ -252,7 +252,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: "nikko-day-trip-from-tokyo",
-    title: "Nikko Day Trip from Tokyo: Complete Guide (2025)",
+    title: "Nikko Day Trip from Tokyo 2027: Complete Guide",
     description:
       "Planning a Nikko day trip from Tokyo? A licensed guide covers trains, top sights, and why a private guided tour makes all the difference.",
     date: "March 8, 2026",
@@ -740,6 +740,16 @@ const blogPosts: BlogPost[] = [
     image: "/images/blog/kanamachi-inn-living-room-1.webp",
   },
   {
+    slug: "tokyo-in-april",
+    title: "Tokyo in April 2027: Weather, Flowers & Golden Week",
+    description:
+      "Average weather, late cherry blossoms, azaleas and wisteria, two one-day sumo events and the Golden Week dates, with a licensed guide's advice on which week to pick.",
+    date: "December 30, 2026",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/blog/meguro-river-cherry-blossoms.webp",
+  },
+  {
     slug: "tokyo-in-january",
     title: "Tokyo in January 2027: Weather, Events & What's Open",
     description:
@@ -768,6 +778,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Licensed Tour Guide",
     category: "Plan Your Trip",
     image: "/images/blog/shinjuku-gyoen-cherry-blossoms.webp",
+  },
+  {
+    slug: "tokyo-in-may",
+    title: "Tokyo in May 2027: Golden Week, Festivals & Weather",
+    description:
+      "Golden Week dates, Sanja Matsuri, Kanda Matsuri, sumo from May 9 and average weather, with a licensed guide's advice on which week to pick.",
+    date: "January 1, 2027",
+    author: "Manabu, Licensed Tour Guide",
+    category: "Plan Your Trip",
+    image: "/images/tours/senso-ji-temple-tokyo.webp",
   },
   {
     slug: "tokyo-skytree-vs-tokyo-tower",

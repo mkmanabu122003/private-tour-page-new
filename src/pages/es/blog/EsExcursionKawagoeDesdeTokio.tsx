@@ -58,7 +58,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
         eyebrow="Guías de Excursiones"
         title="Kawagoe desde Tokio: La Pequeña Edo Que la Mayoría de Turistas No Conoce"
         subtitle="Escrito por Manabu, Guía-Intérprete con Licencia Nacional del Gobierno de Japón (全国通訳案内士) con más de 500 tours privados completados."
-        date="7 de marzo de 2026"
+        date="enero de 2027"
         backHref="/es/blog"
         backLabel="Volver al Blog"
       />
@@ -79,7 +79,6 @@ const EsExcursionKawagoeDesdeTokio = () => {
 
             <article>
 
-            <p className="text-sm text-muted-foreground mb-8">Última actualización: diciembre de 2026</p>
 
             {/* Introducción */}
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
@@ -173,7 +172,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
               </table>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Como ves, Kawagoe es una de las excursiones más económicas desde Tokio. Por menos de ¥1.000 ida y vuelta, estás en otra época. En comparación, ir a Nikko cuesta alrededor de ¥5.000 y a Kamakura unos ¥2.100. Si buscas un escapada asequible y rápida, Kawagoe no tiene competencia.
+              Como ves, Kawagoe es una de las excursiones más económicas desde Tokio. Por menos de ¥1.000 ida y vuelta, estás en otra época. En comparación, la ida y vuelta a Nikko con Tobu cuesta ¥2.800 en trenes normales y entre ¥5.700 y ¥7.080 en tren expreso, y a Kamakura, unos ¥2.100. Si buscas una escapada asequible y rápida, Kawagoe no tiene competencia.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
               <strong className="text-foreground">Consejo del guía:</strong> El KAWAGOE DISCOUNT PASS PREMIUM de Tobu cuesta ¥1.200 (¥600 para niños) e incluye el trayecto de ida y vuelta desde Ikebukuro más un día de autobuses Tobu en Kawagoe, entre ellos el autobús circular Koedo. Necesitas tu pasaporte para comprarlo. El pase normal, más barato, que todavía mencionan guías antiguas dejó de venderse el 31 de marzo de 2026. La ida y vuelta normal cuesta ¥980, así que el pase solo compensa si vas a usar el autobús entre la estación, el barrio de almacenes y la zona de templos. Si prefieres caminar, no lo necesitas: toda la ciudad se recorre cómodamente a pie.
@@ -318,7 +317,7 @@ const EsExcursionKawagoeDesdeTokio = () => {
               url: "https://tanuki-tabi-travel.com/about",
             },
             datePublished: "2026-03-07",
-            dateModified: "2026-12-29",
+            dateModified: "2027-01-02",
             publisher: {
               "@type": "Organization",
               name: "Tanuki Tabi Travel",

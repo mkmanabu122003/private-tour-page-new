@@ -117,7 +117,8 @@ const SumoInTokyo = () => {
                   </table>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Source: the Japan Sumo Association's 2027 tournament schedule, checked December 14, 2026. The three Tokyo tournaments are all held at the <strong className="text-foreground">Ryogoku Kokugikan</strong> (両国国技館), the national sumo hall. Every 2027 tournament starts and ends on a Sunday.
+                  Source: the Japan Sumo Association's 2027 tournament schedule, checked December 14, 2026. The three Tokyo tournaments are all held at the <strong className="text-foreground">Ryogoku Kokugikan</strong> (両国国技館), the national sumo hall. Every 2027 tournament starts and ends on a Sunday. The May one overlaps with Asakusa's Sanja Matsuri; see my{" "}
+                  <Link to="/blog/tokyo-in-may" className="text-accent hover:underline">Tokyo in May guide</Link>.
                 </p>
 
                 {/* Section 02 */}
@@ -234,7 +235,8 @@ const SumoInTokyo = () => {
                   <Link to="/blog/old-tokyo-shitamachi" className="text-accent hover:underline">guide to old Tokyo</Link>
                   {" "}covers the neighborhoods around it, and my{" "}
                   <Link to="/blog/setsubun-in-tokyo" className="text-accent hover:underline">Setsubun guide</Link>
-                  {" "}mentions a February temple ceremony where sumo wrestlers took part in 2026, if your trip doesn't match a tournament.
+                  {" "}mentions a February temple ceremony where sumo wrestlers took part in 2026, if your trip doesn't match a tournament. In April 2027 the spring tour also brings one-day exhibitions to Sumida (April 14) and Ariake (April 15); the details are in my{" "}
+                  <Link to="/blog/tokyo-in-april" className="text-accent hover:underline">Tokyo in April guide</Link>.
                 </p>
 
                 <InlineCTA
@@ -279,7 +281,7 @@ const SumoInTokyo = () => {
           "@type": "BlogPosting",
           headline: "Sumo in Tokyo 2027: Tournament Dates, Tickets and a Day at Ryogoku",
           datePublished: "2026-12-14",
-          dateModified: "2026-12-15",
+          dateModified: "2026-12-30",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/sumo-in-tokyo" },

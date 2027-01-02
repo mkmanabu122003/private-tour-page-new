@@ -230,7 +230,7 @@ const BestTokyoNightTour2026 = () => {
                   />
                 </figure>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Stops:</strong> Kabukicho (Godzilla Head, host clubs from the outside), Omoide Yokocho (yakitori under the train tracks, ~80 tiny shops), Golden Gai (200+ micro-bars in narrow alleys), Shinjuku 3-chome for cleaner izakayas.
+                  <strong className="text-foreground">Stops:</strong> Kabukicho (Godzilla Head, host clubs from the outside), Omoide Yokocho (yakitori beside the train tracks, ~80 tiny shops), Golden Gai (around 280 micro-bars in narrow alleys), Shinjuku 3-chome for cleaner izakayas.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   <strong className="text-foreground">Why pick it:</strong> Maximum density of "things to see" per square meter. If you've watched any Tokyo at night YouTube video, you've seen Shinjuku. Most reliable for first-time visitors who want the iconic neon shots.
@@ -257,7 +257,7 @@ const BestTokyoNightTour2026 = () => {
                   <strong className="text-foreground">Why pick it:</strong> The "modern Tokyo" version. Sleeker, less rough than Kabukicho. Shibuya Sky gives you the city skyline at night, which Shinjuku doesn't really offer at the same height.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong className="text-foreground">Trade-off:</strong> Shibuya Sky requires a reserved ticket (¥3,000), and the crowds can wait long. The night experience here is more "observation deck + nice cocktails" than "neon dive bars."
+                  <strong className="text-foreground">Trade-off:</strong> Shibuya Sky requires a reserved ticket (¥3,400 online from 3 PM), and the crowds can wait long. The night experience here is more "observation deck + nice cocktails" than "neon dive bars."
                 </p>
 
                 <h3>C — Asakusa + Ueno (old Tokyo lights)</h3>

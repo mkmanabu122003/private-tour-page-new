@@ -53,7 +53,7 @@ const KawagoeDayTrip = () => {
         eyebrow="Day Trip Guides"
         title="Kawagoe Day Trip from Tokyo: Little Edo That Most Tourists Skip"
         subtitle="Written by Manabu, a National Government Licensed Guide Interpreter (全国通訳案内士) with 500+ private tours completed."
-        date="March 7, 2026"
+        date="December 2026"
         backHref="/blog"
         backLabel="Back to Blog"
       />

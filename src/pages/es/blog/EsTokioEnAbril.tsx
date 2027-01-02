@@ -39,8 +39,9 @@ const EsTokioEnAbril = () => {
         description="Tokio en abril de 2027: clima, últimos cerezos, glicinas y azaleas, sumo de un día, festivales y cuándo empieza la Golden Week, con fechas oficiales."
         canonicalPath="/es/blog/tokio-en-abril"
         hreflang={[
+          { lang: "en", path: "/blog/tokyo-in-april" },
           { lang: "es", path: "/es/blog/tokio-en-abril" },
-          { lang: "x-default", path: "/es/blog/tokio-en-abril" },
+          { lang: "x-default", path: "/blog/tokyo-in-april" },
         ]}
         breadcrumbs={[
           { name: "Inicio", path: "/es" },
@@ -56,7 +57,7 @@ const EsTokioEnAbril = () => {
           eyebrow="Planifica tu Viaje · Abril"
           title="Tokio en Abril 2027: Clima, Flores y Golden Week"
           subtitle="Empieza con los últimos cerezos y termina con glicinas y la Golden Week. Esto es lo que pasa en la ciudad, qué fechas son oficiales y qué semanas elegiría yo."
-          date="diciembre de 2026"
+          date="enero de 2027"
           backHref="/es/blog"
           backLabel="Volver al Blog"
         />
@@ -74,8 +75,6 @@ const EsTokioEnAbril = () => {
               ]} />
 
               <article>
-                <p className="text-sm text-muted-foreground mb-8">Última actualización: diciembre de 2026</p>
-
                 <div className="quick-decision">
                   <p className="qd-eyebrow">Respuesta rápida</p>
                   <h2>Abril en Tokio es templado y lleno de flores: cerezos al principio, azaleas y glicinas después.</h2>
@@ -188,7 +187,7 @@ const EsTokioEnAbril = () => {
                       <tr><td className="scenario">Dom 11 abr*</td><td>Danza de la Garza Blanca en Senso-ji</td></tr>
                       <tr><td className="scenario">Mié 14 abr</td><td>Sumo de un día en Sumida (Higashin Arena)</td></tr>
                       <tr><td className="scenario">Jue 15 abr</td><td>Sumo de un día en Ariake Arena</td></tr>
-                      <tr><td className="scenario">Mediados de abr</td><td>Yabusame (tiro con arco a caballo) en Asakusa, sin fecha todavía</td></tr>
+                      <tr><td className="scenario">Sáb 17 abr</td><td>Yabusame (tiro con arco a caballo) en el parque Sumida, Asakusa</td></tr>
                       <tr><td className="scenario">Jue 29 abr</td><td>Día de Showa (feriado): empieza la Golden Week</td></tr>
                     </tbody>
                   </table>
@@ -212,7 +211,7 @@ const EsTokioEnAbril = () => {
                   El <strong className="text-foreground">8 de abril</strong>, los templos budistas celebran el nacimiento de Buda con el <em>Hana Matsuri</em> (festival de las flores), y Senso-ji hace una ceremonia en el edificio principal. El segundo domingo de abril, el templo suele recibir la <strong className="text-foreground">Danza de la Garza Blanca</strong> (<em>Shirasagi no Mai</em>), un desfile con trajes de la época Heian; en 2026 hubo dos presentaciones, a las 11:30 y a las 14:40, y se cancela si llueve.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  A mediados de mes, el parque Sumida, a orillas del río, recibe el <strong className="text-foreground">yabusame</strong>, tiro con arco a caballo de la escuela Ogasawara. En 2026 fue el sábado 18 de abril, desde las 13:00. El distrito de Taito aún no había anunciado la fecha de 2027. Para armar el resto del día, mira mi{" "}
+                  El <strong className="text-foreground">sábado 17 de abril</strong>, el parque Sumida, a orillas del río, recibe el <strong className="text-foreground">yabusame</strong>, tiro con arco a caballo de la escuela Ogasawara. Según el distrito de Taito, en 2027 será de 13:00 a 14:30, con una demostración gratuita de tiro con arco a pie desde las 11:45. El tiro a caballo requiere boleto; en 2026 costaba 4,000 yenes. Para armar el resto del día, mira mi{" "}
                   <Link to="/es/blog/guia-asakusa-completa" className="text-accent hover:underline">guía completa de Asakusa</Link>.
                 </p>
 
@@ -252,7 +251,9 @@ const EsTokioEnAbril = () => {
                 <h3>Del 1 al 10 de abril: por los cerezos</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Es la apuesta por los pétalos y, si la primavera viene fría, por la plena floración. También es temporada alta: hoteles más llenos y más gente en los parques. Mis tours cuestan un {PEAK_SEASON.surchargePercent}% más hasta el 10 de abril. Si vienes por Semana Santa, que en 2027 termina el 28 de marzo, mira mi{" "}
-                  <Link to="/es/blog/semana-santa-tokio-2027" className="text-accent hover:underline">guía de Semana Santa en Tokio</Link>.
+                  <Link to="/es/blog/semana-santa-tokio-2027" className="text-accent hover:underline">guía de Semana Santa en Tokio</Link>
+                  {" "}y la de{" "}
+                  <Link to="/es/blog/tokio-en-marzo" className="text-accent hover:underline">Tokio en marzo</Link>.
                 </p>
                 <h3>Del 11 al 28 de abril: mi favorita</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
@@ -285,7 +286,7 @@ const EsTokioEnAbril = () => {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed mt-10">
-                  Fuentes consultadas el 28 y 29 de diciembre de 2026: Agencia Meteorológica de Japón, valores normales de Tokio (1991–2020); Observatorio Astronómico Nacional de Japón, amanecer y puesta de sol en Tokio, abril de 2027; Oficina del Gabinete, feriados de 2027; Shinjuku Gyoen (Ministerio de Medio Ambiente), variedades de cerezos; santuario Nezu y distrito de Bunkyo, festival de las azaleas de 2026; santuario Kameido Tenjin, distrito de Koto y GO TOKYO, festival de las glicinas de 2026; parque Hitachi Seaside; oficina de turismo de Yamanashi; organizadores de las jornadas de sumo de Sumida y Ariake; GO TOKYO y Federación de Turismo de Asakusa, eventos de Senso-ji; distrito de Taito, yabusame de 2026; Ciudad de Kawasaki, Kanamara Matsuri. El pronóstico de cerezos es de Japan Meteorological Corporation. Las fechas del torneo de sumo de mayo y los horarios de Shinjuku Gyoen vienen de las páginas oficiales citadas en mis guías de cada tema, revisadas en diciembre de 2026.
+                  Fuentes consultadas el 28 y 29 de diciembre de 2026: Agencia Meteorológica de Japón, valores normales de Tokio (1991–2020); Observatorio Astronómico Nacional de Japón, amanecer y puesta de sol en Tokio, abril de 2027; Oficina del Gabinete, feriados de 2027; Shinjuku Gyoen (Ministerio de Medio Ambiente), variedades de cerezos; santuario Nezu y distrito de Bunkyo, festival de las azaleas de 2026; santuario Kameido Tenjin, distrito de Koto y GO TOKYO, festival de las glicinas de 2026; parque Hitachi Seaside; oficina de turismo de Yamanashi; organizadores de las jornadas de sumo de Sumida y Ariake; GO TOKYO y Federación de Turismo de Asakusa, eventos de Senso-ji; distrito de Taito, yabusame de 2027 (revisado el 2 de enero de 2027); Ciudad de Kawasaki, Kanamara Matsuri. El pronóstico de cerezos es de Japan Meteorological Corporation. Las fechas del torneo de sumo de mayo y los horarios de Shinjuku Gyoen vienen de las páginas oficiales citadas en mis guías de cada tema, revisadas en diciembre de 2026.
                 </p>
 
                 <div className="mt-12">
@@ -310,7 +311,7 @@ const EsTokioEnAbril = () => {
           "@type": "BlogPosting",
           headline: "Tokio en Abril 2027: Clima, Flores y Golden Week",
           datePublished: "2026-12-29",
-          dateModified: "2026-12-29",
+          dateModified: "2027-01-02",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Guía con Licencia" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           inLanguage: "es",

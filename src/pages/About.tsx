@@ -164,8 +164,8 @@ const About = () => {
                   (全国通訳案内士) based in Tokyo. This is a national certification
                   issued by the Japanese government, requiring extensive knowledge
                   of Japanese history, culture, geography, and fluency in English.
-                  Only certified guides are legally recognized as professional
-                  tour guides in Japan.
+                  Since 2018, anyone can guide for a fee in Japan, but only people
+                  who passed the exam and registered may use this title.
                 </p>
                 <p>
                   Born in Kanazawa, raised in Kyoto, and now living in Tokyo, I

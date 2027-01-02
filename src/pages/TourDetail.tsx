@@ -195,7 +195,7 @@ const tourData = {
     images: [
       { src: "/images/tours/shibuya-scramble-crossing.webp", alt: "Shibuya Scramble Crossing - Tokyo's most famous intersection", position: "center" },
       { src: "/images/tours/harajuku-takeshita-street.webp", alt: "Takeshita Street Harajuku - center of Tokyo youth culture", position: "center" },
-      { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Meiji Shrine entrance - peaceful contrast to busy Harajuku", position: "center" },
+      { src: "/images/tours/meiji-shrine-torii-gate.webp", alt: "Main courtyard of Meiji Shrine, a peaceful contrast to busy Harajuku", position: "center" },
     ],
     highlights: [
       "Shibuya Crossing - The world's busiest pedestrian crossing",
@@ -454,7 +454,7 @@ const tourData = {
       { time: "9:30 AM", activity: "Arrive Hakone-Yumoto by Romancecar (scenic express train)" },
       { time: "10:00 AM", activity: "Hakone Ropeway to Owakudani" },
       { time: "11:00 AM", activity: "Owakudani volcanic valley (try the famous black eggs!)" },
-      { time: "12:00 PM", activity: "Continue ropeway to Togendai" },
+      { time: "12:00 PM", activity: "Continue ropeway to Togendai (replacement bus from January 12 to February 26, 2027)" },
       { time: "12:30 PM", activity: "Lake Ashi cruise (Mt. Fuji views on clear days)" },
       { time: "1:30 PM", activity: "Hakone Shrine (walk the lakeside torii gate path)" },
       { time: "2:30 PM", activity: "Lunch at a local restaurant" },
@@ -534,7 +534,7 @@ const tourData = {
       "Train fares (approx. ¥5,000-8,000 round trip depending on train type)",
       "Toshogu Shrine admission (¥1,600)",
       "Lunch",
-      "Kegon Falls elevator (¥570, optional)",
+      "Kegon Falls elevator (¥600, optional)",
       "Bus fares within Nikko area",
     ],
     practicalInfo: {
@@ -566,7 +566,7 @@ const tourFAQs: Record<string, { question: string; answer: string }[]> = {
     { question: "How do we get to Nikko from Tokyo?", answer: "We take the JR Tohoku Shinkansen to Utsunomiya, then transfer to the JR Nikko Line. Total journey is about 2 hours. Your guide handles all navigation and tickets." },
     { question: "Is the Nikko day trip suitable for children?", answer: "Yes, though there are some stairs and uphill walking at Toshogu Shrine. Children usually love the ornate carvings (especially the sleeping cat and three monkeys) and the waterfall." },
     { question: "What is the best season to visit Nikko?", answer: "October to November offers spectacular autumn foliage. May brings lush spring greenery. Summer is cooler than Tokyo, making it a pleasant escape. Winter has fewer crowds but some facilities may be closed." },
-    { question: "What does the tour cost not include?", answer: "Train fares (approx. ¥5,000-8,000 round trip), Toshogu Shrine admission (¥1,600), lunch, Kegon Falls elevator (¥570, optional), and local bus fares are not included in the guide fee." },
+    { question: "What does the tour cost not include?", answer: "Train fares (approx. ¥5,000-8,000 round trip), Toshogu Shrine admission (¥1,600), lunch, Kegon Falls elevator (¥600, optional), and local bus fares are not included in the guide fee." },
   ],
   "kamakura-day-trip": [
     { question: "How far is Kamakura from Tokyo?", answer: "Kamakura is about 1 hour from Tokyo by train. We typically take the JR Yokosuka Line from Tokyo Station directly to Kamakura Station." },

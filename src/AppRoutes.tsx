@@ -33,6 +33,7 @@ import SensojiMostVisited from "./pages/blog/SensojiMostVisited";
 import SushiGuideTokyo from "./pages/blog/SushiGuideTokyo";
 import TippingInJapan from "./pages/blog/TippingInJapan";
 import TokyoHiddenGems from "./pages/blog/TokyoHiddenGems";
+import TokyoInApril from "./pages/blog/TokyoInApril";
 import TokyoItinerary5Days from "./pages/blog/TokyoItinerary5Days";
 import TokyoOnABudget from "./pages/blog/TokyoOnABudget";
 import TsukijiMarketGuide from "./pages/blog/TsukijiMarketGuide";
@@ -89,6 +90,7 @@ import EsGuiaAsakusa from "./pages/es/blog/EsGuiaAsakusa";
 import EsGuiaShibuyaHarajuku from "./pages/es/blog/EsGuiaShibuyaHarajuku";
 import EsSantuarioMeijiJingu from "./pages/es/blog/EsSantuarioMeijiJingu";
 import EsGuiaShinjuku from "./pages/es/blog/EsGuiaShinjuku";
+import EsHarajukuShibuyaShinjuku from "./pages/es/blog/EsHarajukuShibuyaShinjuku";
 import EsGuiaTsukiji from "./pages/es/blog/EsGuiaTsukiji";
 import EsMejorEpocaVisitarTokio from "./pages/es/blog/EsMejorEpocaVisitarTokio";
 import EsEtiquetaTemplos from "./pages/es/blog/EsEtiquetaTemplos";
@@ -125,6 +127,7 @@ import EsIluminacionesNavidadTokio from "./pages/es/blog/EsIluminacionesNavidadT
 import EsCiruelosEnFlorTokio from "./pages/es/blog/EsCiruelosEnFlorTokio";
 import EsSetsubunTokio from "./pages/es/blog/EsSetsubunTokio";
 import EsSumoTokio from "./pages/es/blog/EsSumoTokio";
+import EsTokioEnMarzo from "./pages/es/blog/EsTokioEnMarzo";
 import EsTokioEnAbril from "./pages/es/blog/EsTokioEnAbril";
 import EsTokioEnEnero from "./pages/es/blog/EsTokioEnEnero";
 import EsTokioEnFebrero from "./pages/es/blog/EsTokioEnFebrero";
@@ -193,6 +196,7 @@ import StayNearShibamata from "./pages/blog/StayNearShibamata";
 import TokyoInJanuary from "./pages/blog/TokyoInJanuary";
 import TokyoInFebruary from "./pages/blog/TokyoInFebruary";
 import TokyoInMarch from "./pages/blog/TokyoInMarch";
+import TokyoInMay from "./pages/blog/TokyoInMay";
 import TokyoSkytreeVsTokyoTower from "./pages/blog/TokyoSkytreeVsTokyoTower";
 import MeijiJinguShrineGuide from "./pages/blog/MeijiJinguShrineGuide";
 import AsakusaVsUeno from "./pages/blog/AsakusaVsUeno";
@@ -242,6 +246,7 @@ const AppRoutes = () => (
         <Route path="/blog/sushi-guide-tokyo" element={<SushiGuideTokyo />} />
         <Route path="/blog/tipping-in-japan" element={<TippingInJapan />} />
         <Route path="/blog/tokyo-hidden-gems" element={<TokyoHiddenGems />} />
+        <Route path="/blog/tokyo-in-april" element={<TokyoInApril />} />
         <Route path="/blog/tokyo-itinerary-5-days" element={<TokyoItinerary5Days />} />
         <Route path="/blog/tokyo-on-a-budget" element={<TokyoOnABudget />} />
         <Route path="/blog/tsukiji-market-guide" element={<TsukijiMarketGuide />} />
@@ -300,6 +305,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/guia-shibuya-harajuku" element={<EsGuiaShibuyaHarajuku />} />
         <Route path="/es/blog/santuario-meiji-jingu-tokio" element={<EsSantuarioMeijiJingu />} />
         <Route path="/es/blog/guia-shinjuku" element={<EsGuiaShinjuku />} />
+        <Route path="/es/blog/harajuku-shibuya-shinjuku" element={<EsHarajukuShibuyaShinjuku />} />
         <Route path="/es/blog/guia-tsukiji" element={<EsGuiaTsukiji />} />
         <Route path="/es/blog/mejor-epoca-visitar-tokio" element={<EsMejorEpocaVisitarTokio />} />
         <Route path="/es/blog/etiqueta-templos-santuarios" element={<EsEtiquetaTemplos />} />
@@ -336,6 +342,7 @@ const AppRoutes = () => (
         <Route path="/es/blog/ciruelos-en-flor-tokio" element={<EsCiruelosEnFlorTokio />} />
         <Route path="/es/blog/setsubun-tokio" element={<EsSetsubunTokio />} />
         <Route path="/es/blog/sumo-tokio" element={<EsSumoTokio />} />
+        <Route path="/es/blog/tokio-en-marzo" element={<EsTokioEnMarzo />} />
         <Route path="/es/blog/tokio-en-abril" element={<EsTokioEnAbril />} />
         <Route path="/es/blog/tokio-en-enero" element={<EsTokioEnEnero />} />
         <Route path="/es/blog/tokio-en-febrero" element={<EsTokioEnFebrero />} />
@@ -401,6 +408,7 @@ const AppRoutes = () => (
         <Route path="/blog/tokyo-in-january" element={<TokyoInJanuary />} />
         <Route path="/blog/tokyo-in-february" element={<TokyoInFebruary />} />
         <Route path="/blog/tokyo-in-march" element={<TokyoInMarch />} />
+        <Route path="/blog/tokyo-in-may" element={<TokyoInMay />} />
         <Route path="/blog/tokyo-skytree-vs-tokyo-tower" element={<TokyoSkytreeVsTokyoTower />} />
         <Route path="/blog/meiji-jingu-shrine-guide" element={<MeijiJinguShrineGuide />} />
         <Route path="/blog/asakusa-vs-ueno" element={<AsakusaVsUeno />} />

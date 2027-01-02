@@ -161,7 +161,7 @@ const EsAbout = () => {
                 <span className="jh-eyebrow">Tu guía</span>
                 <h1 className="jh-heading">Conoce a tu guía: Manabu</h1>
                 <p>
-                  Soy Manabu, intérprete-guía con licencia nacional del gobierno japonés (全国通訳案内士) con base en Tokio. Esta es una certificación nacional emitida por el gobierno japonés, que requiere amplios conocimientos de historia, cultura, geografía y dominio del inglés y español. Solo los guías certificados están legalmente reconocidos como guías turísticos profesionales en Japón.
+                  Soy Manabu, intérprete-guía con licencia nacional del gobierno japonés (全国通訳案内士) con base en Tokio. Esta es una certificación nacional emitida por el gobierno japonés, que requiere amplios conocimientos de historia, cultura, geografía y dominio del inglés y español. Desde 2018 cualquier persona puede trabajar como guía en Japón, pero solo quienes aprobaron el examen y se registraron pueden usar este título.
                 </p>
                 <p>
                   Nacido en Kanazawa, criado en Kioto y ahora viviendo en Tokio, aporto una perspectiva única de las regiones culturalmente más ricas de Japón. Con más de 500 tours completados y una valoración media de 4.86 estrellas, mi pasión es compartir las historias de Japón con viajeros de todo el mundo.

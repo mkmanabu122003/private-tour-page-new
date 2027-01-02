@@ -10,7 +10,7 @@ export const neighborhoodFinderConfig: DiagnosticConfig = {
     "Tokyo has 23 wards and hundreds of neighborhoods, but I keep sending travelers to the same five. Let me match you with yours.",
   ctaLabel: "Let's find out",
   triggerImage: "/images/tours/meiji-shrine-torii-gate.webp",
-  triggerImageAlt: "Torii gate at Meiji Shrine — discover which Tokyo neighborhood fits you",
+  triggerImageAlt: "Main courtyard of Meiji Shrine — discover which Tokyo neighborhood fits you",
   questions: [
     {
       id: "draw",

@@ -42,6 +42,7 @@ const TokyoInMarch = () => {
         canonicalPath="/blog/tokyo-in-march"
         hreflang={[
           { lang: "en", path: "/blog/tokyo-in-march" },
+          { lang: "es", path: "/es/blog/tokio-en-marzo" },
           { lang: "x-default", path: "/blog/tokyo-in-march" },
         ]}
         breadcrumbs={[
@@ -58,7 +59,7 @@ const TokyoInMarch = () => {
           eyebrow="Seasonal · March"
           title="Tokyo in March 2027: Weather, Cherry Blossoms and What's On"
           subtitle="The month starts in a winter coat and often ends under the cherry trees. Here's what the first 2027 forecast says, which dates are fixed, and how I'd choose your week."
-          date="December 2026"
+          date="January 2027"
           backHref="/blog"
           backLabel="Back to Blog"
         />
@@ -212,7 +213,7 @@ const TokyoInMarch = () => {
 
                 <h3>Daruma fair at Jindaiji (usually March 3–4)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Jindaiji, an old temple in Chofu in the west of Tokyo, holds a fair every March for <strong className="text-foreground">daruma</strong>, the round red dolls you buy when you make a wish. GO TOKYO, the city's official travel guide, describes around 150 stalls, and monks who paint the doll's first eye with a Sanskrit character. The temple is a bus ride from Chofu, Mitaka or Kichijoji Station.
+                  Jindaiji, an old temple in Chofu in the west of Tokyo, holds a fair every March for <strong className="text-foreground">daruma</strong>, the round red dolls you buy when you make a wish. GO TOKYO, the city's official travel guide, describes around 150 stalls, and says a monk writes a Sanskrit character on new dolls. The temple is a bus ride from Chofu, Mitaka or Kichijoji Station.
                 </p>
 
                 <h3>Tokyo Marathon (Sunday, March 7)</h3>
@@ -230,7 +231,7 @@ const TokyoInMarch = () => {
 
                 <h3>Golden Dragon Dance at Senso-ji (March 18)</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Senso-ji traces its founding to March 18, 628, when two fishermen are said to have pulled a statue of Kannon from the Sumida River. Every March 18 the temple marks the day, normally with a procession of monks along Nakamise and a service at 2:00 PM, and the <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), the Golden Dragon Dance, is performed in the temple grounds. The dragon is 18 meters long. Performance times for 2027 weren't posted yet when I checked. My{" "}
+                  Senso-ji traces its founding to March 18, 628, when two fishermen are said to have pulled a statue of Kannon from the Sumida River. Every March 18 the temple marks the day with a procession of monks along Nakamise and a service at 2:00 PM, and the <strong className="text-foreground">Kinryu-no-Mai</strong> (金龍の舞), the Golden Dragon Dance, is performed in the temple grounds. The dragon is 18 meters long. The dance times for 2027 weren't posted yet when I checked. My{" "}
                   <Link to="/blog/asakusa-guide" className="text-accent hover:underline">Asakusa guide</Link>
                   {" "}helps you fill the rest of the day.
                 </p>
@@ -277,7 +278,8 @@ const TokyoInMarch = () => {
                 </p>
                 <h3>Tour prices change on March 20</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Demand for guides jumps with the blossoms, so my tours cost {PEAK_SEASON.surchargePercent}% more during cherry blossom season, from March 20 to April 10. Before March 20 the regular prices apply. If you want a date in late March, write as early as you can.
+                  Demand for guides jumps with the blossoms, so my tours cost {PEAK_SEASON.surchargePercent}% more during cherry blossom season, from March 20 to April 10. Before March 20 the regular prices apply. If you want a date in late March, write as early as you can. If your trip runs on into the next month, see my{" "}
+                  <Link to="/blog/tokyo-in-april" className="text-accent hover:underline">Tokyo in April guide</Link>.
                 </p>
 
                 <InlineCTA
@@ -326,7 +328,7 @@ const TokyoInMarch = () => {
           "@type": "BlogPosting",
           headline: "Tokyo in March 2027: Weather, Cherry Blossoms and What's On",
           datePublished: "2026-12-24",
-          dateModified: "2026-12-24",
+          dateModified: "2027-01-02",
           author: { "@type": "Person", name: "Manabu", jobTitle: "Licensed Tour Guide" },
           publisher: { "@type": "Organization", name: "Tanuki Tabi Travel" },
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://tanuki-tabi-travel.com/blog/tokyo-in-march" },

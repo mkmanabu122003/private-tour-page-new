@@ -176,7 +176,7 @@ const NikkoDayTripGuideVsSolo = () => {
               Tobu runs the <strong className="text-foreground">Nikko Pass World Heritage Area</strong> (2-day, around ¥3,000 for adults as of this writing) which covers the round-trip base fare from Asakusa plus unlimited rides on the local World Heritage Area bus. It's the easiest option if you're only doing the shrines. Limited express fare is separate and added on top.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              For Lake Chuzenji and Kegon Falls you'll want the bus from Tobu-Nikko or JR Nikko Station to <strong className="text-foreground">Chuzenji-onsen</strong> bus stop. The ride is 40–50 minutes one way (around ¥1,200–1,300 each way), and buses run roughly every 30 minutes during the day. Kegon Falls is about a 5-minute walk from that stop; the elevator to the base of the falls costs around ¥570 for adults.
+              For Lake Chuzenji and Kegon Falls you'll want the bus from Tobu-Nikko or JR Nikko Station to <strong className="text-foreground">Chuzenji-onsen</strong> bus stop. The ride is 40–50 minutes one way (around ¥1,200–1,300 each way), and buses run roughly every 30 minutes during the day. Kegon Falls is about a 5-minute walk from that stop; the elevator to the base of the falls costs around ¥600 for adults.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6 text-sm">
               Prices and headways can shift season to season — check Tobu Bus Nikko's current rates and timetable the week you travel.
@@ -206,11 +206,11 @@ const NikkoDayTripGuideVsSolo = () => {
                   </tr>
                   <tr className="border-b border-border/50">
                     <td className="py-2 pr-4">Kegon Falls elevator</td>
-                    <td className="py-2 text-right">~¥570</td>
+                    <td className="py-2 text-right">~¥600</td>
                   </tr>
                   <tr>
                     <td className="py-2 pr-4 font-medium text-foreground">Subtotal (does not include lunch)</td>
-                    <td className="py-2 text-right font-medium text-foreground">~¥12,450</td>
+                    <td className="py-2 text-right font-medium text-foreground">~¥12,480</td>
                   </tr>
                 </tbody>
               </table>
@@ -490,7 +490,7 @@ const NikkoDayTripGuideVsSolo = () => {
         - Toshogu admission: ¥1,600 standalone (2024 fee schedule; 2026 re-check recommended)
         - Toshogu hours: 9:00–17:00 Apr–Oct / 9:00–16:00 Nov–Mar (japan-guide + official)
         - Tobu-Nikko Station → Chuzenji-onsen bus: ~40–50 min, ~¥1,200–1,300 each way, ~30-min headway
-        - Kegon Falls elevator: ~¥570 adult / ¥340 child
+        - Kegon Falls elevator: ~¥600 adult / ¥400 child
         - NIKKO PASS World Heritage Area (2-day): ~¥3,000 adult (covers round-trip base fare + WH area bus; limited-express fare separate)
         - JR Pass covers Tokyo → Utsunomiya (Shinkansen) → JR Nikko fully; Shinjuku "Limited Express Nikko" requires extra fare on Tobu section
 

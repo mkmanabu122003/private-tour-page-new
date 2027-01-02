@@ -92,7 +92,7 @@ const EsHakone = () => {
           { time: "9:30", activity: "Llegada a Hakone-Yumoto en Romancecar (tren exprés panorámico)" },
           { time: "10:00", activity: "Teleférico de Hakone a Owakudani" },
           { time: "11:00", activity: "Valle volcánico de Owakudani (¡prueba los famosos huevos negros!)" },
-          { time: "12:00", activity: "Continuar en teleférico hasta Togendai" },
+          { time: "12:00", activity: "Continuar en teleférico hasta Togendai (en autobús del 12 de enero al 26 de febrero de 2027)" },
           { time: "12:30", activity: "Crucero por el Lago Ashi (vistas del Monte Fuji en días despejados)" },
           { time: "13:30", activity: "Santuario de Hakone (camino del torii junto al lago)" },
           { time: "14:30", activity: "Almuerzo en un restaurante local" },

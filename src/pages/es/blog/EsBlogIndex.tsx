@@ -172,7 +172,7 @@ const blogPosts: BlogPost[] = [
     slug: "monte-fuji-se-ve-desde-tokio",
     title: "¿Se Ve el Monte Fuji desde Tokio? Cuándo, Desde Dónde y Cómo",
     description:
-      "Sí, se puede ver el Monte Fuji desde Tokio. Un guía local te dice los mejores puntos, las horas y la época del año para verlo con claridad.",
+      "Sí: 2 de cada 3 mañanas en diciembre y enero. Un guía local te cuenta los datos oficiales mes a mes, los 7 mejores miradores y el gratuito que acaba de reabrir.",
     date: "7 de marzo de 2026",
     author: "Manabu, Guía con Licencia",
     category: "Guías de Excursiones",
@@ -338,6 +338,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Guía con Licencia",
     category: "Guías de Barrios de Tokio",
     image: "/images/blog/shinjuku-guide-hero.webp",
+  },
+  {
+    slug: "harajuku-shibuya-shinjuku",
+    title: "Harajuku, Shibuya o Shinjuku: ¿Cuál Elegir?",
+    description:
+      "Compara los tres barrios por ambiente, tiempo, precios oficiales y vida nocturna, con un orden para 2 horas, 4 horas o un día completo.",
+    date: "31 de diciembre de 2026",
+    author: "Manabu, Guía con Licencia",
+    category: "Guías de Barrios de Tokio",
+    image: "/images/tours/shibuya-scramble-crossing.webp",
   },
   {
     slug: "guia-tsukiji",
@@ -631,6 +641,16 @@ const blogPosts: BlogPost[] = [
     author: "Manabu, Guía con Licencia",
     category: "Planifica tu Viaje",
     image: "/images/blog/shrine-chozuya-dragon-purification.webp",
+  },
+  {
+    slug: "tokio-en-marzo",
+    title: "Tokio en Marzo 2027: Clima, Cerezos y Semana Santa",
+    description:
+      "Clima promedio, el primer pronóstico de los cerezos, Semana Santa, el fin de semana largo del 20 al 22 y los festivales de marzo de 2027, con consejos de un guía con licencia.",
+    date: "2 de enero de 2027",
+    author: "Manabu, Guía con Licencia",
+    category: "Planifica tu Viaje",
+    image: "/images/blog/meguro-river-cherry-blossoms.webp",
   },
   {
     slug: "tokio-en-abril",
